@@ -1,0 +1,47 @@
+{
+  "file": "reg-108bis.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-108bis.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Edge target wrong: reg-21 is encoded (reg-021.json), so the functional exception for the performance bond should target the norm, reg-21.2 (duty to deposit the performance bond; reg-21.1 fixing its value could be added), not the article key reg-21. The note's 'reg-21, not encoded' is stale. The reg-18.1 edge, kind exemption, the 'national micro only' statement and the <QAR 1,000,000 condition are right."
+    },
+    {
+      "id": "reg-108bis.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Micro, small and medium (no nationality requirement), tender value <QAR 1,000,000; exception to reg-25 (not encoded) right."
+    },
+    {
+      "id": "reg-108bis.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Partial relief granted by the text itself, so exemption is reasonable; micro and small only; 50% of the prescribed fee; exception to reg-105 (not encoded) right."
+    },
+    {
+      "id": "reg-108bis.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Definition by reference to MoCI Decision 250 of 2018; refers 'words' right for an external instrument."
+    },
+    {
+      "id": "reg-108bis.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minister's power to amend the amounts; edges to the two QAR thresholds, with the half-fee ratio excluded as not an 'amount': a reasonable stated choice."
+    }
+  ],
+  "missing": []
+}

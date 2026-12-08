@@ -1,0 +1,136 @@
+{
+  "article": "reg-22",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-22.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must notify the bidder awarded the tender to attend and lodge the performance bond within 15 working days from the day after he is notified of the award.",
+      "quote": "تُخطر الإدارة المختصة المناقص الذي رست عليه المناقصة بالحضور لتقديم التأمين النهائي",
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "competentDept",
+          "quote": "تُخطر الإدارة المختصة المناقص الذي رست عليه المناقصة"
+        }
+      ],
+      "periods": [
+        {
+          "n": 15,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the day after the bidder is notified of the award",
+          "quote": "خلال خمسة عشر يوم عمل من اليوم التالي لإخطاره بالترسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-69.1",
+          "quote": "مع مراعاة حكم المادة (69) من هذه اللائحة"
+        }
+      ],
+      "note": "Two notices are involved: the award notice, given by the Committee Secretary under Reg Art. 69 (reg-69.1), and this summons by the Competent Department to attend and lodge the bond. The 15 working days are the bidder's time to lodge the bond, run from the day after the award notice."
+    },
+    {
+      "id": "reg-22.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must also summon the awarded bidder to sign the contract within a period it sets, which may not exceed 20 working days from the date the performance bond is lodged.",
+      "quote": "وتوقيع العقد خلال المدة التي تُحددها له",
+      "periods": [
+        {
+          "n": 20,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date the performance bond is lodged",
+          "quote": "على أن لا تتجاوز عشرين يوم عمل من تاريخ تقديم التأمين النهائي"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-69.1",
+          "quote": "مع مراعاة حكم المادة (69) من هذه اللائحة"
+        }
+      ],
+      "note": "Coordinated with reg-22.1 (تُخطر … بالحضور لتقديم … وتوقيع العقد): the same notification summons the bidder to sign. The opening مع مراعاة governs the whole of ¶1, so the edge is repeated here."
+    },
+    {
+      "id": "reg-22.3",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "In contracts concluded with a contractor from outside the State, the performance bond may be lodged within 20 working days from the day after notification of the award.",
+      "quote": "ويجوز في العقود التي تُبرم مع متعاقد من خارج الدولة أن يكون تقديم التأمين خلال عشرين يوم عمل",
+      "conditions": [
+        {
+          "quote": "في العقود التي تُبرم مع متعاقد من خارج الدولة"
+        }
+      ],
+      "periods": [
+        {
+          "n": 20,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the day after the contractor is notified of the award",
+          "quote": "خلال عشرين يوم عمل تبدأ من اليوم التالي لإخطاره بالترسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-22.1",
+          "quote": "أن يكون تقديم التأمين خلال عشرين يوم عمل"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-69.1",
+          "at": "¶1",
+          "quote": "مع مراعاة حكم المادة (69) من هذه اللائحة"
+        }
+      ],
+      "note": "Impersonal (يجوز … أن يكون); no one is named. Read as a discretion of the Competent Department, which sets the notification under reg-22.1; it could also be read as a permission to the foreign contractor. 'التأمين' is unqualified but is the performance bond from context. The exception edge is functional: no استثناء word; it lengthens the 15 working days of reg-22.1."
+    },
+    {
+      "id": "reg-22.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "With the Competent Department's approval, the period for lodging the performance bond may be extended, in either case (15 working days, or 20 for a foreign contractor), by no more than 5 working days.",
+      "quote": "كما يجوز بموافقة الإدارة المختصة، مد المهلة المحددة لتقديم التأمين النهائي",
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "competentDept",
+          "quote": "بموافقة الإدارة المختصة"
+        }
+      ],
+      "periods": [
+        {
+          "n": 5,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the end of the period being extended",
+          "quote": "بما لا يجاوز خمسة أيام عمل"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-22.1",
+          "quote": "في الحالتين المنصوص عليهما في الفقرتين السابقتين"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-22.3",
+          "quote": "في الحالتين المنصوص عليهما في الفقرتين السابقتين"
+        }
+      ],
+      "note": "Drafting issue: 'the two cases provided for in the two preceding paragraphs' (الفقرتين السابقتين), but only one paragraph precedes; both cases (15 and 20 working days) now sit in ¶1, probably merged by the 2022 amendment. The English keeps 'preceding two paragraphs'. The 'from' of the extension is not stated; read as added to the period's end. Who asks for the extension is not stated."
+    }
+  ]
+}

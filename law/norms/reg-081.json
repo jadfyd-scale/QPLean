@@ -1,0 +1,196 @@
+{
+  "article": "reg-81",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-81.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "On the Committee's recommendation and as the public interest requires, the Head may increase or decrease the quantities or volume of a concluded contract on the same terms and prices, by up to 20% of the contract's value or duration, provided the controls in ¶1.1 to ¶1.5 are met.",
+      "quote": "للرئيس، بناءً على توصية اللجنة، ووفقاً لمقتضيات المصلحة العامة، تعديل كميات أو حجم العقود المُبرمة وفقاً لأحكام القانون وهذه اللائحة بالزيادة أو النقصان بذات الشروط والأسعار",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "ووفقاً لمقتضيات المصلحة العامة"},
+        {"at": "¶1.1", "quote": "أن تقتضي المصلحة العامة عدم طرح مناقصة جديدة، إذا كان التغيير بالزيادة"},
+        {"at": "¶1.2", "quote": "أن تتوافر الاعتمادات المالية اللازمة"},
+        {"at": "¶1.3", "quote": "أن يكون التعديل أثناء مدة تنفيذ الأعمال وقبل بدء فترة الصيانة أو الضمان"},
+        {"at": "¶1.4", "quote": "أن يكون التعديل ضرورياً وغير متوقع عند إعداد شروط ومواصفات المناقصة الأصلية"},
+        {"at": "¶1.5", "quote": "أن يتم تقديم تفاصيل وكميات الطلب، وبيان أسس وقواعد التسعير وإرفاق عقد المناقصة الأصلي"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "quote": "بناءً على توصية اللجنة"}
+      ],
+      "amounts": [
+        {"value": 20, "unit": "percent", "bound": "atMost", "of": "the contract's value or its duration", "quote": "بنسبة لا تزيد على (20) عشرين في المائة من قيمة العقد أو مدته"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "وفقاً لأحكام القانون وهذه اللائحة"}
+      ],
+      "note": "The controls are introduced by الضوابط التالية, so all apply (logic all); ¶1.1 applies only to increases (إذا كان التغيير بالزيادة). 'وفقاً لأحكام القانون وهذه اللائحة' may qualify المبرمة (contracts concluded under the Law and this Regulation) or the adjustment; the English is equally ambiguous; the refers edge targets the Law and Regulation generally ('words'). The 20% cap applies to value or duration; ¶5 requires increases and decreases to be counted separately (reg-81.9, reg-81.10). The Committee's recommendation is not required to be reasoned here, unlike ¶1.3, ¶2 and ¶3."
+    },
+    {
+      "id": "reg-81.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "If the total upward adjustment exceeds QAR 50,000,000, the Minister's approval must be obtained.",
+      "quote": "وجب الحصول على موافقة الوزير",
+      "conditions": [
+        {"quote": "فإذا تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "minister", "quote": "موافقة الوزير"}
+      ],
+      "amounts": [
+        {"value": 50000000, "unit": "qar", "bound": "moreThan", "of": "the total upward adjustment of the contract", "quote": "تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال"}
+      ],
+      "note": "Arabic مجموع التعديل بالزيادة is the total UPWARD adjustment; the English says 'the total amount of the adjustment', which would also count decreases. Following the Arabic, only increases count towards QAR 50m, consistent with ¶5 (no netting). مجموع (total) is read as cumulative across the contract's upward adjustments. Passive (وجب الحصول): the Head, who makes the adjustment, is taken as the actor who must obtain the approval. 'وذلك كله وفقاً للضوابط التالية' attaches the ¶1.1-¶1.5 controls to this case too."
+    },
+    {
+      "id": "reg-81.3",
+      "at": "¶1.3",
+      "kind": "power",
+      "actor": "head",
+      "statement": "As an exception to the rule that adjustments be made during performance and before the maintenance or warranty period, the Head may, on a reasoned recommendation of the Committee and with the contractor's consent, make the adjustment during the maintenance or warranty period.",
+      "quote": "يجوز للرئيس بناءً على توصية مسببة من اللجنة وبموافقة المتعاقد التعديل أثناء فترة الصيانة أو الضمان",
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "reasoned": true, "quote": "بناءً على توصية مسببة من اللجنة"},
+        {"kind": "consent", "by": "contractor", "quote": "وبموافقة المتعاقد"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-81.1", "quote": "واستثناءً من ذلك"}
+      ],
+      "note": "The exception is to the ¶1.3 control (timing) of reg-81.1 only; the other controls still apply. The English of the exception says 'maintenance and warranty'; the Arabic says أو (or)."
+    },
+    {
+      "id": "reg-81.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "As an exception to the 20% cap, in urgent or emergency cases the Head may, by decision on a reasoned recommendation of the Committee, increase the quantities or volume of construction, building and infrastructure contracts and their related consultancy contracts by more than 20% of the contract's value or duration, provided the Minister and the contractor approve and the funds are available.",
+      "quote": "يجوز بقرار من الرئيس، بناء على توصية مسببة من اللجنة، في الحالات العاجلة أو الطارئة، تعديل كميات أو حجم عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها، بالزيادة",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في الحالات العاجلة أو الطارئة"},
+        {"quote": "عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها"},
+        {"quote": "وتوفر الاعتماد المالي"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "reasoned": true, "quote": "بناء على توصية مسببة من اللجنة"},
+        {"kind": "approval", "by": "minister", "quote": "بشرط موافقة الوزير"},
+        {"kind": "consent", "by": "contractor", "quote": "والمتعاقد"},
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "amounts": [
+        {"value": 20, "unit": "percent", "bound": "moreThan", "of": "the contract's value or its duration", "quote": "بنسبة تزيد على (20%) عشرين في المائة من قيمة العقد أو مدته"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-81.1", "quote": "واستثناءً من نسبة التعديل المُشار إليها"}
+      ],
+      "note": "Increases only (بالزيادة). No upper limit is set. The exception is from the percentage only; the text does not say whether the other ¶1 controls (¶1.1-¶1.5) still apply. Step order is inferred: the text lists the Minister's approval and the contractor's consent as conditions (بشرط) of the Head's decision, so they are placed before it. The Minister's approval here is required at any amount, not only above QAR 50m."
+    },
+    {
+      "id": "reg-81.5",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may, on a reasoned recommendation of the Committee and with the contractor's consent, decrease the quantities or volume of a concluded contract by more than 20% of the contract's value or duration.",
+      "quote": "كما يجوز للجهة الحكومية، بناء على توصية مسببة من اللجنة، وبموافقة المتعاقد، تعديل كميات أو حجم العقود المبرمة بالتخفيض",
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "reasoned": true, "quote": "بناء على توصية مسببة من اللجنة"},
+        {"kind": "consent", "by": "contractor", "quote": "وبموافقة المتعاقد"}
+      ],
+      "amounts": [
+        {"value": 20, "unit": "percent", "bound": "moreThan", "of": "the contract's value or its duration", "quote": "بنسبة تزيد على (20) عشرين في المائة من قيمة العقـد أو مدته"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-81.1", "quote": "بالتخفيض بنسبة تزيد على (20) عشرين في المائة"}
+      ],
+      "note": "Drafting oddity: the power above 20% for decreases is given to the Government Body, while decreases up to 20% (¶1) and increases above 20% (¶2) are the Head's. No Minister's approval and no upper limit. The exception edge is functional (no استثناء word): it lifts the 20% cap of reg-81.1 for decreases."
+    },
+    {
+      "id": "reg-81.6",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In all cases, the Competent Department must study and evaluate each adjustment request and give its reasoned recommendation on it.",
+      "quote": "وفي جميع الأحوال، يجب على الإدارة المختصة دراسة الطلب وتقييمه وإبداء توصيتها المسببة بشأنه",
+      "steps": [
+        {"kind": "recommendation", "by": "competentDept", "reasoned": true, "quote": "وإبداء توصيتها المسببة بشأنه"}
+      ],
+      "note": "'In all cases' is read as covering every adjustment request under the article (¶1 to ¶4), not only ¶3 decreases."
+    },
+    {
+      "id": "reg-81.7",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must also state the request's serial number, its value and its percentage of the total contract value, and the sum of the earlier changes to the contract with their values and percentages.",
+      "quote": "وبيان الرقم التسلسلي للطلب وقيمته ونسبته من القيمة الإجمالية للعقد، ومجموع التغييرات السابقة التي طرأت على العقد وقيمها ونسبتها",
+      "note": "Split from reg-81.6: same modal (يجب) and actor, a second act. Arabic مجموع التغييرات السابقة is the total (sum) of earlier changes; the English says 'the total number of the previous changes', a count."
+    },
+    {
+      "id": "reg-81.8",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "head",
+      "statement": "In spare-parts supply contracts, where the public interest requires, within the 20% cap of ¶1 and with the Committee's approval by unanimous vote of the members present, the adjustment may include adding spare parts from outside the contract, provided the items relate to the subject of the original contract and the spare parts are available from a single source.",
+      "quote": "ويجوز في عقود توريد قطع الغيار، إذا اقتضت المصلحة العامة، وبما لا يجاوز نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة، وبموافقة اللجنة بإجماع آراء أعضائها الحاضرين، أن يتضمن التعديل إضافة قطع غيار من خارج العقد",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في عقود توريد قطع الغيار"},
+        {"quote": "إذا اقتضت المصلحة العامة"},
+        {"quote": "بإجماع آراء أعضائها الحاضرين"},
+        {"quote": "ارتباط الأصناف بموضوع العقد الأصلي"},
+        {"quote": "وأن تكون قطع الغيار لدى مصدر وحيد"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "committee", "quote": "وبموافقة اللجنة بإجماع آراء أعضائها الحاضرين"}
+      ],
+      "amounts": [
+        {"value": 20, "unit": "percent", "bound": "atMost", "of": "the contract's value or its duration (the ¶1 cap)", "quote": "وبما لا يجاوز نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-81.1", "quote": "نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة"}
+      ],
+      "note": "The text does not name who may make the adjustment; the Head is taken from ¶1, which gives the adjustment power. Here the Committee approves, unanimously of members present, rather than merely recommending as in ¶1. The 20% figure is not repeated in ¶4; it comes from the reference to ¶1. Adding parts from outside the contract sits awkwardly with ¶1's 'same terms and prices', and the text does not say how those parts are priced."
+    },
+    {
+      "id": "reg-81.9",
+      "at": "¶5",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Upward adjustments of a contract's quantities or volume are computed separately from downward adjustments.",
+      "quote": "ويكون حساب تعديل كميات أو حجم العقود بالزيادة منفصلاً عن التعديل بالتخفيض",
+      "note": "Fixes the method for the percentages and totals of ¶1 to ¶4 (20% cap, QAR 50m upward total)."
+    },
+    {
+      "id": "reg-81.10",
+      "at": "¶5",
+      "kind": "prohibition",
+      "actor": {"other": "any authority computing adjustment percentages"},
+      "statement": "The percentage of net change orders may not be computed, and decreases may not be deducted from increases.",
+      "quote": "ولا يجوز حساب نسبة صافي الأوامر التغييرية أو خصم التعديلات التي تمت بالتخفيض من التي تمت بالزيادة",
+      "edges": [
+        {"kind": "refers", "target": "reg-81.9", "quote": "خصم التعديلات التي تمت بالتخفيض من التي تمت بالزيادة"}
+      ],
+      "note": "Impersonal prohibition; it binds whoever computes the percentages (the Competent Department under ¶3, the Committee, the Head, the Government Body). It restates reg-81.9 negatively: no netting."
+    },
+    {
+      "id": "reg-81.11",
+      "at": "¶6",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department, after the Minister's approval, fixes the change-order percentages that government bodies may carry out without referring them to the Committee.",
+      "quote": "وتُحدد الإدارة، بعد موافقة الوزير، نسب الأوامر التغييرية التي يُسمح للجهات الحكومية إجراؤها دون العرض على اللجنة",
+      "steps": [
+        {"kind": "approval", "by": "minister", "quote": "بعد موافقة الوزير"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-81.1", "quote": "دون العرض على اللجنة"}
+      ],
+      "note": "Present-tense command (تُحدد), so a duty. الإدارة is the Ministry's procurement department. The exception edge is functional: below the fixed percentages, change orders need no Committee recommendation (reg-81.1). The text does not say whether such change orders count towards the 20% cap."
+    }
+  ]
+}

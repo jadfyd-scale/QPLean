@@ -1,0 +1,23 @@
+{
+  "file": "reg-020.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-20.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Both start events with 7 working days, atMost, right; govBody actor noted."
+    },
+    {
+      "id": "reg-20.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    }
+  ],
+  "missing": []
+}

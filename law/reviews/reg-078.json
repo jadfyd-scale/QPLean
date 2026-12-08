@@ -1,0 +1,47 @@
+{
+  "file": "reg-078.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-78.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "15 days (not working days), at most, from notification of rejection: right."
+    },
+    {
+      "id": "reg-78.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Penalty kind fits (consequence of the delay). 1% of the items' value per day, capped at 30 days, condition في حالة تأخره: right."
+    },
+    {
+      "id": "reg-78.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body to sell by auction at the contractor's expense after the 15 days: right; refers to reg-78.1 right."
+    },
+    {
+      "id": "reg-78.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Mandatory proviso (على أن يُخصم) read as a duty of the selling Government Body; direction of the debt (owed BY the contractor) correctly taken from the Arabic. Reasonable."
+    },
+    {
+      "id": "reg-78.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Liability exclusion by the text itself encoded as exemption: a reasonable fit in this schema. 'Until sale by it or withdrawal by the contractor' right; the note on بمعرفتها is correct."
+    }
+  ],
+  "missing": []
+}

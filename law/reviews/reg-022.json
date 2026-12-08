@@ -1,0 +1,39 @@
+{
+  "file": "reg-022.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-22.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "subjectTo edge targets the article key reg-69, but reg-69 is now encoded (reg-69.1, the Committee Secretary's award notification); per ENCODING.md the target must be the norm id reg-69.1. Kind, statement and the 15-working-day period are right. Note: the note's 'one notice' reading conflates two notices; the award notice that starts the 15 days is the Committee Secretary's under reg-69.1, the summons to attend is the Competent Department's. The 15 days are the bidder's time to lodge, carried on the Department's duty; acceptable since the text casts no direct command on the bidder."
+    },
+    {
+      "id": "reg-22.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Same as reg-22.1: subjectTo target should be reg-69.1, not reg-69. Period (20 workingDays, atMost, from lodging of performance bond) and the rest are right."
+    },
+    {
+      "id": "reg-22.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Missing subjectTo reg-69.1. The encoder states (reg-22.2 note) that the opening مع مراعاة حكم المادة (69) governs the whole of ¶1 and repeats the edge for that reason, but omits it here although this clause is in ¶1 and its 20 working days also run from the award notification made under reg-69.1. Add {kind: subjectTo, target: reg-69.1, quote: مع مراعاة حكم المادة (69) من هذه اللائحة}. Power reading of impersonal يجوز … أن يكون is noted and reasonable; functional exception to reg-22.1 is right."
+    },
+    {
+      "id": "reg-22.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Refers edges to both cases are right; the 'الفقرتين السابقتين' drafting slip after the 2022 amendment is correctly noted; 5 working days atMost right."
+    }
+  ],
+  "missing": []
+}

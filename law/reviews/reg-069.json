@@ -1,0 +1,15 @@
+{
+  "file": "reg-069.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-69.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Actor أمين سر اللجنة right (English 'secretariat' is looser). 2 working days from approval of the award recommendation right. subjectTo 'words' for مع مراعاة مدة سريان العطاء is a defensible choice: the text names a period, not a provision (reg-26.1 would also have been acceptable)."
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,103 @@
+{
+  "article": "reg-18",
+  "encoder": "claude, first pass (worked example for ENCODING.md)",
+  "norms": [
+    {
+      "id": "reg-18.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Every bid must be accompanied by a tender bond.",
+      "quote": "يقدم مع كل عطاء تأمين مؤقت"
+    },
+    {
+      "id": "reg-18.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department fixes the tender bond's value, in coordination with the Requesting Department, in the conditions of the announcement or invitation, at no more than 5% of the estimated value.",
+      "quote": "تُحدد قيمته الإدارة المختصة بالتنسيق مع الإدارة الطالبة، ضمن شروط الإعلان أو الدعوة",
+      "steps": [
+        {"kind": "coordination", "by": "requestingDept", "quote": "بالتنسيق مع الإدارة الطالبة"}
+      ],
+      "amounts": [
+        {"value": 5, "unit": "percent", "bound": "atMost", "of": "the estimated value of the tender", "quote": "بما لا يجاوز (5%) خمسة في المائة من القيمة التقديرية"}
+      ]
+    },
+    {
+      "id": "reg-18.3",
+      "at": "¶2",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "A bidder who does not lodge the required tender bond is excluded.",
+      "quote": "ويُستبعد المناقص",
+      "conditions": [
+        {"quote": "الذي لا يقدم التأمين المؤقت المطلوب"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-18.1", "quote": "التأمين المؤقت المطلوب"}
+      ]
+    },
+    {
+      "id": "reg-18.4",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "head",
+      "statement": "Before tendering, the Head may approve, on a reasoned recommendation of the Competent Department, an exemption from the tender bond for consultancy services, for technical, research, media, sponsorship and marketing services, or for tenders under QAR 500,000.",
+      "quote": "ويجوز بموافقة الرئيس، بناءً على توصية مسببة من الإدارة المختصة الإعفاء قبل الطرح من تقديم التأمين المؤقت",
+      "conditions_logic": "any",
+      "conditions": [
+        {"at": "¶3.1", "quote": "المناقصات المتعلقة بالخدمات الاستشارية"},
+        {"at": "¶3.2", "quote": "المناقصات المتعلقة بالخدمات الفنية والبحثية والإعلامية والرعاية والتسويق"},
+        {"at": "¶3.3", "quote": "المناقصات التي تقل قيمتها عن (500,000) ريال"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "competentDept", "reasoned": true, "quote": "بناءً على توصية مسببة من الإدارة المختصة"},
+        {"kind": "approval", "by": "head", "quote": "بموافقة الرئيس"}
+      ],
+      "periods": [],
+      "amounts": [
+        {"at": "¶3.3", "value": 500000, "unit": "qar", "bound": "lessThan", "of": "the value of the tender", "quote": "تقل قيمتها عن (500,000) ريال"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-18.1", "quote": "الإعفاء قبل الطرح من تقديم التأمين المؤقت"}
+      ],
+      "note": "The exemption must be granted before tendering (قبل الطرح); it cannot be granted once bids are invited. The text has no استثناء word: the exception edge is functional, quoting the words that exempt."
+    },
+    {
+      "id": "reg-18.5",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "In divisible supply tenders, with the Committee's approval, the tender bond may be fixed per item, at no more than 5% of each item's estimated value.",
+      "quote": "ويجوز، بموافقة اللجنة، في مناقصات التوريدات القابلة للتجزئة، تحديد مبلغ التأمين المؤقت",
+      "conditions": [
+        {"quote": "في مناقصات التوريدات القابلة للتجزئة"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "committee", "quote": "بموافقة اللجنة"}
+      ],
+      "amounts": [
+        {"value": 5, "unit": "percent", "bound": "atMost", "of": "the estimated value of each item", "quote": "بما لا يجاوز (5%) خمسة في المائة من القيمة التقديرية لكل بند على حده"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-18.2", "quote": "لكل بند على حده"}
+      ],
+      "note": "The text does not name who fixes the per-item amount; the Competent Department is taken from ¶1, which gives it the fixing of the bond's value."
+    },
+    {
+      "id": "reg-18.6",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Where the bond is fixed per item, a bidder must lodge the bond for each item it bids on.",
+      "quote": "يلتزم صاحب العطاء بتقديم التأمين المؤقت المطلوب عن البنود التي يرغب في التناقص عليها",
+      "conditions": [
+        {"quote": "وفي هذه الحالة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-18.5", "quote": "وفي هذه الحالة"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "reg-023.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-23.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "7 working days, atMost, after final performance including warranty/maintenance: right. Refers edge to reg-21.5 is functional but sound."
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,15 @@
+-- QPLean: the Qatar procurement Law and Executive Regulation in Lean 4, law first.
+-- Core: the types (text, references, norms, graphs).
+import QPLean.Core.Text
+import QPLean.Core.Refs
+import QPLean.Core.Norm
+import QPLean.Core.Graph
+-- Gen: the generated text and norms, with the kernel-checked results.
+import QPLean.Gen.Checks
+-- Semantics: models that compute with the norms' figures.
+import QPLean.Semantics.Figures
+import QPLean.Semantics.Calendar
+import QPLean.Semantics.BondGap
+import QPLean.Semantics.Bonds
+import QPLean.Semantics.Fines
+import QPLean.Semantics.Variations

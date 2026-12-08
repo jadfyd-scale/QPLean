@@ -1,0 +1,9 @@
+name = "QPLean"
+version = "0.1.0"
+defaultTargets = ["QPLean"]
+
+# The Qatar procurement Law and Executive Regulation in Lean, law first.
+# Core/ and Semantics/ are written by hand. Gen/ is written by ../pipeline/gen_lean.py
+# from ../law/text.json (the provision tree) and ../law/norms/*.json.
+[[lean_lib]]
+name = "QPLean"

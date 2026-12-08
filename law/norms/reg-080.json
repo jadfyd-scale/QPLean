@@ -1,0 +1,144 @@
+{
+  "article": "reg-80",
+  "encoder": "claude, first pass; fix cycle 2 after second reading",
+  "norms": [
+    {
+      "id": "reg-80.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must perform the contract within the specified dates.",
+      "quote": "يلتزم المتعاقد بتنفيذ العقد خلال المواعيد المحددة"
+    },
+    {
+      "id": "reg-80.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "If the contractor is late in performing the contract or part of it, the Government Body may, if it sees an interest in doing so and on the Committee's recommendation, give the contractor an additional period to complete performance.",
+      "quote": "جاز للجهة الحكومية، إذا رأت مصلحة في ذلك، وبناءً على توصية اللجنة، إعطاء المتعاقد مهلة إضافية لإتمام التنفيذ",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر في تنفيذ العقد أو جزء منه عن الميعاد المحدد"
+        },
+        {
+          "quote": "إذا رأت مصلحة في ذلك"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "وبناءً على توصية اللجنة"
+        }
+      ],
+      "note": "The text sets no limit on the length of the additional period. The recommendation is not required to be reasoned."
+    },
+    {
+      "id": "reg-80.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "Where an additional period is given for late performance, a fine is imposed on the contractor for the periods of delay, for each day or part of a day, up to 10% of the total contract value.",
+      "quote": "على أن توقع عليه غرامة عن مدد التأخير",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر في تنفيذ العقد أو جزء منه عن الميعاد المحدد"
+        },
+        {
+          "quote": "إعطاء المتعاقد مهلة إضافية لإتمام التنفيذ"
+        }
+      ],
+      "amounts": [
+        {
+          "at": "¶1.1",
+          "value": 10,
+          "unit": "percent",
+          "bound": "atMost",
+          "of": "the total value of the contract",
+          "quote": "بما لا يجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-80.4",
+          "quote": "وفقاً للنسب والمدد التالية"
+        }
+      ],
+      "note": "The fine is a proviso (على أن) of the extension in reg-80.2, so it is conditioned on the extension being given; the English renders it as a free-standing command ('and it shall impose a fine'). Passive (توقع عليه): the Government Body imposes it, the contractor is penalised. ¶1.1 (the general scale) is folded into this norm; the refers edge points to ¶1.2, the other scale, encoded as reg-80.4. Neither item states the daily rate of the fine, only the cap. ¶1.1 counts each day or part of a day. 'For each day or part of a day' is how the fine is counted, not a condition; ¶1.1 stays covered by the amount quote."
+    },
+    {
+      "id": "reg-80.4",
+      "at": "¶1.2",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "Where the Government Body judges that the contracted items, works or services are not linked and that the late part does not prevent use of the rest, the delay fine is per day of delay, up to 10% of the value of the items, works or services that are late.",
+      "quote": "غرامة عن كل يوم تأخير وبحد أقصى (10%) عشرة في المائة من قيمة الأصناف أو مقاولات الأعمال أو الخدمات التي تأخر المتعاقد في توريدها أو تنفيذها",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها"
+        },
+        {
+          "quote": "وأن الجزء المتأخر في تنفيذه أو توريده لا يمنع الانتفاع بباقي الأصناف أو مقاولات الأعمال أو الخدمات محل العقد"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 10,
+          "unit": "percent",
+          "bound": "atMost",
+          "of": "the value of the items, works or services whose supply or performance is late",
+          "quote": "وبحد أقصى (10%) عشرة في المائة من قيمة الأصناف أو مقاولات الأعمال أو الخدمات التي تأخر المتعاقد في توريدها أو تنفيذها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-80.3",
+          "quote": "إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها"
+        }
+      ],
+      "note": "Both conditions rest on the Government Body's assessment (قدرت). The exception edge is functional: where the conditions hold, the cap is computed on the late part instead of the total contract value (reg-80.3). The daily rate is not stated. Unlike ¶1.1, ¶1.2 says 'each day of delay' with no 'or part of a day'."
+    },
+    {
+      "id": "reg-80.5",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "In all cases, the delay fine is imposed without warning, notice or proof of damage.",
+      "quote": "وفي جميع الأحوال، يكون توقيع الغرامة دون تنبيه أو إنذار أو إثبات وقوع ضرر",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-80.3",
+          "quote": "توقيع الغرامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-80.4",
+          "quote": "توقيع الغرامة"
+        }
+      ],
+      "note": "Fixes the method of imposing the fine; encoded as a definition. It could also be read as an exemption relieving the Government Body of any duty to warn or prove damage."
+    },
+    {
+      "id": "reg-80.6",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The contract is deemed in force throughout the additional period given under ¶1.",
+      "quote": "ويعتبر العقد سارياً طوال مدة المهلة الإضافية المنصوص عليها في الفقرة الأولى من هذه المادة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-80.2",
+          "quote": "المهلة الإضافية المنصوص عليها في الفقرة الأولى من هذه المادة"
+        }
+      ]
+    }
+  ]
+}

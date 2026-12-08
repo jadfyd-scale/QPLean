@@ -1,0 +1,47 @@
+{
+  "file": "reg-017.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-17.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Targeting reg-26.1 for مع مراعاة مدة سريان العطاءات is a reasonable, noted choice (reg-69.1 uses 'words' for the same phrase; the period can also be shortened or extended under reg-26.2/26.3, so 'words' or reg-26 would be equally defensible)."
+    },
+    {
+      "id": "reg-17.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive تُعاد; taking the Head as the one who returns the papers is reasonable and noted."
+    },
+    {
+      "id": "reg-17.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "The opening condition of the sentence (وفي حال اعتراض الرئيس على توصية اللجنة خلال المدة المنصوص عليها في الفقرة السابقة) governs على أن ترفع توصيتها too: the Committee's 3-working-day duty arises only on an in-time objection. It is in the statement but not in conditions; add it as a condition (as in reg-17.2). Period (3 workingDays, within, from return of papers) is right."
+    },
+    {
+      "id": "reg-17.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "10 days (أيام), not working days, correctly kept; the unstated start point is noted."
+    },
+    {
+      "id": "reg-17.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal لا يجوز تنفيذ; govBody as addressee and Head as approver are reasonable, noted inferences."
+    }
+  ],
+  "missing": []
+}

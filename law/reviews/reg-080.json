@@ -1,0 +1,55 @@
+{
+  "file": "reg-080.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-80.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-80.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Conditions (delay in all or part; the Government Body sees an interest) with Committee recommendation (not reasoned) right."
+    },
+    {
+      "id": "reg-80.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Conditions wrong: 'غرامة عن كل يوم أو جزء من اليوم' (¶1.1) is filed as a condition, but it is the basis on which the fine is counted (per day or part of a day), not a condition of the fine. It belongs in the statement (already there) and the amount/period, and should be removed from conditions; the ¶1.1 cap is already quoted under amounts, so coverage does not need it. The two real conditions (delay; extension granted, read from the على أن proviso, as the note explains) are right. Kind, statement and the refers edge to reg-80.4 are right."
+    },
+    {
+      "id": "reg-80.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Both conditions sit under the Government Body's assessment (قدرت), logic all; cap 10% of the value of the late part; functional exception to reg-80.3. Right. 'Per day of delay' without 'or part of a day' noted correctly."
+    },
+    {
+      "id": "reg-80.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "'In all cases, without warning, notice or proof of damage' as a method fixed by the text (definition) is acceptable; refers to both fine norms right."
+    },
+    {
+      "id": "reg-80.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contract deemed in force during the additional period; refers to reg-80.2 right."
+    }
+  ],
+  "missing": []
+}

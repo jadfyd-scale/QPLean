@@ -1,0 +1,31 @@
+{
+  "file": "reg-019.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-19.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The reading that the three qualities attach to both instruments while صادر من بنك محلي أو معتمد may attach only to the guarantee letter is stated and reasonable."
+    },
+    {
+      "id": "reg-19.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "120 calendar days, atLeast, from the date fixed for delivery of bids: right."
+    },
+    {
+      "id": "reg-19.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee as acceptor and duty reading of تُقبل are reasonable and noted. No functional edge to reg-19.1 is given; acceptable because the note explains that whether ¶2 widens or qualifies ¶1 depends on the ¶1 ambiguity."
+    }
+  ],
+  "missing": []
+}

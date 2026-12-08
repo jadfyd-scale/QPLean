@@ -1,0 +1,47 @@
+{
+  "file": "reg-029.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-29.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Actor competentDept is an inference from a passive يُراعى; the note states it and it is reasonable. Sufficiency and the 15-working-day floor from the announcement correctly kept as one command; unit workingDays right."
+    },
+    {
+      "id": "reg-29.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "قبل الطرح sits in the operative quote and statement rather than as a separate condition; acceptable. Functional exception to reg-29.1 is right: the shortened period has no floor."
+    },
+    {
+      "id": "reg-29.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Edge target wrong: the text names Article 26 ¶2 specifically, and reg-26 is now encoded (reg-026.json), so the subjectTo edge should target reg-26.3 (the Committee's power to ask bidders to extend validity by up to 10 working days), not the article key reg-26. The note's 'reg-26 is not encoded' is stale. Kind, statement and the 60-day (days, not working days) period are right."
+    },
+    {
+      "id": "reg-29.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Same edge defect as reg-29.3: subjectTo should target reg-26.3, not reg-26. Split of the inform duty from the decide duty under one يجب is right; 60 days from the start of validity right."
+    },
+    {
+      "id": "reg-29.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Both conditions (sixty days lapsed without decision; for reasons related to the tender's nature) with logic all are right; refers edge to reg-29.3 right."
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,55 @@
+{
+  "file": "reg-021.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-21.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "10% atLeast of contract value right; actor inference noted."
+    },
+    {
+      "id": "reg-21.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-21.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power (authority's discretion to accept) is a reasonable reading of impersonal يجوز قبول; functional exception to reg-21.2 noted."
+    },
+    {
+      "id": "reg-21.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "¶1 (reg-21.2) requires the guarantee letter to come from a local or approved bank (من بنك محلي أو معتمد); ¶3 accepts guarantees from foreign banks once endorsed. That is functionally an exception to reg-21.2, and the encoder used exactly such a functional edge for the cheque in reg-21.3. Add {kind: exception, target: reg-21.2, quote: وتُقبل الضمانات من البنوك الخارجية}. The refers edge to reg-21.1 for التأمين المطلوب can stay. Kind, statement, conditions are right."
+    },
+    {
+      "id": "reg-21.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-21.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Four cases, 'any', partial exemption, scope of tenders/auctions/practices/direct agreement, reasoned recommendation then Head approval: all right."
+    }
+  ],
+  "missing": []
+}

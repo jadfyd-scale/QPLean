@@ -1,0 +1,54 @@
+{
+  "article": "reg-26",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-26.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Bids are valid for ninety days from the end of the period fixed for their submission.",
+      "quote": "تكون مدة سريان العطاءات تسعين يوماً من تاريخ انتهاء المدة المًقررة لتقدمها",
+      "periods": [
+        {"n": 90, "unit": "days", "bound": "exactly", "from": "the end of the period fixed for submitting bids", "quote": "تسعين يوماً من تاريخ انتهاء المدة المًقررة لتقدمها"}
+      ],
+      "note": "Calendar days. The tender bond must run at least 120 days from the date fixed for delivery of bids (reg-19.2); the two start events are close to the same day."
+    },
+    {
+      "id": "reg-26.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The Competent Department may shorten the bid validity period in tenders for the supply of items or materials traded on global exchanges.",
+      "quote": "ويجوز للإدارة المختصة تخفيض هذه المدة",
+      "conditions": [
+        {"quote": "بالنسبة للمناقصات المتعلقة بتوريد الأصناف أو المواد الخاضعة للتداول في البورصات العالمية"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-26.1", "quote": "تخفيض هذه المدة"}
+      ],
+      "note": "No minimum is set for the shortened period, and no approval step. The exception edge is functional: no استثناء word."
+    },
+    {
+      "id": "reg-26.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "For reasons of public interest, the Committee may ask bidders to extend the validity of their bids by no more than 10 working days.",
+      "quote": "ويجوز للجنة، لاعتبارات المصلحة العامة، أن تطلب من مُقدمي العطاءات مدّ سريان صلاحية العطاءات المُقدمة منهم",
+      "conditions": [
+        {"quote": "لاعتبارات المصلحة العامة"}
+      ],
+      "steps": [
+        {"kind": "request", "by": "committee", "quote": "أن تطلب من مُقدمي العطاءات"}
+      ],
+      "periods": [
+        {"n": 10, "unit": "workingDays", "bound": "atMost", "from": "the end of the bid validity period", "quote": "بما لا يتجاوز عشرة أيام عمل"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-26.1", "quote": "مدّ سريان صلاحية العطاءات"}
+      ],
+      "note": "The power is to request; the text does not oblige bidders to agree, nor say what happens to a bidder who refuses, nor require the tender bond (reg-19.2) to be extended with the bid. Mixed units: the base period is in days, the extension in working days. The 'from' of the extension is not stated; read as added to the end of the validity period."
+    }
+  ]
+}

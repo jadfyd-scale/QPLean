@@ -1,0 +1,31 @@
+{
+  "file": "reg-026.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-26.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "90 calendar days from end of submission period: right."
+    },
+    {
+      "id": "reg-26.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-26.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Request step, public-interest condition, 10 workingDays atMost (mixed units correctly kept): right."
+    }
+  ],
+  "missing": []
+}

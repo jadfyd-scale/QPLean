@@ -1,0 +1,125 @@
+{
+  "article": "reg-29",
+  "encoder": "claude, first pass; fix cycle 2 after second reading",
+  "norms": [
+    {
+      "id": "reg-29.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In public tenders, the period fixed for submitting bids must be sufficient to let bidders submit their bids, and not less than fifteen working days from the date of the announcement.",
+      "quote": "يُراعى أن تكون المدة المُحددة لتقديم العطاءات في المناقصات العامة كافية لتمكين المناقصين من تقديم عطاءاتهم، بألاّ تقل عن خمسة عشر يوم عمل من تاريخ الإعلان",
+      "conditions": [
+        {
+          "quote": "في المناقصات العامة"
+        }
+      ],
+      "periods": [
+        {
+          "n": 15,
+          "unit": "workingDays",
+          "bound": "atLeast",
+          "from": "the date of the announcement",
+          "quote": "بألاّ تقل عن خمسة عشر يوم عمل من تاريخ الإعلان"
+        }
+      ],
+      "note": "Passive (يُراعى، المدة المحددة): the text names no one. The actor is taken to be the Competent Department, which fixes the announcement's conditions (cf. reg-18, reg-25); this is an inference. The sufficiency requirement and the 15-working-day floor are kept as one command: the floor is the measure the text gives of 'sufficient'. Limited to public tenders (المناقصات العامة)."
+    },
+    {
+      "id": "reg-29.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may shorten the bid submission period before tendering, if the public interest so requires.",
+      "quote": "ويجوز للجنة تقصير هذه المدة قبل الطرح",
+      "conditions": [
+        {
+          "quote": "إذا اقتضت المصلحة العامة ذلك"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-29.1",
+          "quote": "تقصير هذه المدة"
+        }
+      ],
+      "note": "The shortening must happen before tendering (قبل الطرح). The text sets no floor for the shortened period, so it can go below 15 working days. No استثناء word: the exception edge is functional, quoting the words that shorten the period of reg-29.1."
+    },
+    {
+      "id": "reg-29.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Subject to Reg Art. 26 ¶2, the Committee must decide on the tender within the first sixty days of the bid's validity.",
+      "quote": "يجب على اللجنة البت في المناقصة",
+      "periods": [
+        {
+          "n": 60,
+          "unit": "days",
+          "bound": "within",
+          "from": "the start of the bid's validity period",
+          "quote": "خلال مدة الستين يوماً الأولى من سريان العطاء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-26.3",
+          "quote": "ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة"
+        }
+      ],
+      "note": "The cross-reference is to Reg Art. 26 ¶2 (the Committee may ask bidders to extend bid validity by up to 10 working days); the edge targets that norm, reg-26.3. Days, not working days. The period is the first sixty days of the 90-day validity period of Reg Art. 26 ¶1, which runs from the end of the submission period."
+    },
+    {
+      "id": "reg-29.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Within the same first sixty days of the bid's validity, the Committee must inform the Competent Department and the bidder of its decision on the tender.",
+      "quote": "وإبلاغ الإدارة المختصة والمتناقص",
+      "periods": [
+        {
+          "n": 60,
+          "unit": "days",
+          "bound": "within",
+          "from": "the start of the bid's validity period",
+          "quote": "خلال مدة الستين يوماً الأولى من سريان العطاء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-26.3",
+          "quote": "ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة"
+        }
+      ],
+      "note": "Split from reg-29.3: one sentence, one modal (يجب), two acts (decide; inform). The modal is quoted in reg-29.3 and governs this act too. المتناقص is singular in the Arabic (and 'the bidder' in the English); read as the bidder concerned."
+    },
+    {
+      "id": "reg-29.5",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "If the sixty days pass without a decision on the tender for reasons related to the tender's nature, the Committee must decide on it within the remaining validity period of the bids.",
+      "quote": "وجب على اللجنة البت في المناقصة خلال المدة المتبقية لسريان العطاءات",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا انتهت مدة الستين يوماً المنصوص عليها بالفقرة السابقة دون البت في المناقصة"
+        },
+        {
+          "quote": "لأسباب تتعلق بطبيعتها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-29.3",
+          "quote": "مدة الستين يوماً المنصوص عليها بالفقرة السابقة"
+        }
+      ],
+      "note": "The remaining period has no figure of its own; it is the rest of the bid validity period (reg-26). The text says nothing about a lapse of the sixty days for reasons not related to the tender's nature. ¶3 does not repeat ¶2's duty to inform the Competent Department and the bidder. ¶2 says سريان العطاء (singular), ¶3 سريان العطاءات (plural)."
+    }
+  ]
+}

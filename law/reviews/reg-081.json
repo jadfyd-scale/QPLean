@@ -1,0 +1,95 @@
+{
+  "file": "reg-081.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-81.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head on Committee recommendation, increase or decrease, same terms and prices, ≤20% of value or duration, with all five ¶1.1–¶1.5 controls (logic all; ¶1.1 limited to increases): right."
+    },
+    {
+      "id": "reg-81.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Correctly follows the Arabic مجموع التعديل بالزيادة (total UPWARD adjustment) over the English. Amount moreThan QAR 50,000,000; Minister approval step; Head as actor inferred and noted. Right."
+    },
+    {
+      "id": "reg-81.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Exception to the ¶1.3 timing control; reasoned Committee recommendation and contractor consent; أو (or) for maintenance/warranty correctly followed. Right."
+    },
+    {
+      "id": "reg-81.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Exception to the 20% cap; urgent/emergency cases, contract classes (construction/building/infrastructure and related consultancy), funds availability as conditions; reasoned recommendation, Minister approval, contractor consent, Head decision as steps; increases only, >20%. Right."
+    },
+    {
+      "id": "reg-81.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body (not the Head) for decreases >20%, reasoned recommendation, contractor consent; functional exception to reg-81.1. Right."
+    },
+    {
+      "id": "reg-81.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "'In all cases' read as covering every adjustment request in the article: reasonable and stated. Reasoned recommendation flagged. Right."
+    },
+    {
+      "id": "reg-81.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Second act under the same يجب; the note correctly reads مجموع التغييرات السابقة as a sum, not a count."
+    },
+    {
+      "id": "reg-81.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head as actor is an inference (the text is impersonal) and is stated. Conditions, unanimous Committee approval of members present, ≤20% via ¶1 reference: right. Unanimity appears both as a condition and in the approval step; redundant, not wrong."
+    },
+    {
+      "id": "reg-81.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Separate computation of increases and decreases as a definition: right."
+    },
+    {
+      "id": "reg-81.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal prohibition on netting; actor 'other' acceptable. The refers edge to reg-81.9 is functional and harmless."
+    },
+    {
+      "id": "reg-81.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تُحدد read as a duty; Minister approval step; functional exception (no Committee referral) right. The resulting Government Body permission is carried in the statement."
+    }
+  ],
+  "missing": []
+}

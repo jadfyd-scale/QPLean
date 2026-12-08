@@ -1,0 +1,78 @@
+{
+  "article": "reg-78",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-78.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must withdraw rejected items within at most fifteen days from the date it is notified of the rejection.",
+      "quote": "يجب على المتعاقد سحب الأصناف المرفوضة",
+      "periods": [
+        {"n": 15, "unit": "days", "bound": "atMost", "from": "the date the contractor is notified of the rejection", "quote": "خلال مدة أقصاها خمسة عشر يوماً من تاريخ إخطاره بالرفض"}
+      ],
+      "note": "Days, not working days."
+    },
+    {
+      "id": "reg-78.2",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "If the contractor is late in withdrawing rejected items, it must pay storage charges of 1% of the items' value for each day of delay, for at most thirty days.",
+      "quote": "يلتزم بدفع مصروفات تخزين بواقع (1%) واحد في المائة من قيمة الأصناف عن كل يوم تأخير",
+      "conditions": [
+        {"quote": "وفي حالة تأخره"}
+      ],
+      "periods": [
+        {"n": 30, "unit": "days", "bound": "atMost", "from": "the end of the fifteen-day withdrawal period", "quote": "وبحد أقصى ثلاثين يوماً"}
+      ],
+      "amounts": [
+        {"value": 1, "unit": "percent", "bound": "exactly", "of": "the value of the rejected items, per day of delay", "quote": "بواقع (1%) واحد في المائة من قيمة الأصناف"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-78.1", "quote": "وفي حالة تأخره"}
+      ],
+      "note": "The thirty-day cap limits the number of days charged, so the charge reaches at most 30% of the items' value. The text says قيمة الأصناف (the items' value); read as the rejected items from context. 'From' is inferred: the delay starts when the fifteen days of reg-78.1 end. The refers edge is functional (delay means delay against reg-78.1)."
+    },
+    {
+      "id": "reg-78.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "After the fifteen-day withdrawal period has passed, the Government Body may sell the rejected items by auction at the contractor's expense.",
+      "quote": "وللجهة الحكومية، بعد انقضاء مدة الخمسة عشر يوماً المشار إليها، الحق في بيع الأصناف المرفوضة بالمزايدة على حساب المتعاقد",
+      "conditions": [
+        {"quote": "بعد انقضاء مدة الخمسة عشر يوماً المشار إليها"}
+      ],
+      "periods": [
+        {"n": 15, "unit": "days", "bound": "moreThan", "from": "the date the contractor is notified of the rejection", "quote": "بعد انقضاء مدة الخمسة عشر يوماً المشار إليها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-78.1", "quote": "مدة الخمسة عشر يوماً المشار إليها"}
+      ],
+      "note": "The right arises once the fifteen days have run out (bound moreThan). The text does not expressly require that the items are still unwithdrawn; that is implied. The power to sell is not tied to the end of the thirty-day storage-charge cap of reg-78.2."
+    },
+    {
+      "id": "reg-78.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Where the Government Body sells the rejected items, any fines or expenses the contractor owes the Government Body are deducted from the sale price.",
+      "quote": "على أن يخصم من ثمن البيع ما قد يكون مستحقاً على المتعاقد للجهة الحكومية من غرامات أو مصروفات",
+      "edges": [
+        {"kind": "refers", "target": "reg-78.3", "quote": "ثمن البيع"}
+      ],
+      "note": "Passive proviso (على أن يُخصم); the Government Body, which sells, is taken as the actor. Kind duty because the proviso is mandatory in form, though it works as a set-off in the Government Body's favour. The Arabic is clear on direction: sums owed BY the contractor TO the Government Body (مستحقاً على المتعاقد للجهة الحكومية); the English 'the possible dues of the contractor to the Government Body' can be misread as sums owed to the contractor. The text does not say what happens to any balance of the sale price."
+    },
+    {
+      "id": "reg-78.5",
+      "at": "¶2",
+      "kind": "exemption",
+      "actor": "govBody",
+      "statement": "The Government Body is not liable for any damage to the rejected items, for any cause, until the date it sells them or the contractor withdraws them.",
+      "quote": "ولا تكون الجهة الحكومية مسؤولة عن أي ضرر قد يلحق تلك الأصناف لأي سبب حتى تاريخ بيعها بمعرفتها أو سحبها من قبل المتعاقد",
+      "note": "A liability exclusion granted by the text itself; encoded as an exemption (the schema has no liability kind). The text does not say from when the exclusion runs (from rejection, or from the end of the fifteen days). بمعرفتها means 'by it' (sold through the Government Body); the English 'with its knowledge' mistranslates it."
+    }
+  ]
+}

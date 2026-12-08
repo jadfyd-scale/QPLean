@@ -1,0 +1,133 @@
+{
+  "article": "reg-108bis",
+  "encoder": "claude, first pass; fix cycle 2 after second reading; fix cycle 3 after re-read",
+  "norms": [
+    {
+      "id": "reg-108bis.1",
+      "at": "¶1",
+      "kind": "exemption",
+      "actor": "bidder",
+      "statement": "In tenders worth less than QAR 1,000,000, national micro-sized companies are exempt from lodging the tender bond and the performance bond.",
+      "quote": "تُعفى الشركات متناهية الصغر الوطنية، من تقديم التأمين المؤقت والنهائي",
+      "conditions": [
+        {
+          "quote": "في المناقصات التي تقل قيمتها عن مليون ريال"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 1000000,
+          "unit": "qar",
+          "bound": "lessThan",
+          "of": "the value of the tender",
+          "quote": "تقل قيمتها عن مليون ريال"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-18.1",
+          "quote": "من تقديم التأمين المؤقت والنهائي"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-21.2",
+          "quote": "من تقديم التأمين المؤقت والنهائي"
+        }
+      ],
+      "note": "Actor: bidders that are national micro-sized companies. Only micro companies, and only national ones (الوطنية); ¶2 and ¶3 carry no nationality requirement. The exception edges are functional (no استثناء word): to the tender-bond duty (reg-18.1) and the performance-bond deposit duty (reg-21.2); not the value-fixing norms reg-18.2 and reg-21.1, which still bind the tender conditions for other bidders. The Arabic writes the figure in words (مليون ريال); the English gives (1,000,000)."
+    },
+    {
+      "id": "reg-108bis.2",
+      "at": "¶2",
+      "kind": "exemption",
+      "actor": "bidder",
+      "statement": "Micro, small and medium-sized companies are exempt from paying the price of tender documents for tenders worth less than QAR 1,000,000.",
+      "quote": "وتُعفى الشركات متناهية الصغر والصغيرة والمتوسطة من سداد قيمة وثائق المناقصات",
+      "conditions": [
+        {
+          "quote": "التي تقل قيمتها عن مليون ريال"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 1000000,
+          "unit": "qar",
+          "bound": "lessThan",
+          "of": "the value of the tender",
+          "quote": "تقل قيمتها عن مليون ريال"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-25",
+          "quote": "من سداد قيمة وثائق المناقصات"
+        }
+      ],
+      "note": "قيمتها is read as the tender's value, not the documents' (the English agrees). Functional exception to the price of tender documents set in the announcement (reg-25 ¶1.4, not encoded). No nationality requirement."
+    },
+    {
+      "id": "reg-108bis.3",
+      "at": "¶3",
+      "kind": "exemption",
+      "actor": "bidder",
+      "statement": "Micro and small-sized companies pay half the prescribed classification fee.",
+      "quote": "وتدفع الشركات متناهية الصغر والصغيرة نصف قيمة الرسم المُقرر للتصنيف",
+      "amounts": [
+        {
+          "value": 50,
+          "unit": "percent",
+          "bound": "exactly",
+          "of": "the prescribed classification fee",
+          "quote": "نصف قيمة الرسم المُقرر للتصنيف"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-105",
+          "quote": "نصف قيمة الرسم المُقرر للتصنيف"
+        }
+      ],
+      "note": "A partial relief granted by the text itself, so an exemption, though phrased as what they pay (تدفع). Medium-sized companies are not included. No tender-value limit (classification is not tender-specific). Functional exception to the prescribed fee (reg-105 ¶1; the fee itself is set under law-36 ¶2). The actor is a classification applicant rather than a bidder in a tender; 'bidder' is the nearest listed actor. The English for ¶3 also carries the text of ¶4."
+    },
+    {
+      "id": "reg-108bis.4",
+      "at": "¶4",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Micro, small and medium-sized companies are identified under Minister of Economy and Commerce Decision No. 250 of 2018.",
+      "quote": "ويكون تحديد الشركات متناهية الصغر والصغيرة والمتوسطة وفقاً لأحكام قرار وزير الاقتصاد والتجارة رقم (250) لسنة 2018 المُشار إليه",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً لأحكام قرار وزير الاقتصاد والتجارة رقم (250) لسنة 2018 المُشار إليه"
+        }
+      ],
+      "note": "The target is an external ministerial decision, so 'words'. المُشار إليه (aforementioned) has no antecedent in the Regulation's articles; presumably it refers to the preamble of the amending decision (Council of Ministers Decision No. 11 of 2022). The English source has no separate ¶4; its text is appended to the English of ¶3. 'Economy and Trade' in the English, وزير الاقتصاد والتجارة in the Arabic."
+    },
+    {
+      "id": "reg-108bis.5",
+      "at": "¶5",
+      "kind": "power",
+      "actor": "minister",
+      "statement": "The Minister may amend the amounts set in this article.",
+      "quote": "وللوزير تعديل المبالغ المنصوص عليها في هذه المادة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-108bis.1",
+          "quote": "المبالغ المنصوص عليها في هذه المادة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-108bis.2",
+          "quote": "المبالغ المنصوص عليها في هذه المادة"
+        }
+      ],
+      "note": "المبالغ (amounts) read as the QAR 1,000,000 thresholds of ¶1 and ¶2. Whether it also covers the half-fee proportion of ¶3 is unclear: a proportion is not an amount in the ordinary sense, so no edge to reg-108bis.3. The Minister here is the Minister of Finance (الوزير as defined in the Regulation), not the Minister of Economy and Commerce of ¶4."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "article": "reg-19",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-19.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The tender bond must be lodged with the Committee in the name of the Government Body, as a payable cheque or a bank guarantee letter from a local or approved bank, unconditional, payable in full and irrevocable.",
+      "quote": "يُقدم التأمين المؤقت باسم الجهة الحكومية إلى اللجنة، بشيك مقبول الدفع، أو بخطاب ضمان مصرفي صادر من بنك محلي أو معتمد",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "غير مقترن بأي قيد أو شرط"},
+        {"quote": "وصالح للأداء بأكمله"},
+        {"quote": "وغير قابل للرجوع فيه"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-18.1", "quote": "يُقدم التأمين المؤقت"}
+      ],
+      "note": "Passive (يُقدم); the bidder is taken as actor from Reg Art. 18 ¶1. The three qualities are masculine singular and could qualify either the guarantee letter alone or both instruments (شيك is also masculine); read as applying to both. Likewise صادر من بنك محلي أو معتمد may qualify only the guarantee letter."
+    },
+    {
+      "id": "reg-19.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The tender bond must be valid for at least 120 days from the date fixed for the delivery of bids.",
+      "quote": "على ألا تقل مدة سريانه عن (120) مائة وعشرين يوماً من التاريخ المحدد لتسليم العطاءات",
+      "periods": [
+        {"n": 120, "unit": "days", "bound": "atLeast", "from": "the date fixed for delivery of bids", "quote": "تقل مدة سريانه عن (120) مائة وعشرين يوماً من التاريخ المحدد لتسليم العطاءات"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-19.1", "quote": "مدة سريانه"}
+      ],
+      "note": "سريانه (masculine) refers to the bond or the guarantee letter; a validity period fits a guarantee letter more than a cheque. Counted in days from the bid delivery date, while the bid validity period of Reg Art. 26 ¶1 is 90 days from the end of the submission period, extendable by up to 10 working days (reg-26.3)."
+    },
+    {
+      "id": "reg-19.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Cheques drawn on foreign banks are accepted as tender bonds if a local or approved bank has endorsed them as accepted and undertakes to pay the Government Body an amount equal to the required bond, in full, on first demand, regardless of any objection by the bidder.",
+      "quote": "وتُقبل الشيكات المسحوبة من البنوك الخارجية",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "بشرط أن يتم التأشير عليها بالقبول من أحد البنوك المحلية أو المعتمدة"},
+        {"quote": "وأن يتعهد البنك المحلي أو المعتمد بأن يدفع للجهة الحكومية مبلغاً يوازي التأمين المطلوب"},
+        {"quote": "وأنه ملتزم بأدائه بأكمله عند أول طلب منها دون الالتفات إلى أي معارضة من مقدم العطاء"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-18.2", "quote": "التأمين المطلوب"}
+      ],
+      "note": "Passive (تُقبل); the Committee is taken as actor because ¶1 lodges the bond with it. Read as a duty to accept once the conditions hold. It widens ¶1 only if ¶1's صادر من بنك محلي أو معتمد is read as covering cheques; otherwise it adds conditions for foreign cheques. Compare Reg Art. 21 ¶3, which accepts foreign-bank guarantees (not cheques) for the performance bond."
+    }
+  ]
+}

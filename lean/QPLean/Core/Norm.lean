@@ -1,0 +1,309 @@
+import QPLean.Core.Text
+
+/-!
+# QPLean.Core.Norm: what each provision commands
+
+A norm is one command of the law: who must, may or must not do what, on what conditions, by
+whose decision, within what time, and how it yields to or overrides other provisions. This is
+the layer `lean-canadian-law` calls the rules layer (its unit F6). We take its typed form and add
+what Qatari procurement law turns on.
+
+* **Kind.** Canada's seven kinds (duty, prohibition, permission, power, definition, penalty,
+  exemption), plus `scope`, `gate` and `saving`. Its pilot report asked for the last two.
+* **Actor**, from a closed list that follows Article 1 of the Law and of the Regulation.
+* **Procedure.** The chain of acts the norm requires: a reasoned recommendation of the
+  Committee, the approval of the Minister, a decision of the Head. Most of this law is such
+  chains.
+* **Periods and amounts**, with their units: working days or days, riyals or percent.
+* **Edges** to other provisions, typed by the words that create them: استثناءً من (exception),
+  مع مراعاة (subject to), مع عدم الإخلال (without prejudice), بالرغم من (notwithstanding),
+  ما لم (unless). The edge sits on the norm whose words state it.
+
+**Quotes are spans, not strings.** A norm does not carry a quotation. It carries spans: word
+ranges of a provision's Arabic text. What a norm quotes is the text itself, so a quote cannot
+drift from the law. The kernel checks that every span lies inside its provision, and inside the
+norm's own article.
+
+**Completeness is checked against the text.** Every modal verb (يجوز، يجب، لا يجوز…) and every
+override phrase in an encoded article must fall inside a norm, or an edge, of a matching kind
+(`markerFaults`). Every provision of an encoded article must be quoted by some norm
+(`coverageFaults`). An encoder cannot skip a sentence that commands something without the
+build saying so.
+-/
+
+namespace QP
+
+inductive Kind where
+  | duty         -- must: يجب، يلتزم، يتعين
+  | prohibition  -- must not: لا يجوز، يحظر
+  | permission   -- a private party may (a bidder may withdraw its bid)
+  | power        -- an authority may, or is competent to (the Head may cancel; تختص اللجنة)
+  | definition   -- what a term means, or how an amount or period is fixed
+  | scope        -- what the law or a provision applies to, or does not
+  | exemption    -- a class is relieved of a duty (micro companies need not lodge a bond)
+  | penalty      -- the consequence of a breach: exclusion, forfeiture, a fine, a ban
+  | gate         -- a condition on whether another provision operates at all
+  | saving       -- another rule is left unaffected
+  deriving DecidableEq, Repr
+
+/-- Who a norm addresses or empowers. Terms defined in Article 1 come first. `instrument` is
+    the provision speaking for itself (a definition, a period that simply runs). -/
+inductive Actor where
+  | head                -- الرئيس: the competent minister, or the head of the government body
+  | committee           -- اللجنة: the tenders and auctions committee (Law Art. 9)
+  | committeeChair      -- رئيس اللجنة
+  | committeeSecretary  -- أمين سر اللجنة
+  | minister            -- الوزير: the Minister of Finance
+  | ministry            -- الوزارة: the Ministry of Finance
+  | department          -- الإدارة: the Ministry's government procurement department
+  | govBody             -- الجهة الحكومية
+  | competentDept       -- الإدارة المختصة: the body's tenders unit
+  | requestingDept      -- الإدارة الطالبة
+  | councilOfMinisters  -- مجلس الوزراء
+  | primeMinister       -- رئيس مجلس الوزراء
+  | bidder              -- المناقص، مقدم العطاء، صاحب العطاء
+  | contractor          -- المتعاقد
+  | instrument          -- the provision itself
+  | other (who : String)
+  deriving DecidableEq, Repr
+
+inductive StepKind where
+  | proposal        -- اقتراح
+  | request         -- طلب
+  | recommendation  -- توصية
+  | coordination    -- بالتنسيق مع
+  | consultation    -- بعد أخذ رأي
+  | approval        -- موافقة، اعتماد: an authority approves
+  | decision        -- بقرار من: an authority decides
+  | consent         -- موافقة: a contracting party agrees
+  | notification    -- إخطار
+  deriving DecidableEq, Repr
+
+/-- Words `start … start + len - 1` of provision `prov`, counted in its word ids from 0. -/
+structure Span where
+  prov : Nat
+  start : Nat
+  len : Nat
+  deriving DecidableEq, Repr
+
+structure Step where
+  kind : StepKind
+  by_ : Actor
+  reasoned : Bool  -- مسببة: the recommendation or decision must state reasons
+  span : Span
+  deriving Repr
+
+inductive TimeUnit where
+  | workingDays | days | weeks | months | years | hours
+  deriving DecidableEq, Repr
+
+inductive Bound where
+  | within | atLeast | atMost | exactly | lessThan | moreThan
+  deriving DecidableEq, Repr
+
+structure Period where
+  n : Nat
+  unit : TimeUnit
+  bound : Bound
+  from_ : String   -- the event it runs from, in our words
+  span : Span
+  deriving Repr
+
+inductive AmountUnit where
+  | qar | percent | count
+  deriving DecidableEq, Repr
+
+structure Amount where
+  value : Nat
+  unit : AmountUnit
+  bound : Bound
+  of_ : String     -- what it is an amount of, or a percentage of
+  span : Span
+  deriving Repr
+
+inductive EdgeKind where
+  | exception         -- استثناءً من: this norm is an exception to the target
+  | subjectTo         -- مع مراعاة: this norm yields to the target
+  | withoutPrejudice  -- مع عدم الإخلال: the target stands alongside this norm
+  | notwithstanding   -- بالرغم من: this norm overrides the target
+  | unless            -- ما لم: the target, where it applies, displaces this norm
+  | refers            -- وفقاً لـ، المنصوص عليها في: this norm takes something from the target
+  deriving DecidableEq, Repr
+
+inductive EdgeTarget where
+  | norm (i : Nat)       -- a norm, by position
+  | article (pos : Nat)  -- a whole article
+  | words                -- named in words but not a provision (a case, a fact, "the context")
+  deriving DecidableEq, Repr
+
+structure Edge where
+  kind : EdgeKind
+  target : EdgeTarget
+  span : Span
+  deriving Repr
+
+/-- How a norm's conditions combine: every one ("الضوابط التالية") or any one
+    ("في الحالات الآتية"). -/
+inductive CondLogic where
+  | all | any
+  deriving DecidableEq, Repr
+
+structure Norm where
+  id : String
+  art : Nat
+  kind : Kind
+  actor : Actor
+  statement : String       -- the norm in our words, in English
+  span : Span              -- the operative words, modal verb included
+  conditions : List Span
+  logic : CondLogic
+  steps : List Step
+  periods : List Period
+  amounts : List Amount
+  edges : List Edge
+  deriving Repr
+
+def Norm.spans (n : Norm) : List Span :=
+  n.span :: n.conditions ++ n.steps.map (·.span) ++ n.periods.map (·.span) ++
+    n.amounts.map (·.span) ++ n.edges.map (·.span)
+
+/-! ## Checks -/
+
+/-- The span lies inside a provision of article `art`, and is not empty. -/
+def Span.ok (provs : List Provision) (words : List (List Nat)) (art : Nat) (s : Span) : Bool :=
+  match provs[s.prov]?, words[s.prov]? with
+  | some p, some w => p.art == art && decide (0 < s.len) && decide (s.start + s.len ≤ w.length)
+  | _, _ => false
+
+def Span.contains (s : Span) (prov pos : Nat) : Bool :=
+  s.prov == prov && decide (s.start ≤ pos) && decide (pos < s.start + s.len)
+
+/-- Norms with a span outside their article, or out of range. -/
+def spanFaults (provs : List Provision) (words : List (List Nat)) (norms : List Norm) : List Nat :=
+  ((norms.zip (List.range norms.length)).filter fun (n, _) => !(n.spans.all (Span.ok provs words n.art))).map (·.2)
+
+def EdgeTarget.ok (arts : List Article) (norms : List Norm) : EdgeTarget → Bool
+  | .norm i => decide (i < norms.length)
+  | .article p => decide (p < arts.length)
+  | .words => true
+
+def edgeFaults (arts : List Article) (norms : List Norm) : List Nat :=
+  ((norms.zip (List.range norms.length)).filter fun (n, _) => !(n.edges.all fun e => e.target.ok arts norms)).map (·.2)
+
+/-- The articles that carry at least one norm. -/
+def encoded (arts : List Article) (norms : List Norm) : List Nat :=
+  (List.range arts.length).filter fun i => norms.any (·.art == i)
+
+/-- Provisions of encoded articles that no norm quotes. An empty lead-in (a paragraph that is
+    only its list) counts as quoted. -/
+def coverageFaults (arts : List Article) (words : List (List Nat))
+    (norms : List Norm) : List Nat :=
+  (encoded arts norms).flatMap fun i =>
+    match arts[i]? with
+    | none => []
+    | some a =>
+      ((List.range a.count).map (a.first + ·)).filter fun j =>
+        decide (0 < (words.getD j []).length) &&
+        !(norms.any fun n => n.art == i && n.spans.any (·.prov == j))
+
+/-! ## Markers: the words that make a provision command something -/
+
+inductive Marker where
+  | may | mayNot | must
+  | exception | subjectTo | withoutPrejudice | notwithstanding | unless
+  deriving DecidableEq, Repr
+
+/-- The word classes, as word-id lists, written by the generator from the vocabulary
+    (`Gen/Words.lean` prints the words of each). -/
+structure MarkerWords where
+  may : List Nat            -- يجوز، جاز and their و/ف forms
+  must : List Nat           -- يجب، وجب، يتعين، يلتزم، تلتزم and their forms
+  forbid : List Nat         -- يحظر and its forms
+  neg : List Nat            -- لا، ولا، فلا
+  istithna : List Nat       -- استثناء، واستثناء
+  min : List Nat            -- من
+  muraat : List Nat         -- مراعاة
+  ma3 : List Nat            -- مع، ومع
+  ikhlal : List Nat         -- الإخلال
+  adam : List Nat           -- عدم
+  raghm : List Nat          -- الرغم، بالرغم
+  lam : List Nat            -- لم
+  ma : List Nat             -- ما، وما
+  deriving Repr
+
+/-- The marker word `w` makes, given the words around it. -/
+def MarkerWords.classify (M : MarkerWords) (prev w next : Nat) : Option Marker :=
+  if M.may.contains w then (if M.neg.contains prev then some .mayNot else some .may)
+  else if M.must.contains w then (if M.neg.contains prev then none else some .must)
+  else if M.forbid.contains w then some .mayNot
+  else if M.istithna.contains w && M.min.contains next then some .exception
+  else if M.muraat.contains w && M.ma3.contains prev then some .subjectTo
+  else if M.ikhlal.contains w && M.adam.contains prev then some .withoutPrejudice
+  else if M.raghm.contains w then some .notwithstanding
+  else if M.lam.contains w && M.ma.contains prev then some .unless
+  else none
+
+/-- Every marker in a word list, as (position, marker). -/
+def MarkerWords.scan (M : MarkerWords) (ws : List Nat) : List (Nat × Marker) :=
+  (List.range ws.length).filterMap fun i =>
+    let prev := if i == 0 then 0 else ws.getD (i - 1) 0   -- word id 0 is reserved: no word
+    (M.classify prev (ws.getD i 0) (ws.getD (i + 1) 0)).map (i, ·)
+
+/-- The norm kinds a modal marker can belong to. -/
+def Marker.fitsKind : Marker → Kind → Bool
+  | .may, k => [Kind.permission, .power, .exemption, .scope, .gate, .penalty, .definition].contains k
+  | .mayNot, k => [Kind.prohibition, .exemption, .gate].contains k
+  | .must, k => [Kind.duty, .penalty, .gate, .definition].contains k
+  | _, _ => false
+
+def Marker.edgeKind : Marker → Option EdgeKind
+  | .exception => some .exception
+  | .subjectTo => some .subjectTo
+  | .withoutPrejudice => some .withoutPrejudice
+  | .notwithstanding => some .notwithstanding
+  | .unless => some .unless
+  | _ => none
+
+/-- A marker is accounted for when it falls inside the operative span of a norm of a fitting
+    kind, or, for an override phrase, inside an edge of the matching kind. -/
+def accounted (norms : List Norm) (art prov pos : Nat) (m : Marker) : Bool :=
+  norms.any fun n => n.art == art &&
+    ((n.span.contains prov pos && m.fitsKind n.kind) ||
+     n.edges.any fun e => e.span.contains prov pos && m.edgeKind == some e.kind)
+
+/-- Markers in encoded articles that no norm or edge accounts for, as
+    (provision, word position, marker). -/
+def markerFaults (M : MarkerWords) (arts : List Article) (words : List (List Nat))
+    (norms : List Norm) : List (Nat × Nat × Marker) :=
+  (encoded arts norms).flatMap fun i =>
+    match arts[i]? with
+    | none => []
+    | some a =>
+      ((List.range a.count).map (a.first + ·)).flatMap fun j =>
+        ((M.scan (words.getD j [])).filter fun (pos, m) => !accounted norms i j pos m).map
+          fun (pos, m) => (j, pos, m)
+
+/-- Every marker in a set of articles (to count what remains to encode). -/
+def markersIn (M : MarkerWords) (arts : List Article) (words : List (List Nat)) (is : List Nat) : Nat :=
+  is.foldl (fun acc i =>
+    match arts[i]? with
+    | none => acc
+    | some a => acc + ((List.range a.count).foldl (fun s j => s + (M.scan (words.getD (a.first + j) [])).length) 0)) 0
+
+/-! ## Precedence between norms -/
+
+/-- Norm-to-norm precedence, as (yielding norm, prevailing norm): an exception prevails over
+    the norm it is an exception to, a notwithstanding norm over its target, and a norm yields to
+    what it is subject to and to what displaces it ("unless"). -/
+def precedence (norms : List Norm) : List (Nat × Nat) :=
+  ((norms.zip (List.range norms.length)).flatMap fun (n, i) =>
+    n.edges.filterMap fun e =>
+      match e.target with
+      | .norm j =>
+        match e.kind with
+        | .exception | .notwithstanding => some (j, i)
+        | .subjectTo | .unless => some (i, j)
+        | _ => none
+      | _ => none)
+
+end QP

@@ -1,0 +1,55 @@
+{
+  "file": "reg-018.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-18.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-18.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-18.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    },
+    {
+      "id": "reg-18.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Exception edge to reg-18.1 is functional and noted; 'any' logic for the three cases is right; 500,000 lessThan right."
+    },
+    {
+      "id": "reg-18.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Actor inferred from ¶1 and noted; per-item 5% ceiling right."
+    },
+    {
+      "id": "reg-18.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": ""
+    }
+  ],
+  "missing": []
+}

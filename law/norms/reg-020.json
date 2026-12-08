@@ -1,0 +1,31 @@
+{
+  "article": "reg-20",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-20.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The tender bond must be returned to unsuccessful bidders, without their having to ask, within at most 7 working days from the date of the non-acceptance decision or from the bond's expiry without renewal.",
+      "quote": "يُرد التأمين المؤقت إلى أصحاب العطاءات غير المقبولة بغير توقف على طلب منهم",
+      "periods": [
+        {"n": 7, "unit": "workingDays", "bound": "atMost", "from": "the date the non-acceptance decision is issued", "quote": "خلال مدة لا تجاوز سبعة أيام عمل من تاريخ صدور قرار عدم القبول"},
+        {"n": 7, "unit": "workingDays", "bound": "atMost", "from": "the date the bond expires without renewal", "quote": "أو من تاريخ انتهاء سريان التأمين دون تجديده"}
+      ],
+      "note": "Passive (يُرد); no actor named. The Government Body, in whose name the bond is lodged (Reg Art. 19 ¶1), is taken as actor; the bond is physically lodged with the Committee. Two start events joined by أو; the 7 working days apply to the second by ellipsis, so its period quote has no number. The text does not say which event governs if both occur."
+    },
+    {
+      "id": "reg-20.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The tender bond must be returned to the awarded bidder within at most 7 working days from the date the performance bond is collected.",
+      "quote": "ويُرد التأمين المؤقت إلى صاحب العطاء الذي تمت الترسية عليه",
+      "periods": [
+        {"n": 7, "unit": "workingDays", "bound": "atMost", "from": "the date the performance bond is collected", "quote": "خلال مدة لا تجاوز سبعة أيام عمل من تاريخ تحصيل التأمين النهائي"}
+      ],
+      "note": "Passive; actor inferred as in reg-20.1. Unlike ¶1, ¶2 does not say بغير توقف على طلب (without request); the English matches the Arabic on this."
+    }
+  ]
+}

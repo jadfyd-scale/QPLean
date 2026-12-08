@@ -1,0 +1,187 @@
+{
+  "article": "reg-21",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-21.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The conditions of the announced tender must fix the performance bond's value at no less than 10% of the contract value.",
+      "quote": "تُحدد شروط المناقصة المعلن عنها قيمة التأمين النهائي",
+      "amounts": [
+        {
+          "value": 10,
+          "unit": "percent",
+          "bound": "atLeast",
+          "of": "the contract value",
+          "quote": "بمبلغ لا يقل عن (10%) عشرة في المائة من قيمة العقد"
+        }
+      ],
+      "note": "The grammatical subject is the tender conditions, not a person. The Competent Department, which sets the announcement conditions (cf. Reg Art. 18 ¶1), is taken as actor. A floor (لا يقل عن), where the tender bond has a ceiling (reg-18.2)."
+    },
+    {
+      "id": "reg-21.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The performance bond must be deposited as an acceptable bank guarantee letter from a local or approved bank, unconditional, payable in full and irrevocable.",
+      "quote": "يتم إيداعه بموجب خطاب ضمان مصرفي مقبول من بنك محلي أو معتمد",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "غير مقترن بأي قيد أو شرط"
+        },
+        {
+          "quote": "وصالح للأداء بأكمله"
+        },
+        {
+          "quote": "وغير قابل للرجوع فيه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-21.1",
+          "quote": "يتم إيداعه"
+        }
+      ],
+      "note": "Passive (يتم إيداعه); the awarded bidder is taken as actor, since Reg Art. 22 ¶1 has the performance bond lodged before the contract is signed (so before the bidder becomes the contractor)."
+    },
+    {
+      "id": "reg-21.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The performance bond may instead be accepted as a payable cheque from a local or approved bank, unconditional, payable in full and irrevocable.",
+      "quote": "ويجوز قبول التأمين النهائي بموجب شيك مقبول الدفع صادر من بنك محلي أو معتمد",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "غير مقترن بأي قيد أو شرط"
+        },
+        {
+          "quote": "وصالح للأداء بأكمله"
+        },
+        {
+          "quote": "وغير قابل للرجوع فيه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-21.2",
+          "quote": "قبول التأمين النهائي بموجب شيك مقبول الدفع"
+        }
+      ],
+      "note": "Impersonal (يجوز قبول); no actor named. The Competent Department, which handles the performance bond under Reg Art. 22, is taken as the one who may accept. Read as an authority's discretion, so a power, not a bidder's permission. No استثناء word: the exception edge is functional, the cheque being an alternative to the guarantee letter required by ¶1."
+    },
+    {
+      "id": "reg-21.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Guarantees from foreign banks are accepted as performance bonds if a local or approved bank has endorsed them as accepted and undertakes to pay the Government Body an amount equal to the required bond, in full, on first demand, regardless of any objection by the bidder.",
+      "quote": "وتُقبل الضمانات من البنوك الخارجية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "بشرط التأشير عليها بالقبول من أحد البنوك المحلية أو المعتمدة"
+        },
+        {
+          "quote": "على أن يتعهد البنك المحلي أو المعتمد بأن يدفع للجهة الحكومية مبلغاً يوازي التأمين المطلوب"
+        },
+        {
+          "quote": "وأنه ملتزم بأدائه بأكمله عند أول طلب منها دون الالتفات إلى أي معارضة من مقدم العطاء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-21.1",
+          "quote": "التأمين المطلوب"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-21.2",
+          "quote": "وتُقبل الضمانات من البنوك الخارجية"
+        }
+      ],
+      "note": "Passive (تُقبل); actor inferred as in reg-21.3. Read as a duty to accept once the conditions hold. Reg Art. 19 ¶2 accepts foreign-bank cheques for the tender bond; this paragraph accepts foreign-bank guarantees for the performance bond, so foreign cheques for the performance bond are not addressed. The objecting party is called مقدم العطاء (bidder) although by then the bond secures a contract. Functional exception to reg-21.2, which requires a local or approved bank (no استثناء word)."
+    },
+    {
+      "id": "reg-21.5",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The performance bond must be retained in full until the contract is finally performed, including any warranty or maintenance period under the tender conditions.",
+      "quote": "ويجب الاحتفاظ بكامل التأمين النهائي إلى أن يتم تنفيذ العقد بصفة نهائية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "بما في ذلك مدة الضمان أو الصيانة طبقاً لشروط المناقصة"
+        }
+      ],
+      "note": "Impersonal (يجب الاحتفاظ); the Government Body, in whose favour the bond runs, is taken as actor. The warranty or maintenance period comes from the tender conditions, not from a provision, so the edge targets 'words'. Reg Art. 23 ('or what remains of it') implies the bond may be drawn on before return, which 'in full' here does not address."
+    },
+    {
+      "id": "reg-21.6",
+      "at": "¶5",
+      "kind": "power",
+      "actor": "head",
+      "statement": "Before tendering, the Head may approve, on a reasoned recommendation of the Competent Department, a total or partial exemption from the performance bond in tenders, auctions, practices and direct agreements for consultancy services; technical, research, media, sponsorship and marketing services; operations under QAR 500,000; or warranty and maintenance services.",
+      "quote": "ويجوز بموافقة الرئيس، بناءً على توصية مسببة من الإدارة المختصة الإعفاء قبل الطرح من تقديم التأمين النهائي كلياً أو جزئياً، في المناقصات والمزايدات والممارسات والاتفاق المباشر المتعلقة بما يلي",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "at": "¶5.1",
+          "quote": "الخدمات الاستشارية"
+        },
+        {
+          "at": "¶5.2",
+          "quote": "الخدمات الفنية والبحثية والإعلامية والرعاية والتسويق"
+        },
+        {
+          "at": "¶5.3",
+          "quote": "إذا كانت قيمة العملية تقل عن (500,000) ريال"
+        },
+        {
+          "at": "¶5.4",
+          "quote": "خدمات الضمان والصيانة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "competentDept",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من الإدارة المختصة"
+        },
+        {
+          "kind": "approval",
+          "by": "head",
+          "quote": "بموافقة الرئيس"
+        }
+      ],
+      "amounts": [
+        {
+          "at": "¶5.3",
+          "value": 500000,
+          "unit": "qar",
+          "bound": "lessThan",
+          "of": "the value of the operation",
+          "quote": "قيمة العملية تقل عن (500,000) ريال"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-21.2",
+          "quote": "الإعفاء قبل الطرح من تقديم التأمين النهائي كلياً أو جزئياً"
+        }
+      ],
+      "note": "Mirrors Reg Art. 18 ¶3 (reg-18.4) but allows partial exemption, covers auctions, practices and direct agreements, and adds warranty and maintenance services (¶5.4). 'Before tendering' (قبل الطرح) sits oddly with direct agreements, which are not tendered. The exception edge is functional: no استثناء word."
+    }
+  ]
+}

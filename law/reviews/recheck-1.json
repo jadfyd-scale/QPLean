@@ -1,0 +1,52 @@
+{
+  "file": ["reg-017.json", "reg-021.json", "reg-022.json", "reg-029.json", "reg-080.json", "reg-108bis.json"],
+  "reviewer": "claude, re-read after fix cycles",
+  "norms": [
+    {
+      "id": "reg-17.3", "file": "reg-017.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "على أن ترفع توصيتها للرئيس خلال ثلاثة أيام عمل is a proviso binding the Committee: duty, 3 working days from إعادة الأوراق. The condition (the Head's objection within the period) is right, and the refers edge to reg-17.2 (the return of the papers) is right."
+    },
+    {
+      "id": "reg-21.4", "file": "reg-021.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "وتُقبل is indicative with no يجوز, unlike ¶2's ويجوز قبول, so a duty to accept is the better reading (consistent with reg-19.3). The three cumulative conditions (التأشير عليها بالقبول; يتعهد … بأن يدفع … مبلغاً يوازي التأمين المطلوب; ملتزم بأدائه بأكمله عند أول طلب) are right. Refers reg-21.1 for التأمين المطلوب and the functional exception to reg-21.2 (local or approved bank) are right."
+    },
+    {
+      "id": "reg-22.1", "file": "reg-022.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "تُخطر الإدارة المختصة المناقص الذي رست عليه المناقصة بالحضور لتقديم التأمين النهائي خلال خمسة عشر يوم عمل من اليوم التالي لإخطاره بالترسية: duty of the Competent Department, period right. مع مراعاة حكم المادة (69) → subjectTo reg-69.1, the only norm of that encoded article."
+    },
+    {
+      "id": "reg-22.2", "file": "reg-022.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "وتوقيع العقد خلال المدة التي تُحددها له، على أن لا تتجاوز عشرين يوم عمل من تاريخ تقديم التأمين النهائي: same summons, period set by the Department with a 20-working-day ceiling. Repeating the subjectTo reg-69.1 edge is right since the مع مراعاة opens the whole sentence."
+    },
+    {
+      "id": "reg-22.3", "file": "reg-022.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "ويجوز … أن يكون تقديم التأمين خلال عشرين يوم عمل is impersonal; reading it as the Competent Department's discretion (it issues the summons with the deadline) is defensible, and the note records the permission reading. Condition في العقود التي تُبرم مع متعاقد من خارج الدولة, functional exception to reg-22.1 and subjectTo reg-69.1 are right."
+    },
+    {
+      "id": "reg-29.3", "file": "reg-029.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "يجب على اللجنة البت في المناقصة … خلال مدة الستين يوماً الأولى من سريان العطاء: duty, 60 calendar days. (26/ فقرة ثانية) is reg-26 ¶2 = reg-26.3 (the Committee may ask for a validity extension of up to 10 working days); subjectTo reg-26.3 is right."
+    },
+    {
+      "id": "reg-29.4", "file": "reg-029.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "وإبلاغ الإدارة المختصة والمتناقص is the second object of the one يجب, within the same 60 days; split is right, subjectTo reg-26.3 governs it too."
+    },
+    {
+      "id": "reg-80.3", "file": "reg-080.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "right",
+      "comment": "على أن توقع عليه غرامة عن مدد التأخير is a proviso of the extension in reg-80.2, so the conditions (delay; إعطاء المتعاقد مهلة إضافية) are right. ¶1.1 folded in: كل يوم أو جزء من اليوم، بما لا يجاوز (10%) … من القيمة الإجمالية للعقد. وفقاً للنسب والمدد التالية → refers reg-80.4 (the other scale) is right since ¶1.1 is this norm."
+    },
+    {
+      "id": "reg-108bis.1", "file": "reg-108bis.json",
+      "kind": "right", "statement": "right", "conditions": "right", "edges": "wrong",
+      "comment": "The exemption is من تقديم التأمين المؤقت والنهائي, from lodging the bonds. The exceptions to reg-18.1 (يقدم مع كل عطاء تأمين مؤقت) and reg-21.2 (يتم إيداعه, depositing the performance bond) are right. The exception to reg-21.1 is wrong: reg-21.1 is the duty that تُحدد شروط المناقصة المعلن عنها قيمة التأمين النهائي … لا يقل عن (10%); the tender conditions still fix that value for every other bidder, and nothing in ¶1 relieves the tender conditions. It is also inconsistent with the tender bond, where the value-fixing norm reg-18.2 is (rightly) not targeted. Drop the reg-21.1 edge."
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,21 @@
+{
+  "article": "reg-23",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-23.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The performance bond, or what remains of it, must be returned to its owner, without his having to ask, within at most 7 working days after the contract is finally performed, including the warranty or maintenance period.",
+      "quote": "يُرد التأمين النهائي أو ما تبقى منه، لصاحبه، بغير توقف على طلب منه",
+      "periods": [
+        {"n": 7, "unit": "workingDays", "bound": "atMost", "from": "final performance of the contract, including the warranty or maintenance period", "quote": "خلال مدة لا تجاوز سبعة أيام عمل بعد إتمام تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-21.5", "quote": "بعد إتمام تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة"}
+      ],
+      "note": "Passive (يُرد); the Government Body, which retains the bond under reg-21.5, is taken as actor. 'Or what remains of it' (أو ما تبقى منه) implies deductions from the bond (e.g. fines or set-off) that this article does not itself authorise. The 7 working days run from final performance (بعد), matching the retention period of reg-21.5."
+    }
+  ]
+}

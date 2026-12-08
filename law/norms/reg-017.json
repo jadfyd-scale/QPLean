@@ -1,0 +1,127 @@
+{
+  "article": "reg-17",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-17.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "The Head must approve or object to the Committee's recommendation within at most 20 working days from the date it is submitted to him, having regard to the bid validity period.",
+      "quote": "يتعيّن على الرئيس اعتماد توصية اللجنة أو الاعتراض عليها",
+      "periods": [
+        {
+          "n": 20,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date the recommendation is submitted to the Head",
+          "quote": "خلال عشرين يوم عمل على الأكثر من تاريخ رفعها إليه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-26.1",
+          "quote": "مع مراعاة مدة سريان العطاءات"
+        }
+      ],
+      "note": "مع مراعاة مدة سريان العطاءات names the bid validity period, not an article; it is fixed by Reg Art. 26 ¶1, so the edge targets reg-26.1. Read: the Head must act within 20 working days and also before the bids lapse. The English gloss of ¶1 also carries the first two sentences of ¶2 (objection, return of papers, insistence); the Arabic splits them."
+    },
+    {
+      "id": "reg-17.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "If the Head objects to the Committee's recommendation within the 20-working-day period, the papers are returned to the Committee for it to study them in the light of the objection.",
+      "quote": "تُعاد الأوراق للجنة لدراستها في ضوء هذا الاعتراض",
+      "conditions": [
+        {
+          "quote": "وفي حال اعتراض الرئيس على توصية اللجنة خلال المدة المنصوص عليها في الفقرة السابقة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-17.1",
+          "quote": "خلال المدة المنصوص عليها في الفقرة السابقة"
+        }
+      ],
+      "note": "Passive (تُعاد الأوراق) with no actor named; the Head is taken as the one who returns the papers, since the objection is his. The objection need not be reasoned: the text does not say مسبب."
+    },
+    {
+      "id": "reg-17.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "When papers are returned to it after the Head's objection, the Committee must submit its recommendation to the Head within 3 working days from the date the papers are returned.",
+      "quote": "على أن ترفع توصيتها للرئيس",
+      "periods": [
+        {
+          "n": 3,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the papers are returned to the Committee",
+          "quote": "خلال ثلاثة أيام عمل من تاريخ إعادة الأوراق إليها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-17.2",
+          "quote": "من تاريخ إعادة الأوراق إليها"
+        }
+      ],
+      "conditions": [
+        {
+          "quote": "وفي حال اعتراض الرئيس على توصية اللجنة خلال المدة المنصوص عليها في الفقرة السابقة"
+        }
+      ]
+    },
+    {
+      "id": "reg-17.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "If the Committee insists on its recommendation, the Head must approve it within 10 days.",
+      "quote": "وجب على الرئيس اعتماد توصية اللجنة",
+      "conditions": [
+        {
+          "quote": "وإذا أصرت اللجنة على توصيتها"
+        }
+      ],
+      "periods": [
+        {
+          "n": 10,
+          "unit": "days",
+          "bound": "within",
+          "from": "not stated; presumably the Committee's resubmission of its insisted recommendation",
+          "quote": "خلال عشرة أيام"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-17.3",
+          "quote": "أصرت اللجنة على توصيتها"
+        }
+      ],
+      "note": "The period is in days (أيام), not working days, unlike every other period in this article (20 and 3 working days); the English matches ('(10) ten days'). The text does not say what the 10 days run from. After insistence the Head has no second objection: the Committee's view prevails."
+    },
+    {
+      "id": "reg-17.5",
+      "at": "¶2",
+      "kind": "prohibition",
+      "actor": "govBody",
+      "statement": "In all cases, the Committee's recommendations may not be implemented until they have been approved.",
+      "quote": "وفي جميع الأحوال، لا يجوز تنفيذ توصيات اللجنة إلا بعد اعتمادها",
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "head",
+          "quote": "إلا بعد اعتمادها"
+        }
+      ],
+      "note": "Impersonal (لا يجوز تنفيذ); no actor named. The Government Body, which acts on the recommendations, is taken as addressee. The approver is not named here; the Head is taken from ¶1. 'In all cases' covers the insistence case: even then, the recommendation waits for the Head's approval under reg-17.4."
+    }
+  ]
+}

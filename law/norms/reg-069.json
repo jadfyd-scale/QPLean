@@ -1,0 +1,31 @@
+{
+  "article": "reg-69",
+  "encoder": "claude, first pass; fix cycle 3 after re-read",
+  "norms": [
+    {
+      "id": "reg-69.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committeeSecretary",
+      "statement": "Having regard to the bid's validity period, the Committee Secretary must notify the Competent Department and the bidder of the award of the tender within two working days from the date the award recommendation is approved.",
+      "quote": "يخطر أمين سر اللجنة الإدارة المختصة والمتناقص، بإرساء المناقصة",
+      "periods": [
+        {
+          "n": 2,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the award recommendation is approved",
+          "quote": "خلال يومي عمل من تاريخ اعتماد توصية ترسيتها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-26.1",
+          "quote": "مع مراعاة مدة سريان العطاء"
+        }
+      ],
+      "note": "The subjectTo edge targets the bid's validity period, a state of affairs fixed by reg-26 rather than a provision named in the text, so its target is 'words'. The Arabic names a person, أمين سر اللجنة (the Committee Secretary); the English says 'the secretariat of the Committee'. The text does not say who approves (اعتماد) the award recommendation; that approval is the trigger of the period, not a step this norm requires, so it is not listed as a step. The validity-period edge targets reg-26.1, as reg-17.1 does for the same phrase."
+    }
+  ]
+}
