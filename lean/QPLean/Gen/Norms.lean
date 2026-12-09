@@ -11873,7 +11873,7 @@ def n_reg_95_3 : Norm :=
     span := ⟨510, 47, 7⟩,
     conditions := [⟨510, 16, 5⟩ /- «فإذا تأخر دون عذر مقبول،» -/], logic := .all,
     steps := [],
-    periods := [{ n := 15, unit := .days, bound := .atLeast, from_ := "the end of the delivery period set in the auction documents", span := ⟨510, 44, 5⟩ } /- «خمسة عشر يوماً، يتم بعدها» -/],
+    periods := [{ n := 15, unit := .days, bound := .moreThan, from_ := "the end of the delivery period set in the auction documents", span := ⟨510, 44, 5⟩ } /- «خمسة عشر يوماً، يتم بعدها» -/],
     amounts := [],
     edges := [{ kind := .refers, target := .norm 709, span := ⟨510, 48, 1⟩ } /- «بعدها» -/] }
 
@@ -12607,7 +12607,7 @@ def n_reg_102_5 : Norm :=
     span := ⟨546, 11, 10⟩,
     conditions := [], logic := .all,
     steps := [],
-    periods := [{ n := 15, unit := .days, bound := .exactly, from_ := "the date the grievance is submitted", span := ⟨546, 4, 7⟩ } /- «خلال خمسة عشر يوماً من تاريخ تقديمه،» -/],
+    periods := [{ n := 15, unit := .days, bound := .within, from_ := "the date the grievance is submitted", span := ⟨546, 4, 7⟩ } /- «خلال خمسة عشر يوماً من تاريخ تقديمه،» -/],
     amounts := [],
     edges := [{ kind := .refers, target := .norm 753, span := ⟨546, 13, 3⟩ } /- «المدة المشار إليها» -/] }
 

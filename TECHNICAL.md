@@ -89,6 +89,8 @@ cd lean && lake build                             # about 3 minutes
 lake env lean Axioms.lean                         # axioms behind the headline theorems: none is sorryAx
 lake env lean examples/TwoCases.lean              # two worked cases (not part of the library build)
 lake env lean examples/Exemptions.lean            # bond exemptions collected from the norm graph
+lake env lean examples/Unknown.lean               # answers that say "unknown" when a fact is missing
+python3 pipeline/figures.py                       # the figure gate, row by row
 python3 pipeline/show.py reg-81                   # print an article's provisions, Arabic and English
 ```
 
@@ -99,6 +101,7 @@ python3 pipeline/show.py reg-81                   # print an article's provision
 | `pipeline/ingest.py`, `sources.py`, `pdf_extract.py` | PDFs → provision tree (`sources.py` holds file names and layout patterns) | hand |
 | `pipeline/gen_lean.py`, `refs.py`, `norms.py`, `common.py` | provision tree and norms → Lean | hand |
 | `pipeline/check_norms.py`, `show.py` | encoder tools | hand |
+| `pipeline/figures.py` | the figure gate: each amount and period against the number, comparator and unit its Arabic states | hand |
 | `law/text.json` | the provision tree | `ingest.py` |
 | `law/norms/*.json`, `law/norms/ENCODING.md` | the norm encodings, and the guide for encoders and reviewers | encoders |
 | `law/reviews/*.json` | second readings, and re-reads after fix cycles (`recheck-*.json`) | reviewers |
@@ -110,6 +113,10 @@ python3 pipeline/show.py reg-81                   # print an article's provision
 | `lean/QPLean/Gen/*.lean` | text as word ids, references, one `def` per norm, and `Checks.lean` | `gen_lean.py` |
 | `lean/QPLean/Semantics/Figures.lean` | every figure a model uses, read from its norm and pinned | hand |
 | `lean/QPLean/Semantics/*.lean` | Calendar, BondGap, Bonds, Fines, Variations | hand |
+| `lean/QPLean/Semantics/Boundaries.lean` | every threshold run just below, at and just above, as literals, with the Arabic quoted | hand |
+| `lean/QPLean/Semantics/Sweeps.lean` | exhaustive checks over finite fact domains, each with a pinned result | hand |
+| `lean/QPLean/Semantics/Partial.lean` | the bonds and variations models with missing facts: `known` or `unknown`, naming the facts that matter | hand |
+| `bench/` | the pre-registered benchmark: Lean models against direct reading (`RESULTS.md`) | see `bench/PREREGISTRATION.md` |
 | `lean/QPLean/Eval/Cases.lean` | the answer key for the auditor's `lean_oracle` eval set | hand |
 | `lean/examples/*.lean` | worked cases to run with `lake env lean`; outside the library build | hand |
 
@@ -132,6 +139,7 @@ Results are positions, and the generated file glosses each position with its pro
 | `markers` | `[]` | every modal verb (يجب، يجوز، لا يجوز، يجب ألا، يلتزم…) and override phrase (استثناءً من، مع مراعاة، بما لا يخل…) lies inside a norm of a fitting kind, or an edge of the matching kind |
 | `markers_total`, `markers_left` | 263, 0 | markers in the whole text; markers in articles not yet encoded |
 | `precedence_acyclic` | proved | the override edges between norms have no cycle |
+| `figures` (pipeline, not kernel) | 97 read · 8 by reference · 3 pinned · 0 faults | every amount and period with a figure agrees with the number, comparator and unit its quoted Arabic states (digits or words; «لا تقل عن» → atLeast; «يوم عمل» → working days; «في المائة» → percent), and digits agree with words. `check_norms.py` and `gen_lean.py` fail otherwise |
 
 ## What is encoded
 
@@ -219,6 +227,63 @@ the models use.
   exceeds that cap. Storage never exceeds 30% of the items' value. Under ¶1.1, one hour late is a
   day late (`part_of_day_is_a_day`).
 
+### Boundary tests and sweeps
+
+`fig_` theorems pin each figure, but not the comparator a model applies to it. `Boundaries.lean`
+runs each model just below, at and just above every threshold: 5% and 10% bonds, QAR 500,000 and
+1M, 90 days, 10, 5, 15 and 20 working days, the 120-day floor, 10% fine caps, one hour as one day,
+30 days of storage, the 20% band both ways, QAR 50M, and the derived 139 days and 250M. The numbers
+are literals and the expected answers come from the Arabic. All agree with the models. In whole
+riyals the Minister first bites inside the band at QAR 250,000,005.
+
+`Sweeps.lean` runs the models over every pattern of Bool facts × amounts at and around each
+boundary, and pins the exact result: each comparator against its norm's bound `[]`; bonds monotone
+in value and constant between boundaries `[]`; variations against the rules read from reg-81.1,
+81.2, 81.4 and 81.5 over 10,944 patterns: no overlap, the same approvers, and no route in exactly
+2,758 (increases above 20% outside urgent, funded construction); the Minister sticks over 10,512;
+a history counts only through its two totals over 21,024; the latest performance-bond due day for
+each choice of extensions, 111 to 139.
+
+What the sweeps found (none is an arithmetic fault; see `PLAN.md` #12):
+
+- ¶1 of Reg 81 gives the Head a route without funds (2,320 patterns), though ¶1.2 makes funds a
+  control for every ¶1 variation; the model checks funds only for the ¶2 route.
+- A larger decrease moves the decision from the Head to the Government Body, as ¶3 says.
+- Each bond exception is linked to only one of the duty's two statements (law-13.1 or reg-18.1,
+  law-13.2 or reg-21.2); the bonds model takes the union by hand. The Regulation's
+  performance-bond exemptions point at reg-21.2, the form of the bond.
+- reg-27.8 (technical-envelope-only tenders) and reg-54.5 (framework contracts) change the bond
+  base, and the bond checks ignore them.
+
+### Unknown answers
+
+The models take every fact as given, so a fact nobody stated reads as `false` or `0`.
+`Partial.lean` lets each fact of the bonds and variations models be missing. An answer is
+`known a`, or `unknown ms`, where `ms` names the missing facts the answer turns on. The QAR 750,000
+supply tender asked without the bidder gives `unknown [microCompany]` for both bonds, but
+`known false` for the Head's waivers. An increase asked without its history gives
+`unknown [earlierIncreases]` and never names the earlier decreases (reg-81.10).
+
+Missing amounts take one value from each stretch between the points the model compares them
+with. For variations the 20% point moves with the contract value, so the candidates are computed
+from the stated facts. `bond_snap` and `variation_cover` prove the candidates stand for every
+completion, so `bond_sound` and `variation_sound` hold for all amounts: when the answer is
+`known a`, every completion gives `a`. `bond_agrees` and `variation_agrees` prove that with every
+fact stated the answer is the model's. Relevance (each named fact can change the answer; each
+fact left out cannot change any candidate's answer) is proved by `decide +kernel` over finite
+domains of 2,025 and 450 inputs. A fact can be reported missing only if the model has a field for
+it: the tender method (law-8bis.1) and the Law's SME route (law-14.1) have none yet.
+
+## Benchmark against direct reading
+
+`bench/` holds a pre-registered benchmark (`PREREGISTRATION.md`): 43 questions, 30 in the
+modelled areas, with a key written from the law text before either arm ran. Arm A answered
+through the Lean models; arm B read the text. On modelled items A got 19 of 30 (63%) with no wrong
+answer and 11 abstentions; B got 30 of 30. Outside the models A abstained on all 13. The key,
+arm B and the adjudicator are the same model family, so B's score measures agreement, not
+correctness. Five of A's eleven modelled abstentions need only a way to read the approval steps
+and periods the norms already record (`PLAN.md` #9). Details in `bench/RESULTS.md`.
+
 ## Answer key for the auditor's evals
 
 `Eval/Cases.lean` is the answer key for the rulebook-audit eval set
@@ -302,16 +367,29 @@ From the pilot:
   article its delegation points at, has no norm on scope. "Implementation" edges from a Law
   delegation to the Regulation provisions that carry it out are a map, not stated by the text.
 - No public holidays. Variations are modelled by value, not duration.
+- **The figure gate is pattern code, not the kernel.** `pipeline/figures.py` reads each figure,
+  comparator and unit from the quoted words, with at most four words of context before the span
+  and three after for the comparator and unit; the figure itself must be in the quote. Eight
+  figures stated by reference are pinned to the source figure the gate reads instead; three it
+  cannot read are pinned with their reason (a comparator shared by two figures in Reg 41, two
+  implied 100% guarantees). It found two bounds that disagreed with their words (reg-95.3,
+  reg-102.5), and no wrong number or unit. It checks the figures norms record, not that every
+  figure in the text is recorded: Reg 29 ¶3's sixty days is not.
 
 ## Next steps
+
+The current plan, with status, is [`PLAN.md`](PLAN.md). In short:
 
 1. Have a procurement lawyer review the three corrections, the bond gap and `law/DRAFTING.md`,
    starting with section 1 (the Regulation against the Law).
 2. Close the open schema gaps (content lists, mixed all/any, a delegation kind) and teach the
    marker check the phrases above, then re-encode the norms that worked around them.
-3. Build semantics beyond bonds, fines and variations: the method-selection gates (Law 4–8 with
-   Reg 59–68), the Committee's quorum and votes (Reg 13), and the procurement timeline.
-4. Bring in Law 17/2024's amendments where the Regulation lags them.
+3. Answer from what the norms already record (approval steps, periods, actors) before building
+   new semantics: the benchmark did not justify widening the models (`bench/RESULTS.md`).
+4. Settle the sweep findings: funds under Reg 81 ¶1, the bond exceptions linked to one statement
+   of the duty only, and the bond base in reg-27.8 and reg-54.5.
+5. The Regulation (last amended 2022) lags Law 17/2024 in places, such as Reg 45–46 against
+   Law 35: a question for a lawyer. The text itself is already consolidated.
 
 ## Credits
 

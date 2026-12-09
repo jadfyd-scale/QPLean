@@ -119,7 +119,7 @@
         {
           "n": 15,
           "unit": "days",
-          "bound": "exactly",
+          "bound": "within",
           "from": "the date the grievance is submitted",
           "quote": "خلال خمسة عشر يوماً من تاريخ تقديمه"
         }

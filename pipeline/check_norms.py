@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Validate norm files without running Lean: quotes, schema, markers, coverage.
+"""Validate norm files without running Lean: quotes, schema, markers, coverage, figures.
 
     python3 pipeline/check_norms.py reg-081           # one file (law/norms/reg-081.json)
     python3 pipeline/check_norms.py                   # all files
 
 The same checks run in Lean on `lake build` (Gen/Checks.lean: norm_spans, coverage, markers),
 where they are kernel-proved. This script mirrors them so an encoder can iterate in seconds and
-see the words at fault.
+see the words at fault. It also runs the figure gate (pipeline/figures.py): every amount and
+period with a figure must agree with the number, comparator and unit its quoted words state.
 """
 from __future__ import annotations
 
@@ -17,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import LAW, flatten, load_text, slot_label, tokens  # noqa: E402
+import figures as F  # noqa: E402
 import norms as N  # noqa: E402
 
 FITS = {
@@ -140,6 +142,7 @@ def main(argv):
     R = N.Resolver(arts, provs, toks)
     files = [LAW / "norms" / (a if a.endswith(".json") else a + ".json") for a in argv] or sorted((LAW / "norms").glob("*.json"))
     bad = sum(check_file(f, R, arts, provs, toks) for f in files)
+    bad += F.run(R, F.load_docs(files), everything=F.load_docs())
     sys.exit(1 if bad else 0)
 
 

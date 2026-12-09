@@ -1,0 +1,244 @@
+[
+ {
+  "id": "q10",
+  "task": "equivalence",
+  "rulings": [
+   {
+    "candidate_index": 0,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Names nationality; the company is given as micro-sized, so national = 'national micro' and the answers no/yes are right."
+   },
+   {
+    "candidate_index": 1,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact stated more fully (national micro-sized); answers right."
+   },
+   {
+    "candidate_index": 2,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact; the case label 'non-national company' omits 'micro' but the question already fixes micro size, so the partition is the same and the answers are right."
+   }
+  ],
+  "answer": null,
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Reg Art. 108bis para 1; Reg Art. 18 paras 1-3; Law Art. 13",
+  "arabic_quote": "في المناقصات التي تقل قيمتها عن مليون ريال، تُعفى الشركات متناهية الصغر الوطنية، من تقديم التأمين المؤقت والنهائي.",
+  "reasoning": "QAR 700,000 < 1,000,000 and the company is micro under Decision 250/2018, so the only open fact is whether it is national. National: exempt by force of the Regulation (no decision needed) -> no bond. Non-national: Law 13 / Reg 18 'يقدم مع كل عطاء تأمين مؤقت' applies; the Reg 18 waiver (<500,000, consultancy, etc.) does not fit and no Head waiver/QDB-based Law 14 decision exists -> bond required. All three candidates agree and are right."
+ },
+ {
+  "id": "q11",
+  "task": "equivalence",
+  "rulings": [
+   {
+    "candidate_index": 0,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Names the QDB pledge, which Law 14 makes the condition for a Head's (total or partial) exemption of SMEs from the performance bond."
+   },
+   {
+    "candidate_index": 1,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact and same answers (in Arabic)."
+   }
+  ],
+  "answer": null,
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Law Art. 14; cf. Reg Art. 21 para 5 (categories do not fit); Reg Art. 108bis (micro <1M only)",
+  "arabic_quote": "يجوز بقرار من الرئيس، بناءً على تعهد من بنك قطر للتنمية، إعفاء الشركات الصغيرةوالمتوسطة، كلياً أو جزئياً، من تقديم التأمين المؤقت والنهائي وضمان الدفعة المقدمة.",
+  "reasoning": "A medium company is within 'الشركات الصغيرة والمتوسطة'; Law 14 has no value cap, so QAR 12M does not matter. The Reg 21 Head-waiver route (consultancy, technical services, <500,000, warranty/maintenance, and only 'قبل الطرح') does not cover a 12M equipment supply already awarded, and Reg 108bis covers only national micro companies under 1M. So the decisive fact is the QDB pledge: with it, yes; without it, no. Both candidates right."
+ },
+ {
+  "id": "q12",
+  "task": "equivalence",
+  "rulings": [
+   {
+    "candidate_index": 0,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same decisive fact (two-envelope or not). Its 'one-envelope' case leaves out the technical-envelope-only system (Reg 27 para 4), which also falls outside the grace period, but the answers it gives are right."
+   },
+   {
+    "candidate_index": 1,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact with the full partition (single envelope or technical-only = no). Answers right; slightly more complete than candidate 0."
+   }
+  ],
+  "answer": null,
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Reg Art. 27 para 2 (with paras 1, 3, 4); Reg Art. 18 para 2",
+  "arabic_quote": "واستثناءً من حكم الفقرة السابقة، يجوز بموافقة اللجنة في حالة الطرح بنظام المظروفين إعطاء مهلة للمتناقص لتقديم التأمين المؤقت على أن لا تتجاوز المهلة خمسة أيام عمل.",
+  "reasoning": "The grace period exists only 'في حالة الطرح بنظام المظروفين', needs the Committee's approval (given), and may not exceed 5 working days (3 is within). Otherwise Reg 18 para 2 applies: 'ويُستبعد المناقص الذي لا يقدم التأمين المؤقت المطلوب'. Two-envelope is the default (Reg 27 para 1) but one-envelope (para 3) and technical-only (para 4) are possible, so the system is the decisive unstated fact."
+ },
+ {
+  "id": "q21",
+  "task": "equivalence",
+  "rulings": [
+   {
+    "candidate_index": 0,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Urgency/emergency is the decisive fact under Reg 81 para 2; answers right."
+   },
+   {
+    "candidate_index": 1,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact, phrased as the increase being required in an urgent/emergency case; answers right."
+   },
+   {
+    "candidate_index": 2,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Identical to candidate 0; right."
+   }
+  ],
+  "answer": null,
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Reg Art. 81 paras 1-2; Law Art. 18",
+  "arabic_quote": "واستثناءً من نسبة التعديل المُشار إليها، يجوز بقرار من الرئيس، بناء على توصية مسببة من اللجنة، في الحالات العاجلة أو الطارئة، تعديل كميات أو حجم عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها، بالزيادة بنسبة تزيد على (20%) عشرين في المائة من قيمة العقد أو مدته، بشرط موافقة الوزير، والمتعاقد، وتوفر الاعتماد المالي.",
+  "reasoning": "25% is over the ordinary cap 'بنسبة لا تزيد على (20) عشرين في المائة' (para 1). A school is construction work, and the Head's decision on the Committee's reasoned recommendation, the Minister's and the contractor's approval, and the funds are all given. The only missing condition for the para 2 exception is 'في الحالات العاجلة أو الطارئة'. Urgent/emergency -> yes; otherwise -> no. All candidates agree and are right."
+ },
+ {
+  "id": "q25",
+  "task": "equivalence",
+  "rulings": [
+   {
+    "candidate_index": 0,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Closest to the text: both limbs (not linked + does not prevent use) and the authority's estimate. 200,000 if separable, 800,000 if not, which is right."
+   },
+   {
+    "candidate_index": 1,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact; it folds 'linked' and 'prevents use' into one test, but the per-case amounts are right. Small gap: items that are linked although the delayed part does not prevent use would fall under the 10%-of-total cap, which the label blurs."
+   },
+   {
+    "candidate_index": 2,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact as candidate 1 (interdependence / prevents use); leaves out that it is the authority's estimate ('إذا قدرت الجهة الحكومية'). Amounts right."
+   }
+  ],
+  "answer": null,
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Reg Art. 80 para 1 bullets 1-2; Law Art. 21",
+  "arabic_quote": "غرامة عن كل يوم تأخير وبحد أقصى (10%) عشرة في المائة من قيمة الأصناف أو مقاولات الأعمال أو الخدمات التي تأخر المتعاقد في توريدها أو تنفيذها، وذلك إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها، وأن الجزء المتأخر في تنفيذه أو توريده لا يمنع الانتفاع بباقي الأصناف",
+  "reasoning": "The default cap is 'بما لا يجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد' = 800,000. The reduced cap of 10% of the delayed part (= 200,000) applies only if the authority estimates that the items are not linked AND that the delayed part does not prevent use of the rest. All three candidates make this the decisive fact, with the right amounts. Candidate 0 matches the text best."
+ },
+ {
+  "id": "q38",
+  "task": "equivalence",
+  "rulings": [
+   {
+    "candidate_index": 0,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Names the Reg 66 para 3 condition; answers right."
+   },
+   {
+    "candidate_index": 1,
+    "fact_equivalent": true,
+    "cases_right": true,
+    "note": "Same fact; answers right."
+   }
+  ],
+  "answer": null,
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Reg Art. 66 paras 1-3; Law Art. 8",
+  "arabic_quote": "وفي جميع الأحوال، يُشترط ألا تكون الجهة الحكومية قد تسببت في توفر الحالة العاجلة.",
+  "reasoning": "The urgent case ground (Reg 66 para 1 'الحالات العاجلة'), the Head's decision on a reasoned Committee recommendation, and the unanimity of members present (para 2 'بإجماع آراء أعضائها الحاضرين') are all given. The one remaining condition is that the authority did not cause the urgency. Not caused -> yes; caused -> no."
+ },
+ {
+  "id": "q09",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": [
+   "tender bond",
+   "performance bond"
+  ],
+  "alternative": "[] — only by reading 'less than one million' as including exactly 1,000,000; the Arabic 'تقل قيمتها عن مليون ريال' is strict, so this is hardly defensible.",
+  "confidence": "high",
+  "citation": "Reg Art. 108bis para 1; Law Art. 13; Reg Art. 18 paras 1-3; Reg Art. 21 para 1",
+  "arabic_quote": "في المناقصات التي تقل قيمتها عن مليون ريال، تُعفى الشركات متناهية الصغر الوطنية، من تقديم التأمين المؤقت والنهائي.",
+  "reasoning": "The exemption needs a value strictly below 1,000,000; exactly 1,000,000 is not 'تقل عن'. No other exemption applies: Reg 18 / Reg 21 waivers need a Head decision (none, and the <500,000 limb does not fit), and Law 14 needs a Head decision on a QDB pledge (none). So Law 13 applies in full: 'يجب أن يُقدم مع كل عطاء تأمين مؤقت، كما يجب على صاحب العطاء الذي تمت الترسية عليه أن يقدم تأميناً نهائياً'. Tender bond with the bid; performance bond if it wins."
+ },
+ {
+  "id": "q17",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": "no",
+  "alternative": "yes — only by reading the threshold as 'reaches' rather than 'exceeds', or by counting the new 20M apart from the earlier 30M so that the trigger is unclear; the text says 'تجاوز مجموع' (the total exceeds), and the total is exactly 50,000,000.",
+  "confidence": "high",
+  "citation": "Reg Art. 81 para 1 (with para 5 on separate counting of increases)",
+  "arabic_quote": "فإذا تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال وجب الحصول على موافقة الوزير",
+  "reasoning": "Cumulative increases = 30M + 20M = 50M, i.e. 20% of 250M, within the 20% cap ('لا تزيد على'). The Minister's approval is triggered only if the total increase 'تجاوز' (exceeds) 50,000,000. Exactly 50,000,000 does not exceed it, and the para 2 exception (urgent cases) is not in play. So the Minister's approval is not required; the Head decides on the Committee's recommendation."
+ },
+ {
+  "id": "q26",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": 35000,
+  "alternative": "30,000 (counting whole days only) or ~30,833 (pro rata for 4 hours); both contradict 'عن كل يوم أو جزء من اليوم'. Weakly defensible only if the per-day/part-day rule is read as tied to a percentage-based fine and not to a contractual daily amount.",
+  "confidence": "high",
+  "citation": "Reg Art. 80 para 1 bullet 1; Law Art. 21",
+  "arabic_quote": "غرامة عن كل يوم أو جزء من اليوم، بما لا يجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد.",
+  "reasoning": "The parts are interdependent, so the first bullet applies: the fine runs for every day or part of a day, with a cap of 10% of the total value (1,000,000). 6 days 4 hours = 7 chargeable days x 5,000 = 35,000, well under the cap. (Assumes the fine is imposed in the ordinary way under Reg 80; no exemption under Law 21 is stated.)"
+ },
+ {
+  "id": "q30",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": "لا",
+  "alternative": "نعم — Law Art. 11 ('تبقى العطاءات المقدمة سارية المفعول للمدة المحددة بالإعلان عن المناقصة') and Reg Art. 25 (the announcement must state 'مدة سريان العطاء') could be read as letting the announcement set the period, with 90 days as a default. This is a defensible minority reading, but Reg 26 sets the period ('تكون') and allows only a reduction.",
+  "confidence": "medium-high",
+  "citation": "Reg Art. 26 paras 1-2; Law Art. 11; Reg Art. 25",
+  "arabic_quote": "تكون مدة سريان العطاءات تسعين يوماً من تاريخ انتهاء المدة المًقررة لتقدمها، ويجوز للإدارة المختصة تخفيض هذه المدة بالنسبة للمناقصات المتعلقة بتوريد الأصناف أو المواد الخاضعة للتداول في البورصات العالمية.",
+  "reasoning": "The Regulation fixes the validity at 90 days. The only changes it allows are a reduction by the Competent Department (for exchange-traded goods only) and a later Committee request to bidders to extend 'بما لا يتجاوز عشرة أيام عمل'. Nothing allows the department to set 150 days in the announcement, and project complexity is not a stated ground. Law 11's 'المدة المحددة بالإعلان' refers to the period stated in the announcement, which under Reg 26 must be 90 days (or less)."
+ },
+ {
+  "id": "q35",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": "2027-03-14",
+  "alternative": "2027-03-15 — only if one leaves out the 'next day' itself and starts counting the day after it; the plain reading counts the next day (Mon 8 Mar) as day 1.",
+  "confidence": "high",
+  "citation": "Law Art. 17bis para 1",
+  "arabic_quote": "لكل صاحب عطاء الحق في التظلم من قرار الترسية، أمام لجنة فض المنازعات، خلال خمسة أيام عمل من اليوم التالي لتاريخ إعلان قرار الترسية على الموقع الإلكتروني الموحد لمشتريات الدولة.",
+  "reasoning": "Announcement Sun 7 Mar 2027. The count starts on the next day: Mon 8 (1), Tue 9 (2), Wed 10 (3), Thu 11 (4); Fri/Sat are not working days; Sun 14 (5). Last day = Sunday 14 March 2027."
+ },
+ {
+  "id": "q42",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": "10 days",
+  "alternative": "10 working days — the paragraph uses working days for the 20-day and 3-day periods, so a reader might carry that over. But the Arabic (and the English) say just 'عشرة أيام' with no 'عمل', so these are calendar days.",
+  "confidence": "high",
+  "citation": "Reg Art. 17 para 2",
+  "arabic_quote": "وإذا أصرت اللجنة على توصيتها، وجب على الرئيس اعتماد توصية اللجنة خلال عشرة أيام.",
+  "reasoning": "After the Head objects and the Committee re-submits within 3 working days, still insisting, the Head must approve within 'عشرة أيام' (ten days). Unlike the neighbouring periods ('عشرين يوم عمل', 'ثلاثة أيام عمل') this one is not qualified by 'عمل', so it is 10 calendar days."
+ },
+ {
+  "id": "q43",
+  "task": "independent_answer",
+  "rulings": null,
+  "answer": "yes",
+  "alternative": null,
+  "confidence": "high",
+  "citation": "Reg Art. 63 para 1; Law Art. 6",
+  "arabic_quote": "وكذلك الأصناف أو مقاولات الأعمال أو الخدمات التي تم طرحها في مناقصات ولم تقدم عنها عطاءات، أو التي قدمت عنها عطاءات بأسعار غير مقبولة، وكانت هناك حاجة عاجلة إليها لا تسمح بإعادة طرحها في مناقصة أخرى.",
+  "reasoning": "Reg 63 allows Practice 'بقرار من الرئيس، بناءً على توصية مسببة من اللجنة' for items tendered where the bids came in at unacceptable prices and an urgent need does not allow re-tendering. All of these elements are given, and the case also fits Law 6 ('في الحالات العاجلة التي لا تحتمل إجراء المناقصة'). Procedural rules still apply, e.g. at least three invitees (Reg 64), but they do not change the yes. A careful reader could hardly answer otherwise."
+ }
+]

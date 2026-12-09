@@ -1,76 +1,76 @@
 # QPLean: Qatar's procurement law, as code a computer can check
 
-QPLean turns Qatar's procurement law into precise, machine-checked rules. It covers Law No. 24
-of 2015 on Tenders and Auctions and its Executive Regulation. Every obligation, permission,
-deadline and threshold in the law is written down as a rule. Each rule is tied word for word to
-the official Arabic text, and a proof checker (Lean 4) verifies the whole set.
+QPLean turns Qatar's procurement law into precise rules that a computer checks. It covers Law
+No. 24 of 2015 on Tenders and Auctions and its Executive Regulation. Every obligation,
+permission, deadline and threshold is written down as a rule. Every rule is tied word for word
+to the official Arabic. A proof checker, Lean 4, verifies the whole set.
 
-The result is a version of the law you can compute with. You can ask who must approve a change,
-by when, and above what amount. The answer points back to the exact words of the law, and a
-mistake in the rules stops the build.
+The result is a version of the law you can compute with. You can ask who must approve a
+contract change, by when, and above what amount. The answer points back to the exact words of
+the law, and if a rule is wrong in certain ways, the build fails.
 
-## How it works
+**Nobody needs to know Lean to read this page.** [How to read a theorem](#how-to-read-a-theorem)
+explains the notation from scratch.
+
+## In one minute
+
+- **What is in it:** all 161 articles of the Law and the Regulation, written as 789 rules.
+- **What the computer proves:**
+  - every rule quotes words that are really in the law;
+  - no sentence of the law is left without a rule;
+  - every "must", "may" and "except" is accounted for;
+  - the rules combine the way the theorems say: who approves what, and above which amount.
+- **What it does not prove:** that each sentence was *understood* correctly. AI readers did
+  that, and a second reader checked them. No lawyer has reviewed it yet.
+
+## Five levels, from the PDF to the proof
+
+QPLean is built in levels. Each level is more abstract than the one below and is checked
+against it. Going up, you lose wording and gain the ability to compute. Going down, every
+claim can be traced back to the words of the law.
 
 ```mermaid
-flowchart LR
-    A["<b>1. The law</b><br/>official PDFs<br/>Arabic and English"]
-    B["<b>2. Structured text</b><br/>161 articles<br/>split into paragraphs and items"]
-    C["<b>3. Rules</b><br/>each command written down:<br/>who, must or may, when, how much"]
-    D["<b>4. Second reading</b><br/>an independent reader<br/>checks every rule"]
-    E["<b>5. Proof</b><br/>Lean checks every rule<br/>against the text"]
-    F["<b>Outputs</b><br/>789 rules · findings<br/>drafting questions"]
-    G["<b>Uses</b><br/>audit tenders · answer AI evals<br/>review drafts · test amendments"]
-
-    A --> B --> C --> D --> E --> F --> G
-    D -. "corrections" .-> C
+flowchart BT
+    L0["<b>Level 0 · The sources</b><br/>the official PDFs, Arabic and English"]
+    L1["<b>Level 1 · Text</b><br/>every article split into paragraphs and items,<br/>every word numbered"]
+    L2["<b>Level 2 · Rules (norms)</b><br/>each command as data: who, must or may,<br/>on what conditions, how long, how much"]
+    L3["<b>Level 3 · Models</b><br/>small programs that apply the rules:<br/>bonds, deadlines, fines, contract changes"]
+    L4["<b>Level 4 · Theorems</b><br/>statements about the rules and models,<br/>proved by Lean"]
+    L0 --> L1 --> L2 --> L3 --> L4
 ```
 
-1. **The law.** We start from the official PDFs. The Arabic is the law; the English is a
-   translation and is used only as a guide.
-2. **Structured text.** A script breaks each article into its paragraphs and numbered items, so
-   every sentence has an address, such as "Regulation Art. 81, paragraph 1, item 4".
-3. **Rules.** Each command in the text becomes one rule: who it binds (the Head, the Committee,
-   the bidder), whether they must, may or must not act, on what conditions, within what time, up
-   to what amount, and how it relates to other rules. Every rule quotes the Arabic it comes from.
-4. **Second reading.** A different reader re-reads the article in Arabic and judges each rule.
-   Disagreements are fixed, then a fresh reader checks the fixes.
-5. **Proof.** Lean checks that every quote is really in the text and every sentence of the law
-   is covered by some rule. It also checks that every "must", "may" and "except" is accounted
-   for, and that no chain of exceptions loops back on itself. It then proves the theorems about
-   how the rules combine.
+| Level | What it is | Looks like | Where | Written by | What Lean checks |
+|---|---|---|---|---|---|
+| **0 · Sources** | the four official PDFs; the Arabic is the law | a page of the Regulation | `07_Archive/` | the State | nothing: this is the ground truth |
+| **1 · Text** | 161 articles cut into 567 provisions (paragraphs, items, definitions), each word given a number | "Reg Art. 81 ¶1 item 4, words 39–48" | `law/text.json`, `Gen/Text.lean` | `pipeline/ingest.py` | no article missing, numbering in order, every cross-reference points somewhere |
+| **2 · Rules** | one record per command in the text: its kind (duty, power, prohibition…), who it binds, conditions, steps, periods, amounts, and links to the rules it overrides or yields to | a JSON record, then a Lean `def` | `law/norms/*.json`, `Gen/Norms.lean` | AI encoders, then independent readers | every quote is really in its article; every provision is quoted; every "must", "may" and "except" is covered; no chain of exceptions loops back |
+| **3 · Models** | functions that compute with the rules' figures, such as "who must approve this change order?" | `def approvals (k : Contract) …` | `Semantics/*.lean` | by hand | every figure a model uses is read from a rule, never typed in |
+| **4 · Theorems** | statements about levels 1–3, each with a proof | `theorem no_netting : … := by decide +kernel` | `Gen/Checks.lean`, `Semantics/`, `Eval/` | by hand, or generated | the proof itself, line by line, by Lean's kernel |
 
-## What it produces
+## One sentence of the law, through every level
 
-| Output | |
-|---|---|
-| **The whole law as rules** | All 161 articles, as 789 rules: 394 duties, 174 powers, 92 definitions, 37 prohibitions, 26 penalties and others. Every sentence of the law is covered. |
-| **Agreement between readers** | 91% of rules were judged right on first reading. After corrections, a fresh reader agreed with all 78 fixed rules. |
-| **Findings** | Three errors in an earlier model, which had been built from the rule pack rather than from the law (below). A gap in the bond rules: a tender bond valid for the minimum 120 days can expire before the performance bond falls due (as late as day 139). |
-| **Drafting questions** | [`law/DRAFTING.md`](law/DRAFTING.md): places where the Regulation may go beyond the Law, wrong cross-references, gaps (no deadline, no one named), typos, and English that says something different from the Arabic. |
-| **Answer key** | Proved answers for an eval set of six synthetic tenders, used to test the MoF procurement auditor. |
+This section follows a single sentence of the Regulation from the PDF to a theorem.
 
-Errors in the earlier model that this version caught:
-
-- The Head **can** waive the performance bond (Reg 21 ¶5). The earlier model proved it could not.
-- A contract cut of more than 20% is decided by the **Government Body**, not the Head (Reg 81 ¶3).
-- Increases and decreases to a contract are **never netted** (Reg 81 ¶5): the example below.
-
-## A real example: when does a contract change need the Minister?
-
-**Step 1: the law.** Regulation Art. 81 ¶1 lets the Head change a contract by up to 20%. Above
-QAR 50 million, it adds:
+**Level 0, the source.** Regulation Art. 81 ¶1 lets the Head change a contract by up to 20%.
+Item 4 adds:
 
 > فإذا تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال وجب الحصول على موافقة الوزير
 >
 > *If the total upward adjustment exceeds QAR 50,000,000, the Minister's approval must be obtained.*
 
-and ¶5 says how to count:
+¶5 of the same article says how to count:
 
 > ولا يجوز حساب نسبة صافي الأوامر التغييرية أو خصم التعديلات التي تمت بالتخفيض من التي تمت بالزيادة
 >
 > *The net of the change orders may not be computed, nor decreases deducted from increases.*
 
-**Step 2: the rule, as an encoder writes it down** (`law/norms/reg-081.json`, shortened):
+**Level 1, the text.** The ingest script finds this sentence in provision 463 of the provision
+tree and numbers its words. From now on, "words 40 to 48 of provision 463" means
+«تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال», and nothing else. To see any
+article as the pipeline cut it, run `python3 pipeline/show.py reg-81`.
+
+**Level 2, the rule.** An encoder reads the Arabic and writes the command down as data, quoting
+the words it rests on (`law/norms/reg-081.json`, shortened):
 
 ```json
 {
@@ -78,134 +78,281 @@ and ¶5 says how to count:
   "kind": "duty",
   "actor": "head",
   "statement": "If the total upward adjustment exceeds QAR 50,000,000, the Minister's approval must be obtained.",
-  "quote": "وجب الحصول على موافقة الوزير",
   "steps": [{"kind": "approval", "by": "minister", "quote": "موافقة الوزير"}],
   "amounts": [{"value": 50000000, "unit": "qar", "bound": "moreThan",
-               "of": "the total upward adjustment of the contract",
                "quote": "تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال"}]
 }
 ```
 
-**Step 3: the same rule in Lean**, generated from the file. Quotes become word positions in the
-law, so a rule cannot quote words the law doesn't contain (`Gen/Norms.lean`, shortened):
+The generator turns each quote into a **span**: a provision number, a first word and a length.
+So the Lean version of the rule cannot quote words that the law does not contain
+(`Gen/Norms.lean`, shortened):
 
 ```lean
 def n_reg_81_2 : Norm :=
   { id := "reg-81.2", kind := .duty, actor := .head,
-    steps := [{ kind := .approval, by_ := .minister, span := ⟨463, 52, 2⟩ }],  -- «موافقة الوزير»
+    steps   := [{ kind := .approval, by_ := .minister, span := ⟨463, 52, 2⟩ }],   -- «موافقة الوزير»
     amounts := [{ value := 50000000, unit := .qar, bound := .moreThan,
-                  span := ⟨463, 40, 9⟩ }],  -- «تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) …»
+                  span := ⟨463, 40, 9⟩ }],   -- 9 words from word 40 of provision 463
     … }
 ```
 
-The models never type the number 50,000,000 themselves. They read it from this rule, and a
-theorem pins it, so a change to the rule shows up wherever the figure is used:
+**Level 3, the model.** The contract-changes model never types 50,000,000 itself. It reads the
+figure from the rule:
 
 ```lean
-def ministerAbove : Nat := amountOf n_reg_81_2
-theorem ministerAbove_eq : ministerAbove = 50000000 := by decide +kernel
+def ministerAbove : Nat := amountOf n_reg_81_2      -- "the amount stated in rule reg-81.2"
 ```
 
-**Step 4: a theorem about how the rules combine.** Take a QAR 400M contract changed three times:
-+30M, then −10M, then +25M. Netted, the change is 45M, under the threshold. Counted the way ¶5
-requires, increases alone come to 55M. So the third order needs the Minister:
+The model is a function, `approvals`. Give it a contract, the change orders so far and a new
+order, and it returns who must approve: `some [.head]`, `some [.head, .minister]`, or `none`
+(no route: a new tender is needed). Following ¶5, it adds up the increases alone, without
+subtracting the decreases.
+
+**Level 4, the theorems.** Three theorems sit on this one sentence, each more general than the
+last:
 
 ```lean
+-- 1. A figure pin: the model's threshold is the rule's 50,000,000, "more than".
+theorem fig_reg_81_2_amounts : n_reg_81_2.amounts.map Amount.fig = [(50000000, .qar, .moreThan)]
+
+-- 2. A worked case: a QAR 400M contract, changed by +30M, then −10M, then +25M.
+--    Net, that is 45M, under the threshold. The increases alone are 55M, over it.
 theorem no_netting :
-    let k : Contract := ⟨400000000, false, false, false⟩
-    let hs := [ChangeOrder.mk 30000000 true, ⟨10000000, false⟩]   -- +30M, then −10M
-    let c := ChangeOrder.mk 25000000 true                          -- then +25M
-    30000000 + 25000000 - 10000000 ≤ ministerAbove ∧               -- the net is under 50M…
-    approvals k hs c = some [.head, .minister] := by               -- …yet the Minister must approve
-  decide +kernel
+    let k  := Contract.mk 400000000 false false false
+    let hs := [ChangeOrder.mk 30000000 true, ChangeOrder.mk 10000000 false]   -- +30M, −10M
+    let c  := ChangeOrder.mk 25000000 true                                    -- then +25M
+    30000000 + 25000000 - 10000000 ≤ ministerAbove ∧        -- the net is under 50M…
+    approvals k hs c = some [.head, .minister]              -- …yet the Minister must approve
+
+-- 3. A general law: once increases pass 50M, every later increase needs the Minister,
+--    for every contract and every history of changes.
+theorem minister_sticks (k : Contract) (hs : List ChangeOrder) (c : ChangeOrder)
+    (hu : c.up = true) (hpast : upTotal hs > ministerAbove) (ha : approvals k hs c ≠ none) :
+    needsMinister k hs c = true
 ```
 
-Lean checks this proof itself. A related theorem, `minister_sticks`, proves the general case:
-once a contract's increases pass QAR 50M, every later increase needs the Minister, whatever the
-decreases.
+(Proofs left out here; they follow `:=` in the source.) Suppose someone edits the rule file
+and turns "more than" into "at least", or 50M into 5M. The first theorem stops compiling. That
+names the rule, and so the edit is visible everywhere the figure is used.
+
+## How to read a theorem
+
+### Three words: proposition, theorem, proof
+
+- A **proposition** is a statement that is either true or false. `2 + 2 = 4` is one.
+  `ministerAbove = 50000000` is one. "Every increase after the first 50M needs the Minister" is
+  one too, once it is written precisely.
+- A **proof** is an argument that a proposition is true, written so that a machine can check
+  every step.
+- A **theorem** is a named proposition together with its proof. In Lean:
+
+```lean
+theorem  ministerAbove_eq  :  ministerAbove = 50000000  :=  by decide +kernel
+--  ^ keyword   ^ its name    ^ the proposition           ^ the proof
+```
+
+If Lean accepts the file, every theorem in it is proved. If one proof fails, the build fails
+and names the theorem. Nothing is taken on trust.
+
+### Definitions are not theorems
+
+A `def` *makes* something. It can be a rule (`def n_reg_81_2 : Norm := …`), a figure
+(`def ministerAbove : Nat := …`) or a model (`def approvals … := …`). A `theorem` *claims*
+something about what the defs made, and proves it. A def can be wrong without any error, just
+as a spreadsheet formula can. Theorems are how its mistakes are caught.
+
+### Anatomy of a general theorem
+
+`minister_sticks` from above, read piece by piece:
+
+```lean
+theorem minister_sticks
+    (k : Contract) (hs : List ChangeOrder) (c : ChangeOrder)   -- for ANY contract k, history hs and new order c,
+    (hu : c.up = true)                                         -- IF c is an increase,
+    (hpast : upTotal hs > ministerAbove)                       -- AND the earlier increases already exceed 50M,
+    (ha : approvals k hs c ≠ none) :                           -- AND c is allowed at all,
+    needsMinister k hs c = true                                -- THEN c needs the Minister.
+```
+
+- The names in brackets before the colon are the **inputs**. A theorem with inputs holds for
+  every possible value of them, so this one covers infinitely many contracts, not a sample.
+- Inputs with names like `hu` or `hpast` are **hypotheses**: conditions the theorem assumes.
+- After the final colon comes the **conclusion**, what is proved under those conditions.
+
+### Symbols
+
+| Symbol | Read it as | Example |
+|---|---|---|
+| `∧` | and | `a ∧ b`: both hold |
+| `∨` | or | `a ∨ b`: at least one holds |
+| `¬` | not | `¬ Reach g a a`: a cannot reach itself |
+| `→` | if … then | `p → q` |
+| `↔` | exactly when | `p ↔ q`: each implies the other |
+| `∀ x,` | for every x | `∀ a : Award, …` |
+| `∃ x,` | there is some x | `∃ a : Award, …` |
+| `=`, `≠`, `≤`, `<` | equals, differs, at most, less than | |
+| `= true` / `= false` | "the model answers yes / no" | models compute yes/no answers; a theorem states which |
+| `some x` / `none` | an answer / no answer | `approvals … = none`: no approval route exists |
+| `[a, b]` | a list | `[.head, .minister]`: the Head, then the Minister |
+| `[]` | the empty list | `coverage = []`: no faults found |
+| `⟨…⟩`, `X.mk …` | a record, fields in order | `Contract.mk 400000000 false false false`: value, construction?, urgent?, funds? |
+| `.head`, `.duty` | one value of a fixed list | the actor *Head*, the kind *duty* |
+| `let x := …` | "where x is …" | names a value inside a statement |
+
+### How the proofs work
+
+Lean has a small, trusted core called the **kernel**. Every proof is reduced to steps the
+kernel checks. The proofs in QPLean use a few methods:
+
+| Proof | What it does | Used for |
+|---|---|---|
+| `by decide +kernel` | the kernel computes the statement out and checks that it comes out true | statements about fixed data: the 789 rules, a worked case, a list of faults |
+| `by omega` | settles any statement made of `+`, `−`, `≤` and `<` on whole numbers | "20% of at most 250M is at most 50M" |
+| `by simp [...]` | rewrites with the listed definitions until the goal is obvious | unfolding a model to see what it returns |
+| `induction`, `cases` | proves a case at a time: for a list, the empty one, then one longer; for a yes/no fact, each value | "for every list of item bonds…" |
+| a named theorem, such as `addWorkdays_le_span` | reuses a fact already proved | building general theorems from smaller ones |
+
+`decide +kernel` works only when the statement can be computed out. Statements about all
+contracts or all numbers cannot, so those use the other methods. That is why a worked case such
+as `no_netting` has a one-line proof, while `minister_sticks` has a few lines of reasoning.
+
+**Nothing is assumed.** Lean has an escape hatch, `sorry`, which means "trust me". QPLean uses
+none. `lake env lean Axioms.lean` lists what each headline theorem depends on. Lean's standard
+axioms may appear there, but `sorryAx` never does.
+
+### What a proof guarantees, and what it does not
+
+A proof guarantees that **the statement follows from the definitions**. It says nothing about
+whether the definitions match the law. If an encoder misreads "less than" as "at most", Lean
+will happily prove theorems about the misreading. Three things guard against that:
+
+1. **Spans.** A rule must quote the Arabic it comes from. So a misreading is always shown next
+   to the words it misreads.
+2. **Second readings.** An independent reader judges every rule against the Arabic.
+3. **Boundary theorems** (below). Their expected answers are read from the Arabic, not from
+   the model, so the model has to agree with a separate reading.
+
+## The kinds of theorems, from concrete to general
+
+| Kind | What it says | Example | File |
+|---|---|---|---|
+| **Fact about the text** | the exact list of faults a check finds in levels 1–2 | `references = [21]`, `coverage = []` | `Gen/Checks.lean` |
+| **Figure pin** | a model's number, unit and bound are the ones its rule states | `fig_reg_81_2_amounts` | `Semantics/Figures.lean` |
+| **Worked case** | one fact pattern, one answer | `no_netting`, `Eval.caseB` | `Semantics/`, `Eval/Cases.lean` |
+| **Boundary test** | a model just below, at and just above a threshold | `head_tender_waiver_500k` | `Semantics/Boundaries.lean` |
+| **Sweep** | a model run on every fact pattern in a finite grid, with the exact list of exceptions | `bond_regions` | `Semantics/Sweeps.lean` |
+| **General theorem** | holds for every contract, tender or award | `minister_sticks`, `bidder_specific_band` | `Semantics/` |
+| **Best bound** | a figure that always works, and no smaller figure does | `least_cover`: 139 days | `Semantics/BondGap.lean` |
+| **Property of the whole rule graph** | true of all 789 rules at once | `precedence_acyclic` | `Gen/Checks.lean` |
+| **Guarantee about "unknown"** | when an answer is given with facts missing, it is right however those facts turn out | `bond_sound` | `Semantics/Partial.lean` |
+
+One of each, in plain words:
+
+**A fact about the text.** `references = [21]` says exactly one of the 67 cross-references fails
+to resolve. It is the 22nd (lists count from 0): Reg Art. 22 says «الفقرتين السابقتين», "the two
+preceding paragraphs", where the printed text has one. Because the theorem states the exact
+list, a new fault breaks the build, and so does fixing this one. An empty list, as in
+`coverage = []`, is a proof that there is no fault of that kind.
+
+**A boundary test.** Reg 18 ¶3 lets the Head waive the tender bond for tenders «تقل عن» (less
+than) QAR 500,000. So:
+
+```lean
+theorem head_tender_waiver_500k :
+    headMayWaiveTender (plain 499999) = true ∧          -- QAR 499,999: yes
+    headMayWaiveTender (plain 500000) = false ∧         -- QAR 500,000 exactly: no ("less than")
+    headMayWaiveTender (plain 500000 .consultancy) = true ∧   -- consultancy: yes, at any value
+    headMayWaiveTender (plain 500000 .warrantyMaintenance) = false ∧ …
+```
+
+Suppose a model compared with "at most" where the Arabic says "less than". This test would
+catch it at QAR 500,000 exactly. The numbers are typed out on purpose: they are a check made
+independently of the figure the model reads.
+
+**A general theorem.** `bidder_specific_band` takes any ordinary tender from QAR 500,000 up to
+QAR 1,000,000. For it, the Head can waive neither bond (his power stops below 500,000), yet a
+national micro company owes neither (Reg 108 bis exempts it below 1M). So a tender clause
+saying "bonds are required from all bidders" is always wrong in that band. One theorem covers
+every tender value in the band, not a sample of them.
+
+**A best bound.** `least_cover` has three parts, joined by `∧`:
+
+```lean
+theorem least_cover :
+    (∀ a : Award, a.allowed = true → a.coveredBy 139 = true) ∧     -- 139 days always suffice,
+    (∃ a : Award, a.allowed = true ∧ a.coveredBy 138 = false) ∧    -- 138 days sometimes don't,
+    tenderBondValidity < 139                                        -- and the law's floor is 120.
+```
+
+In words: in every award the Regulation allows, a tender bond valid 139 days still covers the
+day the performance bond falls due. There is at least one allowed award where 138 days do not.
+The Regulation's minimum is 120. So the minimum leaves a gap of up to 19 days. This is a
+finding for a lawyer to judge.
+
+**A property of the whole graph.** `precedence_acyclic` says no rule is, through any chain of
+"exception to", "subject to" and "notwithstanding" links, an exception to itself. It covers all
+789 rules at once. The proof works by giving every rule a rank and checking that every link
+goes down in rank.
+
+**A guarantee about "unknown".** A model fed incomplete facts would quietly treat a missing
+fact as "no". The front end in `Partial.lean` answers either `known a` or `unknown`, and an
+`unknown` names the missing facts it turns on. `bond_sound` proves that a `known` answer is
+right for every way the missing facts could turn out. So the system says "I don't know" rather
+than guess.
 
 ## A second example: which exemptions reach a tender bond?
 
-**The question.** A government body tenders a QAR 750,000 supply contract. Must every bidder lodge
-a tender bond, and the winner a performance bond?
-
-**Step 1: the rule and its exceptions sit in different places.** The duty is stated twice, in
-the Law (Art. 13 ¶1, «يجب أن يُقدم مع كل عطاء تأمين مؤقت») and in the Regulation (Art. 18 ¶1,
-«يقدم مع كل عطاء تأمين مؤقت»). Five other provisions, in four articles across the two
-instruments, carve exceptions out of it. When encoders write down such a provision, they add an
-edge to the duty it limits, quoting the words that make it an exception
-(`law/norms/reg-108bis.json`, shortened):
-
-```json
-{
-  "id": "reg-108bis.1",
-  "kind": "exemption",
-  "statement": "In tenders worth less than QAR 1,000,000, national micro-sized companies are exempt from lodging the tender bond and the performance bond.",
-  "amounts": [{"value": 1000000, "unit": "qar", "bound": "lessThan", "quote": "تقل قيمتها عن مليون ريال"}],
-  "edges": [{"kind": "exception", "target": "reg-18.1", "quote": "من تقديم التأمين المؤقت والنهائي"},
-            {"kind": "exception", "target": "reg-21.2", "quote": "من تقديم التأمين المؤقت والنهائي"}]
-}
-```
-
-**Step 2: Lean collects the exceptions from the graph.** Nobody lists them by hand. A query
-follows every exception edge that points at either duty:
+This example works at levels 2 to 4 together. The duty to lodge a tender bond is stated once in
+the Law (Art. 13 ¶1) and once in the Regulation (Art. 18 ¶1). Five other provisions, in four
+articles, carve exceptions out of it. When encoders write such a provision down, they add an
+**edge** to the duty it limits, quoting the words that make it an exception. Nobody lists the
+exceptions by hand. A query follows the edges:
 
 ```lean
 #eval exceptionsTo "law-13.1"   -- ["law-7.4", "law-8bis.1", "law-14.1"]
 #eval exceptionsTo "reg-18.1"   -- ["reg-18.4", "reg-108bis.1"]
 ```
 
-| Rule | Where | What it excepts | The Arabic the edge quotes |
-|---|---|---|---|
-| law-7.4 | Law 7 ¶2 | no bonds in a competition | «ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي» |
-| law-8bis.1 | Law 8 bis | no tender bond in a practice or a direct agreement | «لا تسري على الممارسة والاتفاق المباشر الأحكام المتعلقة بالتأمين المؤقت» |
-| law-14.1 | Law 14 | the Head may exempt SMEs, on a Qatar Development Bank undertaking | «من تقديم التأمين المؤقت والنهائي» |
-| reg-18.4 | Reg 18 ¶3 | the Head may waive it before tendering: consultancy; technical, research, media, sponsorship and marketing services; tenders under QAR 500,000 | «الإعفاء قبل الطرح من تقديم التأمين المؤقت» |
-| reg-108bis.1 | Reg 108 bis ¶1 | national micro companies are exempt in tenders under QAR 1M | «من تقديم التأمين المؤقت والنهائي» |
+(`#eval` runs something and prints the result; it proves nothing. A theorem,
+`tender_bond_exceptions`, pins the same two lists, so an added or dropped exception breaks the
+build.)
 
-A theorem pins the list, so if an encoder adds, drops or retargets an exception, the example
-stops compiling:
+| Rule | Where | What it excepts |
+|---|---|---|
+| law-7.4 | Law 7 ¶2 | no bonds in a competition |
+| law-8bis.1 | Law 8 bis | no tender bond in a practice or a direct agreement |
+| law-14.1 | Law 14 | the Head may exempt SMEs, on a Qatar Development Bank undertaking |
+| reg-18.4 | Reg 18 ¶3 | the Head may waive it before tendering: consultancy; technical, research, media, sponsorship and marketing services; tenders under QAR 500,000 |
+| reg-108bis.1 | Reg 108 bis ¶1 | national micro companies, in tenders under QAR 1M |
 
-```lean
-theorem tender_bond_exceptions :
-    exceptionsTo "law-13.1" = ["law-7.4", "law-8bis.1", "law-14.1"] ∧
-    exceptionsTo "reg-18.1" = ["reg-18.4", "reg-108bis.1"] := by decide +kernel
-```
+The bonds model applies three of the five. Another theorem, `not_yet_modelled`, pins the two
+it does not: law-8bis.1, which needs the tender method, and law-14.1. Read beside
+reg-108bis.1, law-14.1 raises a drafting question. The Regulation exempts micro companies by its
+text alone, where the Law asks for a Head's decision and a bank undertaking. The full example
+is in [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean).
 
-**Step 3: apply them to the tender.** The bonds model (`Semantics/Bonds.lean`) runs the tender
-for two bidders:
+## What it produces
 
-```text
-Head may waive the tender bond (reg-18.4)?      false
-Head may waive the performance bond (reg-21.6)? false
-ordinary bidder owes  tender bond true  · performance bond true
-micro company owes    tender bond false · performance bond false
-```
+| Output | |
+|---|---|
+| **The whole law as rules** | All 161 articles, as 789 rules: 394 duties, 174 powers, 92 definitions, 37 prohibitions, 26 penalties and others. Every sentence of the law is covered. |
+| **Agreement between readers** | 91% of rules were judged right on first reading. After corrections, a fresh reader agreed with all 78 fixed rules. |
+| **Findings** | Three errors in an earlier model, built from the rule pack rather than from the law (below). The tender-bond gap: 120 days can run out before the performance bond is due, which can be as late as day 139. |
+| **Drafting questions** | [`law/DRAFTING.md`](law/DRAFTING.md): places where the Regulation may go beyond the Law, wrong cross-references, gaps (no deadline, no one named), typos, and English that says something different from the Arabic. |
+| **Answer key** | Proved answers for an eval set of six synthetic tenders, used to test the MoF procurement auditor (`Eval/Cases.lean`). |
+| **Benchmark** | [`bench/RESULTS.md`](bench/RESULTS.md): 43 pre-registered questions. Answered through the Lean models: 19 of the 30 in modelled areas right, none wrong, the rest "I don't know". Answered by reading the text directly: all right. QPLean's value is answers that cite their source and never guess, not more answers. |
 
-Neither of the Head's waivers applies, because the tender is for supply and is over QAR 500,000.
-Yet a national micro company owes neither bond, because the tender is under QAR 1M. So a flat
-"bonds required from all bidders" clause is wrong for this tender, and the Head cannot make it
-right with a waiver. `bidder_specific_band` proves this for every ordinary tender from QAR 500,000
-to 1M. If the subject is changed to warranty and maintenance, the answers split: the Head may waive
-the performance bond (Reg 21 ¶5) but still not the tender bond (Reg 18 ¶3).
+Errors in the earlier model that this version caught:
 
-**Step 4: the graph checks the model.** The bonds model applies three of the five exceptions.
-The graph names the other two, and a theorem pins them:
+- The Head **can** waive the performance bond (Reg 21 ¶5). The earlier model proved it could not.
+- A contract cut of more than 20% is decided by the **Government Body**, not the Head (Reg 81 ¶3).
+- Increases and decreases are **never netted** (Reg 81 ¶5): the `no_netting` example above.
 
-```lean
-theorem not_yet_modelled :
-    (exceptionsTo "law-13.1" ++ exceptionsTo "reg-18.1").filter (!modelled.contains ·) =
-      ["law-8bis.1", "law-14.1"] := by decide +kernel
-```
-
-law-8bis.1 depends on the tender method, which the model does not record yet. law-14.1 is the
-Law's own SME route, a Head's decision on a Qatar Development Bank undertaking. Read beside
-reg-108bis.1, it raises one of the drafting questions in [`law/DRAFTING.md`](law/DRAFTING.md):
-the Regulation exempts micro companies by its text alone, where the Law asks for a decision and
-an undertaking.
-
-The whole example is in [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean). To run
-it from `lean/`: `lake env lean examples/Exemptions.lean`.
+The earlier model "proved" false things because its definitions were wrong, not its proofs.
+That is the limit described in
+[What a proof guarantees](#what-a-proof-guarantees-and-what-it-does-not), and the reason this
+version starts from the text.
 
 ## Potential uses
 
@@ -224,14 +371,14 @@ it from `lean/`: `lake env lean examples/Exemptions.lean`.
 
 ## Limits
 
-- **No lawyer has reviewed it.** The rules were read by AI readers, and the second reading
-  measures agreement between them, not correctness. The findings and drafting questions are
-  questions for a lawyer.
+- **No lawyer has reviewed it.** AI readers read the rules, and the second reading measures
+  agreement between them, not correctness. The findings and drafting questions are questions
+  for a lawyer.
 - **Lean proves the rules match the text, not that they read it rightly.** It proves every rule
   quotes the law and no sentence is skipped. Whether a sentence is understood correctly is the
   readers' job.
-- **The models cover part of the law.** Bonds, fines and contract changes are modelled so far. The
-  rest is encoded as rules but not yet modelled.
+- **The models cover part of the law.** Bonds, deadlines, fines and contract changes are
+  modelled. The rest is encoded as rules (level 2) but has no model (level 3) yet.
 
 ## More
 
@@ -240,14 +387,22 @@ it from `lean/`: `lake env lean examples/Exemptions.lean`.
 - [`law/DRAFTING.md`](law/DRAFTING.md): the drafting questions for a lawyer.
 - [`law/norms/ENCODING.md`](law/norms/ENCODING.md): how to write and review rules.
 - [`lean/examples/TwoCases.lean`](lean/examples/TwoCases.lean): two worked cases to run and edit
-  (a contract variation that needs the Minister; the tender-bond gap, with real dates).
-- [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean): the bond exemptions collected
-  from the rule graph and applied to a tender (the second example above).
+  (a contract change that needs the Minister; the tender-bond gap, with real dates).
+- [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean): the bond exemptions
+  collected from the rule graph and applied to a tender.
+- [`lean/examples/Unknown.lean`](lean/examples/Unknown.lean): answers that say "unknown" when a
+  fact is missing.
+
+The best way to learn to read the theorems is to change one and watch it fail. Open
+`examples/TwoCases.lean` and change a number, then run it.
 
 ```sh
-python3 pipeline/check_norms.py      # check the rule files against the text (seconds)
-python3 pipeline/gen_lean.py         # generate the Lean
-cd lean && lake build                # Lean proves everything (about 3 minutes)
-lake env lean examples/TwoCases.lean # run the two worked cases (a second)
-lake env lean examples/Exemptions.lean # the bond exemptions, from the graph
+python3 pipeline/show.py reg-81           # level 1: an article as the pipeline cut it
+python3 pipeline/check_norms.py           # level 2: check the rule files against the text (seconds)
+python3 pipeline/gen_lean.py              # levels 1–2 → Lean
+cd lean && lake build                     # Lean proves everything (about 3 minutes)
+lake env lean Axioms.lean                 # what each headline theorem rests on: no sorryAx
+lake env lean examples/TwoCases.lean      # two worked cases (a second)
+lake env lean examples/Exemptions.lean    # the bond exemptions, from the rule graph
+lake env lean examples/Unknown.lean       # answers that say "unknown"
 ```

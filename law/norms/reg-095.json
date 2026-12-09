@@ -72,7 +72,7 @@
         {
           "n": 15,
           "unit": "days",
-          "bound": "atLeast",
+          "bound": "moreThan",
           "from": "the end of the delivery period set in the auction documents",
           "quote": "خمسة عشر يوماً يتم بعدها"
         }
