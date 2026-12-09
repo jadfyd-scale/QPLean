@@ -16,7 +16,9 @@ import QPLean.Semantics.Variations
 -- Checks on the models: boundary tests for every threshold, and exhaustive sweeps.
 import QPLean.Semantics.Boundaries
 import QPLean.Semantics.Sweeps
--- Answers that say "unknown" when a fact the answer turns on is missing.
+-- Answers that say "unknown" when a fact the answer turns on is missing: the generic front end,
+-- then the bonds and variations models over it.
+import QPLean.Semantics.Answer
 import QPLean.Semantics.Partial
 -- Answers read from the norms' typed fields (steps, periods, amounts), with whole-pack checks.
 import QPLean.Semantics.Query
