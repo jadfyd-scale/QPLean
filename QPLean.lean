@@ -18,5 +18,7 @@ import QPLean.Semantics.Boundaries
 import QPLean.Semantics.Sweeps
 -- Answers that say "unknown" when a fact the answer turns on is missing.
 import QPLean.Semantics.Partial
+-- Answers read from the norms' typed fields (steps, periods, amounts), with whole-pack checks.
+import QPLean.Semantics.Query
 -- Eval: the answer key for the auditor's lean_oracle eval set.
 import QPLean.Eval.Cases
