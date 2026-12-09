@@ -165,6 +165,10 @@ Committee's power or duty to recommend). Quote the words of the rule.
 - `"words"`, when it names something that is not a provision ("the validity of the bid", "the
   context").
 
+In Lean, an edge to a norm becomes a `Link` declaration named `e_<source>_<kind>_<target>`,
+defined after both norms. Edges to articles and to `words` stay on the norm (`Norm.edges`).
+Nothing changes in the JSON.
+
 Put the edge on the norm whose words state it, and quote those words. An edge can also be
 functional: an exemption whose text has no استثناء word is still an exception to the duty it
 relieves. Quote the words that relieve, and say so in `note`.

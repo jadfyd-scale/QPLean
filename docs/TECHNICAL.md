@@ -75,7 +75,11 @@ flowchart TD
 In words: `ingest.py` turns the four PDFs into one provision tree. People (here, Claude
 encoders) read the Arabic and write norms as JSON, quoting the text. An independent reader
 reviews them, and defects go through fix cycles. `gen_lean.py` resolves every quote to a span of
-word positions and writes the Lean data. It asks Lean to evaluate each check, then writes the
+word positions and writes the Lean data. Each provision, norm and link between norms is its own
+declaration: a span names the provision it quotes (`⟨p_reg_81_1, 40, 9⟩`), and a link names both
+norms (`e_law_7_4_exception_law_13_1`). So Lean's dependency graph runs from each rule to the
+provisions it quotes and from each link to its two rules, and renumbering a list cannot silently
+retarget anything. It asks Lean to evaluate each check, then writes the
 result into a theorem. `lake build` has the kernel prove each of those theorems from the
 definitions, so any change in the text or the norms that changes a result breaks the build.
 
@@ -99,23 +103,26 @@ python3 pipeline/show.py reg-81                   # print an article's provision
 | Path | What | Written by |
 |---|---|---|
 | `pipeline/ingest.py`, `sources.py`, `pdf_extract.py` | PDFs → provision tree (`sources.py` holds file names and layout patterns) | hand |
-| `pipeline/gen_lean.py`, `refs.py`, `norms.py`, `common.py` | provision tree and norms → Lean | hand |
+| `pipeline/gen_lean.py`, `refs.py`, `common.py` | provision tree → Lean (one `def` per provision), references | hand |
+| `pipeline/norms.py` | resolves quotes to spans; writes `Norms.lean` (norms, links, rank certificate) and the norm checks | hand |
 | `pipeline/check_norms.py`, `show.py` | encoder tools | hand |
 | `pipeline/figures.py` | the figure gate: each amount and period against the number, comparator and unit its Arabic states | hand |
 | `law/text.json` | the provision tree | `ingest.py` |
 | `law/norms/*.json`, `docs/ENCODING.md` | the norm encodings, and the guide for encoders and reviewers | encoders |
 | `law/reviews/*.json` | second readings, and re-reads after fix cycles (`recheck-*.json`) | reviewers |
 | `docs/DRAFTING.md` | drafting candidates raised while encoding, for a lawyer | encoders, reviewers |
-| `QPLean/Core/Text.lean` | instruments, articles, provisions, definitions; structural checks | hand |
+| `QPLean/Core/Text.lean` | instruments, articles, provisions (one declaration each, with `ix`), definitions; structural checks | hand |
 | `QPLean/Core/Refs.lean` | references, targets, resolution, divergence between languages | hand |
-| `QPLean/Core/Norm.lean` | the norm type, spans, edges, coverage and marker checks, precedence | hand |
+| `QPLean/Core/Norm.lean` | the norm type, spans (naming their provision), edges and links, coverage and marker checks, precedence, duty twins | hand |
 | `QPLean/Core/Graph.lean` | acyclicity by rank certificate | hand |
-| `QPLean/Gen/*.lean` | text as word ids, references, one `def` per norm, and `Checks.lean` | `gen_lean.py` |
+| `QPLean/Gen/*.lean` | one `def` per provision (`p_…`), per norm (`n_…`) and per link between norms (`e_…`), text as word ids, references, and `Checks.lean` | `gen_lean.py` |
 | `QPLean/Semantics/Figures.lean` | every figure a model uses, read from its norm and pinned | hand |
 | `QPLean/Semantics/*.lean` | Calendar, BondGap, Bonds, Fines, Variations | hand |
 | `QPLean/Semantics/Boundaries.lean` | every threshold run just below, at and just above, as literals, with the Arabic quoted | hand |
 | `QPLean/Semantics/Sweeps.lean` | exhaustive checks over finite fact domains, each with a pinned result | hand |
-| `QPLean/Semantics/Partial.lean` | the bonds and variations models with missing facts: `known` or `unknown`, naming the facts that matter | hand |
+| `QPLean/Semantics/Answer.lean` | the generic "unknown" front end: `Answer`, `Completions`, and soundness, agreement and relevance proved once for any model | hand |
+| `QPLean/Semantics/Partial.lean` | the bonds and variations models over `Answer.lean`: `known` or `unknown`, naming the facts that matter | hand |
+| `QPLean/Semantics/Query.lean` | the query layer: who approves, how long, how much, read from any norm's typed fields with its citation; whole-pack checks on the norms' content | hand |
 | `bench/` | the pre-registered benchmark: Lean models against direct reading (`RESULTS.md`) | see `bench/PREREGISTRATION.md` |
 | `QPLean/Eval/Cases.lean` | the answer key for the auditor's `lean_oracle` eval set | hand |
 | `examples/*.lean` | worked cases to run with `lake env lean`; outside the library build | hand |
@@ -133,12 +140,15 @@ Results are positions, and the generated file glosses each position with its pro
 | `shared_terms` | 10 pairs | terms both instruments define; two of them, *Committee* and *Competent Department*, are defined in different words |
 | `references` | `[21]` | Reg Art. 22's «الفقرتين السابقتين» ("the two preceding paragraphs"): as typeset, ¶2 has one preceding paragraph |
 | `external_refs` | `[12, 66]` | CoM Decision 22/2016; MoEC Decision 250/2018 |
-| `norm_spans`, `norm_edges` | `[]` | every quote lies in its article; every edge target exists |
+| `norm_spans`, `norm_edges` | `[]` | every quote, the links' included, lies in its article; every edge's article exists and both ends of every link are norms |
+| `norm_index`, `prov_index` | `[]` | each norm's and each provision's `ix` is its position, so links and spans that name a declaration agree with the positional lists |
+| `link_count` | 675 | edges from one norm to another, each its own declaration naming both |
+| `duty_twins` | 11 triples | every exception to the tender bond (law-13.1 / reg-18.1) and the performance bond (law-13.2 / reg-21.2) is written against one statement of the duty only |
 | `encoded_articles` | all 161 | every article carries at least one norm |
 | `coverage` | `[]` | every provision of every article is quoted by some norm |
 | `markers` | `[]` | every modal verb (يجب، يجوز، لا يجوز، يجب ألا، يلتزم…) and override phrase (استثناءً من، مع مراعاة، بما لا يخل…) lies inside a norm of a fitting kind, or an edge of the matching kind |
 | `markers_total`, `markers_left` | 263, 0 | markers in the whole text; markers in articles not yet encoded |
-| `precedence_acyclic` | proved | the override edges between norms have no cycle |
+| `precedence_acyclic` | proved | the override links between norms have no cycle |
 | `figures` (pipeline, not kernel) | 97 read · 8 by reference · 3 pinned · 0 faults | every amount and period with a figure agrees with the number, comparator and unit its quoted Arabic states (digits or words; «لا تقل عن» → atLeast; «يوم عمل» → working days; «في المائة» → percent), and digits agree with words. `check_norms.py` and `gen_lean.py` fail otherwise |
 
 ## What is encoded
@@ -266,13 +276,40 @@ supply tender asked without the bidder gives `unknown [microCompany]` for both b
 
 Missing amounts take one value from each stretch between the points the model compares them
 with. For variations the 20% point moves with the contract value, so the candidates are computed
-from the stated facts. `bond_snap` and `variation_cover` prove the candidates stand for every
-completion, so `bond_sound` and `variation_sound` hold for all amounts: when the answer is
+from the stated facts. `bond_cover` and `variation_cover` prove the candidates stand for every
+completion. The generic `Completions.sound` in `Semantics/Answer.lean` then gives `bond_sound`
+and `variation_sound` for all amounts: when the answer is
 `known a`, every completion gives `a`. `bond_agrees` and `variation_agrees` prove that with every
 fact stated the answer is the model's. Relevance (each named fact can change the answer; each
 fact left out cannot change any candidate's answer) is proved by `decide +kernel` over finite
 domains of 2,025 and 450 inputs. A fact can be reported missing only if the model has a field for
 it: the tender method (law-8bis.1) and the Law's SME route (law-14.1) have none yet.
+
+Soundness, agreement and relevance are proved once, for any model, in `Semantics/Answer.lean`.
+A new model supplies a `Completions` record (how partial facts are completed) and a proof that
+its candidates cover every completion; the three guarantees then follow in a line each.
+
+### The query layer
+
+`Semantics/Query.lean` answers who approves, how long and how much from any norm's typed fields
+(steps, periods, amounts), without a new model. Every answer carries the norm's id and the spans
+it rests on (`chain_cites_own`, `period_cites_own`, `amount_cites_own`), and a field the norm does
+not record gives `notRecorded` or `unknown`, never a default. Twelve whole-pack checks run over all
+789 norms, each with a pinned result:
+
+| Check | Result | Meaning |
+|---|---|---|
+| `party_steps`, `reasoned_steps`, `instrument_steps` | `[]` | no approval or decision by a bidder or contractor, every consent is by one; only recommendations and decisions are reasoned; the provision itself takes no step |
+| `period_figures`, `amount_figures` | `[]` | a figure is 0 exactly when its bound is unstated; no figured period without a unit |
+| `kind_actor`, `instrument_kinds` | `[]` | no Article 1 authority holds a permission, no party holds a power; a norm addressed to the instrument only defines or scopes |
+| `other_approvers` | 6 norms | approvals by bodies the law names but Article 1 does not define (Supreme Judicial Council, the Amir …) |
+| `step_order` | law-37.2 | its two steps run in parallel, which a step list cannot say |
+| `period_starts` | 9 norms | figured periods with no recorded start: eight because the text names none; reg-17.4 is a data fault (PLAN #14) |
+| `percent_le_100` | reg-102.8 | 200% of the fee («ضعف»): correct, the rule is too strong for it |
+| `minister_acts` | 19 norms | every norm where the Minister approves, decides or holds a power |
+
+Typed content read by some theorem: 270 norms (was 24), pinned by `coverage_count`. These checks
+test consistency and the encoding rules, not the content's meaning.
 
 ## Benchmark against direct reading
 
