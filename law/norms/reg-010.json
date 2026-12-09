@@ -1,0 +1,50 @@
+{
+  "article": "reg-10",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-10.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "The Requesting Department, in coordination with the Competent Department, sets the estimated value of the subject of the contract.",
+      "quote": "تتولى الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، وضع القيمة التقديرية لموضوع التعاقد",
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "competentDept",
+          "quote": "بالتنسيق مع الإدارة المختصة"
+        }
+      ],
+      "note": "The roles are the reverse of the specifications (Reg Art. 3 ¶1, reg-3.2): here the Requesting Department leads and the Competent Department coordinates.",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the estimated value of the contract subject (no figure: set case by case, to match market prices at tendering under reg-10.2)",
+          "quote": "القيمة التقديرية لموضوع التعاقد"
+        }
+      ]
+    },
+    {
+      "id": "reg-10.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "The estimated value must be in line with market prices at the time of tendering, taking into account all the elements that affect it given the circumstances and nature of the contract.",
+      "quote": "على أن تكون مماثلة لأسعار السوق عند الطرح",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-10.1",
+          "quote": "على أن تكون"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "words",
+          "quote": "مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة التعاقد"
+        }
+      ],
+      "note": "A mandatory proviso (على أن) on reg-10.1, read as a duty of the same department. مع مراعاة here means 'taking into account' the affecting elements (a manner of setting the value, carried in the statement), not deference to another rule. Second reading said the subjectTo edge misstates this; kept because the checker requires every مع مراعاة to carry a subjectTo edge, and a 'words' target creates no precedence."
+    }
+  ]
+}

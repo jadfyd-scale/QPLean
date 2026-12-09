@@ -1,0 +1,167 @@
+{
+  "article": "reg-70",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-70.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "By default, the period fixed for performing the contract runs from the date the contract is signed.",
+      "quote": "تبدأ المدة المحددة لتنفيذ العقد من تاريخ توقيعه",
+      "note": "The default start of the performance period. ¶2 gives works and services contracts a different start (reg-70.3); reg-70.2 lets the parties agree another start."
+    },
+    {
+      "id": "reg-70.2",
+      "at": "¶1",
+      "kind": "permission",
+      "actor": {
+        "other": "the contracting parties"
+      },
+      "statement": "The parties may agree that the performance period starts at another time, provided the start is no later than ninety working days from the date the contract is signed.",
+      "quote": "إلا إذا اتفق على خلاف ذلك",
+      "conditions": [
+        {
+          "quote": "بشرط ألا يجاوز تسعين يوم عمل من تاريخ توقيع العقد"
+        }
+      ],
+      "periods": [
+        {
+          "n": 90,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date the contract is signed",
+          "quote": "ألا يجاوز تسعين يوم عمل من تاريخ توقيع العقد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-70.1",
+          "quote": "إلا إذا اتفق على خلاف ذلك"
+        }
+      ],
+      "note": "The agreement is between the Government Body and the contractor, so the actor is both parties; kind permission because the contractor's agreement is needed, though the Government Body also agrees. The exception edge is functional (إلا إذا). Reading of the proviso: the subject of يجاوز is the agreed start, which may be deferred by at most 90 working days after signing. The English 'provided that it shall not exceed 90 working days' can be read as capping the whole performance period at 90 working days, which cannot be meant for long works contracts. The Arabic is equally elliptic (ألا يجاوز has no explicit subject); ¶2's 'within the period provided for in ¶1' supports the start-deferral reading."
+    },
+    {
+      "id": "reg-70.3",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "In works or services contracts, the performance period runs from the date the site is handed over to the contractor free of obstacles, which must fall within the ninety-working-day period of ¶1.",
+      "quote": "تبدأ مدة تنفيذ العقد من التاريخ الذي يسلم فيه الموقع للمتعاقد خالياً من الموانع",
+      "conditions": [
+        {
+          "quote": "وفي عقود مقاولات الأعمال أو الخدمات"
+        }
+      ],
+      "periods": [
+        {
+          "n": 90,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date the contract is signed",
+          "quote": "خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-70.1",
+          "quote": "وفي عقود مقاولات الأعمال أو الخدمات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-70.2",
+          "quote": "خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة"
+        }
+      ],
+      "note": "The exception edge is functional: for works and services contracts the start is site handover, not signature. The figure (90 working days from signing) is taken from ¶1 by reference; the quote names the period without the number. This norm fixes when the period starts; the time limit the same words put on the handover itself is encoded as the Government Body's duty, reg-70.8. Whether ¶1's 90 working days bind here only when the parties agree a later start (as in ¶1) or always is not said; the reference reads as always."
+    },
+    {
+      "id": "reg-70.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "In works or services contracts, the ninety-working-day period of ¶1 within which the site must be handed over to the contractor may be extended for reasons beyond the control of one or both parties.",
+      "quote": "ويجوز تمديدها",
+      "conditions": [
+        {
+          "quote": "لأسباب خارجة عن إرادة أحد الأطراف أو كليهما"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-70.8",
+          "quote": "ويجوز تمديدها"
+        }
+      ],
+      "note": "Impersonal (يجوز تمديدها); no one is named. The Government Body, the contracting authority, is taken as actor. The pronoun ها is ambiguous: it can refer to the ninety-working-day period of ¶1 within which the site must be handed over (the nearer antecedent, so the exception edge to the handover duty reg-70.8), or to مدة تنفيذ العقد, the performance period itself (the subject of the sentence). Read as the handover period; on the other reading this would be a power to extend the performance period. The text sets no limit on the extension and requires no recommendation or approval. Fix cycle: statement now names the period; edge moved from reg-70.3 to reg-70.8."
+    },
+    {
+      "id": "reg-70.5",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor awarded the tender must complete the works, supply the items or perform the services within the dates fixed in the contract.",
+      "quote": "ويلتزم المتعاقد الذي أرسيت عليه المناقصة بإنجاز مقاولات الأعمال أو توريد الأصناف أو أداء الخدمات خلال المواعيد المحددة في العقد",
+      "note": "Restates reg-80.1 (perform within the specified dates); reg-80 attaches the consequences of delay."
+    },
+    {
+      "id": "reg-70.6",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The Government Body appoints whomever it chooses to supervise the completion of the required works.",
+      "quote": "وتتولى الجهة الحكومية تعيين من تختاره لمراقبة إنجاز الأعمال المطلوبة",
+      "note": "Duty (تتولى): the Government Body must appoint a supervisor; the choice of whom is left to it."
+    },
+    {
+      "id": "reg-70.7",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must follow all instructions given to it in respect of the supervision of the works.",
+      "quote": "وعلى المتعاقد اتباع كافة الإرشادات التي توجه إليه في هذا الشأن",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-70.6",
+          "quote": "في هذا الشأن"
+        }
+      ],
+      "note": "The text does not say who gives the instructions (the Government Body or its appointee, from context) and sets no limit on them (e.g. within the contract)."
+    },
+    {
+      "id": "reg-70.8",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "In works or services contracts, the Government Body must hand over the site to the contractor free of obstacles within the period of ¶1, that is, within ninety working days from the date the contract is signed.",
+      "quote": "يسلم فيه الموقع للمتعاقد خالياً من الموانع، خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة",
+      "conditions": [
+        {
+          "quote": "وفي عقود مقاولات الأعمال أو الخدمات"
+        }
+      ],
+      "periods": [
+        {
+          "n": 90,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date the contract is signed",
+          "quote": "خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-70.2",
+          "quote": "خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة"
+        }
+      ],
+      "note": "Added in the fix cycle (second reading, missing). Passive (يسلم فيه الموقع); the Government Body, which holds the site, is taken as actor. 'Free of obstacles' (خالياً من الموانع) is part of what must be handed over, not a condition. The figure is taken from ¶1 by reference. reg-70.4 lets this period be extended. The text attaches no consequence to late handover."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "file": "law-009.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-9.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُنشأ … لجنة as a duty, Government Body inferred and noted: right. Establishment of one Committee as the baseline for the exception edges of 9.5 and 9.10 is a fair reading."
+    },
+    {
+      "id": "law-9.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تختص → power of the Committee, per the guide: right."
+    },
+    {
+      "id": "law-9.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Composition 5–7 employees incl. chair and deputy as a definition, both bounds recorded: right."
+    },
+    {
+      "id": "law-9.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز أن يُضم; Head inferred from ¶5 and noted; singular member; functional exception to the employees-only composition: right. The open question whether the outsider counts within 5–7 is correctly flagged."
+    },
+    {
+      "id": "law-9.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power with Head proposal → Minister reasoned recommendation → PM approval, in order, reasoned flag set; PM as actor (the decisive authority) is acceptable: right."
+    },
+    {
+      "id": "law-9.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Validity gate, both observers required (كل من … و…), 'observer member' kept as capacity not condition: right."
+    },
+    {
+      "id": "law-9.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Delegation «وتُحدد اللائحة…» as a duty of the Council of Ministers: right. اللائحة is the Executive Regulation (law-1 def 14), which the Council of Ministers issues on the Minister of Finance's proposal (lawiss-3.1; regiss-2 repeals a Council of Ministers decision, confirming the instrument). The present tense is mandatory and only the content is left to the Council, so duty, not power (the guide's test); not a definition, since the Law fixes nothing itself. The refers edge to lawiss-3.1 is the text-stated target. The reg-* edges are not stated by the text (it names only 'the Regulation'); they are an implementation map, acceptable only if complete and noted as such. Edges wrong only as a map: the note says membership rules are carried by reg-12 and reg-15, but there is no reg-15 edge (reg-15.1–15.5, conflict of interest and the bar on approving one's own recommendations, are the core 'ضوابط العضوية'); 'نظام عملها' is also carried by reg-14 (minutes) and reg-16 (confidentiality). Fix: add reg-15 (or reg-15.1…15.5), reg-14, reg-16; or drop all reg-* edges and keep only lawiss-3.1."
+    },
+    {
+      "id": "law-9.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يصدر … قرار من الرئيس read as a duty, decision step: right. The note that the English gloss folds ¶5 into ¶6 is correct (gloss alignment defect, see drafting)."
+    },
+    {
+      "id": "law-9.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minister's decision on remuneration of members and secretariat and rules of entitlement and payment: right."
+    },
+    {
+      "id": "law-9.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "PM decision on Minister proposal, shared Committee for more than one Government Body; no Head proposal or reasoned recommendation, correctly contrasted with 9.5; functional exception to 9.1: right."
+    },
+    {
+      "id": "law-9.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "'بذات الضوابط المنصوص عليها في هذه المادة' read as the composition rules (9.3, 9.4), since the sentence is about formation (تُشكل): defensible and stated. The text names the whole article, so the key law-9 would also be acceptable; the observer gate applies regardless. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 9 ¶5/¶6: the English gloss has no ¶5; the Head's naming sentence is printed at the head of ¶6 (text.json gloss misaligned).",
+    "Art. 9 ¶6: for a shared Committee serving several Government Bodies the Law does not say which Head names the members (¶5) or which Head approves its recommendations.",
+    "Art. 9 ¶1: silent on whether the outside member counts within the five-to-seven and whether he votes.",
+    "Art. 9 ¶6: the power to create shared Committees sits in the remuneration paragraph (amendment artefact); 9 ¶2 requires a reasoned Minister recommendation for a second Committee in one body but 9 ¶6 requires none for a cross-body Committee."
+  ]
+}

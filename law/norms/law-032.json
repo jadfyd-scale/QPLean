@@ -1,0 +1,15 @@
+{
+  "article": "law-32",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-32.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "The Head may delegate any of his powers under this Law and the Regulation to the holder of the post directly below him in the Government Body, or to the one next below that, and to no one else.",
+      "quote": "يجوز للرئيس تفويض أي من صلاحياته، المنصوص عليها في هذا القانون واللائحة، إلى شاغل الوظيفة الأدنى مباشرة في الجهة الحكومية أو من يليه، دون سواهما",
+      "note": "'دون سواهما' (no one other than these two) limits the delegates; it is part of the power, not a separate prohibition. 'من يليه' is read as the holder of the next post down; the English 'who succeeds him' is ambiguous. The Arabic 'أي من صلاحياته' is 'any of his powers'; the English says 'some'. No power is excluded from delegation, and sub-delegation is not addressed."
+    }
+  ]
+}

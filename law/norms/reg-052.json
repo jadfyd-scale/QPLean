@@ -1,0 +1,127 @@
+{
+  "article": "reg-52",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-52.1",
+      "at": "¶1",
+      "kind": "permission",
+      "actor": "bidder",
+      "statement": "A withdrawing bidder on whom any of the sanctions in Law Art. 12 has been imposed may file a grievance against that decision with the Head within seven working days of being notified of it.",
+      "quote": "لصاحب العطاء المنسحب الذي وقع عليه أي من الجزاءات المنصوص عليها في المادة (12) من القانون، أن يتظلم من هذا القرار إلى الرئيس",
+      "conditions": [
+        {
+          "quote": "العطاء المنسحب الذي وقع عليه أي من الجزاءات المنصوص عليها في المادة (12) من القانون"
+        }
+      ],
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the bidder is notified of the sanction decision",
+          "quote": "خلال سبعة أيام عمل من تاريخ إبلاغه به"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-12.2",
+          "quote": "الجزاءات المنصوص عليها في المادة (12) من القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-12.3",
+          "quote": "الجزاءات المنصوص عليها في المادة (12) من القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-12.4",
+          "quote": "الجزاءات المنصوص عليها في المادة (12) من القانون"
+        }
+      ],
+      "note": "Implements Law Art. 12 ¶3 (grievance to the Head, under controls the Regulation sets). The Law gives the grievance to صاحب الشأن against 'the decisions referred to', which also covers Law Art. 12 ¶2 (cancelling and re-tendering, or awarding to the next bidder); this article provides only for the sanctions, and only for the withdrawing bidder. The sanctions are law-12.2 to law-12.4 (forfeiture of either bond, suspension of dealings), imposed under law-12.1; this article supplies the controls that law-12.7 leaves to the Regulation."
+    },
+    {
+      "id": "reg-52.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "The Head must decide the grievance within seven working days of its submission.",
+      "quote": "ويتولى الرئيس البت في التظلم خلال سبعة أيام عمل من تاريخ تقديمه",
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the grievance is submitted",
+          "quote": "خلال سبعة أيام عمل من تاريخ تقديمه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-52.1",
+          "quote": "التظلم"
+        }
+      ]
+    },
+    {
+      "id": "reg-52.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must notify the grievant of the decision on the grievance, at the address stated in the bid, by any means that proves receipt.",
+      "quote": "وتتولى الإدارة المختصة إخطار المتظلم بقرار البت في التظلم",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-52.2",
+          "quote": "بقرار البت في التظلم"
+        }
+      ],
+      "note": "'At the address stated in the bid, by any means that proves knowledge' (على عنوانه الثابت في العطاء بأي وسيلة تفيد العلم) is the manner of notification, not a condition; it is in the statement. No period for the notification is set."
+    },
+    {
+      "id": "reg-52.4",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "No reply within the seven working days is deemed an implicit rejection of the grievance.",
+      "quote": "ويعتبر عدم الرد خلال هذه المدة بمثابة رفض ضمني للتظلم",
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the grievance is submitted",
+          "quote": "خلال هذه المدة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-52.2",
+          "quote": "خلال هذه المدة"
+        }
+      ],
+      "note": "The figure is not repeated; 'this period' is read as the Head's seven working days in reg-52.2, the nearest period, which comes from submission. 'No reply' (عدم الرد) is ambiguous: no decision by the Head, or no notification by the Competent Department, for which no period is set (reg-52.3)."
+    },
+    {
+      "id": "reg-52.5",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Head's decision on the grievance is final.",
+      "quote": "ويكون قرار الرئيس بالبت في التظلم نهائياً",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-52.2",
+          "quote": "قرار الرئيس بالبت في التظلم"
+        }
+      ],
+      "note": "Final administratively; the text does not say whether an implicit rejection (reg-52.4) is equally final, nor what finality means for recourse to the courts."
+    }
+  ]
+}

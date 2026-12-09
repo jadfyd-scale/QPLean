@@ -1,0 +1,26 @@
+{
+  "file": "reg-012.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-12.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Three-year term as a definition, 3 years exactly; missing start event correctly noted rather than supplied."
+    },
+    {
+      "id": "reg-12.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Renewal for one or more similar periods, no limit: right. Head as renewing authority is an inference from law-9.8 (naming by Head's decision), stated in the note; acceptable."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No start event for the three-year term, and no statement whether it runs per member or for the Committee as a whole (a member named mid-term)."
+  ]
+}

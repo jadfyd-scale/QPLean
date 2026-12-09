@@ -1,0 +1,102 @@
+{
+  "file": "reg-032.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-32.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Qatari currency unless the documents say otherwise; unless edge to 'words' right."
+    },
+    {
+      "id": "reg-32.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Fixed total prices. Right."
+    },
+    {
+      "id": "reg-32.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to price in the BoQ; مع مراعاة ما يلي given subjectTo edges to every norm of ¶2.1–¶2.4, as the checker requires; the note correctly says the phrase introduces the rules to observe rather than a priority rule. Right."
+    },
+    {
+      "id": "reg-32.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Figures and words, indelibly (manner). مفرداتها as components/unit prices, correct against the English 'units thereof'. Right."
+    },
+    {
+      "id": "reg-32.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Permission for a private party (non-Qatari company) to price in foreign currency; functional exception to reg-32.1. Right."
+    },
+    {
+      "id": "reg-32.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Kind, statement, edges right; Committee as actor is an inference, noted. Conditions wrong: the conversion attaches to prices written in a foreign currency (معادلتها → الأسعار … بالعملة الأجنبية), not to every bid from a non-Qatari company; a non-Qatari bid priced in QAR has nothing to convert. Fix: condition quote «أن تُكتب الأسعار بالعملة الأجنبية» (prices written in foreign currency under reg-32.5), alone or with the non-Qatari condition, logic all."
+    },
+    {
+      "id": "reg-32.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Every price correction rewritten and signed by the bidder. Right."
+    },
+    {
+      "id": "reg-32.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prices deemed inclusive of all costs, completion, delivery and warranty: definition, with the liability reading noted. Right."
+    },
+    {
+      "id": "reg-32.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "لا يلتفت as a bar on entertaining error claims after delivery to the Committee; condition بعد تسليمه للجنة; the note correctly separates it from the Committee's own arithmetic correction (Reg Art. 49). Right."
+    },
+    {
+      "id": "reg-32.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Spare parts price list if the documents so provide. Right."
+    },
+    {
+      "id": "reg-32.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prices fixed for the documents' period (على أن proviso split out), period unstated, condition inherited. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2.1 lets a non-Qatari company price in foreign currency without saying whether this holds where the tender documents require Qatari currency; ¶1's 'unless' clause runs the other way. Nor does it say whether prices in a foreign currency allowed by the documents under ¶1 are converted at the QCB rate.",
+    "'Non-Qatari company' is not defined.",
+    "English ¶2.1 renders مفرداتها (components, unit prices) as 'units thereof'.",
+    "No consequence is stated for an unsigned price correction (¶2.2).",
+    "Fixed total prices are required here and in Reg Art. 30 ¶1; only Art. 30 carries the framework-contract carve-out."
+  ]
+}

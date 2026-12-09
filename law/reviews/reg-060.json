@@ -1,0 +1,126 @@
+{
+  "file": "reg-060.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-60.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Chapeau as a procedural duty, actor Government Body from reg-59 ¶2: kind and statement right. Edge target 'words' is wrong: the guide keeps 'words' for things that are not provisions, and the 'following procedures' are ¶1.1–¶1.4 of this article, encoded as reg-60.2–reg-60.13. Either drop the edge (an internal chapeau, as reg-25.1 does with ما يلي) or point it at the item norms (reg-60.2, reg-60.6, reg-60.11, reg-60.12)."
+    },
+    {
+      "id": "reg-60.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense command on the Competent Department to submit its wish to qualify to the Committee; request step: right."
+    },
+    {
+      "id": "reg-60.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Proviso على أن as a duty on the content of the request (conditions, rules and bases of qualification): right. Refers edge to reg-60.2 right."
+    },
+    {
+      "id": "reg-60.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Announcement follows the Committee's إقرار; condition and approval step right; Committee as actor inferred from ¶1.2 and stated. Reading إقرارها as the conditions, rules and bases (non-human plural, feminine singular) is sound; رغبتها is also feminine, but the result is the same. Right."
+    },
+    {
+      "id": "reg-60.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز for an authority, so power: right. The statement names no actor, so it stands. On the actor: the sentence's context is the Committee (its إقرار, then the announcement), and reg-8 ¶3 gives the comparable waiver to the Committee, so committee is at least as good a reading as competentDept; the note already flags this."
+    },
+    {
+      "id": "reg-60.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee's duty to announce on the unified State procurement website the wish to qualify companies specialised in the works, items or services required: right."
+    },
+    {
+      "id": "reg-60.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Mandatory contents of the announcement (detailed description, address for documents, deadline, body receiving them) as a duty, contents treated as manner not conditions: right. Unstated deadline right."
+    },
+    {
+      "id": "reg-60.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "مع ضرورة تحديد فترة زمنية مناسبة read as a command, no figure, no start: right."
+    },
+    {
+      "id": "reg-60.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competent Department answers all enquiries within 3 working days from the date the enquiry is submitted; unit workingDays, bound within: right."
+    },
+    {
+      "id": "reg-60.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Notification of the Committee of the answers, actor inferred: right."
+    },
+    {
+      "id": "reg-60.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Conditional duty (points-based evaluation) to specify criteria, bases, points coefficient and minimum acceptance percentage for final qualification; percentage unstated: right. Actor inference stated."
+    },
+    {
+      "id": "reg-60.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competent Department presents the final list with reasons for any non-acceptance; إن وجدت read as manner, not condition: right."
+    },
+    {
+      "id": "reg-60.13",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose clause لتتولى اللجنة read as the Committee's duty to take the steps to invite the qualified companies: acceptable and right. Refers edge to reg-60.12 right."
+    },
+    {
+      "id": "reg-60.14",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز for an authority, so power; other means supplement, not replace, the website; refers to reg-60.6 and to the Department's controls as 'words' (not a provision): right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No one is named as deciding the final qualification: ¶1.3 speaks of التأهيل النهائي and ¶1.4 has the Competent Department present the final list, but no approval of the list by the Committee (or anyone) and no grievance route for a refused company are stated.",
+    "¶1.2: no deadline for applicants' enquiries (so an answer may come after the submission deadline), and nothing requires answers to be shared with the other applicants; the 'suitable period' has no minimum and no start.",
+    "¶1.3: does not say where the points criteria are fixed (request, announcement or documents), nor what governs a non-points evaluation.",
+    "¶1.1: the free delivery of qualification documents names no one who decides it, and no price for qualification documents is set anywhere.",
+    "English 'integrated website' renders المُوحد (unified)."
+  ]
+}

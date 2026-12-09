@@ -1,0 +1,44 @@
+{
+  "file": "law-020.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-20.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on assigning the contract or amounts due, whole or part, lifted only by prior Head approval: right. Reading كلها أو بعضها as covering both objects is correct."
+    },
+    {
+      "id": "law-20.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Joint (solidary) liability of the assigning contractor with the assignee for performance, conditional on assignment of the contract: right."
+    },
+    {
+      "id": "law-20.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "لا يخل read as a saving of the Government Body's rights against the contractor when an assignment of receivables is accepted; withoutPrejudice to 'words' acceptable since the rights are unnamed. Right. The note correctly corrects the English 'waiver' to assignment."
+    },
+    {
+      "id": "law-20.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Permission for the heirs (private party) to continue, conditions death + adequate technical and financial guarantees (all), unless edge for the 'personality a consideration' case pointing to law-25.1: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 20 ¶3: no one is named to judge whether the heirs' technical and financial guarantees are adequate, and no consequence is stated if they are not; Art. 25 ¶1.1 covers only death where the person was a consideration, so there is no stated termination ground for heirs lacking guarantees.",
+    "Art. 20 ¶2 English renders تنازل in its second use as 'waiver'; the Arabic means assignment, as in ¶1.",
+    "Art. 20 does not say whether the assignee is 'the contractor' for Arts. 21 to 25."
+  ]
+}

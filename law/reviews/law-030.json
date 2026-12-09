@@ -1,0 +1,18 @@
+{
+  "file": "law-030.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-30.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تسري على المزايدة جميع الأحكام المنظمة للمناقصة العامة: scope, right. فيما لم يرد بشأنه نص خاص في هذا الفصل أو اللائحة as a functional unless edge to 'words' (a class of provisions) is right, as is the refers to 'words'. The English error ('to the public tenders' for على المزايدة) is correctly noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The English says the tender provisions apply 'to the public tenders'; the Arabic says to the auction (على المزايدة)."
+  ]
+}

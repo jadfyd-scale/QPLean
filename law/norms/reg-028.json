@@ -1,0 +1,125 @@
+{
+  "article": "reg-28",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-28.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must include the particulars listed in ¶1.1 to ¶1.6 (reg-28.2 to reg-28.8).",
+      "quote": "يجب أن يتضمن العطاء الفني ما يلي",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-27.2",
+          "quote": "العطاء الفني"
+        }
+      ],
+      "note": "The list items are required contents of the technical bid, not conditions, so each is encoded as its own duty and this norm is the chapeau that carries the modal. The edge links to the technical envelope's contents under reg-27 ¶1; the text has no referring word."
+    },
+    {
+      "id": "reg-28.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must include the technical bid form, giving the company's name in Arabic or English, its trade name if any, its commercial register number and expiry date if any, its commercial activity, the number of its classification certificate issued by the Department if any, a tax-debt clearance certificate, the company's partners, its manager in charge, and its address and details.",
+      "quote": "نموذج العطاء الفني ويشتمل على اسم الشركة باللغة العربية أو الإنجليزية، والسمة التجارية إن وجدت، ورقم السجل التجاري وتاريخ انتهائه إن وجد، والنشاط التجاري، ورقم شهادة التصنيف الصادرة من الإدارة إن وجد، وشهادة براءة ذمة من الديون الضريبية، والشركاء في الشركة، والمدير المسؤول، وعنوان الشركة وبياناتها",
+      "note": "The three 'if any' (إن وجد) qualify single particulars (trade name, commercial register, classification number), not the duty, so they are not encoded as conditions. The classification certificate number is 'if any' here, while reg-27.2 requires a copy of the certificate in the technical envelope without qualification. The tax clearance is a certificate listed among the fields of a form."
+    },
+    {
+      "id": "reg-28.3",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must include the catalogues, drawings, bills of quantities and data on the types of materials, supplies, equipment and devices to be supplied, the method of operating them or of carrying out the works, and the timetable for completion and delivery.",
+      "quote": "الكتالوجات والرسوم وقوائم الكميات والبيانات الخاصة بأنواع المواد والمهمات والمعدات والأجهزة المطلوب توريدها، وطريقة تشغيلها أو طريقة تنفيذ الأعمال موضوع المناقصة، والجدول الزمني للإنجاز والتسليم",
+      "note": "الرسوم here means drawings; the English 'fees' is a mistranslation. المهمات is supplies (equipment), not 'tasks' as in the English."
+    },
+    {
+      "id": "reg-28.4",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "If the tender documents provide for one, the technical bid must state the warranty and maintenance period.",
+      "quote": "وفترة الضمان والصيانة",
+      "conditions": [
+        {
+          "quote": "إذا نصت عليها وثائق المناقصة"
+        }
+      ],
+      "note": "Split from reg-28.3: the condition (عليها, feminine singular) is read as attaching to the warranty and maintenance period only, not to the whole item; the other reading, that the whole item applies only where the documents provide for it, is possible but less natural."
+    },
+    {
+      "id": "reg-28.5",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must include a statement of the equipment and devices the bidder has available to carry out the required work.",
+      "quote": "بيان بالمعدات والأجهزة المتوفرة لدى مقدم العطاء لإنجاز العمل المطلوب"
+    },
+    {
+      "id": "reg-28.6",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must include a list of spare parts and operating supplies, with their consumption rates.",
+      "quote": "قائمة بقطع الغيار ومستلزمات التشغيل، مع بيان معدلات استهلاكها",
+      "note": "Unconditional in the text, though spare parts prices are required only where the tender documents say so (reg-32.10)."
+    },
+    {
+      "id": "reg-28.7",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must include the names, positions and experience of the staff who will supervise the work, and the company's years of experience in its field.",
+      "quote": "بيانات عن أسماء ووظائف وخبرات الكوادر التي سيسند إليها الإشراف على تنفيذ العملية ومدة خبرة الشركة في مجال عملها"
+    },
+    {
+      "id": "reg-28.8",
+      "at": "¶1.6",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical bid must state the name of the company that manufactures the items and their country of origin.",
+      "quote": "اسم الشركة المنتجة للأصناف وبلد المنشأ",
+      "note": "Unconditional in the text, though it can apply only to tenders for items (supplies)."
+    },
+    {
+      "id": "reg-28.9",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Subject to Reg Art. 32, the financial bid must contain the financial bid form, giving the total price in figures and in words.",
+      "quote": "يجب أن يحتوي العطاء المالي على نموذج العطاء المالي مشتملاً على السعر الإجمالي بالأرقام والحروف",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-32",
+          "quote": "ومع مراعاة حكم المادة (32) من هذه اللائحة"
+        }
+      ],
+      "note": "The text names Reg Art. 32 as a whole («حكم المادة (32)»), so the edge targets the article key, not a selection of its norms (second reading: the first pass picked four norms and omitted others that bear on prices, such as reg-32.3, 32.6, 32.7, 32.8)."
+    },
+    {
+      "id": "reg-28.10",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The financial bid must also contain a copy of the certificate or the plan that fixes the local value, if there is one, as the case may be.",
+      "quote": "ونسخة من الشهادة أو الخطة التي تُحدد القيمة المحلية إن وُجدت، بحسب الأحوال",
+      "conditions": [
+        {
+          "quote": "إن وُجدت"
+        }
+      ],
+      "note": "Split from reg-28.9: one modal (يجب), two contents. 'Certificate or plan' presumably refers to the in-country value (local value) certificate or plan; no instrument is named and the text does not define them. «إن وُجدت» is read as 'if the bidder has one': the duty applies only then. 'As the case may be' (بحسب الأحوال) chooses between certificate and plan; it is a manner, not a condition. The 'subject to Art. 32' governs the whole sentence, so the same whole-article edge as reg-28.9 is kept here.",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-32",
+          "quote": "ومع مراعاة حكم المادة (32) من هذه اللائحة"
+        }
+      ]
+    }
+  ]
+}

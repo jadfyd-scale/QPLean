@@ -1,0 +1,27 @@
+{
+  "article": "lawiss-4",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "lawiss-4.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The earlier Law Regulating Tenders and Auctions, referred to in the preamble, is repealed.",
+      "quote": "يُلغى قانون تنظيم المناقصات والمزايدات المشار إليه",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "المشار إليه"}
+      ],
+      "note": "المشار إليه points to the issuing Law's preamble, which is not a provision in the corpus; the repealed law is presumably Law No. 26 of 2005, but the corpus text does not name it. Encoded as scope (what no longer applies), per ENCODING.md."
+    },
+    {
+      "id": "lawiss-4.2",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "Every provision contrary to the issuing Law and the attached Law is repealed.",
+      "quote": "كما يُلغى كل حكم يخالف أحكام هذا القانون والقانون المرفق",
+      "note": "General implied-repeal clause. No بالرغم / notwithstanding words, so no notwithstanding edge. Compare lawiss-3.2, which keeps earlier decisions and regulations alive until the Regulation issues, but only so far as they do not conflict: the two are consistent."
+    }
+  ]
+}

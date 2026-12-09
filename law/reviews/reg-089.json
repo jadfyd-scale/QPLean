@@ -1,0 +1,36 @@
+{
+  "file": "reg-089.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-89.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Three-year cap per lease, atMost; Committee as actor of the impersonal لا يجوز, reasonable given ¶2. Right."
+    },
+    {
+      "id": "reg-89.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to exceed, two alternative grounds (any), exception edge on واستثناءً من ذلك: right."
+    },
+    {
+      "id": "reg-89.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "90 days (calendar, not working), at least, before the contract term ends: right; Competent Department as actor of the passive is reasonable and noted. Conditions wrong: وفي جميع الأحوال is not a condition; it extends the rule to every lease (within three years under ¶1 and extended under ¶2). Fix: drop it from conditions; carry it in the statement or as refers edges to reg-89.1 and reg-89.2."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 sets no ceiling on the extended term, no approval above the Committee, and no figure for 'large sums'.",
+    "¶2's first ground names real property (العقار) only, though ¶1 caps all leases.",
+    "¶3 presumes the asset is to be leased again; it does not say what applies if it is not."
+  ]
+}

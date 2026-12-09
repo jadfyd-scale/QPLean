@@ -1,0 +1,33 @@
+{
+  "article": "law-36bis",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-36bis.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "councilOfMinisters",
+      "statement": "The Council of Ministers may, by decision on the Minister's proposal, designate the items that Government Bodies must source from national products.",
+      "quote": "يجوز، بقرار من مجلس الوزراء، بناءً على اقتراح الوزير، تحديد الأصناف",
+      "steps": [
+        {"kind": "proposal", "by": "minister", "quote": "بناءً على اقتراح الوزير"},
+        {"kind": "decision", "by": "councilOfMinisters", "quote": "بقرار من مجلس الوزراء"}
+      ]
+    },
+    {
+      "id": "law-36bis.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Government Bodies must source the items so designated from national products.",
+      "quote": "التي تلتزم الجهات الحكومية بتوفيرها من المنتجات الوطنية",
+      "conditions": [
+        {"quote": "تحديد الأصناف"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-36bis.1", "quote": "تحديد الأصناف"}
+      ],
+      "note": "The duty arises only for items designated by the Council's decision. 'National products' is not defined in the Law, and the article does not say what happens when no national product is available or competitive."
+    }
+  ]
+}

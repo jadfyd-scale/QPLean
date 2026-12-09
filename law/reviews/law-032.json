@@ -1,0 +1,19 @@
+{
+  "file": "law-032.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-32.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز للرئيس تفويض أي من صلاحياته … إلى شاغل الوظيفة الأدنى مباشرة … أو من يليه، دون سواهما: power, the closed list of two delegates is part of the power. Statement right; the English 'some' versus Arabic 'any' is noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "English 'some of his powers' versus Arabic أي من صلاحياته (any); English 'who succeeds him' for من يليه (the next post down) is ambiguous.",
+    "Sub-delegation is not addressed."
+  ]
+}

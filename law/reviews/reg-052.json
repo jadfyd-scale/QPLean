@@ -1,0 +1,51 @@
+{
+  "file": "reg-052.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-52.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Permission of the sanctioned withdrawing bidder to grieve to the Head; 7 working days (not days) from notification; refers law-12 by article key is right since Law Art. 12 is not encoded and the text names it. Right."
+    },
+    {
+      "id": "reg-52.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Head to decide within 7 working days from submission. Right."
+    },
+    {
+      "id": "reg-52.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Competent Department to notify the decision; address and means correctly treated as manner, not condition. Right."
+    },
+    {
+      "id": "reg-52.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deemed implicit rejection as a definition; 'this period' read as the Head's 7 working days from submission, ambiguity noted. Right."
+    },
+    {
+      "id": "reg-52.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Finality of the Head's decision as a definition. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Law Art. 12 ¶3 opens the grievance to صاحب الشأن against all the decisions referred to (including cancellation/re-tender or award to the next bidder); this article provides only for the sanctioned withdrawing bidder.",
+    "'Non-reply within this period' may mean no decision by the Head or no notification by the Competent Department, for which no period is set; and the text does not say whether an implicit rejection is equally final."
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "article": "law-17bis",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-17bis.1",
+      "at": "¶1",
+      "kind": "permission",
+      "actor": "bidder",
+      "statement": "Every bidder may file a grievance against the award decision with the Disputes Settlement Committee, within five working days from the day after the award decision is announced on the Unified State Procurement Website.",
+      "quote": "لكل صاحب عطاء الحق في التظلم من قرار الترسية، أمام لجنة فض المنازعات",
+      "periods": [
+        {
+          "n": 5,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the day after the award decision is announced on the Unified State Procurement Website",
+          "quote": "خلال خمسة أيام عمل من اليوم التالي لتاريخ إعلان قرار الترسية على الموقع الإلكتروني الموحد لمشتريات الدولة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-37.1",
+          "quote": "لجنة فض المنازعات"
+        }
+      ],
+      "note": "A right (الحق), so a permission. Every bidder, not only those who were excluded. The Disputes Settlement Committee is set up by Law Art. 37 ¶1 (law-37.1; named, not cited, here). The announcement on the website is the one Reg Art. 45 requires."
+    },
+    {
+      "id": "law-17bis.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": {
+        "other": "Disputes Settlement Committee"
+      },
+      "statement": "The Disputes Settlement Committee must decide the grievance within five working days from the date its secretariat receives the request for a ruling.",
+      "quote": "وتتولى اللجنة البت في التظلم",
+      "periods": [
+        {
+          "n": 5,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the Disputes Settlement Committee's secretariat receives the request for a ruling",
+          "quote": "خلال خمسة أيام عمل من تاريخ استلام أمانة سرها طلب الفصل فيه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-17bis.1",
+          "quote": "التظلم"
+        }
+      ],
+      "note": "اللجنة is the Law's defined term for the Tenders and Auctions Committee (law-1 def 6), but here it can only mean the Disputes Settlement Committee of ¶1. The period runs from receipt (من تاريخ استلام), where ¶1 runs from the day after (من اليوم التالي). No consequence is set if the Committee does not decide in time."
+    },
+    {
+      "id": "law-17bis.3",
+      "at": "¶3",
+      "kind": "prohibition",
+      "actor": "competentDept",
+      "statement": "The Competent Department may not complete the award procedures, except as law-17bis.6 allows.",
+      "quote": "ولا يجوز للإدارة المختصة استكمال إجراءات الترسية",
+      "note": "A standstill. The two events that lift the bar (إلا بعد …) are the conditions of the power law-17bis.6, which carries an exception edge to this norm (fix after second reading: they were wrongly conditions of the prohibition). Silent on a grievance the Disputes Settlement Committee upholds, and on one it does not decide within law-17bis.2's five working days: completion then stays barred."
+    },
+    {
+      "id": "law-17bis.4",
+      "at": "¶4",
+      "kind": "prohibition",
+      "actor": "bidder",
+      "statement": "In all cases, the bidder awarded the tender may not start performing the required works before the contract is concluded.",
+      "quote": "وفي جميع الأحوال، لا يجوز لمقدم العطاء الذي تمت الترسية عليه، البدء في تنفيذ الأعمال المطلوبة قبل إبرام العقد",
+      "note": "'In all cases' (وفي جميع الأحوال): whether or not a grievance is filed. Applies to the awarded bidder, before it becomes the contractor."
+    },
+    {
+      "id": "law-17bis.5",
+      "at": "¶4",
+      "kind": "liability",
+      "actor": "bidder",
+      "statement": "An awarded bidder that performs before the contract is concluded has no right to claim any compensation, even if it performed at the Government Body's request.",
+      "quote": "ولا يحق له المطالبة بأي تعويض إذا قام بالتنفيذ على خلاف ذلك، ولو كان تنفيذه بناءً على طلب من الجهة الحكومية",
+      "conditions": [
+        {
+          "quote": "إذا قام بالتنفيذ على خلاف ذلك"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-17bis.4",
+          "quote": "على خلاف ذلك"
+        }
+      ],
+      "note": "Allocates the loss to the bidder (it bears the cost of early work), so liability; it is also the consequence of breaching law-17bis.4. 'Even if at the Government Body's request' (ولو كان …) widens the rule and is not a condition. Same pattern as reg-82.3 for variation works. Nothing is said of the Government Body official who requests early performance."
+    },
+    {
+      "id": "law-17bis.6",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The Competent Department may complete the award procedures once the grievance period has passed with no grievance filed, or once the Disputes Settlement Committee has decided that the award decision is valid.",
+      "quote": "إلا بعد انتهاء هذه المدة دون تظلم، أو صدور قرار من لجنة فض المنازعات بصحة قرار الترسية",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "انتهاء هذه المدة دون تظلم"
+        },
+        {
+          "quote": "أو صدور قرار من لجنة فض المنازعات بصحة قرار الترسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-17bis.3",
+          "quote": "إلا بعد"
+        },
+        {
+          "kind": "refers",
+          "target": "law-17bis.1",
+          "quote": "هذه المدة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-17bis.2",
+          "quote": "صدور قرار من لجنة فض المنازعات"
+        }
+      ],
+      "note": "The «لا … إلا» form: the power is implied by the exception to law-17bis.3, as law-16 does for إلا في الحالات الآتية. Either event suffices (any). 'This period' is the five working days of law-17bis.1."
+    }
+  ]
+}

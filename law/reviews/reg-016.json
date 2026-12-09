@@ -1,0 +1,43 @@
+{
+  "file": "reg-016.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-16.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "All Committee works and deliberations are confidential: definition (a status fixed by the text), right."
+    },
+    {
+      "id": "reg-16.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of those working in the Committee to keep that confidentiality: right."
+    },
+    {
+      "id": "reg-16.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وعدم الإفصاح under على: negative content, so prohibition; right."
+    },
+    {
+      "id": "reg-16.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Extension of the confidentiality obligation to any employee who took part in the tenders or saw their procedures by virtue of his job: scope, refers to reg-16.2 and reg-16.3. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Only المناقصات (tenders) are named in the extension, not auctions, practices, competitions or direct agreements.",
+    "No exception for disclosures required by law (State Audit Bureau, Grievances Committee, published award results), no time limit and no penalty; 'employee' leaves out outside experts invited under Reg Art. 13 ¶5."
+  ]
+}

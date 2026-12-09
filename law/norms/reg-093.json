@@ -1,0 +1,51 @@
+{
+  "article": "reg-93",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-93.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "In contracts selling items whose value is estimated by weight and whose weight cannot be fixed in advance, the quantities and weights offered for sale are taken as subject to shortfall or excess.",
+      "quote": "تعتبر الكميات والأوزان المعروضة للبيع تحت العجز والزيادة",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها"},
+        {"quote": "ولا يمكن تحديد وزنها مسبقاً"}
+      ]
+    },
+    {
+      "id": "reg-93.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "In such contracts, the final quantities sold are those that the actual delivery yields.",
+      "quote": "وتكون العبرة في تحديد الكميات النهائية المباعة بما يسفر عنه التسليم الفعلي لها",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها"},
+        {"quote": "ولا يمكن تحديد وزنها مسبقاً"}
+      ],
+      "note": "العبرة means 'what counts' (the deciding measure); the English 'the essential is' obscures this."
+    },
+    {
+      "id": "reg-93.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "In such contracts, the buyer pays the value of the items according to the quantities actually delivered and at the particular prices on which the award was made.",
+      "quote": "وتُسدد قيمة الأصناف وفقاً للكميات المسلمة فعلياً، ووفقاً للأسعار الخاصة التي تمت الترسية بموجبها",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها"},
+        {"quote": "ولا يمكن تحديد وزنها مسبقاً"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-93.2", "quote": "وفقاً للكميات المسلمة فعلياً"},
+        {"kind": "refers", "target": "words", "quote": "ووفقاً للأسعار الخاصة التي تمت الترسية بموجبها"}
+      ],
+      "note": "Present-tense passive command (تُسدد); the actor is the buyer, i.e. the auction winner ('bidder'). الأسعار الخاصة (the English 'special prices') is read as the prices, presumably per unit of weight, on which the auction was awarded."
+    }
+  ]
+}

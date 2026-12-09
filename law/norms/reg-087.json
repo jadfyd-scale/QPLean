@@ -1,0 +1,163 @@
+{
+  "article": "reg-87",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-87.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {
+        "other": "Inspection and Valuation Committee"
+      },
+      "statement": "The Inspection and Valuation Committee of Law Art. 26 inspects and values the items, and fixes the rental value of real property and movables, before they are offered for sale or lease.",
+      "quote": "تتولى لجنة المعاينة والتثمين المنصوص عليها في المادة (26) من القانون، معاينة وتثمين الأصناف وتحديد القيمة الإيجارية للعقارات والمنقولات قبل عرضها للبيع أو الإيجار",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-26.5",
+          "quote": "المنصوص عليها في المادة (26) من القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-26.6",
+          "quote": "المنصوص عليها في المادة (26) من القانون"
+        }
+      ],
+      "note": "تتولى (undertakes) read as a duty: the tasks are assigned to the committee, which must carry them out. 'Before they are offered' is timing, with no figure. The text names Art. 26 of the Law, but the committee is provided for in its ¶4 and ¶5: edges point at law-26.5 (the committee fixes the basic value) and law-26.6 (its formation by the Minister)."
+    },
+    {
+      "id": "reg-87.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {
+        "other": "Inspection and Valuation Committee"
+      },
+      "statement": "The Inspection and Valuation Committee fixes the value of the tender bond for the auction.",
+      "quote": "وتحديد قيمة التأمين المؤقت",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-88.1",
+          "quote": "التأمين المؤقت"
+        }
+      ],
+      "note": "Split from reg-87.1 (same تتولى, a second task). In tenders the Competent Department fixes the tender bond's value (reg-18.2); for auctions it is this committee, yet reg-88.1 applies the public-tender bond rules. The text gives no ceiling on the value."
+    },
+    {
+      "id": "reg-87.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {
+        "other": "Inspection and Valuation Committee"
+      },
+      "statement": "The Inspection and Valuation Committee gives its recommendations on whether offering the auction is worthwhile and on the method of offering it.",
+      "quote": "وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح",
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": {
+            "other": "Inspection and Valuation Committee"
+          },
+          "quote": "وتوصياتها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-86.2",
+          "quote": "وطريقة الطرح"
+        }
+      ],
+      "note": "Split from reg-87.1 (same تتولى, a third task). The method recommended feeds the Competent Department's choice of method (reg-86.2)."
+    },
+    {
+      "id": "reg-87.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": {
+        "other": "Inspection and Valuation Committee"
+      },
+      "statement": "In valuing items or fixing the rental value of real property and movables to be sold or leased, the Inspection and Valuation Committee is guided by the market price, the previous sale or lease price, and other relevant factors.",
+      "quote": "وتسترشد اللجنة المذكورة في تثمين الأصناف أو تحديد القيمة الإيجارية للعقارات والمنقولات المزمع بيعها أو تأجيرها، بسعر السوق، أو بسعر البيع أو التأجير السابق، وغير ذلك من العناصر المؤثرة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-87.1",
+          "quote": "في تثمين الأصناف أو تحديد القيمة الإيجارية"
+        }
+      ],
+      "note": "اللجنة المذكورة is the Inspection and Valuation Committee, not the Tenders and Auctions Committee. The factors are guidance (تسترشد), listed as alternatives with an open end; they are the manner of valuation, not conditions."
+    },
+    {
+      "id": "reg-87.5",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Inspection and Valuation Committee's valuation is the basic price for the sale or lease.",
+      "quote": "ويُعتبر هذا التقدير ثمناً أساسياً للبيع أو الإيجار",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-26.4",
+          "quote": "ثمناً أساسياً"
+        },
+        {
+          "kind": "refers",
+          "target": "law-26.5",
+          "quote": "ثمناً أساسياً"
+        }
+      ],
+      "note": "This is the basic value (القيمة الأساسية) of Law Art. 26 ¶4, used in reg-86.2 and reg-90.1. Art. 87 says ثمن أساسي here and القيمة الأساسية in ¶3: the same thing. Second reading: edge retargeted from law-26 to law-26.4 (sale or rental at the basic value) and law-26.5 (the committee fixes it)."
+    },
+    {
+      "id": "reg-87.6",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": {
+        "other": "Inspection and Valuation Committee"
+      },
+      "statement": "Before the auction is offered, the Inspection and Valuation Committee sends the basic value to the Committee Chair in a sealed, confidential envelope, or by any other means that keeps it confidential.",
+      "quote": "وترفع لجنة المعاينة والتثمين القيمة الأساسية في مظروف مغلق وسري، أو بأي وسيلة أخرى تضمن سريتها، إلى رئيس اللجنة قبل طرح المزايدة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-87.5",
+          "quote": "القيمة الأساسية"
+        }
+      ],
+      "note": "رئيس اللجنة is read as the Chair of the Tenders and Auctions Committee (اللجنة, Reg Art. 1), which awards the auction against the basic value (reg-90.1); the English 'Head of the Committee' is equally ambiguous and could be misread as the Head (الرئيس). The sealed envelope or other confidential means is the manner. 'Before the auction is offered' is timing, with no figure."
+    },
+    {
+      "id": "reg-87.7",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": {
+        "other": "Inspection and Valuation Committee"
+      },
+      "statement": "The Inspection and Valuation Committee also notifies the Competent Department of the tender bond's value and of its recommendations on whether the auction is worthwhile and on the method of offering it.",
+      "quote": "كما تُخطر الإدارة المختصة بقيمة التأمين المؤقت وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح",
+      "steps": [
+        {
+          "kind": "notification",
+          "by": {
+            "other": "Inspection and Valuation Committee"
+          },
+          "quote": "كما تُخطر الإدارة المختصة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-87.2",
+          "quote": "بقيمة التأمين المؤقت"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-87.3",
+          "quote": "وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح"
+        }
+      ],
+      "note": "Unlike the basic value, these go to the Competent Department openly."
+    }
+  ]
+}

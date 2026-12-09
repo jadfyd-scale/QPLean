@@ -1,0 +1,94 @@
+{
+  "article": "reg-83",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-83.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "With the Head's approval, on the Competent Department's request, advance payments of up to 20% of the total contract value may be paid, provided an unconditional bank guarantee letter for the value of the payment is lodged from a local or approved bank in the State.",
+      "quote": "يجوز بموافقة الرئيس، بناءً على طلب الإدارة المختصة، صرف دفعات مقدمة للمناقصين",
+      "conditions": [
+        {"quote": "بشرط تقديم خطاب ضمان بنكي غير مشروط من أحد البنوك المحلية أو المعتمدة في الدولة بقيمة الدفعة"}
+      ],
+      "steps": [
+        {"kind": "request", "by": "competentDept", "quote": "بناءً على طلب الإدارة المختصة"},
+        {"kind": "approval", "by": "head", "quote": "بموافقة الرئيس"}
+      ],
+      "amounts": [
+        {"value": 20, "unit": "percent", "bound": "atMost", "of": "the total value of the contract", "quote": "بحد أقصى (20%) عشرين في المائة من القيمة الإجمالية للعقد"},
+        {"value": 100, "unit": "percent", "bound": "exactly", "of": "the advance payment (value of the bank guarantee)", "quote": "بقيمة الدفعة"}
+      ],
+      "note": "The Arabic and English say advance payments to 'bidders' (للمناقصين); an advance is paid under a contract, so the payee is the contractor. The guarantee must equal the payment (بقيمة الدفعة)."
+    },
+    {
+      "id": "reg-83.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The advance-payment guarantee must remain valid until the advance has been repaid in full.",
+      "quote": "على أن يبقى هذا الضمان ساري المفعول لحين سداد كامل قيمة الدفعة",
+      "periods": [
+        {"bound": "unstated", "quote": "لحين سداد كامل قيمة الدفعة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-83.1", "quote": "هذا الضمان"}
+      ],
+      "note": "Passive: the contractor, who lodges the guarantee, is taken as the one who must keep it valid. The period has no figure: it runs until full repayment, and the text names no start. The text does not provide for reducing the guarantee as the advance is recovered."
+    },
+    {
+      "id": "reg-83.3",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The advance is repaid by deduction from the contractor's dues or against the works completed.",
+      "quote": "خصماً من مستحقاته أو مقابل ما أنجز من أعمال",
+      "note": "The method of recovery is fixed by the text; it gives no rate or schedule of deduction."
+    },
+    {
+      "id": "reg-83.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "minister",
+      "statement": "With the Minister's approval, on the Head's request, the 20% cap on advance payments may be exceeded.",
+      "quote": "ويجوز بموافقة الوزير، بناءً على طلب الرئيس، تجاوز النسبة المشار إليها",
+      "steps": [
+        {"kind": "request", "by": "head", "quote": "بناءً على طلب الرئيس"},
+        {"kind": "approval", "by": "minister", "quote": "بموافقة الوزير"}
+      ],
+      "amounts": [
+        {"value": 20, "unit": "percent", "bound": "moreThan", "of": "the total value of the contract (the ¶1 cap)", "quote": "تجاوز النسبة المشار إليها"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-83.1", "quote": "تجاوز النسبة"},
+        {"kind": "refers", "target": "reg-83.1", "quote": "النسبة المشار إليها"}
+      ],
+      "note": "The 20% figure comes from the reference to ¶1. No upper limit. The exception edge is functional (no استثناء word). The text does not say whether the ¶1 guarantee condition still applies, though nothing lifts it."
+    },
+    {
+      "id": "reg-83.5",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The Government Body fixes the advance-payment percentage in the tender conditions, according to the nature and importance of the project.",
+      "quote": "وتحدد الجهة الحكومية نسبة الدفعة المقدمة، في شروط المناقصة",
+      "edges": [
+        {"kind": "refers", "target": "reg-83.1", "quote": "نسبة الدفعة المقدمة"}
+      ],
+      "note": "Present-tense command, so a duty; read as applying where an advance is offered. 'According to the nature and importance of the project' (طبقاً لطبيعة المشروع وأهميته) is the manner of fixing, not a condition. The rate is fixed by the Government Body in the tender conditions, before any contract, while ¶1 makes payment depend on the Head's approval on the Competent Department's request; the text does not reconcile the two."
+    },
+    {
+      "id": "reg-83.6",
+      "at": "¶3",
+      "kind": "prohibition",
+      "actor": "govBody",
+      "statement": "Where the start of performance depends on more than one event, one of which is payment of the advance, the advance may be paid only after all the other events have occurred.",
+      "quote": "فيراعى ألا يتم صرفها إلا بعد تحقق جميع الوقائع الأخرى",
+      "conditions": [
+        {"quote": "في الحالات التي يكون فيها بدء تنفيذ العقد معلقاً على تحقيق أكثر من واقعة من بينها صرف الدفعة المقدمة"}
+      ],
+      "note": "فيراعى ألا (care is to be taken that … not) read as a prohibition on paying early. Passive: the Government Body, subject of ¶3 and the paying party, is taken as the actor."
+    }
+  ]
+}

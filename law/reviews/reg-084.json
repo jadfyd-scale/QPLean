@@ -1,0 +1,60 @@
+{
+  "file": "reg-084.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-84.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contractor's duty to investigate personally and accurately the fitness of approved specifications, drawings and designs: right; manner not mistaken for condition."
+    },
+    {
+      "id": "reg-84.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to notify the Government Body of comments في الوقت المناسب, unstated period: right."
+    },
+    {
+      "id": "reg-84.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to follow relevant laws and regulations; refers to 'words' right."
+    },
+    {
+      "id": "reg-84.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يكون مسؤولاً عن حفظ النظام assigns a task, so duty rather than liability is defensible and noted. Right."
+    },
+    {
+      "id": "reg-84.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty (under the same يكون مسؤولاً عن … و) to execute the Government Body's removal orders; the three grounds as alternatives (any) right; functional refers to reg-84.6 fine."
+    },
+    {
+      "id": "reg-84.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Implied power of the Government Body to order removal, carried by the text only through the contractor's duty; stated as implied in the note. Acceptable."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The English merges ¶1 and ¶2 into one paragraph.",
+    "No consequence is stated for failing to investigate or to notify (who bears defects in approved designs), and the Government Body has no duty to answer the comments.",
+    "الغش (fraud/cheating) is softened in the English to 'tries to deceive'."
+  ]
+}

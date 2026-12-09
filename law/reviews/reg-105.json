@@ -1,0 +1,43 @@
+{
+  "file": "reg-105.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-105.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Department's duty to issue the certificate after payment of the fee, ordinary or electronic means as manner: kind, statement, condition (payment as precondition) and unstated amount right. Edge target wrong: law-36 is encoded; target law-36.2 (the Minister fixes the certificate fee)."
+    },
+    {
+      "id": "reg-105.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Required contents of the certificate (name, serial number, specialisations and categories): duty of the Department right."
+    },
+    {
+      "id": "reg-105.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Two-year validity from issue: definition right."
+    },
+    {
+      "id": "reg-105.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Cancellation of a classification made on incorrect information: penalty with the classified company as the party penalised acceptable; condition right; no actor named, noted. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶3: no one is named to cancel and no hearing; no fault or knowledge requirement; English 'if it is submitted' mistranslates تم ('was made').",
+    "¶2: renewal after two years is not addressed; the English merges ¶2 into ¶1."
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "article": "law-37",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-37.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One or more committees called the Disputes Settlement Committee are established in the Ministry.",
+      "quote": "تُنشأ بالوزارة لجنة أو أكثر تسمى «لجنة فض المنازعات»",
+      "note": "Who decides whether there is more than one committee, and how cases are divided between them, is not said."
+    },
+    {
+      "id": "law-37.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Committee is chaired by a judge of the rank of president at the Court of First Instance, chosen by the Supreme Judicial Council, with two experienced members nominated by the Minister.",
+      "quote": "تُشكل برئاسة قاض بدرجة رئيس بالمحكمة الابتدائية يختاره المجلس الأعلى للقضاء، وعضوية اثنين من ذوي الخبرة يرشحهما الوزير",
+      "steps": [
+        {
+          "kind": "decision",
+          "by": {
+            "other": "Supreme Judicial Council"
+          },
+          "quote": "يختاره المجلس الأعلى للقضاء"
+        },
+        {
+          "kind": "proposal",
+          "by": "minister",
+          "quote": "يرشحهما الوزير"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 2,
+          "unit": "count",
+          "bound": "exactly",
+          "of": "experienced members besides the chair",
+          "quote": "اثنين من ذوي الخبرة"
+        }
+      ],
+      "note": "The chair's selection and the members' nomination feed the Council of Ministers' naming decision (law-37.3). The two steps are parallel, not sequential. 'Experience' is not specified."
+    },
+    {
+      "id": "law-37.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Council of Ministers names the Committee's chair and members and fixes their remuneration, by decision.",
+      "quote": "ويصدر بتسمية رئيس وأعضاء اللجنة وتحديد مكافآتهم قرار من مجلس الوزراء",
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "councilOfMinisters",
+          "quote": "قرار من مجلس الوزراء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-37.2",
+          "quote": "رئيس وأعضاء اللجنة"
+        }
+      ],
+      "note": "The English joins ¶1 and ¶2."
+    },
+    {
+      "id": "law-37.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "That decision must set the procedure for hearing applications, the rules and procedures to be followed before the Committee, the mechanism for enforcing its decisions, and the fees to be collected on applications.",
+      "quote": "ويحدد القرار إجراءات نظر الطلبات والقواعد والإجراءات الواجب اتباعها أمام اللجنة، وآلية تنفيذ قراراتها، والرسوم الواجب تحصيلها عن الطلبات المقدمة إليها",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the fee on applications to the Committee",
+          "quote": "والرسوم الواجب تحصيلها عن الطلبات المقدمة إليها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-37.3",
+          "quote": "ويحدد القرار"
+        }
+      ],
+      "note": "The Committee's procedure is delegated to a Council of Ministers decision, not to the Regulation. The fee is a sum with no figure and no unit stated (bound unstated)."
+    },
+    {
+      "id": "law-37.5",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Committee has a secretariat drawn from the Department's employees.",
+      "quote": "ويكون للجنة أمانة سر من موظفي الإدارة"
+    },
+    {
+      "id": "law-37.6",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "minister",
+      "statement": "The Minister seconds the secretariat's members and fixes their functions and remuneration, by decision.",
+      "quote": "يصدر بندبهم وتحديد اختصاصاتهم ومكافآتهم، قرار من الوزير",
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "minister",
+          "quote": "قرار من الوزير"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-37.5",
+          "quote": "بندبهم"
+        }
+      ]
+    }
+  ]
+}

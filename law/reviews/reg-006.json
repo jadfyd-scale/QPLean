@@ -1,0 +1,52 @@
+{
+  "file": "reg-006.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-6.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Return of samples to rejected bidders within 7 working days (workingDays, within, from the date of rejection): figures right. Competent Department as actor of the passive تُرد is a stated inference."
+    },
+    {
+      "id": "reg-6.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "جاز للإدارة المختصة إتلافها أو التبرع بها: power, conditioned on non-collection despite notice; 'as it sees fit' correctly treated as discretion, not a reference. Right."
+    },
+    {
+      "id": "reg-6.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Custody of the contractor's samples by the Competent or the Requesting Department throughout the contract's validity. Recording one actor with the alternative in the note is a schema limit, stated. Right."
+    },
+    {
+      "id": "reg-6.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Renvoi applying the rejected-bidder return rules to the contractor's samples: scope with refers edges to reg-6.1 and reg-6.2 right. The note rightly flags that 'from the date of rejection' has no counterpart for the contractor."
+    },
+    {
+      "id": "reg-6.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يتعين على الإدارة المختصة أو الإدارة الطالبة: duty, conditions (damage for any reason; during the supply period) both present; accepted items kept as substitute samples for receiving the rest. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-6 ¶2: applying 'the same provisions' to the contractor's samples leaves the 7-working-day period without a start (the rule runs from rejection); presumably the end of the contract or final acceptance, but not stated.",
+    "reg-6 ¶1: no interval is fixed between notification and destruction or donation, nor the form of the notice.",
+    "reg-6 ¶3: the quantity of supplied items that may be kept as substitute samples, and whether they count as delivered and paid for, are not stated."
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "article": "reg-67",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-67.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In cases of contracting by direct agreement, the Competent Department must provide the Committee with the documents and statements listed in ¶1 items 1–7.",
+      "quote": "يجب على الإدارة المختصة، في حالات التعاقد بالاتفاق المباشر، موافاة اللجنة بما يلي",
+      "conditions": [
+        {
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-66.1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "note": "The lead-in to a list of required contents; each item is its own norm (reg-67.2 to reg-67.9), and items 4, 5 and 6 carry their own conditions. The file feeds the Committee's reasoned recommendation under reg-66.1. The text sets no time for providing it. Contracts made without the Committee under reg-68 fall outside this duty, since there is no Committee to inform."
+    },
+    {
+      "id": "reg-67.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must give the Committee a statement of the reasons and justifications for requesting approval to contract by direct agreement.",
+      "quote": "بيان بالأسباب والمُبررات التي استدعت طلب الموافقة على التعاقد بالاتفاق المباشر",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-67.3",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must give the Committee a specific and precise statement of the required works, with the specifications and conditions of performance, the duration, the form of the contract to be concluded and the value of the performance bond.",
+      "quote": "بيان الأعمال المطلوبة على نحو مُحدد ودقيق، وبمواصفات وشروط التنفيذ والمدة ونموذج العقد المزمع إبرامه وقيمة التأمين النهائي",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the performance bond",
+          "quote": "وقيمة التأمين النهائي"
+        }
+      ],
+      "note": "The Arabic says الأعمال (works) only, though direct agreement also covers items and services (reg-66 ¶1.3); read as the subject of the contract, whatever it is. The contract duration and the performance bond's value are stated in the file, not fixed by the text (so no period is recorded for the duration); the bond's floor is reg-21 ¶1 (10% of the contract value)."
+    },
+    {
+      "id": "reg-67.4",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must give the Committee the technical offer and the price offer on which the contract is to be based.",
+      "quote": "العرض الفني وعرض السعر المُقدم للتعاقد على أساسه",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-67.5",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must give the Committee a technical and financial study of the offer, confirming that the offered prices are in line with market prices and stating how this was verified.",
+      "quote": "الدراسة الفنية والمالية للعرض المُقدم والتأكيد على أن الأسعار المُقدمة وفقاً لأسعار السوق، وبيان آلية التحقق من ذلك",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-67.6",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "If the subject of the contract has been performed before, the Competent Department must state the previous price and the date of performance.",
+      "quote": "فيجب بيان السعر السابق وتاريخ التنفيذ",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        },
+        {
+          "quote": "وإذا كان موضوع التعاقد قد سبق تنفيذه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ],
+      "note": "Split from reg-67.5: the second sentence of item 4 has its own modal (فيجب) and condition. The text does not say performed for whom (this Government Body or any)."
+    },
+    {
+      "id": "reg-67.7",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where items are to be supplied, the Competent Department must state the annual consumption rate of the items to be bought by direct agreement and the quantity of them held in stores, if any.",
+      "quote": "بيان مُعدل الاستهلاك السنوي والكمية الموجودة بالمخازن للأصناف المطلوب شراؤها عن طريق الاتفاق المباشر إن وُجدت",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        },
+        {
+          "quote": "وذلك في حال توريد الأصناف"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ],
+      "note": "إن وُجدت (if any) qualifies the stock held, not the duty as a whole, so it is kept in the statement rather than as a condition: with no stock, the file still states the consumption rate and a nil stock."
+    },
+    {
+      "id": "reg-67.8",
+      "at": "¶1.6",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "If the items, works or services to be contracted are available from a single source only, the Competent Department must provide the exclusive agent's certificate.",
+      "quote": "شهادة الوكيل الحصري",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        },
+        {
+          "quote": "إذا كانت الأصناف أو مقاولات الأعمال أو الخدمات المطلوب التعاقد عليها لا تتوفر إلا لدى مصدر وحيد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-66.1",
+          "quote": "لا تتوفر إلا لدى مصدر وحيد"
+        }
+      ],
+      "note": "Ties to case 3 of reg-66 ¶1 (single source). A single source need not be an agent (it may be the maker or the sole provider of a service); the text names only an exclusive agent's certificate."
+    },
+    {
+      "id": "reg-67.9",
+      "at": "¶1.7",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must confirm to the Committee that the financial appropriation is available.",
+      "quote": "التأكيد على توفر الاعتماد المالي",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "في حالات التعاقد بالاتفاق المباشر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-67.1",
+          "at": "¶1",
+          "quote": "موافاة اللجنة بما يلي"
+        }
+      ]
+    }
+  ]
+}

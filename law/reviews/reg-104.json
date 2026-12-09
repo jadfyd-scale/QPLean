@@ -1,0 +1,36 @@
+{
+  "file": "reg-104.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-104.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to notify the Department within 15 calendar days (يوماً) of a legal act altering the legal position so as to affect the category or fields: right. The trigger is a proper condition."
+    },
+    {
+      "id": "reg-104.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Expiry on breach: penalty right; refers reg-104.1 and functional exception to reg-105.3 right."
+    },
+    {
+      "id": "reg-104.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to reclassify 'in all cases' according to the new legal position: right; the expiry/reclassification gap is well noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The English attaches ¶2's first sentence (expiry) to ¶1.",
+    "¶2: 'in all cases' reclassification sits uneasily with automatic expiry of the certificate; whether a fee or new application is required is unstated.",
+    "15 calendar days here vs working days in Reg Art. 102."
+  ]
+}

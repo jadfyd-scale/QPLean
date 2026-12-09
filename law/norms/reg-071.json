@@ -1,0 +1,23 @@
+{
+  "article": "reg-71",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-71.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "A non-Qatari company awarded a tender to perform a works or services contract within the State must observe the legislation in force in the State.",
+      "quote": "وجب عليها مراعاة أحكام التشريعات النافذة داخل الدولة",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "إذا تمت ترسية المناقصة على شركة غير قطرية"},
+        {"quote": "بغرض تنفيذ عقد مقاولات أعمال أو خدمات داخل الدولة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "أحكام التشريعات النافذة داخل الدولة"}
+      ],
+      "note": "The legislation in force is external to the Law and Regulation, so the edge target is 'words'. مراعاة (observe, comply with) is stronger than the English 'take into account'. The actor is the awarded non-Qatari company in its role as contractor. Supply contracts are not covered."
+    }
+  ]
+}

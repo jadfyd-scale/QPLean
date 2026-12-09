@@ -1,0 +1,85 @@
+{
+  "article": "reg-89",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-89.1",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "A lease may not run for more than three years at a time.",
+      "quote": "لا يجوز أن تزيد مدة التأجير في المرة الواحدة على ثلاث سنوات",
+      "periods": [
+        {
+          "n": 3,
+          "unit": "years",
+          "bound": "atMost",
+          "quote": "تزيد مدة التأجير في المرة الواحدة على ثلاث سنوات"
+        }
+      ],
+      "note": "Impersonal; the Committee is taken as the actor, since ¶2 gives it the power to exceed the term. 'At a time' (في المرة الواحدة) caps each lease, not successive leases. The period runs over the lease term; the text names no start. It covers leases of movables and real property alike."
+    },
+    {
+      "id": "reg-89.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "As an exception, the Committee may exceed the three-year term if using the leased real property requires the bidder to spend large sums, or if a longer term yields a better financial return for the State.",
+      "quote": "يجوز للجنة تجاوز هذه المدة",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "إذا كان الانتفاع بالعقار المؤجر يتطلب إنفاق مبالغ مالية كبيرة من المزايد"
+        },
+        {
+          "quote": "أو كان ذلك يحقق عائداً مالياً أفضل للدولة"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the sums the bidder must spend to use the leased property",
+          "quote": "مبالغ مالية كبيرة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-89.1",
+          "quote": "واستثناءً من ذلك"
+        }
+      ],
+      "note": "No ceiling on the extended term, no approval by the Head, and 'large sums' has no figure. The first ground names real property (العقار) only; the second applies to any lease."
+    },
+    {
+      "id": "reg-89.3",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In all cases, whether the lease runs within three years or beyond under ¶2, the procedures for offering it again must be taken at least 90 days before the contract term ends.",
+      "quote": "يجب قبل انتهاء مدة العقد بـ (90) تسعين يوماً على الأقل أن يتم اتخاذ إجراءات الطرح من جديد",
+      "periods": [
+        {
+          "n": 90,
+          "unit": "days",
+          "bound": "atLeast",
+          "from": "the end of the contract term (counted back)",
+          "quote": "قبل انتهاء مدة العقد بـ (90) تسعين يوماً على الأقل"
+        }
+      ],
+      "note": "Passive: the Competent Department, which starts sale and lease auctions (reg-86.1, reg-86.2), is taken as the actor. Calendar days. 'In all cases' covers leases within three years and those extended under ¶2. The text assumes the property is to be leased again; it does not say what happens if it is not. Second reading: «وفي جميع الأحوال» moved from conditions to refers edges (reg-89.1, reg-89.2); it extends the rule, it does not condition it.",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-89.1",
+          "quote": "وفي جميع الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-89.2",
+          "quote": "وفي جميع الأحوال"
+        }
+      ]
+    }
+  ]
+}

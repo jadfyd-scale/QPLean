@@ -1,0 +1,36 @@
+{
+  "file": "reg-082.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-82.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Prohibition with the cumulative exception (public interest AND justifications the Committee accepts), logic all, Committee acceptance as approval step: right. Head as principal actor of an impersonal لا يجوز is reasonable and noted. Edges wrong: العقود المنصوص عليها في المادة السابقة names the whole of Art. 81, and the listed targets leave out reg-81.3 (adjustment after performance, during maintenance or warranty), which is also an adjustment of quantities or volume. Fix: one refers edge to reg-81 (the text names the whole article), or add reg-81.3 to the list."
+    },
+    {
+      "id": "reg-82.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Prohibition on starting adjustment works before a copy of the Head's or Minister's approving decision is obtained; contractor as actor of the passive is reasonable and noted; alternative decision steps right. Edges wrong: the functional refers on بحسب الأحوال picks reg-81.1, 81.2, 81.4 but leaves out the other Head decisions approving an adjustment, reg-81.3 and reg-81.8. Fix: add reg-81.3 and reg-81.8 (or a single refers edge to reg-81)."
+    },
+    {
+      "id": "reg-82.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Loss of the right to claim compensation for works executed before approval, even on orders given in breach: statement complete, condition right, refers to reg-82.2 for الموافقة المشار إليها right. Liability is a fair kind (penalty would also do, as the note says). هذه الأحكام arguably also covers reg-82.1; harmless."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 requires justifications the Committee accepts, but change orders below the reg-81.11 thresholds are not referred to the Committee: no route for that acceptance (noted by the encoder).",
+    "¶2 requires a decision of the Head or the Minister, but decreases above 20% are made by the Government Body (reg-81.5): no decision named for them; and Art. 81 speaks of the Minister's approval (موافقة), not a decision (قرار).",
+    "¶2 sets no consequence for whoever gives execution orders in breach (أوامر بالتنفيذ بالمخالفة لهذه الأحكام)."
+  ]
+}

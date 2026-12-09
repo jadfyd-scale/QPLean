@@ -1,0 +1,52 @@
+{
+  "file": "reg-005.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-5.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Where tendering is on samples, weight, measurement or size (أو kept) must be stated; Competent Department as actor (it prepares the conditions) is a stated inference. Right."
+    },
+    {
+      "id": "reg-5.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Containers' type, capacity and specifications must be stated for items supplied in containers. Reading the opening samples condition as governing this clause too (logic all) is consistent with the paragraph and the article's heading (طلب عينات); the independent reading (any item supplied in containers) is recorded in the note. Right."
+    },
+    {
+      "id": "reg-5.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Bidder's duty to submit samples to the body named in the tender conditions, on the fixed dates, against a receipt. Samples condition, unstated period with no 'from', and 'words' edge right."
+    },
+    {
+      "id": "reg-5.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ولا يقبل العطاء غير المصحوب بتلك العينات: non-acceptance as the consequence of breaching reg-5.3 is a penalty on the bidder; refers edge to reg-5.3 right."
+    },
+    {
+      "id": "reg-5.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power (للإدارة المختصة) to inspect samples at bidders' showrooms, coordination with the Requesting Department and Committee approval as steps, 'cases that call for it' as condition. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-5 ¶1: the container clause (وفي الأصناف التي يلزم توريدها داخل عبوات) is grammatically a separate frame; whether it applies only to sample-based tenders or to every supply in containers is not settled by the text.",
+    "reg-5 ¶1: it is not stated whether samples submitted after the dates fixed (في المواعيد المقررة) make the bid 'not accompanied' by them and so not accepted.",
+    "reg-5 ¶1: معاينة العينات بمعارض مقدمي العطاءات — the English 'view the samples' understates معاينة (inspection); and samples are submitted to the Government Body, so inspecting 'the samples' at the bidders' showrooms presumably means the goods on display, not the submitted samples."
+  ]
+}

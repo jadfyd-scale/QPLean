@@ -1,0 +1,35 @@
+{
+  "file": "law-029.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-29.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز بقرار مسبب من الرئيس إلغاء المزايدة بعد الإعلان عنها وقبل إبداء التوصية بشأنها: power, reasoned decision, the window in the operative words, two alternative grounds (logic any): right."
+    },
+    {
+      "id": "law-29.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "كما يجوز للجنة إلغاء المزايدة وإعادة طرحها من جديد في أي من الحالات التالية: power of the Committee, three cases, logic any, period unstated for في المدة المحددة له: right. Refers law-26.4 for القيمة الأساسية right. The note cites only Reg Art. 92 ¶1 for the payment period; Reg Art. 88 ¶2 (2 working days, public auctions) also applies."
+    },
+    {
+      "id": "law-29.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وفي الحالة الأخيرة يجوز للجنة إرساء المزايدة على المزايد التالي: power, condition and refers law-29.2 (¶2.3 is a case of that norm) right. مع مراعاة القيمة الأساسية ومدة صلاحية العطاء → subjectTo law-26.4 and subjectTo reg-26.1 (bid validity, applied to auctions through Law Art. 30) is right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 29 ¶2.3 overlaps Art. 27 (Head cancels the award for late payment): different authority and different consequence (cancel the auction and re-tender, or award to the next bidder, versus cancel the award and forfeit the bond).",
+    "The English joins ¶1 with the lead-in of ¶2."
+  ]
+}

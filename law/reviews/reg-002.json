@@ -1,0 +1,52 @@
+{
+  "file": "reg-002.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-2.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تقدم read as a duty of the Requesting Department; purchase requests and the supporting importance study are the required form, correctly kept in the statement rather than as conditions. Right."
+    },
+    {
+      "id": "reg-2.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجب أن تكون تلك الاحتياجات فعلية وضرورية ولازمة لسير العمل: three cumulative qualities, all kept. Requesting Department as the one bound is a reasonable inference and is noted; refers edge to reg-2.1 (تلك الاحتياجات) right."
+    },
+    {
+      "id": "reg-2.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Second object of the same يجب; the two alternative limbs joined by أو (within the approved budget needs, or new reasons and justifications requiring the contract) are kept as alternatives in the statement. The refers edge to the budget needs as 'words' is harmless. Right."
+    },
+    {
+      "id": "reg-2.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يتعين على الإدارة المختصة موافاة اللجنة قبل الطرح: actor, addressee (Committee), timing (before tendering) and object (what confirms the availability of the appropriation) all right."
+    },
+    {
+      "id": "reg-2.5",
+      "kind": "wrong",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Kind should be prohibition: يجب ألا يكون التعاقد بقصد استنفاد الاعتمادات is 'must not', a negative command, and the statement itself is phrased as one. The duty label is an artefact of the checker's FITS table (يجب → duty/penalty/gate/definition only); the checker should accept يجب ألا / يجب عدم as a prohibition marker. Actor Government Body (whose appropriations are meant), 'in all cases' and the intent test (بقصد) are rendered right; no conditions or edges in the text."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-2 ¶3: the prohibition turns on purpose (بقصد استنفاد) with no objective test or evidence standard; in practice it cannot be checked except by inference from timing (e.g. year-end contracting).",
+    "reg-2 ¶1: the alternative limb 'new reasons and justifications have arisen' names no one who judges or approves that they exist, and does not require them to be stated in the importance study.",
+    "reg-2 ¶2: the Arabic موافاة اللجنة … بما يؤكد توافر الاعتماد is 'provide what confirms'; the article states no consequence if confirmation is not given (no bar on tendering is stated, though one is implied by قبل الطرح)."
+  ]
+}

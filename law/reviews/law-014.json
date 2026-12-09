@@ -1,0 +1,19 @@
+{
+  "file": "law-014.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-14.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head (an authority must decide), QDB undertaking as a precondition, whole or partial, three instruments; functional exceptions to 13.1, 13.2 and reg-83.1 (the advance-payment guarantee proviso). Power, not exemption, per the guide: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Arabic typesetting slip: الصغيرةوالمتوسطة run together.",
+    "Art. 14 sets no value ceiling and no definition of small and medium enterprises; no Regulation provision implements it (the only SME/micro rule in the Regulation is reg-108bis, for micro companies)."
+  ]
+}

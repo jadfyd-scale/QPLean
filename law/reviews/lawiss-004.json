@@ -1,0 +1,26 @@
+{
+  "file": "lawiss-004.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "lawiss-4.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Express repeal of the earlier Tenders and Auctions Law, referred to (المشار إليه) in the preamble, which is outside the corpus: scope, refers 'words' right. The earlier law is Law No. 26 of 2005, as the note presumes."
+    },
+    {
+      "id": "lawiss-4.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "General repeal of contrary provisions: scope, no notwithstanding edge since the text has no override phrase. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "lawiss-4.1 repeals the 2005 Law while lawiss-3.2 keeps its implementing decisions alive until the new Regulation; consistent only through lawiss-3.2's 'not contrary' limit, which the text leaves to case-by-case judgment."
+  ]
+}

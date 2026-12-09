@@ -1,0 +1,350 @@
+{
+  "file": [
+    "reg-062.json",
+    "reg-064.json",
+    "reg-065.json",
+    "reg-070.json",
+    "reg-073.json",
+    "reg-082.json",
+    "reg-086.json",
+    "reg-087.json",
+    "reg-088.json",
+    "reg-089.json",
+    "reg-091.json",
+    "reg-092.json",
+    "reg-096.json",
+    "reg-100.json",
+    "reg-102.json",
+    "reg-105.json",
+    "reg-107.json",
+    "reg-108bis.json",
+    "reg-108bis1.json"
+  ],
+  "reviewer": "claude, re-read after fix cycle",
+  "norms": [
+    {
+      "id": "reg-62.1",
+      "file": "reg-062.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee's duty to invite the qualified companies; the means are manner. Fix answered: the refers edge now targets reg-60.12 (the final list of qualified companies), which is what الشركات التي تم تأهيلها means."
+    },
+    {
+      "id": "reg-62.3",
+      "file": "reg-062.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty that the invitation carry all data required in a public-tender announcement. Fix answered: refers now targets reg-25.1, the announcement-contents chapeau."
+    },
+    {
+      "id": "reg-64.2",
+      "file": "reg-064.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense duty that the practice invitation carry the public-tender announcement data. Fix answered: refers reg-25.1."
+    },
+    {
+      "id": "reg-64.3",
+      "file": "reg-064.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب ألا يقل … عن ثلاث شركات: prohibition, Committee, count atLeast 3, 'in all cases'. Kind changed from duty to prohibition for the checker's يجب ألا rule; the substance is unchanged and right."
+    },
+    {
+      "id": "reg-65.10",
+      "file": "reg-065.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee's power to waive the documents' price on the Competent Department's recommendation. Fix answered both points: قبل الطرح is now a condition, and the functional exception targets reg-8.3 (delivery after paying the fee), as reg-8.4 does for tenders. Unit correctly left out (no currency named)."
+    },
+    {
+      "id": "reg-70.4",
+      "file": "reg-070.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز تمديدها, govBody as actor, condition (reasons beyond either party's control). Statement now names the period (the ¶1 ninety-working-day window for handover) and stands alone; the alternative reading (extension of the performance period) is kept in the note. Exception edge moved to the new handover duty reg-70.8, as the earlier review's missing item asked."
+    },
+    {
+      "id": "reg-70.8",
+      "file": "reg-070.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "New norm from the review's missing item: govBody's duty to hand over the site free of obstacles within the ¶1 period (90 working days atMost from signing), condition works/services contracts, refers reg-70.2 for the ¶1 period. Matches the text (خلال المدة المنصوص عليها في الفقرة الأولى) and the request; not an over-correction."
+    },
+    {
+      "id": "reg-73.1",
+      "file": "reg-073.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contractor's duty to deliver on the fixed date(s) to the stores or other place designated. Fix answered: the selective edges are replaced by one subjectTo edge to reg-72, the whole 'previous article' the text names (the review's first option). The guide reserves article keys for unencoded articles, but it has no rule for a reference to a whole encoded article; the article key is the faithful target."
+    },
+    {
+      "id": "reg-73.2",
+      "file": "reg-073.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Liability for customs, port, tax, carriage and stowage costs, split from reg-73.1. Same fix as reg-73.1: one subjectTo edge to reg-72 (whole article), which now covers reg-72.5 and reg-72.7 too."
+    },
+    {
+      "id": "reg-82.1",
+      "file": "reg-082.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition with cumulative conditions (public interest and justifications the Committee accepts), Head as principal actor of an impersonal لا يجوز. Fix answered: one refers edge to reg-81, the whole article named by المادة السابقة, so reg-81.3 is no longer left out."
+    },
+    {
+      "id": "reg-82.2",
+      "file": "reg-082.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on starting adjustment works before obtaining the Head's or Minister's approving decision; contractor as actor of the passive. Fix answered: the بحسب الأحوال refers edges now include reg-81.3 and reg-81.8 with reg-81.1, 81.2, 81.4; all five are Head or Minister approvals of an adjustment (reg-81.5, the Government Body's decrease, rightly not listed)."
+    },
+    {
+      "id": "reg-86.1",
+      "file": "reg-086.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competent Department's duty, after the Head's approval, to give the list to the Inspection and Valuation Committee. Fix answered: the functional edge now targets law-26.5 (that committee) rather than the article key."
+    },
+    {
+      "id": "reg-86.3",
+      "file": "reg-086.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contents of the public-auction announcement. Fix answered: actor now committee (the Tenders and Auctions Committee announces; the Competent Department only notifies the method under ¶2)."
+    },
+    {
+      "id": "reg-86.4",
+      "file": "reg-086.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Sealed-envelope auction announced like a public tender. Fix answered: actor committee; refers reg-24.1 (announcement by the Committee) and reg-24.2 (the Department's announcement controls). The note's reason for not adding reg-25.1 (طريقة is the manner; contents are in reg-86.5) is sound."
+    },
+    {
+      "id": "reg-86.5",
+      "file": "reg-086.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contents of the sealed-envelope announcement (items or real property). Fix answered: actor committee. The note on the missing time, place and delivery terms is good."
+    },
+    {
+      "id": "reg-87.5",
+      "file": "reg-087.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deeming the valuation the basic price: definition. Fix answered: edges now law-26.4 (sale or rental at the basic value) and law-26.5 (the committee fixes it)."
+    },
+    {
+      "id": "reg-88.1",
+      "file": "reg-088.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Every auction bidder must pay a tender bond. Fix answered: refers now reg-18.1, 18.3, 19.1, 19.2, 20.1, 20.2 (lodging, exclusion, form, validity, return). reg-19.3 (foreign-bank cheques) could also be added; its absence is not an error."
+    },
+    {
+      "id": "reg-88.4",
+      "file": "reg-088.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Lease-auction bidder pays a performance bond of at least 10% of total value. Fix answered: refers reg-21.1, 21.2, 21.5, 22.1 (rate, form, retention, lodging period). reg-21.3/21.4 (cheque, foreign guarantee) could also be added; not an error."
+    },
+    {
+      "id": "reg-89.3",
+      "file": "reg-089.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Re-tendering at least 90 calendar days before the term ends; Competent Department for the passive. Fix answered: وفي جميع الأحوال removed from conditions and carried as refers edges to reg-89.1 and reg-89.2, and in the statement."
+    },
+    {
+      "id": "reg-91.1",
+      "file": "reg-091.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head's power, reasoned decision on the Committee's recommendation, three alternative cases. Fix answered: the statement now covers sale or lease of items or real property, and the note says only ¶1.3 is limited to الأصناف."
+    },
+    {
+      "id": "reg-91.2",
+      "file": "reg-091.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Floor at the basic value, 'in all cases'; Head as actor of the passive. Kind changed from duty to prohibition for يجب ألا (consistent with the checker). Fix answered: refers law-26.5 for the committee cited by Art. (26), plus reg-91.1 for 'in all cases'."
+    },
+    {
+      "id": "reg-92.4",
+      "file": "reg-092.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Fix answered: kind penalty, actor bidder (the defaulting winner), as law-27.3; condition, recommendation step and refers reg-92.1 right. Minor: law-27.3 also carries the Head's decision step (جاز للرئيس); adding it here would match, but steps are not one of the four fields."
+    },
+    {
+      "id": "reg-96.3",
+      "file": "reg-096.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department fixes the financial limits for categories. Fix answered: kind duty (the limits must be fixed for reg-96.2 to work; only content is left to the Department), following the project-wide convention now applied (reg-24.2, reg-107.6 also duty)."
+    },
+    {
+      "id": "reg-96.6",
+      "file": "reg-096.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department sets the controls for dealing with unclassified foreign companies. Fix answered: kind duty, same convention."
+    },
+    {
+      "id": "reg-100.4",
+      "file": "reg-100.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Staff documents (certificates, CVs, length of service). Fix answered: no conditions now; the workers' statement split out as reg-100.8; the note flags the open attachment of معتمد (كشف or the whole item)."
+    },
+    {
+      "id": "reg-100.5",
+      "file": "reg-100.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Equipment and vehicles list approved by the Traffic Department with registration copies. Fix answered: conditions emptied; the fixed-equipment statement split out as reg-100.9 (the review allowed a separate content norm)."
+    },
+    {
+      "id": "reg-100.6",
+      "file": "reg-100.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Practical experience with contracts and completion certificates showing name, value and dates. Fix answered: conditions removed; the attachments are content in the statement and quote."
+    },
+    {
+      "id": "reg-100.8",
+      "file": "reg-100.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "New norm split from item 3: statement of the number of workers, approved by the competent authorities. Supported by the text (وكشف بعدد العمال … معتمد من الجهات المختصة); refers reg-100.1 right; ambiguity of معتمد noted."
+    },
+    {
+      "id": "reg-100.9",
+      "file": "reg-100.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "New norm split from item 4: fixed-equipment statement approved by an auditor. Supported by the text; refers reg-100.1 right. The note's agreement of معتمدة with المعدات الثابتة is the natural reading (it cannot agree with كشف)."
+    },
+    {
+      "id": "reg-102.8",
+      "file": "reg-102.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to pay twice the fee if reconsideration is asked within six months; lessThan 6 months, 200%. Fix answered: refers law-36.2 (the Minister fixes the certificate fee)."
+    },
+    {
+      "id": "reg-105.1",
+      "file": "reg-105.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to issue the certificate once the fee is paid; manner not a condition. Fix answered: refers law-36.2."
+    },
+    {
+      "id": "reg-107.5",
+      "file": "reg-107.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to keep the suspended-contractors list, alternative grounds (any). Fix answered: edges now law-12.4 (withdrawing bidder), law-24.4 and law-24.6 (contractor), reg-98.1 (performance-evaluation scheme), and refers reg-107.6 on وفقاً للضوابط التي تضعها الإدارة لذلك."
+    },
+    {
+      "id": "reg-107.6",
+      "file": "reg-107.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department sets the controls for the list. Kind moved from power to duty by the project-wide convention (the earlier review accepted power; duty is the better fit under the guide's test). refers reg-107.5 right."
+    },
+    {
+      "id": "reg-108bis.2",
+      "file": "reg-108bis.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Micro, small and medium companies exempt from the documents' price for tenders under QAR 1,000,000; no nationality requirement. Edge retargeted (reg-25 now encoded) to reg-8.3, the duty to pay before delivery, which is the duty the exemption relieves (as reg-65.10 and reg-8.4); right."
+    },
+    {
+      "id": "reg-108bis.3",
+      "file": "reg-108bis.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Half the classification fee for micro and small companies, exemption by the text itself, 50%. Edge retargeted to law-36.2 (the prescribed fee); right. reg-105.1 would also do."
+    },
+    {
+      "id": "reg-108bis1.1",
+      "file": "reg-108bis1.json",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Government Body's power to restrict tenders under QAR 5,000,000 to classified SMEs. Fix answered: the functional exception now targets law-3.2 (equality, equal opportunity, free competition) rather than law-3; refers reg-108bis.4 right."
+    }
+  ]
+}

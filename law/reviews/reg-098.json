@@ -1,0 +1,60 @@
+{
+  "file": "reg-098.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-98.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تختص → power of the Department to provide a performance database through a unified evaluation form used by the contracting bodies, on unified bases: right; the form as means, not condition, correctly read."
+    },
+    {
+      "id": "reg-98.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose, not a command; encoded as a 'definition' of a purpose with refers to reg-98.1 because the schema has no purpose kind. Acceptable workaround; statement faithful."
+    },
+    {
+      "id": "reg-98.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose (best selection via performance report): as reg-98.2, acceptable."
+    },
+    {
+      "id": "reg-98.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose (linking performance to the classification system), refers to reg-97.2: acceptable."
+    },
+    {
+      "id": "reg-98.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose (improving performance of government bodies and companies alike): acceptable."
+    },
+    {
+      "id": "reg-98.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose (volume and value of awards); بمعرفة الجهات الحكومية correctly read as 'by the government bodies', against the English 'with the knowledge of': right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-98 presupposes that government bodies that contracted with a contractor, supplier or service provider evaluate its performance on the unified form, but no provision obliges them to, or says when or how often.",
+    "reg-98 ¶1.2 mentions a 'performance report' that no provision defines or assigns; ¶1 uses أو (contractors, suppliers or service providers) where ¶1.2/¶1.3/¶1.5 use و.",
+    "Schema: purposes (وبما يسهم في تحقيق) have no kind of their own and are forced into 'definition'; consider a purpose kind or a field on the parent norm."
+  ]
+}

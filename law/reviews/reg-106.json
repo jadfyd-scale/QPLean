@@ -1,0 +1,18 @@
+{
+  "file": "reg-106.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-106.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Scope extending the Part's classification rules to suppliers and service providers, as suits the nature of supply and services: right. Target 'words' is acceptable since the text names a Part, not an article or norm."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "'بما يتناسب مع طبيعة التوريد' names no one to make the adaptation and gives no criteria; the Part's fields (Reg Art. 99) are construction fields."
+  ]
+}

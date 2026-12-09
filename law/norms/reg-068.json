@@ -1,0 +1,311 @@
+{
+  "article": "reg-68",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-68.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "As an exception to Reg Arts. 63 and 66, the Competent Department may contract by practice or direct agreement, without referring the matter to the Committee, to buy items, carry out works or provide services whose value does not exceed the ceiling fixed for its body by decision of the Prime Minister.",
+      "quote": "يجوز للإدارة المختصة التعاقد بطريق الممارسة أو الاتفاق المباشر، دون العرض على اللجنة",
+      "conditions": [
+        {
+          "quote": "لشراء الأصناف أو تنفيذ مقاولات الأعمال أو تقديم الخدمات التي لا تتجاوز قيمتها الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء لكل جهة على حدة"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the value of the items, works or services (ceiling fixed by Prime Minister's decision, per body)",
+          "quote": "التي لا تتجاوز قيمتها الحد الأقصى"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-63.1",
+          "quote": "استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-66.1",
+          "quote": "استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-68.2",
+          "quote": "الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء"
+        }
+      ],
+      "note": "The figure is a ceiling (لا تتجاوز, at most), but the Regulation gives no number: it is fixed by an external Prime Minister's decision, so the bound is 'unstated' and the ceiling direction lives in the statement and the condition. The text does not require any of the cases of Arts. 63 or 66 to exist: below the ceiling, practice or direct agreement is open on value alone. Exception to Art. 63 (practice cases, Head's decision on the Committee's recommendation) and Art. 66 (direct-agreement cases and procedure); Art. 66's other norms (reg-66.2 to reg-66.4) are not named separately. Reg-67 presupposes the Committee and so does not apply. The text names whole articles (أحكام المادتين (63) و(66)); the edges point at the operative norm of each, reg-63.1 (practice cases, Head's decision on the Committee's reasoned recommendation) and reg-66.1, on which the other norms of those articles hang (reg-63.3's submission of approvals to the Committee, reg-66.2 to reg-66.4). No currency is named for the ceiling, so no unit is recorded."
+    },
+    {
+      "id": "reg-68.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "primeMinister",
+      "statement": "The Prime Minister fixes by decision, for each Government Body separately and on the Minister's proposal, the ceiling up to which the Competent Department may contract without the Committee.",
+      "quote": "الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء لكل جهة على حدة، بناءً على اقتراح الوزير",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "minister",
+          "quote": "بناءً على اقتراح الوزير"
+        },
+        {
+          "kind": "decision",
+          "by": "primeMinister",
+          "quote": "يصدر به قرار من رئيس مجلس الوزراء"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the ceiling for contracting without the Committee, per body",
+          "quote": "الحد الأقصى"
+        }
+      ],
+      "note": "Implied by the relative clause (الذي يصدر به قرار): read as a duty, since reg-68.1 cannot operate without the ceiling, as reg-18.2 reads تُحدد. The English 'Head of the Council of Ministers' is the Prime Minister. No currency is named, so the amount has no unit."
+    },
+    {
+      "id": "reg-68.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must form a working group of at least three members to carry out the contracts made under this Article, according to the controls set by the Department.",
+      "quote": "وتُشكل الإدارة المختصة فريق عمل من ثلاثة أعضاء على الأقل لإجراء التعاقدات وفقاً لحكم هذه المادة",
+      "amounts": [
+        {
+          "value": 3,
+          "unit": "count",
+          "bound": "atLeast",
+          "of": "the members of the working group",
+          "quote": "من ثلاثة أعضاء على الأقل"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-68.1",
+          "quote": "وفقاً لحكم هذه المادة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-68.4",
+          "quote": "وفقاً للضوابط التي تحددها الإدارة"
+        }
+      ],
+      "note": "'According to the controls set by the Department' is the manner of the group's work, recorded as a refers edge to reg-68.4, not as a condition. الإدارة (the Department) is the Ministry's procurement department, distinct from الإدارة المختصة (the Competent Department)."
+    },
+    {
+      "id": "reg-68.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the controls under which the working group carries out contracts under this Article.",
+      "quote": "وفقاً للضوابط التي تحددها الإدارة",
+      "note": "Implied by the relative clause (التي تحددها الإدارة); read as a duty, as reg-68.2. No time is set for issuing the controls."
+    },
+    {
+      "id": "reg-68.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": {
+        "other": "director of the Competent Department"
+      },
+      "statement": "The working group's recommendations are approved by the director of the Competent Department, or by whoever the Head designates, according to the financial powers in the Government Body.",
+      "quote": "وتعتمد توصيات فريق العمل من مدير الإدارة المختصة",
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": {
+            "other": "working group"
+          },
+          "quote": "توصيات فريق العمل"
+        },
+        {
+          "kind": "approval",
+          "by": {
+            "other": "director of the Competent Department"
+          },
+          "quote": "وتعتمد توصيات فريق العمل من مدير الإدارة المختصة أو من يحدده الرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-68.6",
+          "quote": "أو من يحدده الرئيس"
+        }
+      ],
+      "note": "The approver is the director or the Head's designee (reg-68.6), chosen according to the Government Body's financial powers; the text does not say which applies when. 'حسب الصلاحيات المالية' qualifies the designation, or the whole approval; read as qualifying both."
+    },
+    {
+      "id": "reg-68.6",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "The Head may designate, according to the financial powers in the Government Body, the person who approves the working group's recommendations instead of the director of the Competent Department.",
+      "quote": "أو من يحدده الرئيس حسب الصلاحيات المالية بالجهة الحكومية",
+      "conditions": [
+        {
+          "quote": "حسب الصلاحيات المالية بالجهة الحكومية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "الصلاحيات المالية بالجهة الحكومية"
+        }
+      ],
+      "note": "The financial powers are the body's internal delegation of financial authority, not a provision of the Regulation, so the edge targets 'words'. Read as a condition on the designation: the designee must hold the matching financial authority."
+    },
+    {
+      "id": "reg-68.7",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "For contracts made under this Article, payment may be made by ordinary means of payment or by electronic credit card.",
+      "quote": "ويجوز أن يكون السداد في هذه الحالة بطرق الدفع العادية أو من خلال بطاقات الائتمان الإلكترونية",
+      "conditions": [
+        {
+          "quote": "في هذه الحالة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-68.1",
+          "quote": "في هذه الحالة"
+        }
+      ],
+      "note": "Impersonal (يجوز أن يكون السداد); the paying Government Body is taken as actor, and as an authority the norm is a power."
+    },
+    {
+      "id": "reg-68.8",
+      "at": "¶3",
+      "kind": "prohibition",
+      "actor": "competentDept",
+      "statement": "A single transaction must not be split into several transactions so that each falls within the ceiling fixed for contracting without the Committee.",
+      "quote": "ولا يجوز تقسيم الصفقة الواحدة إلى صفقات، بحيث تكون قيمة كل منها في حدود المبلغ المشار إليه",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the value of each part of a split transaction (the ceiling of ¶1)",
+          "quote": "في حدود المبلغ المشار إليه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-68.2",
+          "quote": "المبلغ المشار إليه"
+        }
+      ],
+      "note": "Impersonal; the Competent Department, which contracts under reg-68.1, is taken as actor. The purpose clause (بحيث …) is read as part of the prohibited act (splitting to come under the ceiling), not as a separate condition. The text gives no test of what is 'a single transaction' and no consequence of a breach. The ceiling is the amount 'referred to', fixed under reg-68.2. المبلغ names no currency, so no unit is recorded."
+    },
+    {
+      "id": "reg-68.9",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Every three months, the Government Body must report to the Department all contracts made under this Article, using the forms prepared by the Department.",
+      "quote": "وتقوم الجهة الحكومية بتقديم تقرير إلى الإدارة كل ثلاثة أشهر يتضمن كافة التعاقدات التي تمت وفقاً لحكم هذه المادة",
+      "periods": [
+        {
+          "n": 3,
+          "unit": "months",
+          "bound": "exactly",
+          "quote": "كل ثلاثة أشهر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-68.1",
+          "quote": "وفقاً لحكم هذه المادة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-68.10",
+          "quote": "وفقاً للنماذج التي تعدها الإدارة"
+        }
+      ],
+      "note": "A recurring period: every three months. The text names no start (calendar quarter, or the date of the first contract), so 'from' is left out. 'Using the forms' is the manner of reporting, recorded as a refers edge. The English 'after complying with the forms' renders وفقاً للنماذج, 'according to the forms'."
+    },
+    {
+      "id": "reg-68.10",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department prepares the forms for the quarterly report of contracts made under this Article.",
+      "quote": "وفقاً للنماذج التي تعدها الإدارة",
+      "note": "Implied by the relative clause (التي تعدها الإدارة), read as a duty as in reg-68.4."
+    },
+    {
+      "id": "reg-68.11",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "minister",
+      "statement": "The Minister fixes by decision, for each Government Body separately, the value of expenses that do not require the submission of bids, which may not exceed 5% of the ceiling fixed under ¶1.",
+      "quote": "تحدد بقرار من الوزير، لكل جهة على حده، قيمة المصروفات التي لا تتطلب تقديم عطاءات",
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "minister",
+          "quote": "بقرار من الوزير"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 5,
+          "unit": "percent",
+          "bound": "atMost",
+          "of": "the ceiling fixed under ¶1 (reg-68.2) for the body",
+          "quote": "على ألا تتجاوز هذه القيمة نسبة (5%) خمسة في المائة من الحد الأقصى المنصوص عليه في الفقرة الأولى من هذه المادة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-68.2",
+          "quote": "الحد الأقصى المنصوص عليه في الفقرة الأولى من هذه المادة"
+        }
+      ],
+      "note": "Present-tense passive (تحدد) read as a duty, as reg-18.2. The English 'As an exemption of' renders استثناءً من, an exception."
+    },
+    {
+      "id": "reg-68.12",
+      "at": "¶4",
+      "kind": "exemption",
+      "actor": "competentDept",
+      "statement": "As an exception to ¶1 and ¶2 of this Article, expenses up to the value fixed by the Minister for the body do not require the submission of bids, and so need neither practice or direct agreement nor the working group.",
+      "quote": "المصروفات التي لا تتطلب تقديم عطاءات",
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-68.1",
+          "quote": "واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-68.3",
+          "quote": "واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-68.5",
+          "quote": "واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-68.11",
+          "quote": "قيمة المصروفات"
+        }
+      ],
+      "note": "The relief follows from the text once the Minister has fixed the value, so it is an exemption, not a power. What exactly is relieved is unclear: ¶1 already allows practice or direct agreement, and direct agreement needs no bids; read as relieving such expenses of the ¶1 methods and the ¶2 working group and approval. Whether the ¶3 rules (no splitting, quarterly report) apply to these expenses is not said: the exception names ¶1 and ¶2 only, so they are read as still applying. The exception edges name the operative norms of ¶1 and ¶2 (reg-68.1, reg-68.3, reg-68.5)."
+    }
+  ]
+}

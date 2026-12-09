@@ -1,0 +1,119 @@
+{
+  "file": "reg-027.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-27.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يكون تقديم العطاءات في مظروفين مُغلقين: default two-envelope rule read as a bidder duty; 'sealed' kept. Right."
+    },
+    {
+      "id": "reg-27.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Technical envelope contents (bond, copy of classification certificate, documents the Competent Department deems necessary); edges to reg-18.1 and reg-27.3 right."
+    },
+    {
+      "id": "reg-27.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competent Department decides what documents are necessary; the purposes (conformity, technical competence, financial capability, proportionate to the contract) correctly kept as limits, not conditions. Power is right: it may require nothing beyond the listed items."
+    },
+    {
+      "id": "reg-27.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Financial bid contains prices for the BoQ items. Right."
+    },
+    {
+      "id": "reg-27.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز (not the English 'shall') correctly read as a power; condition two-envelope system; Committee approval step; ≤5 working days, no start supplied (correct per the guide); exception to reg-27.2 (حكم الفقرة السابقة). Actor inferred and noted. Right."
+    },
+    {
+      "id": "reg-27.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Single envelope by tender conditions, proposal then approval in the right order; functional exception to reg-27.1. Right."
+    },
+    {
+      "id": "reg-27.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Technical envelope only where prices are not required, provided the conditions use points evaluation; both conditions, logic all; functional exception to reg-27.1. Right."
+    },
+    {
+      "id": "reg-27.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Bond measured against the feasibility study, capped at the Art. 18 rates. The 5% is imported from reg-18 ¶1/¶4 (the text says النسب المحددة بالمادة 18) and is disclosed; both rates there are 5%, so the figure is accurate. Edges to reg-18.2/18.5 acceptable. Right."
+    },
+    {
+      "id": "reg-27.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Original plus at least two copies in one file; amount count atLeast 2. Right."
+    },
+    {
+      "id": "reg-27.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Original prevails on a discrepancy, condition عند حدوث اختلاف. Right."
+    },
+    {
+      "id": "reg-27.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Custody with the Requesting Department; passive, holder as actor, noted. Right."
+    },
+    {
+      "id": "reg-27.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Custody with the Committee secretariat; committeeSecretary is the nearest actor. Right."
+    },
+    {
+      "id": "reg-27.13",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Original kept with the Competent Department. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "English gloss runs ¶5 into ¶4; ¶5 has no English of its own.",
+    "English ¶2 'it shall ... give a period' renders يجوز (may) as a duty.",
+    "¶1 requires a copy of the classification certificate unconditionally; Reg Art. 28 ¶1.1 asks for its number only 'if any' (إن وجد).",
+    "¶5 requires at least two copies but assigns custody of only two ('a copy' and 'the other copy'); further copies have no stated destination.",
+    "¶4 caps the bond at the Art. 18 rates, which are percentages of the estimated value, but measures it against the feasibility study; the base is unclear.",
+    "¶2 grace period has no starting event, and its relation to exclusion for a missing bond (Reg Art. 18 ¶2) is not stated."
+  ]
+}

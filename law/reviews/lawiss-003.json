@@ -1,0 +1,26 @@
+{
+  "file": "lawiss-003.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "lawiss-3.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يُصدر مجلس الوزراء، بناءً على اقتراح وزير المالية، اللائحة: present-tense command read as a duty, no deadline: right."
+    },
+    {
+      "id": "lawiss-3.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Transitional continuation of existing decisions and regulations until the Regulation issues, so far as not contrary to the two Laws: scope (what continues to apply) is acceptable; both limits correctly encoded as conditions (all); refers to lawiss-3.1 right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "حالياً (currently) is undated: it could mean at publication or at entry into force six months later (lawiss-5.2); rules made in that window are not clearly covered."
+  ]
+}

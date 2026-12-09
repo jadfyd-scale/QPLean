@@ -1,0 +1,104 @@
+{
+  "article": "law-5",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-5.1",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "head",
+      "statement": "The Head may choose limited tender under law-2.2 only where the nature of the case requires participation to be restricted to particular, individually identified suppliers, contractors, service providers, consultants or technicians. Who may then be invited is fixed by law-5.4.",
+      "quote": "يكون التعاقد بطريق المناقصة المحدودة",
+      "conditions": [
+        {
+          "quote": "في الحالات التي تتطلب طبيعتها قصر الاشتراك فيها على موردين أو مقاولين أو مقدمي خدمات أو استشاريين أو فنيين معينين بذواتهم"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-2.2",
+          "quote": "يكون التعاقد بطريق المناقصة المحدودة"
+        }
+      ],
+      "note": "Gate on law-2.2 for limited tender (see law-4.1). Only the nature of the case fixes when the method is open; the listing or prequalification and the competence and reputation requirements qualify the invitees (فيهم) and are encoded in law-5.4 (second reading). معينين بذواتهم (specific, identified individually) qualifies the whole list of participants; the English renders it as 'self-designated technicians', which is wrong. Reg Art. 59 ¶1 narrows the class to those classified with the Department (من المصنفين بالإدارة) and to a limited number, and drops the prequalified alternative from ¶1, treating qualification in its ¶2."
+    },
+    {
+      "id": "law-5.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may draw up lists of suppliers, contractors, service providers, consultants and technicians for limited tenders, which the Committee approves.",
+      "quote": "القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة",
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "committee",
+          "quote": "وتعتمدها اللجنة"
+        }
+      ],
+      "note": "Implied by the relative clause in ¶1 rather than stated as a command. Read as a power: the Government Body may instead rely on prequalification, so it need not keep lists. Reg Art. 59 ¶2 makes qualification a duty where no lists exist."
+    },
+    {
+      "id": "law-5.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Regulation must set the rules and controls for the prequalification referred to in ¶1, and the procedures and rules for inviting participation in a limited tender.",
+      "quote": "وتُحدد اللائحة قواعد وضوابط التأهيل المشار إليه، وإجراءات وأحكام توجيه الدعوة للاشتراك في المناقصة المحدودة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-5.4",
+          "quote": "التأهيل المشار إليه"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-60.1",
+          "quote": "قواعد وضوابط التأهيل"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-61.1",
+          "quote": "قواعد وضوابط التأهيل"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-62.1",
+          "quote": "وإجراءات وأحكام توجيه الدعوة للاشتراك في المناقصة المحدودة"
+        }
+      ],
+      "note": "A delegation to the Regulation. Its author, the Council of Ministers (lawiss-3.1), is taken as actor. The qualification referred to (المشار إليه) is the prequalification limb of law-5.4. The Regulation's qualification rules are reg-60.1 (procedure) and reg-61.1 (documents); the invitation is reg-62.1."
+    },
+    {
+      "id": "law-5.4",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Participation in a limited tender may be restricted only to suppliers, contractors, service providers, consultants or technicians who are entered on lists drawn up by the Government Body for the purpose and approved by the Committee, or who have been prequalified for the tender, and who have technical and financial competence and a good reputation.",
+      "quote": "قصر الاشتراك فيها على موردين أو مقاولين أو مقدمي خدمات أو استشاريين أو فنيين معينين بذواتهم",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "من المقيدين في القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة، أو ممن سبق تأهيلهم للاشتراك في المناقصة"
+        },
+        {
+          "quote": "بشرط أن تتوافر فيهم الكفاءة الفنية والمالية وحسن السمعة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-5.2",
+          "quote": "القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-62.1",
+          "quote": "قصر الاشتراك فيها"
+        }
+      ],
+      "note": "Added after the second reading: the who-may-be-invited rule of ¶1. Actor the Committee, which invites under Reg Art. 62 (reg-62.1). The first condition is itself a disjunction (listed OR prequalified) and is quoted whole, because conditions_logic is flat and cannot express (A or B) and C; the second (competence and good reputation, all three) must hold in addition. The operative quote overlaps law-5.1's condition: the same words fix both the case and the restricted class."
+    }
+  ]
+}

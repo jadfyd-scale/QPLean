@@ -1,0 +1,27 @@
+{
+  "file": "law-025.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-25.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body to terminate on death (personality a consideration), bankruptcy or insolvency, or dissolution; logic any; 'the law' in ¶1.3 to 'words': right. Split from ¶1.4 because only ¶1.4 carries a procedure is sound."
+    },
+    {
+      "id": "law-25.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to terminate for public interest by reasoned Head decision on Committee recommendation: right; 'reasoned' correctly placed on the decision, not the recommendation."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 25 ¶1.4 (termination in the public interest) is silent on compensation to the contractor, release of the performance bond and payment for work done.",
+    "Art. 25 ¶1.1 to ¶1.3 name no decision-maker or procedure, unlike ¶1.4 and Art. 22 ¶2."
+  ]
+}

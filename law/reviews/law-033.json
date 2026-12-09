@@ -1,0 +1,43 @@
+{
+  "file": "law-033.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-33.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يُحظر على موظفي الجهة الحكومية ممن يتولون مهام … تتعلق بالتعاقدات … أن يكون لأي منهم مصلحة مباشرة أو غير مباشرة: prohibition, class condition quoted. Right."
+    },
+    {
+      "id": "law-33.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "كما لا يجوز لأي منهم أن يكون شريكاً لأحد المناقصين أو المزايدين أو وكيلاً عنه أو عضواً في مجلس إدارته أو موظفاً لديه: prohibition, same class, refers law-33.1 for لأي منهم. Right."
+    },
+    {
+      "id": "law-33.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجب عليهم في هذه الحالة التصريح بأي مصلحة: duty; the note's reading of في هذه الحالة as 'being such employees' is the sensible one and the ambiguity is flagged. Refers law-33.1 right."
+    },
+    {
+      "id": "law-33.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويُستثنى من ذلك، في حالة الضرورة: the text relieves directly, so exemption is right. The three conditions (necessity, no part in the procedure, work not within or an extension of the job) are cumulative: logic all right. Exception to law-33.1 right; whether it also lifts law-33.2 is properly left open."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 33 ¶1 'في هذه الحالة' has no clear antecedent; to whom and when the declaration is made is not said.",
+    "Art. 33 ¶2: who judges 'necessity' is not said."
+  ]
+}

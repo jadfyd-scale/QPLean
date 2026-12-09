@@ -1,0 +1,20 @@
+{
+  "file": "reg-079.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-79.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Government Body to pay the price after final receipt and once the listed documents are complete; ¶1.1–¶1.4 as all-conditions with each case-limited document carrying its own case inside the quote; refers reg-76.5. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1.4 شهادة منشأة (an establishment's certificate) where شهادة منشأ (certificate of origin) is meant.",
+    "Payment of the price after final receipt (Art. 79) is not reconciled with progress payments on works performed (reg-74.2).",
+    "No period for payment is set, and the text does not say who must submit the documents (the contractor, by implication)."
+  ]
+}

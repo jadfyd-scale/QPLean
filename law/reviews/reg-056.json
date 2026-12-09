@@ -1,0 +1,60 @@
+{
+  "file": "reg-056.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-56.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head to decide two-stage contracting on a reasoned Committee recommendation, steps in order; no conditions attached by this text; no override words, so no edge. Right (restates law-2.2; the grounds are in law-4.1)."
+    },
+    {
+      "id": "reg-56.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى as a duty of the Committee; contents of the initial bids are what is requested, correctly kept in the statement. Typo تتضن noted. Right."
+    },
+    {
+      "id": "reg-56.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب: the announcement must include evaluation criteria; Committee as actor noted. Right."
+    },
+    {
+      "id": "reg-56.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive تُسلم as a duty, Competent Department as actor inferred and noted. Right."
+    },
+    {
+      "id": "reg-56.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Permission of the recipient of the documents (a private party) to make enquiries within the period set by the documents; bound unstated, no start, correctly. Right."
+    },
+    {
+      "id": "reg-56.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب على الإدارة المختصة: duty to notify the Committee and all bidders of the answers فور الانتهاء منها (unstated bound, from completion); refers edge to reg-56.5 right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The article does not say who answers the enquiries or by when; ¶4 only governs notification of answers.",
+    "Arabic typo تتضن for تتضمن in ¶2.",
+    "Silent on whether second-stage documents (reg-58 ¶1) carry a price."
+  ]
+}

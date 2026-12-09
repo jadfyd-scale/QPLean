@@ -1,0 +1,77 @@
+{
+  "article": "reg-37",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-37.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Bids must be submitted within the time fixed in the tender announcement.",
+      "quote": "تُقدم العطاءات خلال الوقت المُحدد بالإعلان",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "خلال الوقت المُحدد بالإعلان"
+        }
+      ],
+      "note": "The time is set by the announcement, not by the text, so the period has no figure; its start is not stated either."
+    },
+    {
+      "id": "reg-37.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "A bid must be signed by the bidder, on the bid form prepared by the Government Body and the bills of quantities attached to it.",
+      "quote": "موقعة من أصحابها، على نموذج العطاء المُعد من الجهة الحكومية وجداول الكميات المُرفقة به",
+      "note": "A requirement of form, split from reg-37.1. It presupposes that the Government Body prepares the bid form and bills of quantities, but does not itself command it."
+    },
+    {
+      "id": "reg-37.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "A bid must be placed in closed envelopes bearing the tender's subject, its number and the closing date for bids.",
+      "quote": "وموضوعة داخل مظاريف مُغلقة، ومُدوناً عليها موضوع المناقصة ورقمها وآخر مرعد لتقديم العطاءات",
+      "note": "The Arabic has the typo مرعد for موعد (deadline). Electronic submission under reg-38.3 displaces the envelope requirement in practice; this paragraph, though amended in 2022, does not say so."
+    },
+    {
+      "id": "reg-37.4",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "bidder",
+      "statement": "The envelopes must bear no indication of who the bidder is.",
+      "quote": "دون أي إشارة إلى مُقدم العطاء",
+      "note": "عليها (on them) refers to the envelopes, so the anonymity is of the envelope's outside. The bidder hands the envelope in in person and the secretary records its delivery (¶2), so anonymity is only against identification at opening."
+    },
+    {
+      "id": "reg-37.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The bidder or its representative places the envelopes in the place set aside for receiving bids, once the secretary has signed each envelope and recorded the date and time of delivery.",
+      "quote": "ويتولى مُقدم العطاء أو مندوبه وضع المظاريف في المكان المُعَد لهذا الغرض",
+      "conditions": [
+        {
+          "quote": "بعد توقيع أمين السر على كل مظروف وتسجيل تاريخ التسليم ووقته"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-38.1",
+          "quote": "في المكان المُعَد لهذا الغرض"
+        }
+      ]
+    },
+    {
+      "id": "reg-37.6",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committeeSecretary",
+      "statement": "The secretary signs each envelope and records the date and time of its delivery.",
+      "quote": "توقيع أمين السر على كل مظروف وتسجيل تاريخ التسليم ووقته",
+      "note": "أمين السر is unqualified; read as the Committee's secretary, who receives bids. The English 'secretary' is right."
+    }
+  ]
+}

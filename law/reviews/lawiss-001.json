@@ -1,0 +1,16 @@
+{
+  "file": "lawiss-001.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "lawiss-1.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يُعمل بأحكام … المرفق: application of the attached Law, scope, actor instrument. Right; the note's pointers to lawiss-5.2 (date) and lawiss-2.1 (addressees) are correct."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

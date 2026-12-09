@@ -1,0 +1,36 @@
+{
+  "article": "law-35",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-35.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The Government Body must announce the final decisions made under this Law and the Regulation, including decisions to accept, exclude or award bids or to cancel a tender, on the Unified State Procurement Website, within two working days of the decision's approval by the Committee or the Head, as the case may be, under the controls set by the Regulation.",
+      "quote": "يجب على الجهة الحكومية إعلان القرارات النهائية الصادرة وفقاً لأحكام هذا القانون واللائحة، بما في ذلك القرارات المتعلقة بقبول، أو استبعاد، أو ترسية العطاءات أو إلغاء المناقصة",
+      "periods": [
+        {
+          "n": 2,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the decision is approved by the Committee or the Head, as the case may be",
+          "quote": "خلال يومي عمل من تاريخ اعتماد القرار من اللجنة أو الرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.1",
+          "quote": "ويكون الإعلان على الموقع الإلكتروني الموحد لمشتريات الدولة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-45.1",
+          "quote": "وفقاً للضوابط التي تحددها اللائحة"
+        }
+      ],
+      "note": "The website (a manner, not a condition) is established by Reg Art. 107 ¶1 (reg-107.1). Reg Art. 45 (2022, reg-45.1) lists acceptance, award and cancellation but not exclusion, and sets no period: the Law's text (2024) is wider and stricter. 'Final' decisions is undefined."
+    }
+  ]
+}

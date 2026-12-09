@@ -1,0 +1,60 @@
+{
+  "file": "reg-033.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-33.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجب on the tender conditions and draft contracts; Competent Department as actor is a stated inference and acceptable (the Government Body is an equally good reading). Non-Qatari company, works or services inside the State, consultancy excluded (logic all), >=30% of total contract value, both without-prejudice clauses as 'words' edges: right. Minor: the statement's 'international agreements' glosses الاتفاقيات التي تلتزم بها الدولة (agreements the State is bound by); not wrong, but 'binding on the State' is closer."
+    },
+    {
+      "id": "reg-33.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "What the percentage counts, as a definition referring to reg-33.1: right. Whether محلياً qualifies raw materials too is a fair open point."
+    },
+    {
+      "id": "reg-33.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the non-Qatari contractor to submit local contracts/invoices before payment: right. 'Before payment' as an unstated-bound time, no start: consistent with the guide. Functional refers edge harmless."
+    },
+    {
+      "id": "reg-33.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Nominal 'تكون الأولوية' read as a duty on the contractor that picks local suppliers: acceptable and stated. Whether it is three classes (small, medium, environmentally friendly) or SMEs that are environmentally friendly is not fixed by the statement; the Arabic reads naturally as three classes joined by و."
+    },
+    {
+      "id": "reg-33.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power with Minister's reasoned recommendation then Prime Minister approval, grounds as 'any' (أو): right. PM as actor, being the approving authority under an impersonal يجوز, is acceptable."
+    },
+    {
+      "id": "reg-33.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Second object of the same يجوز; exemption of a contract wholly or in part; functional exception edge to reg-33.1: right. Grounds extended to both objects is the natural reading."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 reaches only contracts 'to execute works or provide services' (تنفيذ أعمال أو تقديم خدمات), not supply of Items (الأصناف), while ¶2 and ¶3 speak of Items: whether pure supply contracts with non-Qatari companies carry the 30% clause is unclear.",
+    "'Local company' (شركات محلية) and 'environmentally friendly projects' are undefined; no measure of the ¶3 priority.",
+    "English 'privacy' for خصوصية (specificity) in ¶3; typo الأسوق for الأسواق in ¶1."
+  ]
+}

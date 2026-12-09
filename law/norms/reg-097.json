@@ -1,0 +1,67 @@
+{
+  "article": "reg-97",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-97.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department is the body competent for contractor classification, with the competences listed in ¶1.1 to ¶1.4.",
+      "quote": "تختص الإدارة، فيما يتعلق بتصنيف المقاولين، بما يلي",
+      "edges": [
+        {"kind": "refers", "target": "reg-97.2", "quote": "بما يلي"},
+        {"kind": "refers", "target": "reg-97.4", "quote": "بما يلي"},
+        {"kind": "refers", "target": "reg-97.5", "quote": "بما يلي"},
+        {"kind": "refers", "target": "reg-97.6", "quote": "بما يلي"}
+      ],
+      "note": "The chapeau confers the competence; each item is encoded as its own norm, since list items here are competences, not conditions."
+    },
+    {
+      "id": "reg-97.2",
+      "at": "¶1.1",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department prepares the contractor classification system for all specialisations.",
+      "quote": "إعداد نظام التصنيف للمقاولين في كافة التخصصات"
+    },
+    {
+      "id": "reg-97.3",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The classification system must include: evaluation elements; points; point-distribution tables; the criteria, conditions and mechanism of classification; contractor data; and the procedures for evaluating applications.",
+      "quote": "ويتعين أن يشتمل على ما يلي: • عناصر التقييم. • النقاط. • جداول توزيع النقاط. • المحددات والشروط وآلية التصنيف. • بيانات المقاول. • إجراءات تقييم الطلبات",
+      "edges": [
+        {"kind": "refers", "target": "reg-97.2", "quote": "أن يشتمل"}
+      ],
+      "note": "The list does not include contractor performance, although reg-98 ¶1.3 aims to link performance to the classification system."
+    },
+    {
+      "id": "reg-97.4",
+      "at": "¶1.2",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department studies and evaluates the data and information submitted by contractors applying for classification.",
+      "quote": "دراسة وتقييم البيانات والمعلومات المقدمة من المقاولين الذين يتقدمون بطلباتهم للتصنيف"
+    },
+    {
+      "id": "reg-97.5",
+      "at": "¶1.3",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department examines and studies contractors' applications to be upgraded to higher categories or to add new specialisations to theirs.",
+      "quote": "بحث ودراسة طلبات المقاولين بتعديل تصنيفهم إلى فئات أعلى أو إضافة تخصصات جديدة إلى تخصصاتهم",
+      "note": "Speaks only of upgrades (إلى فئات أعلى); no item covers downgrading."
+    },
+    {
+      "id": "reg-97.6",
+      "at": "¶1.4",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department carries out the studies needed to add new specialisations to the existing ones.",
+      "quote": "إجراء الدراسات المطلوبة لإضافة تخصصات جديدة إلى التخصصات القائمة",
+      "note": "The decision creating a new specialisation is the Department's under reg-99 ¶1.5."
+    }
+  ]
+}

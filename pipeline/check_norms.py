@@ -22,7 +22,7 @@ import norms as N  # noqa: E402
 FITS = {
     "may": {"permission", "power", "exemption", "scope", "gate", "penalty", "definition"},
     "mayNot": {"prohibition", "exemption", "gate"},
-    "must": {"duty", "penalty", "gate", "definition"},
+    "must": {"duty", "penalty", "gate", "definition", "liability"},
 }
 EDGE_OF = {"exception": "exception", "subjectTo": "subjectTo", "withoutPrejudice": "withoutPrejudice",
            "notwithstanding": "notwithstanding", "unless": "unless"}
@@ -33,6 +33,7 @@ def rx(p):
 
 
 MAY, MUST, FORBID, NEG = rx(r"[وف]?(?:يجوز|جاز)"), rx(r"[وف]?(?:يجب|وجب|يتعين|يلتزم|تلتزم)"), rx(r"[وف]?(?:يحظر|يُحظر)"), rx(r"[وف]?لا")
+ALA = rx(r"[وف]?ألا")
 ISTITHNA, MA3, RAGHM, MA = rx(r"[وف]?ب?استثناء"), rx(r"[وف]?مع"), rx(r"[وب]?ب?الرغم"), rx(r"[وف]?ما")
 
 
@@ -40,7 +41,7 @@ def classify(prev, w, nxt):
     if MAY.match(w):
         return "mayNot" if NEG.match(prev) else "may"
     if MUST.match(w):
-        return None if NEG.match(prev) else "must"
+        return None if NEG.match(prev) else ("mayNot" if ALA.match(nxt) else "must")
     if FORBID.match(w):
         return "mayNot"
     if ISTITHNA.match(w) and nxt == "من":
@@ -118,7 +119,8 @@ def check_file(path: Path, R, arts, provs, toks) -> int:
 
 def all_spans(r):
     return [r["span"], *r["conditions"], *(s["span"] for s in r["steps"]), *(p["span"] for p in r["periods"]),
-            *(m["span"] for m in r["amounts"]), *(e["span"] for e in r["edges"])]
+            *(m["span"] for m in r["amounts"]), *(e["span"] for e in r["edges"]),
+            *(v["span"] for v in r.get("votes", []))]
 
 
 def _load_one(doc, R):

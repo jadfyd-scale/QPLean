@@ -1,0 +1,122 @@
+{
+  "article": "law-27",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-27.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The winner of an auction must pay the full value of the items, or the instalment due of the rent, as the case may be, under the procedures set by the Regulation.",
+      "quote": "يجب على من ترسو عليه المزايدة، أن يقوم بدفع قيمة الأصناف كاملة أو قيمة القسط المستحق من القيمة الإيجارية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-88.2",
+          "quote": "وفقاً للإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-88.3",
+          "quote": "وفقاً للإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-92.1",
+          "quote": "وفقاً للإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "The auction winner (من ترسو عليه المزايدة) is taken as 'bidder'. The Law fixes no time for payment; the Regulation sets it in two articles: for public auctions, a cash advance (reg-88.2) and the balance within at most 2 working days of award (reg-88.3); for sealed-envelope auctions, full value or the instalment due within 7 working days of notification of award (reg-92.1)."
+    },
+    {
+      "id": "law-27.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "If the auction winner is late in paying without an acceptable excuse, the Head may, on the Committee's recommendation, cancel the award to him.",
+      "quote": "جاز للرئيس، بناءً على توصية اللجنة، إلغاء الترسية عليه",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر من رست عليه المزايدة عن الدفع"
+        },
+        {
+          "quote": "دون عذر مقبول"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناءً على توصية اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "جاز للرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-27.1",
+          "quote": "تأخر من رست عليه المزايدة عن الدفع"
+        }
+      ],
+      "note": "'Late' is measured against no period in the Law (see law-27.1). Who judges the excuse acceptable is not said; the Committee, which recommends, and the Head, who decides, are the natural readers."
+    },
+    {
+      "id": "law-27.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "In the same case, the Head may, on the Committee's recommendation, forfeit the late winner's tender bond or performance bond, as the case may be.",
+      "quote": "ومصادرة التأمين المؤقت أو النهائي بحسب الأحوال",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر من رست عليه المزايدة عن الدفع"
+        },
+        {
+          "quote": "دون عذر مقبول"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناءً على توصية اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "جاز للرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-27.1",
+          "quote": "تأخر من رست عليه المزايدة عن الدفع"
+        }
+      ],
+      "note": "Discretionary (governed by جاز للرئيس, quoted in law-27.2): forfeiture is not automatic. Whether it may be ordered without cancelling the award is not said; the two are joined by 'and'."
+    },
+    {
+      "id": "law-27.4",
+      "at": "¶1",
+      "kind": "saving",
+      "actor": "govBody",
+      "statement": "Cancelling the award and forfeiting the bond do not affect the Government Body's right to claim any further compensation from the late winner.",
+      "quote": "وذلك مع عدم الإخلال بحق الجهة الحكومية في مطالبته بأية تعويضات أخرى",
+      "edges": [
+        {
+          "kind": "withoutPrejudice",
+          "target": "words",
+          "quote": "مع عدم الإخلال بحق الجهة الحكومية في مطالبته بأية تعويضات أخرى"
+        }
+      ],
+      "note": "The right to compensation comes from the general law, not from a provision of this Law, so the edge targets 'words'."
+    }
+  ]
+}

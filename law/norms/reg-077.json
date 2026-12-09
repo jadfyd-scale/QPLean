@@ -1,0 +1,27 @@
+{
+  "article": "reg-77",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-77.1",
+      "at": "¶1",
+      "kind": "liability",
+      "actor": "contractor",
+      "statement": "The contractor is liable for any defect that appears in the contracted items, works or services after final receipt, if the Government Body finds that the defect went undetected at receipt because of the contractor's fraud, because it was a hidden defect, or because of a manufacturing defect.",
+      "quote": "يكون المتعاقد مسؤولاً عن أية عيوب قد تظهر في الأصناف أو مقاولات الأعمال أو الخدمات موضوع العقد، بعد الاستلام النهائي",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "كان نتيجة لغش من المتعاقد"},
+        {"quote": "أو لكونها عيوباً خفية"},
+        {"quote": "أو لعيب في التصنيع"}
+      ],
+      "steps": [
+        {"kind": "decision", "by": "govBody", "quote": "إذا تبين للجهة الحكومية أن عدم اكتشاف هذه العيوب عند الاستلام"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-76.5", "quote": "بعد الاستلام النهائي"}
+      ],
+      "note": "The condition is nested: the Government Body must find (all) that non-detection was due to one of three causes (any). The schema has only flat all/any, so the three causes are the 'any' conditions and the Government Body's finding (تبين للجهة الحكومية) is recorded as a decision step. The text sets no period after final receipt within which the defect must appear or be claimed, and does not say what the liability entails (repair, replacement, compensation). 'Manufacturing defect' fits items more than works or services."
+    }
+  ]
+}

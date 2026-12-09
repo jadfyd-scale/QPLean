@@ -1,0 +1,232 @@
+{
+  "article": "reg-7",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-7.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where the technical nature of a case requires bids to be evaluated by points, the tender conditions must set out the evaluation elements and bases, the details and bases for obtaining points, the evaluation points and the minimum technical acceptance level for each element, after the Committee has approved them.",
+      "quote": "يجب في الحالات التي تتطلب الطبيعة الفنية فيها تقييم العطاءات بنظام النقاط، أن تتضمن شروط الطرح عناصر وأسس التقييم وتفاصيل وأسس الحصول على النقاط، وتحديد نقاط التقييم والحد الأدنى للقبول الفني لكل عنصر",
+      "conditions": [
+        {
+          "quote": "في الحالات التي تتطلب الطبيعة الفنية فيها تقييم العطاءات بنظام النقاط"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "committee",
+          "quote": "بعد موافقة اللجنة عليها"
+        }
+      ],
+      "note": "The grammatical subject is the tender conditions; the Competent Department, which sets the points (¶2) and prepares the documents (Reg Art. 8 ¶2), is taken as actor. Who decides that a case's technical nature requires points evaluation is not stated."
+    },
+    {
+      "id": "reg-7.2",
+      "at": "¶1.1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One of the principal evaluation elements is the length of experience in the field of the required work.",
+      "quote": "مدة الخبرة في المجال المطلوب تنفيذه",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ],
+      "note": "Items ¶1.1–¶1.6 are listed as 'the most important' elements (وأهم هذه العناصر), not as a closed or mandatory list; each is encoded as a definition of a principal element. Whether every points evaluation must use all of them is not stated."
+    },
+    {
+      "id": "reg-7.3",
+      "at": "¶1.2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One of the principal evaluation elements is the technical and administrative staff permanently employed by the bidder.",
+      "quote": "الكوادر الفنية والإدارية العاملة لدى مقدم العطاء بشكل دائم",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-7.4",
+      "at": "¶1.3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One of the principal evaluation elements is the projects successfully completed, and the value of the largest project.",
+      "quote": "المشروعات التي تم تنفيذها بنجاح، وقيمة أعلى مشروع",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-7.5",
+      "at": "¶1.4",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One of the principal evaluation elements is the licences to practise specialised technical work.",
+      "quote": "رخص مزاولة الأعمال الفنية ذات الطبيعة التخصصية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-7.6",
+      "at": "¶1.5",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One of the principal evaluation elements is the bidder's financial capacity, shown by an audited balance sheet.",
+      "quote": "المقدرة المالية لمقدم العطاء من خلال ميزانية مدققة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ],
+      "note": "ميزانية مدققة is an audited balance sheet (English 'audited budget')."
+    },
+    {
+      "id": "reg-7.7",
+      "at": "¶1.6",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "One of the principal evaluation elements is the equipment, machinery and devices available to the bidder and necessary to carry out the required work.",
+      "quote": "المعدات والآلات والأجهزة المتوفرة لدى مقدم العطاء، والضرورية لإنجاز العمل المطلوب",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-7.8",
+      "at": "¶1.7",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may add as an evaluation element any data or information it deems necessary.",
+      "quote": "أية بيانات أو معلومات ترى الجهة الحكومية ضرورتها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "at": "¶1",
+          "quote": "وأهم هذه العناصر ما يلي"
+        }
+      ],
+      "note": "An open item: it leaves the Government Body free to add elements, so a power rather than a definition. The added elements remain subject to the Committee's approval under reg-7.1."
+    },
+    {
+      "id": "reg-7.9",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department, in coordination with the Requesting Department, assigns points to each element according to the nature and importance of the tender's subject.",
+      "quote": "وتتولى الإدارة المختصة، بالتنسيق مع الإدارة الطالبة، وضع نقاط لكل عنصر وفقاً لطبيعة موضوع المناقصة وأهميتها",
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "requestingDept",
+          "quote": "بالتنسيق مع الإدارة الطالبة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "quote": "لكل عنصر"
+        }
+      ],
+      "note": "'According to the nature and importance of the subject' is the measure for assigning points (a manner), not a reference to a provision. The points so assigned are those the Committee approves under reg-7.1."
+    },
+    {
+      "id": "reg-7.10",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In a points evaluation, the tender is awarded to the lowest-priced bid that meets the minimum technical acceptance level.",
+      "quote": "وتتم الترسية على العطاء الأقل سعراً، الذي يتوافر فيه الحد الأدنى للقبول الفني",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "quote": "الحد الأدنى للقبول الفني"
+        }
+      ],
+      "note": "Passive (تتم الترسية); the Committee, which applies the award rule and recommends award (its recommendation being approved by the Head under the Law), is taken as actor. The technical minimum is a threshold (pass/fail) here; price alone ranks the bids that pass. Unlike ¶4, ¶3 sets no price ceiling against the estimated value."
+    },
+    {
+      "id": "reg-7.11",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "A points evaluation may instead combine technical and financial points into a single joint score.",
+      "quote": "ويجوز أن يكون التقييم بالنقاط على أساس احتساب النقاط المشتركة للقبول الفني والمالي معاً",
+      "note": "Impersonal (يجوز أن يكون التقييم); the Competent Department, which sets the evaluation bases in the tender conditions (reg-7.1), is taken as actor, subject to the Committee's approval there. The text does not say who chooses between the ¶3 and ¶4 methods, nor how technical and financial points are weighted."
+    },
+    {
+      "id": "reg-7.12",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Where the joint evaluation is used, the tender is awarded to the bid with the highest joint score, provided its price is within the estimated value or the limit the Committee accepts.",
+      "quote": "تتم الترسية على العطاء الحاصل على أعلى النقاط في التقييم المشترك",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "وفي هذه الحالة"
+        },
+        {
+          "quote": "بشرط أن يكون السعر المقدم منه في حدود القيمة التقديرية أو الحد الذي تقبله اللجنة"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the bid price: a ceiling equal to the estimated value, or a limit the Committee accepts",
+          "quote": "في حدود القيمة التقديرية أو الحد الذي تقبله اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-7.11",
+          "quote": "وفي هذه الحالة"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-7.10",
+          "quote": "تتم الترسية على العطاء الحاصل على أعلى النقاط في التقييم المشترك"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-10.1",
+          "quote": "القيمة التقديرية"
+        }
+      ],
+      "note": "Passive; actor as in reg-7.10 (the Committee recommends award; the Head approves). The exception to reg-7.10 is functional (no استثناء word): under the joint method the highest joint score, not the lowest price, wins. The ceiling has no figure of its own; 'or the limit the Committee accepts' lets the Committee go above the estimated value with no stated cap. The text does not say what happens if the highest-scoring bid is over the limit (move to the next bid, or cancel)."
+    }
+  ]
+}

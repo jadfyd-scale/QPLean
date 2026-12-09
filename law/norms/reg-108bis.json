@@ -61,11 +61,11 @@
       "edges": [
         {
           "kind": "exception",
-          "target": "reg-25",
+          "target": "reg-8.3",
           "quote": "من سداد قيمة وثائق المناقصات"
         }
       ],
-      "note": "قيمتها is read as the tender's value, not the documents' (the English agrees). Functional exception to the price of tender documents set in the announcement (reg-25 ¶1.4, not encoded). No nationality requirement."
+      "note": "قيمتها is read as the tender's value, not the documents' (the English agrees). Functional exception to the price of tender documents set in the announcement (reg-8.3, the duty to pay the documents' price before they are delivered; the price itself is fixed under reg-25.6). No nationality requirement."
     },
     {
       "id": "reg-108bis.3",
@@ -86,11 +86,11 @@
       "edges": [
         {
           "kind": "exception",
-          "target": "reg-105",
+          "target": "law-36.2",
           "quote": "نصف قيمة الرسم المُقرر للتصنيف"
         }
       ],
-      "note": "A partial relief granted by the text itself, so an exemption, though phrased as what they pay (تدفع). Medium-sized companies are not included. No tender-value limit (classification is not tender-specific). Functional exception to the prescribed fee (reg-105 ¶1; the fee itself is set under law-36 ¶2). The actor is a classification applicant rather than a bidder in a tender; 'bidder' is the nearest listed actor. The English for ¶3 also carries the text of ¶4."
+      "note": "A partial relief granted by the text itself, so an exemption, though phrased as what they pay (تدفع). Medium-sized companies are not included. No tender-value limit (classification is not tender-specific). Functional exception to the prescribed fee (law-36.2, the Minister's fee; reg-105.1 issues the certificate once it is paid). The actor is a classification applicant rather than a bidder in a tender; 'bidder' is the nearest listed actor. The English for ¶3 also carries the text of ¶4."
     },
     {
       "id": "reg-108bis.4",

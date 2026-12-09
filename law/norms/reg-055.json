@@ -1,0 +1,160 @@
+{
+  "article": "reg-55",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-55.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Subject to Law Art. 31, the concerned Government Body, on the Department's proposal, collects information on the standard and commonly used goods and services of Government Bodies.",
+      "quote": "تقوم الجهة الحكومية المعنية، بناء على اقتراح الإدارة، بجمع المعلومات عن السلع والخدمات النمطية وشائعة الاستعمال لدى الجهات الحكومية",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناء على اقتراح الإدارة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "law-31",
+          "quote": "مع مراعاة حكم المادة (31) من القانون"
+        }
+      ],
+      "note": "Present-tense command (تقوم), so a duty. 'The concerned Government Body' (الجهة الحكومية المعنية) is not identified; it may mean the body leading the collective purchase or each body for its own needs. Law Art. 31 lets government bodies contract among themselves outside the Law's procedures and act for one another with each Head's approval. The subjectTo edge keeps the article key law-31: the text names «حكم المادة (31) من القانون» as a whole."
+    },
+    {
+      "id": "reg-55.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Subject to Law Art. 31, the concerned Government Body, on the Department's proposal, standardises the specifications of those goods and services.",
+      "quote": "وتوحيد مواصفات تلك السلع والخدمات",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناء على اقتراح الإدارة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "law-31",
+          "quote": "مع مراعاة حكم المادة (31) من القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-55.1",
+          "quote": "تلك السلع والخدمات"
+        }
+      ],
+      "note": "Split from reg-55.1: same command (تقوم … بـ), a second act. The subjectTo edge keeps the article key law-31: the text names «حكم المادة (31) من القانون» as a whole."
+    },
+    {
+      "id": "reg-55.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "With the approval of the Head of each body concerned and on the Department's proposal, one Government Body may act for other Government Bodies in concluding a collective purchase contract for the supply of items or services from one or more sources, to obtain the best prices.",
+      "quote": "ويجوز بموافقة الرئيس في كل جهة، أن تنوب إحدى الجهات الحكومية عن جهات حكومية أخرى، بناءً على اقتراح الإدارة، في إبرام عقد شراء جماعي",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناءً على اقتراح الإدارة"
+        },
+        {
+          "kind": "approval",
+          "by": "head",
+          "quote": "بموافقة الرئيس في كل جهة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-31.2",
+          "quote": "أن تنوب إحدى الجهات الحكومية عن جهات حكومية أخرى"
+        }
+      ],
+      "note": "'In each body' requires the Head of every participating body to approve, as in Law Art. 31 ¶2, which this paragraph applies; the refers edge is functional (the text cites Art. 31 only in ¶1). 'From one or more sources' and 'to obtain the best prices' are the manner and purpose, in the statement. Collective purchase is limited to items and services; works are not mentioned, though ¶1 and Art. 53 cover works elsewhere."
+    },
+    {
+      "id": "reg-55.4",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "ministry",
+      "statement": "With the Minister's approval and on the Department's proposal, a collective purchase contract may be concluded for the supply of items or services to more than one Government Body.",
+      "quote": "ويجوز بموافقة الوزير، بناءً على اقتراح الإدارة، إبرام عقد شراء جماعي، للتعاقد على توريد أصناف أو أداء خدمات لأكثر من جهة حكومية",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناءً على اقتراح الإدارة"
+        },
+        {
+          "kind": "approval",
+          "by": "minister",
+          "quote": "بموافقة الوزير"
+        }
+      ],
+      "note": "Impersonal (يجوز … إبرام); no party is named as concluding the contract. The Ministry, whose Department proposes and whose Minister approves, is taken as actor; it could also be a Government Body. Unlike ¶2, no Head's approval of the bodies served is required."
+    },
+    {
+      "id": "reg-55.5",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The Competent Department of each body, in coordination with its Requesting Department, may buy directly from sources contracted through collective purchase, without referring to the Committee, provided the body has the funds available at the contract prices.",
+      "quote": "ويكون للإدارة المختصة بالتنسيق مع الإدارة الطالبة في كل جهة، الشراء بشكل مباشر من المصادر التي تم التعاقد معها بطريق الشراء الجماعي، دون العرض على اللجنة",
+      "conditions": [
+        {
+          "quote": "بشرط توفر الاعتماد المالي لدى تلك الجهة وفقاً لأسعار العقد"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "requestingDept",
+          "quote": "بالتنسيق مع الإدارة الطالبة في كل جهة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-55.3",
+          "quote": "المصادر التي تم التعاقد معها بطريق الشراء الجماعي"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-55.4",
+          "quote": "المصادر التي تم التعاقد معها بطريق الشراء الجماعي"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-11.2",
+          "quote": "دون العرض على اللجنة"
+        }
+      ],
+      "note": "يكون للإدارة: a power. Functional exception (no استثناء word) to the Committee's competence to conduct contracting (Reg Art. 11 ¶1.1, reg-11.2), which includes direct agreements. No value ceiling is set for these direct purchases."
+    },
+    {
+      "id": "reg-55.6",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department, after the Minister's approval, sets the controls and procedures for collective purchase.",
+      "quote": "وتُحدد الإدارة بعد موافقة الوزير، ضوابط وإجراءات الشراء الجماعي",
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "minister",
+          "quote": "بعد موافقة الوزير"
+        }
+      ],
+      "note": "Present-tense command (تُحدد), so a duty, as in reg-81.11."
+    }
+  ]
+}

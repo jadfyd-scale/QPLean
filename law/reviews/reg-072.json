@@ -1,0 +1,69 @@
+{
+  "file": "reg-072.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-72.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يكون تسليم الأصناف في المواعيد والأماكن المبينة بجدول الكميات: duty, contractor (passive, noted); refers edges to the five items for وفقاً لما يلي. Right."
+    },
+    {
+      "id": "reg-72.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "FOB: bid price must include carriage onto the ship; bidder, duty, condition right."
+    },
+    {
+      "id": "reg-72.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Arrival port: price must include freight; condition right; F&C/C&F difference noted."
+    },
+    {
+      "id": "reg-72.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "CIF: price must include, beyond carriage onto the ship and freight, insurance. Right."
+    },
+    {
+      "id": "reg-72.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "DDP at the Government Body's stores: price inclusive of all costs to the delivery site in the contract, with the listed items. Right."
+    },
+    {
+      "id": "reg-72.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز أن يكون توريد الأصناف بأي طريقة تسليم أخرى read as a power of the Competent Department, which sets the bill of quantities and tender conditions: defensible and noted. INCOTERMS as 'words'. Right."
+    },
+    {
+      "id": "reg-72.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وفي جميع الأحوال، لا تتحمل الإدارة المختصة أية مبالغ إضافية …: negative liability, Competent Department as named in the Arabic. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1.2 labels arrival-port delivery (F&C); the English has (C&F) and the Incoterm is CFR: the Arabic abbreviation is inverted.",
+    "¶2 names the Competent Department as the party that bears no extra amount, while the paying party in this Part is the Government Body (reg-79).",
+    "¶2 'in all cases' sits badly with ¶1.5: under other Incoterms (EXW, FCA, FOB itself) the buyer necessarily bears carriage or insurance beyond the seller's price; read literally ¶2 forbids that, and ¶1.5 says nothing about what the price must include.",
+    "¶2 'the total value agreed in the contract' does not reserve variations under reg-81 or remeasurement under reg-74."
+  ]
+}

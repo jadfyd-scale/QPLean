@@ -1,0 +1,124 @@
+{
+  "file": "reg-025.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-25.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Chapeau duty carrying يجب; contents split into reg-25.2–25.14 (items are contents, not conditions): right. Committee as actor follows reg-24.1 and is noted."
+    },
+    {
+      "id": "reg-25.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Tender number and subject. Right."
+    },
+    {
+      "id": "reg-25.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Brief statement of items, works or services. Right."
+    },
+    {
+      "id": "reg-25.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Body from which documents are obtained. Right."
+    },
+    {
+      "id": "reg-25.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Price of a copy, as fixed by the Competent Department; refers to reg-25.6. Right."
+    },
+    {
+      "id": "reg-25.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty (the price must appear in every announcement, only the figure is left): consistent with the guide's duty/power test. Unit qar with bound unstated is a loader constraint, disclosed; not a substantive error. Right."
+    },
+    {
+      "id": "reg-25.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "One or two envelopes; refers to reg-27.1 and reg-27.6 correctly. Right; the omission of the technical-envelope-only system is a drafting point (below)."
+    },
+    {
+      "id": "reg-25.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Body receiving bids and the deadline; functional edge to the minimum submission period reg-29.1 is correct. Right."
+    },
+    {
+      "id": "reg-25.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Enquiry period, no figure (bound unstated). Right."
+    },
+    {
+      "id": "reg-25.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Envelope-opening date. Right."
+    },
+    {
+      "id": "reg-25.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Bond amount and validity; functional edges to reg-18.2 and reg-19.2 right (reg-18.5 for per-item bonds would also fit, optional). Right."
+    },
+    {
+      "id": "reg-25.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Bid validity; functional edge to reg-26.1 right. Right."
+    },
+    {
+      "id": "reg-25.13",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Performance bond and its validity; edge to reg-21.1 right. A parallel functional edge for the validity (reg-21.5, retention until final performance) would mirror reg-25.11; optional. Right."
+    },
+    {
+      "id": "reg-25.14",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Kind, statement (Government Body's right, during the contract, after the Committee's approval) and conditions right. Edges wrong: the text says وفقاً لأحكام القانون وهذه اللائحة, the Law and the Regulation as a whole. Either target 'words' (as reg-24.1 does for the same kind of phrase), or, if functional targets are wanted, cover the whole regime: law-18.1 (the Law's variation power), reg-81.1, and also reg-81.4 (increase above 20%) and reg-81.5 (decrease above 20%, by the Government Body). reg-81.1 alone is too narrow and omits the Law."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1.5 lists only one- or two-envelope systems; Reg Art. 27 ¶4 adds a technical-envelope-only system that the announcement list does not mention.",
+    "¶1.12 says the Government Body may vary quantities 'after the Committee's approval'; Law Art. 18 ¶1 and Reg Art. 81 ¶1 give the power to the Head on the Committee's recommendation (and Reg Art. 81 ¶3 to the Government Body for decreases above 20%). The announcement clause misdescribes the actor and the step.",
+    "¶1.9 requires the bond amount in every announcement; nothing says what is stated where the bond is waived under Reg Art. 18 ¶3."
+  ]
+}

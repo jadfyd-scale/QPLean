@@ -1,0 +1,141 @@
+{
+  "article": "reg-95",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-95.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The auction winner must take delivery of all the items sold within the period set in the auction documents.",
+      "quote": "يجب على من ترسو عليه المزايدة، تسلم الأصناف المباعة كاملة",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "خلال المدة المحددة في مستندات المزايدة"
+        }
+      ],
+      "note": "The period is left to the auction documents; the text gives no figure and no start. Actor: the auction winner ('bidder')."
+    },
+    {
+      "id": "reg-95.2",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "If the winner is late in taking delivery without an acceptable excuse, it must pay storage charges of 1% of the value of the items not yet taken for each day of delay, for at most fifteen days.",
+      "quote": "وجب عليه أن يدفع مصروفات تخزين بنسبة (1%) واحد في المائة من قيمة الأصناف التي لم يتسلمها عن كل يوم تأخير",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر دون عذر مقبول"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 1,
+          "unit": "percent",
+          "bound": "exactly",
+          "of": "the value of the items not taken, for each day of delay",
+          "quote": "بنسبة (1%) واحد في المائة من قيمة الأصناف التي لم يتسلمها"
+        }
+      ],
+      "periods": [
+        {
+          "n": 15,
+          "unit": "days",
+          "bound": "atMost",
+          "from": "the end of the delivery period set in the auction documents",
+          "quote": "وبحد أقصى خمسة عشر يوماً"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-95.1",
+          "quote": "تأخر"
+        }
+      ],
+      "note": "Called storage charges (مصروفات تخزين) but fixed at a flat rate regardless of actual cost, and triggered by breach: encoded as a penalty (it could be read as liability). Fifteen calendar days (يوماً), so at most 15% in all. 'From' is the end of the delivery period, since delay is counted from it. The text does not say who collects the charge."
+    },
+    {
+      "id": "reg-95.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "After the fifteen days, the items are sold by auction at the defaulting winner's expense.",
+      "quote": "يتم بعدها بيع الأصناف بالمزايدة على حسابه",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر دون عذر مقبول"
+        }
+      ],
+      "periods": [
+        {
+          "n": 15,
+          "unit": "days",
+          "bound": "atLeast",
+          "from": "the end of the delivery period set in the auction documents",
+          "quote": "خمسة عشر يوماً يتم بعدها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-95.2",
+          "quote": "بعدها"
+        }
+      ],
+      "note": "Passive (يتم بيع): the resale is mandatory as worded and the text does not name who conducts it; the winner, who bears the consequence, is the actor. The text does not say whether the resale is subject to the basic value (law-26 ¶4)."
+    },
+    {
+      "id": "reg-95.4",
+      "at": "¶2",
+      "kind": "liability",
+      "actor": "bidder",
+      "statement": "On such a resale, the defaulting winner bears the shortfall in price, the storage charges, and administrative charges of 10% of the new sale price.",
+      "quote": "يتم تحميله قيمة النقص في الثمن، ومصروفات التخزين، والمصروفات الإدارية",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the shortfall of the new sale price below the price awarded to the defaulting winner",
+          "quote": "قيمة النقص في الثمن"
+        },
+        {
+          "value": 10,
+          "unit": "percent",
+          "bound": "exactly",
+          "of": "the new sale price (administrative charges)",
+          "quote": "بواقع (10%) عشرة في المائة من قيمة ثمن البيع الجديد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-95.3",
+          "quote": "وفي هذه الحالة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-95.2",
+          "quote": "ومصروفات التخزين"
+        }
+      ],
+      "note": "The 10% is read as fixing the administrative charges only (بواقع follows المصروفات الإدارية). Storage charges are those of reg-95.2."
+    },
+    {
+      "id": "reg-95.5",
+      "at": "¶2",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "Any increase obtained in the price on the resale is not returned to the defaulting winner.",
+      "quote": "ولا يرد له أي زيادة تكون قد تحققت في ثمن البيع",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-95.3",
+          "quote": "وفي هذه الحالة"
+        }
+      ],
+      "note": "The winner forfeits any surplus; the text does not say whether a surplus is first set off against the storage and administrative charges."
+    }
+  ]
+}

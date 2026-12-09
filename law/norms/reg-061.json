@@ -1,0 +1,118 @@
+{
+  "article": "reg-61",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-61.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {
+        "other": "qualification applicant"
+      },
+      "statement": "The qualification documents must contain the data and information on the companies wishing to qualify listed in ¶1.1 to ¶1.6.",
+      "quote": "يجب أن تشتمل وثائق التأهيل على البيانات والمعلومات الخاصة بالشركات الراغبة في التأهيل",
+      "note": "Chapeau; each listed item is its own norm (reg-61.3 to reg-61.7 for ¶1.1 to ¶1.5; ¶1.6 is the Government Body's power, reg-61.2). Actor: the companies wishing to qualify, whose data the documents carry; they are not yet bidders. The reading is not certain: وثائق التأهيل are also the documents obtained from the Government Body (Reg Art. 60 ¶1.2), so the duty could fall on the Government Body to call for these data in its forms."
+    },
+    {
+      "id": "reg-61.2",
+      "at": "¶1.6",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may require, in the qualification documents, any further data or information it sees fit.",
+      "quote": "أية بيانات أو معلومات ترى الجهة الحكومية طلبها",
+      "note": "The open item of the list also confers a discretion on the Government Body; split out so the power has its own norm."
+    },
+    {
+      "id": "reg-61.3",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": {
+        "other": "qualification applicant"
+      },
+      "statement": "The qualification documents must contain their technical experience in the works that are the subject of the tender.",
+      "quote": "الخبرة الفنية في الأعمال موضوع المناقصة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-61.1",
+          "at": "¶1",
+          "quote": "يجب أن تشتمل وثائق التأهيل"
+        }
+      ]
+    },
+    {
+      "id": "reg-61.4",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": {
+        "other": "qualification applicant"
+      },
+      "statement": "The qualification documents must contain their technical and administrative staff.",
+      "quote": "الكادر الفني والإداري",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-61.1",
+          "at": "¶1",
+          "quote": "يجب أن تشتمل وثائق التأهيل"
+        }
+      ]
+    },
+    {
+      "id": "reg-61.5",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": {
+        "other": "qualification applicant"
+      },
+      "statement": "The qualification documents must contain the value of the projects the company has previously carried out.",
+      "quote": "قيمة المشروعات التي سبق للشركة تنفيذها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-61.1",
+          "at": "¶1",
+          "quote": "يجب أن تشتمل وثائق التأهيل"
+        }
+      ],
+      "note": "No period (e.g. the last three years) is fixed."
+    },
+    {
+      "id": "reg-61.6",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": {
+        "other": "qualification applicant"
+      },
+      "statement": "The qualification documents must contain their licences to practise technical work of a specialised nature.",
+      "quote": "رخص مزاولة الأعمال الفنية ذات الطبيعة التخصصية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-61.1",
+          "at": "¶1",
+          "quote": "يجب أن تشتمل وثائق التأهيل"
+        }
+      ]
+    },
+    {
+      "id": "reg-61.7",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": {
+        "other": "qualification applicant"
+      },
+      "statement": "The qualification documents must contain their financial capacity, shown by an audited balance sheet.",
+      "quote": "المقدرة المالية من خلال ميزانية مدققة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-61.1",
+          "at": "¶1",
+          "quote": "يجب أن تشتمل وثائق التأهيل"
+        }
+      ],
+      "note": "ميزانية مدققة is an audited balance sheet; the English 'audited budget' is a literal mistranslation. No financial year or number of years is fixed."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "file": "reg-010.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-10.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، وضع القيمة التقديرية: duty, actor and coordination step right; unstated amount right. The note on the reversal of roles against reg-3.2 is correct."
+    },
+    {
+      "id": "reg-10.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Kind, statement and conditions right: على أن is a mandatory proviso (market prices at the time of tendering, taking all affecting elements into account). Edges wrong: مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة التعاقد is 'taking into account' factors, a manner of setting the value, not deference to another rule, so a subjectTo edge (this norm yields to the target) misstates it, even with target 'words'. It should carry only the refers edge to reg-10.1; the factors belong in the statement (as they already are). The checker needs a way to accept a non-override مع مراعاة (e.g. let a norm's own quote or a manner field cover it) instead of forcing an edge. Note also that this quote runs across the ¶1/¶2 extraction cut (…وطبيعة | التعاقد)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-10: the extracted text splits the last word (التعاقد) into a ¶2 of its own; the article is one paragraph (known extraction defect).",
+    "reg-10 ¶1: 'similar to market prices' (مماثلة لأسعار السوق) gives no method or source for establishing market prices, and no requirement to document the estimate, though the estimated value is the ceiling in reg-7 ¶4 and elsewhere."
+  ]
+}

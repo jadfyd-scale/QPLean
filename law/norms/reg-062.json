@@ -1,0 +1,47 @@
+{
+  "article": "reg-62",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-62.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee invites the qualified companies by letters sent by post, by fax, by electronic means of communication, or by any other means that ensures the invitation arrives.",
+      "quote": "تتولى اللجنة توجيه الدعوة للشركات التي تم تأهيلها بموجب كتب مرسلة بالبريد، أو عن طريق الفاكس، أو من خلال وسائل الاتصال الإلكترونية، أو بأي وسيلة أخرى تضمن وصول الدعوة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.12",
+          "quote": "للشركات التي تم تأهيلها"
+        }
+      ],
+      "note": "The means are a manner (any one that ensures delivery), not conditions. 'Companies that have been qualified' are those on the final list of Reg Art. 60 ¶1.4 (reg-60.12); the article says nothing of inviting companies taken from the approved lists of Reg Art. 59 ¶1. No minimum number of invitees and no period for bids are set for the limited tender."
+    },
+    {
+      "id": "reg-62.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Bids in a limited tender must be submitted in sealed envelopes delivered to the Committee.",
+      "quote": "على أن يكون تقديم العطاءات بمظاريف مُغلقة تُسلم إلى اللجنة",
+      "note": "The invitation may go by electronic means, but the bids must be in sealed envelopes handed to the Committee, which sits uneasily with electronic submission (the article was amended in 2022; what the amendment changed is not recorded here). The bidders here are the invited qualified companies."
+    },
+    {
+      "id": "reg-62.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The invitation must contain all the data that must be stated in the announcement of a public tender.",
+      "quote": "وأن تتضمن الـدعوة كافة البيانات الواجب ذكرها في الإعلان عن المناقصة العامة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-25.1",
+          "quote": "البيانات الواجب ذكرها في الإعلان عن المناقصة العامة"
+        }
+      ],
+      "note": "The data of a public-tender announcement are listed in Reg Art. 25 (reg-25.1 and its items), which the text does not name by number."
+    }
+  ]
+}

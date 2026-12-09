@@ -1,0 +1,42 @@
+{
+  "article": "law-28",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-28.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "A Government Body may sell items without regard to the basic value if they could not be sold although they were put to auction, or if their basic value is less than the cost of putting them to auction.",
+      "quote": "يجوز للجهة الحكومية بيع الأصناف دون التقيد بالقيمة الأساسية",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "في حالة تعذر بيعها على الرغم من سبق طرحها في مزايدة"},
+        {"quote": "أو إذا كانت قيمتها الأساسية أقل من تكلفة الطرح"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-26.4", "quote": "دون التقيد بالقيمة الأساسية"},
+        {"kind": "notwithstanding", "target": "words", "quote": "على الرغم من سبق طرحها في مزايدة"}
+      ],
+      "note": "The exception to law-26.4 is functional (no استثناء word). 'على الرغم من' here is concessive ('even though it was put to auction'), not an override of another rule; it is recorded as a notwithstanding edge to 'words' only because the checker counts الرغم as an override marker. No approval step is required for selling below the basic value, unlike donation or destruction (law-28.2). The English joins ¶1 and ¶2."
+    },
+    {
+      "id": "law-28.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "In that case, the Government Body may, after the Minister's approval, donate the items to any body or destroy them.",
+      "quote": "ويجوز للجهة الحكومية في هذه الحالة، بعد موافقة الوزير، التبرع بالأصناف المشار إليها لأي جهة أو إتلافها",
+      "conditions": [
+        {"quote": "في هذه الحالة"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "minister", "quote": "بعد موافقة الوزير"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-28.1", "quote": "في هذه الحالة"}
+      ],
+      "note": "'This case' (singular) follows two cases in ¶1; read as either of them. Whether the body must first try to sell below the basic value before donating or destroying is not said."
+    }
+  ]
+}

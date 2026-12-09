@@ -1,0 +1,101 @@
+{
+  "file": "reg-040.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-40.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Technical envelopes opened and studied first, two-envelope condition: right."
+    },
+    {
+      "id": "reg-40.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Financial envelopes opened only for technically accepted bids: right; the implied bar on opening the others is carried in the note and by the exceptions."
+    },
+    {
+      "id": "reg-40.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Notification of reasons for exclusion; Committee as actor (Competent Department flagged as alternative): right."
+    },
+    {
+      "id": "reg-40.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Seven working days, atMost, from notification: right. Arabic لاستلام (for them to receive) leaves open whether it is a return deadline on the Government Body or a collection window for the bidder; the Government Body reading harmonises with reg-20.1 (returned without request) and the note states both. Accepted."
+    },
+    {
+      "id": "reg-40.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Power to open both envelopes in one session on either ground (any), single bid count exactly 1, unanimity of members present: kind, statement, conditions right. Edges wrong: واستثناءً من ذلك departs from the whole two-stage rule of ¶1; opening the financial envelope in the same session, before technical acceptance, departs from reg-40.2 as well as reg-40.1. Add {kind: exception, target: reg-40.2, quote: واستثناءً من ذلك}."
+    },
+    {
+      "id": "reg-40.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to open financial bids of technically rejected bids for guidance, unanimity in both cases, exception to reg-40.2: right."
+    },
+    {
+      "id": "reg-40.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The 'not affecting the technical evaluation' limit split as a prohibition on the Committee, refers to reg-40.6: acceptable."
+    },
+    {
+      "id": "reg-40.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Ungrounded power to open all technical and financial bids by unanimity of members present: kind, statement, conditions right. Edges wrong: under ¶3 the financial bids are opened first to rank by price, which departs from reg-40.2 (financial opened only for technically accepted bids) as well as reg-40.1. Add a functional {kind: exception, target: reg-40.2, quote: فتح جميع العطاءات الفنية والمالية}."
+    },
+    {
+      "id": "reg-40.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Proviso (على أن) that financial bids are kept with the Committee, as a duty when reg-40.8 is used: right."
+    },
+    {
+      "id": "reg-40.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Referral of the five lowest-priced bids' technical bids for technical then financial study: right."
+    },
+    {
+      "id": "reg-40.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Successive referral on non-acceptance of the first five until the tender is decided: right; ambiguity of تباعاً rightly noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 runs the 7 working days from notification of exclusion; reg-20 ¶1 runs the same 7 working days from the non-acceptance decision.",
+    "¶3 needs no ground, so it absorbs ¶2's grounded single-session power (single bid or public interest); both need the same unanimity.",
+    "¶3 تباعاً: next five, or one bid at a time; and 'non-acceptance of the first five' — all five or any.",
+    "Spelling أراء (¶3) vs آراء (¶2)."
+  ]
+}

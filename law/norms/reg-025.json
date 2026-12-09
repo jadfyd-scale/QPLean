@@ -1,0 +1,231 @@
+{
+  "article": "reg-25",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-25.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement of a public tender must include the twelve particulars listed in ¶1.1 to ¶1.12 (reg-25.2 to reg-25.14).",
+      "quote": "يجب أن يتضمن الإعلان عن المناقصة العامة، ما يلي",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-24.1",
+          "quote": "الإعلان عن المناقصة العامة"
+        }
+      ],
+      "note": "The list items are required contents of the announcement, not conditions on the duty, so each is encoded as its own duty (reg-25.2 to reg-25.14) and this norm is the chapeau that carries the modal. Passive as to actor: the Committee is taken as the one who announces (reg-24.1)."
+    },
+    {
+      "id": "reg-25.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the tender number and its subject.",
+      "quote": "رقم المناقصة وموضوعها"
+    },
+    {
+      "id": "reg-25.3",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must give a brief statement of the items, works or services to be purchased or carried out.",
+      "quote": "بيان موجز بالأصناف أو مقاولات الأعمال أو الخدمات المطلوب شراؤها أو تنفيذها"
+    },
+    {
+      "id": "reg-25.4",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must name the body from which the tender documents are obtained.",
+      "quote": "الجهة التي تُطلب منها وثائق المناقصة"
+    },
+    {
+      "id": "reg-25.5",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the price of a copy of the tender documents, as fixed by the Competent Department.",
+      "quote": "ثمن نسخة وثائق المناقصة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-25.6",
+          "quote": "وفقاً لما تحدده الإدارة المختصة"
+        }
+      ]
+    },
+    {
+      "id": "reg-25.6",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department fixes the price of a copy of the tender documents.",
+      "quote": "وفقاً لما تحدده الإدارة المختصة",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the price of a copy of the tender documents",
+          "quote": "ثمن نسخة وثائق المناقصة"
+        }
+      ],
+      "note": "A duty, not a power: the price must appear in every announcement (reg-25.5), so it must be fixed; only the figure is left to the Competent Department. No ceiling, currency or method is given, so the amount has no figure and no unit."
+    },
+    {
+      "id": "reg-25.7",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the bid submission system: one envelope or two envelopes.",
+      "quote": "نظام تقديم العطاءات (مظروف واحد أو مظروفين)",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-27.1",
+          "quote": "مظروفين"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-27.6",
+          "quote": "مظروف واحد"
+        }
+      ],
+      "note": "The list names only the one- and two-envelope systems. Reg Art. 27 ¶4 (reg-27.7) adds a technical-envelope-only system, which this item does not mention."
+    },
+    {
+      "id": "reg-25.8",
+      "at": "¶1.6",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must name the body to which bids are submitted and the deadline for submitting them.",
+      "quote": "الجهة التي تُقدم إليها العطاءات، وآخر موعد لتقديمها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-29.1",
+          "quote": "وآخر موعد لتقديمها"
+        }
+      ],
+      "note": "The deadline must respect the minimum submission period of reg-29.1 (15 working days from the announcement), unless shortened under reg-29.2. The edge is functional: the item has no referring word."
+    },
+    {
+      "id": "reg-25.9",
+      "at": "¶1.7",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the period fixed for receiving enquiries.",
+      "quote": "المدة المحددة لاستلام الاستفسارات",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "المدة المحددة لاستلام الاستفسارات"
+        }
+      ],
+      "note": "No figure or minimum is set for the enquiry period, here or in reg-31 ¶2; reg-31.2 only requires it to end before the bid deadline."
+    },
+    {
+      "id": "reg-25.10",
+      "at": "¶1.8",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the date fixed for opening the envelopes.",
+      "quote": "التاريخ المحدد لفض المظاريف"
+    },
+    {
+      "id": "reg-25.11",
+      "at": "¶1.9",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the amount of the tender bond and its validity period.",
+      "quote": "مقدار التأمين المؤقت ومدة سريانه",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-18.2",
+          "quote": "مقدار التأمين المؤقت"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-18.5",
+          "quote": "مقدار التأمين المؤقت"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-19.2",
+          "quote": "ومدة سريانه"
+        }
+      ],
+      "note": "Edges are functional (no referring word): the amount is the one fixed under reg-18.2, or per item under reg-18.5; the validity the one required by reg-19.2. Where the bond is waived under reg-18.4 the text does not say what the announcement states."
+    },
+    {
+      "id": "reg-25.12",
+      "at": "¶1.10",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the bid validity period.",
+      "quote": "مدة سريان العطاء",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-26.1",
+          "quote": "مدة سريان العطاء"
+        }
+      ],
+      "note": "Functional edge: the period is the one fixed by reg-26.1 (90 days), or shortened under reg-26.2. Law Art. 11 and reg-30 ¶1 treat the period 'specified in the announcement' as the binding one."
+    },
+    {
+      "id": "reg-25.13",
+      "at": "¶1.11",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the performance bond to be lodged and its validity period.",
+      "quote": "التأمين النهائي الواجب تقديمه، ومدة سريانه",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-21.1",
+          "quote": "التأمين النهائي الواجب تقديمه"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-21.5",
+          "quote": "ومدة سريانه"
+        }
+      ],
+      "note": "Functional edges: the bond's value is fixed under reg-21.1, its duration follows the retention rule of reg-21.5 (until final performance, warranty or maintenance included). «الواجب» (owed) is an adjective here, not a modal of this provision."
+    },
+    {
+      "id": "reg-25.14",
+      "at": "¶1.12",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must state the Government Body's right, during the contract, after the Committee's approval, to increase or decrease the quantities of the items, works or services, in accordance with the Law and this Regulation.",
+      "quote": "النص على حق الجهة الحكومية أثناء مدة العقد، بعد موافقة اللجنة، في زيادة أو خفض مقادير الأصناف أو مقاولات الأعمال أو الخدمات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-18.1",
+          "quote": "وفقاً لأحكام القانون وهذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.1",
+          "quote": "وفقاً لأحكام القانون وهذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.4",
+          "quote": "وفقاً لأحكام القانون وهذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.5",
+          "quote": "وفقاً لأحكام القانون وهذه اللائحة"
+        }
+      ],
+      "note": "The right itself is set by the Law and the Regulation; this item only requires the announcement to state it. The text names the Law and the Regulation as a whole; the edges are functional, to the norms that make up the variation regime: law-18.1 (the Law's power), reg-81.1 (up to 20%), reg-81.4 (increase above 20% in urgent cases) and reg-81.5 (decrease above 20% by the Government Body). Second reading: reg-81.1 alone was too narrow and omitted the Law. The procedures differ: here the Government Body acts 'after the Committee's approval', while law-18.1 and reg-81.1 give the power to the Head on the Committee's recommendation."
+    }
+  ]
+}

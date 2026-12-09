@@ -1,0 +1,68 @@
+{
+  "article": "reg-15",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-15.1",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": {"other": "Committee member"},
+      "statement": "The Committee chair, the vice-chair and every member must not have any direct or indirect interest in the matters before the Committee.",
+      "quote": "لا يجوز أن يكون لرئيس اللجنة أو نائبه أو أي عضو من أعضائها مصلحة مباشرة أو غير مباشرة في الموضوعات المعروضة على اللجنة",
+      "note": "Actor 'Committee member' here includes the chair and vice-chair. The text does not say whether the observer members or the secretary are covered. ¶2 (reg-15.3, reg-15.4) treats the situation as one that may arise and is cured by disclosure and recusal, so the prohibition is in effect one on acting while interested."
+    },
+    {
+      "id": "reg-15.2",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": {"other": "Committee member"},
+      "statement": "None of the chair, vice-chair or members may be a partner, agent, board member or employee of a bidder in a tender or auction, whether the bidder is a natural or a legal person.",
+      "quote": "كما لا يجوز لأي منهم أن يكون شريكاً لأحد المناقصين أو المزايدين أو وكيلاً عنه أو عضواً في مجلس إدارته أو موظفاً لديه",
+      "note": "'Whether a natural or legal person' (سواءً كان مقدم العطاء شخصاً طبيعياً أم معنوياً) widens the class of bidders; it is not a condition. Only tenders and auctions (المناقصين أو المزايدين) are named, not practices, competitions or direct agreements, although the Committee conducts all five (reg-11.2). 'Board member' fits only a legal person."
+    },
+    {
+      "id": "reg-15.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": {"other": "Committee member"},
+      "statement": "A chair, vice-chair or member to whom any situation in ¶1 applies must disclose it.",
+      "quote": "فيجب عليه الإفصاح عن ذلك",
+      "conditions": [
+        {"quote": "وفي حالة توافر أي مما ورد في الفقرة السابقة في حق الرئيس أو نائبه أو العضو"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-15.1", "quote": "أي مما ورد في الفقرة السابقة"},
+        {"kind": "refers", "target": "reg-15.2", "quote": "أي مما ورد في الفقرة السابقة"}
+      ],
+      "note": "The text does not say to whom, when or in what form the disclosure is made, nor what follows from a failure to disclose. 'الرئيس' here means the Committee chair, though it is the defined term for the Head (Reg Art. 1)."
+    },
+    {
+      "id": "reg-15.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": {"other": "Committee member"},
+      "statement": "A chair, vice-chair or member to whom any situation in ¶1 applies must withdraw from taking part in the proceedings on those matters.",
+      "quote": "والتنحي عن الاشتراك في إجراءات تلك الموضوعات",
+      "conditions": [
+        {"quote": "وفي حالة توافر أي مما ورد في الفقرة السابقة في حق الرئيس أو نائبه أو العضو"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-15.1", "quote": "أي مما ورد في الفقرة السابقة"},
+        {"kind": "refers", "target": "reg-15.2", "quote": "أي مما ورد في الفقرة السابقة"}
+      ],
+      "note": "The modal يجب governs this verb too. Recusal is limited to 'those matters'. The text does not say whether a recused member counts towards the quorum (reg-13.3), nor what happens to proceedings he took part in."
+    },
+    {
+      "id": "reg-15.5",
+      "at": "¶3",
+      "kind": "prohibition",
+      "actor": "head",
+      "statement": "No one may both chair or sit on the Committee and approve its recommendations.",
+      "quote": "ولا يجوز الجمع بين رئاسة أو عضوية اللجنة واعتماد توصياتها",
+      "edges": [
+        {"kind": "refers", "target": "reg-17.1", "quote": "واعتماد توصياتها"}
+      ],
+      "note": "Impersonal. Since the Head approves the recommendations (reg-17.1), the Head is taken as the one bound: he may not chair or be a member of the Committee. It would also bind anyone to whom approval is delegated."
+    }
+  ]
+}

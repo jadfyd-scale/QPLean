@@ -1,0 +1,261 @@
+{
+  "article": "reg-40",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-40.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In a two-envelope tender, the technical envelopes are opened and studied first.",
+      "quote": "يتم فض المظاريف الفنية ودراستها أولاً",
+      "conditions": [
+        {
+          "quote": "في حال تقديم المناقصة بنظام المظروفين"
+        }
+      ],
+      "note": "Passive (يتم فض); the Committee, which opens envelopes (reg-39.1), is taken as actor."
+    },
+    {
+      "id": "reg-40.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In a two-envelope tender, the financial envelopes of the technically accepted bids are opened.",
+      "quote": "وتفض المظاريف المالية للعطاءات المقبولة فنياً",
+      "conditions": [
+        {
+          "quote": "في حال تقديم المناقصة بنظام المظروفين"
+        }
+      ],
+      "note": "Implies that the financial envelopes of technically rejected bids are not opened, save under ¶2 (reg-40.6) and ¶3 (reg-40.8)."
+    },
+    {
+      "id": "reg-40.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In a two-envelope tender, the bidders whose bids are not technically accepted are notified of the reasons for their exclusion.",
+      "quote": "ويخطر أصحاب العطاءات غير المقبولة بأسباب الاستبعاد",
+      "conditions": [
+        {
+          "quote": "في حال تقديم المناقصة بنظام المظروفين"
+        }
+      ],
+      "note": "Passive (يخطر); the Committee, which excludes the bids, is taken as actor; the Competent Department, which notifies in Reg Art. 22, is an alternative reading."
+    },
+    {
+      "id": "reg-40.4",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The excluded bidders are to receive their tender bond within at most seven working days from the date of notification.",
+      "quote": "لاستلام التأمين المؤقت في مدة أقصاها سبعة أيام عمل من تاريخ الإخطار",
+      "conditions": [
+        {
+          "quote": "في حال تقديم المناقصة بنظام المظروفين"
+        }
+      ],
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date of notification of the reasons for exclusion",
+          "quote": "في مدة أقصاها سبعة أيام عمل من تاريخ الإخطار"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-40.3",
+          "quote": "من تاريخ الإخطار"
+        }
+      ],
+      "note": "Read as the period in which the bond is returned (by the Government Body, in whose name it is held, as in reg-20.1). It can also be read as a period for the bidder to collect it. Reg Art. 20 ¶1 (reg-20.1) runs the same seven working days from the non-acceptance decision, not from notification."
+    },
+    {
+      "id": "reg-40.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "As an exception, the Committee may, by unanimous decision of the members present, open the technical and financial envelopes in a single session if only one bid was submitted or if the public interest requires it.",
+      "quote": "يجوز للجنة فض المظروفين الفني والمالي في جلسة واحدة",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "إذا لم يتقدم للمناقصة سوى عطاء وحيد"
+        },
+        {
+          "quote": "أو إذا اقتضت المصلحة العامة ذلك"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 1,
+          "unit": "count",
+          "bound": "exactly",
+          "of": "the bids submitted",
+          "quote": "سوى عطاء وحيد"
+        }
+      ],
+      "votes": [
+        {
+          "what": "decision",
+          "rule": "unanimity",
+          "of": "present",
+          "quote": "بشرط أن يصدر قرار اللجنة بإجماع آراء الأعضاء الحاضرين في الحالتين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-40.1",
+          "quote": "واستثناءً من ذلك"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-40.2",
+          "quote": "واستثناءً من ذلك"
+        }
+      ],
+      "note": "Opening the financial envelope in the same session, before technical acceptance, departs from reg-40.2 as well as reg-40.1."
+    },
+    {
+      "id": "reg-40.6",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may also, by unanimous decision of the members present, open the financial bids of technically rejected bids for guidance.",
+      "quote": "كما يجوز للجنة فتح العطاءات المالية للعطاءات غير المقبولة فنياً للاسترشاد بها",
+      "votes": [
+        {
+          "what": "decision",
+          "rule": "unanimity",
+          "of": "present",
+          "quote": "بشرط أن يصدر قرار اللجنة بإجماع آراء الأعضاء الحاضرين في الحالتين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-40.2",
+          "quote": "واستثناءً من ذلك"
+        }
+      ],
+      "note": "'In both cases' extends the unanimity rule to this power as well as reg-40.5. The opening sentence's 'as an exception' is read as governing both powers in ¶2."
+    },
+    {
+      "id": "reg-40.7",
+      "at": "¶2",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "Financial bids of technically rejected bids opened for guidance must not affect the technical evaluation.",
+      "quote": "بما لا يؤثر على التقييم الفني",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-40.6",
+          "quote": "بما لا يؤثر"
+        }
+      ],
+      "note": "A limit on the use of reg-40.6, encoded as its own prohibition rather than a condition of the power. Since the technical evaluation has already rejected these bids, 'not affecting' it presumably means it may not be reopened in the light of their prices."
+    },
+    {
+      "id": "reg-40.8",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "By unanimous decision of the members present, the Committee may open all the technical and financial bids together.",
+      "quote": "ويجوز بإجماع أراء أعضاء اللجنة الحاضرين فتح جميع العطاءات الفنية والمالية",
+      "votes": [
+        {
+          "what": "decision",
+          "rule": "unanimity",
+          "of": "present",
+          "quote": "بإجماع أراء أعضاء اللجنة الحاضرين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-40.1",
+          "quote": "فتح جميع العطاءات الفنية والمالية"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-40.2",
+          "quote": "فتح جميع العطاءات الفنية والمالية"
+        }
+      ],
+      "note": "Impersonal (يجوز); the Committee, whose members vote, is taken as actor. Unlike reg-40.5 it needs no ground (single bid, public interest), so it largely absorbs that power. The exception edge is functional (no استثناء word in ¶3). أراء is spelt without hamza on the alif (آراء in ¶2). Opening the financial bids first, to rank by price, departs from reg-40.2 as well as reg-40.1."
+    },
+    {
+      "id": "reg-40.9",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Where all bids are opened under reg-40.8, the financial bids are kept with the Committee.",
+      "quote": "على أن تحفظ العطاءات المالية لدى اللجنة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-40.8",
+          "quote": "على أن تحفظ"
+        }
+      ]
+    },
+    {
+      "id": "reg-40.10",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Where all bids are opened under reg-40.8, the technical bids of the five lowest-priced bidders are referred for technical study first, then the technically accepted ones for financial study.",
+      "quote": "وإحالة العطاءات الفنية للخمسة الأقل سعراً للدراسة من الناحية الفنية أولاً، ثم المالية للمقبولين فنياً",
+      "amounts": [
+        {
+          "value": 5,
+          "unit": "count",
+          "bound": "exactly",
+          "of": "the lowest-priced bids whose technical bids are referred for study",
+          "quote": "للخمسة الأقل سعراً"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-40.8",
+          "quote": "وإحالة العطاءات الفنية"
+        }
+      ],
+      "note": "The text does not say to whom the bids are referred for study."
+    },
+    {
+      "id": "reg-40.11",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "If the first five bids are not accepted, the referral continues in turn with the following bids until the tender is decided.",
+      "quote": "على أن يتم ذلك تباعاً في حال عدم قبول العطاءات الخمسة الأولى، لحين البت في المناقصة",
+      "conditions": [
+        {
+          "quote": "في حال عدم قبول العطاءات الخمسة الأولى"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "لحين البت في المناقصة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-40.10",
+          "quote": "يتم ذلك تباعاً"
+        }
+      ],
+      "note": "Unclear whether 'in turn' (تباعاً) means the next five or one bid at a time, and whether 'non-acceptance of the first five' means all five or any of them."
+    }
+  ]
+}

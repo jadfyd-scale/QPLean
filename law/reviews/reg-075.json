@@ -1,0 +1,27 @@
+{
+  "file": "reg-075.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-75.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يتم استلام الأصناف الموردة استلاماً مؤقتاً بمعرفة الجهة الحكومية: duty, govBody; the note on بمعرفة ('by', not 'with knowledge of') is right."
+    },
+    {
+      "id": "reg-75.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Provisional receipt has no effect on the contractor's responsibility until final receipt: liability, contractor; refers reg-75.1 and reg-76.5 (final receipt). Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "English 'with knowledge of' mistranslates بمعرفة (by/through).",
+    "No period between provisional and final receipt is set, and the content of the responsibility (risk, conformity, defects) is not stated."
+  ]
+}

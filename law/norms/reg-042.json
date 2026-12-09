@@ -1,0 +1,140 @@
+{
+  "article": "reg-42",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-42.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "When studying and evaluating bids, the Competent Department must observe the rules listed in ¶1.1 to ¶1.6 (reg-42.2 to reg-42.12).",
+      "quote": "يجب على الإدارة المختصة عند دراسة وتقييم العطاءات، مراعاة ما يلي",
+      "note": "The chapeau, which carries the modal (يجب) for every item below. Each item is a separate command and is encoded as its own norm, not as a condition of this one. The rules apply 'when studying and evaluating bids', i.e. during the study referred to the Department by Reg Art. 41."
+    },
+    {
+      "id": "reg-42.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where the tender is put out under the two-envelope system, the Competent Department must assign at least two of its own employees, or employees of the Requesting Department, to prepare the technical study of the bids, in coordination with the Requesting Department.",
+      "quote": "تكليف اثنين على الأقل من موظفيها أو من موظفي الإدارة الطالبة",
+      "conditions": [
+        {"quote": "في حالة طرح المناقصة بنظام المظروفين"}
+      ],
+      "steps": [
+        {"kind": "coordination", "by": "requestingDept", "quote": "بالتنسيق مع الإدارة الطالبة"}
+      ],
+      "amounts": [
+        {"value": 2, "unit": "count", "bound": "atLeast", "of": "employees assigned to prepare the technical study", "quote": "اثنين على الأقل"}
+      ],
+      "note": "The two-envelope condition sits after 'or employees of the Requesting Department'. It may govern the whole item (assignment only in two-envelope tenders) or only that alternative (Requesting Department staff may be used only in two-envelope tenders). Read as governing the whole item, since the item concerns the technical study, which is separate only in two-envelope tenders. The text does not say the two must be independent of each other or of the Requesting Department."
+    },
+    {
+      "id": "reg-42.3",
+      "at": "¶1.2",
+      "kind": "prohibition",
+      "actor": "competentDept",
+      "statement": "The Competent Department must not contact bidders, to obtain the clarifications and confirmations it needs on their bids, except through the Committee.",
+      "quote": "عدم الاتصال بالمناقصين، إلا من خلال اللجنة، للحصول على الإيضاحات والتأكيدات اللازمة بشأن العطاءات المقدمة منهم",
+      "note": "No lexical modal: the item is a verbal noun (عدم الاتصال) governed by the chapeau's يجب (reg-42.1). Contact through the Committee is the allowed channel; the purpose (clarifications and confirmations) is the object of the contact, not a condition."
+    },
+    {
+      "id": "reg-42.4",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must attach to its study all the correspondence and replies it received in seeking clarifications from bidders.",
+      "quote": "وأن ترفق بالدراسة جميع المراسلات والردود التي تلقتها في هذا الشأن",
+      "edges": [
+        {"kind": "refers", "target": "reg-42.3", "quote": "في هذا الشأن"}
+      ]
+    },
+    {
+      "id": "reg-42.5",
+      "at": "¶1.2",
+      "kind": "prohibition",
+      "actor": "competentDept",
+      "statement": "Clarifications sought from bidders must not amend or change the submitted bids, the prices in them, or the conditions and specifications on which the tender was put out.",
+      "quote": "ودون أن يتضمن ذلك تعديل أو تغيير في العطاءات المقدمة أو الأسعار الواردة بها أو الشروط والمواصفات التي تم الطرح على أساسها",
+      "edges": [
+        {"kind": "refers", "target": "reg-42.3", "quote": "ذلك"}
+      ],
+      "note": "No lexical modal (دون أن). The limit binds the clarification exchange as a whole, so in effect the bidder too; the Competent Department, which seeks the clarifications, is taken as actor."
+    },
+    {
+      "id": "reg-42.6",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must state, in its study, any reservations or conditions a bidder has included in its bid.",
+      "quote": "بيان أية تحفظات أو شروط قد يُوردها المناقص في عطائه"
+    },
+    {
+      "id": "reg-42.7",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must give its opinion on each reservation or condition so stated.",
+      "quote": "وإبداء الرأي بشأنها",
+      "edges": [
+        {"kind": "refers", "target": "reg-42.6", "quote": "بشأنها"}
+      ],
+      "note": "The text does not say what effect a reservation has on the bid (exclusion, pricing or acceptance); it only requires an opinion."
+    },
+    {
+      "id": "reg-42.8",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The study of the bids must be clear and cover all the required technical elements.",
+      "quote": "أن تكون دراسة العطاءات واضحة ومستوفية لجميع العناصر الفنية المطلوبة"
+    },
+    {
+      "id": "reg-42.9",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The study must include a detailed statement of the reasons on which the Competent Department based its recommendation, and must not rest on general expressions such as 'non-conformity', 'unacceptable' or 'in breach'.",
+      "quote": "وأن تتضمن بيانا ً تفصيلياً بالأسباب التي استندت إليها في إصدار توصيتها، وعدم الاكتفاء بعبارات عامة مثل «عدم المطابقة» أو «غير مقبول» أو «مخالف»",
+      "note": "The ban on general expressions is kept with the duty to give detailed reasons: it is the measure of 'detailed'. The examples (مثل) are illustrative, not a closed list. The English 'Rejected' glosses غير مقبول (unacceptable)."
+    },
+    {
+      "id": "reg-42.10",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where bids are evaluated by points and percentages, the Competent Department must state the bases on which that method is applied.",
+      "quote": "يتعين بيان أسس تطبيق هذا الأسلوب",
+      "conditions": [
+        {"quote": "في حالة اتباع أسلوب تقييم العطاءات باستخدام النقاط والنسب المئوية"}
+      ],
+      "note": "Impersonal (يتعين بيان); the Competent Department is taken from the chapeau. The text does not say where or when the bases are stated: in the study, or in the tender documents before bidding. Nothing here requires the bases to be disclosed to bidders in advance."
+    },
+    {
+      "id": "reg-42.11",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where bids are evaluated by points and percentages, the Competent Department must observe those bases and percentages fully and apply them to all bidders when preparing its study.",
+      "quote": "ومراعاة هذه الأسس والنسب بشكل تام وتطبيقها على جميع المناقصين عند إعداد دراستها",
+      "conditions": [
+        {"quote": "في حالة اتباع أسلوب تقييم العطاءات باستخدام النقاط والنسب المئوية"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-42.10", "quote": "هذه الأسس والنسب"}
+      ]
+    },
+    {
+      "id": "reg-42.12",
+      "at": "¶1.6",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must abide by the preference rules for national products and local value laid down in the legislation on the matter.",
+      "quote": "الالتزام بقواعد الأفضلية المقررة للمنتجات الوطنية والقيمة المحلية",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "وفقاً للتشريعات الصادرة في هذا الشأن"}
+      ],
+      "note": "The preference rules are in other legislation, not named; the edge targets 'words'. Reg Art. 47 ¶5 sets the award rule for local-value tenders."
+    }
+  ]
+}

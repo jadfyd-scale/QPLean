@@ -1,0 +1,33 @@
+{
+  "article": "reg-12",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-12.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Membership of the Committee lasts three years.",
+      "quote": "تكون مدة عضوية اللجنة ثلاث سنوات",
+      "periods": [
+        {"n": 3, "unit": "years", "bound": "exactly", "quote": "مدة عضوية اللجنة ثلاث سنوات"}
+      ],
+      "note": "The text names no start for the term; presumably the decision naming the members (Law Art. 9 ¶5), but the text does not say so. It also does not say whether the term is of each member or of the Committee as a whole."
+    },
+    {
+      "id": "reg-12.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "Committee membership may be renewed for one or more further periods of the same length (three years each), with no limit on the number of renewals.",
+      "quote": "قابلة للتجديد لمدة أو مدد أخرى مماثلة",
+      "periods": [
+        {"n": 3, "unit": "years", "bound": "exactly", "quote": "لمدة أو مدد أخرى مماثلة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-12.1", "quote": "مماثلة"}
+      ],
+      "note": "Passive (قابلة للتجديد); no one is named. The Head, who names the members by decision under Law Art. 9 ¶5 (law-9), is taken as the one who renews. The figure 3 is taken from 'مماثلة' (similar), which refers back to reg-12.1."
+    }
+  ]
+}

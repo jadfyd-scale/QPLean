@@ -313,510 +313,510 @@ def articles : List Article := [
   { key := "reg-10", doc := .reg, part := .body, num := 10, bis := 0,
     chapterAr := "الفصل الثاني - الإجراءات التمهيدية", captionAr := "القيمة التقديرية", captionEn := "Estimated Value",
     amendments := [],
-    first := 211, count := 2, paras := 2, enAligned := true },
+    first := 211, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 11 · اختصاصات اللجنة
   { key := "reg-11", doc := .reg, part := .body, num := 11, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "اختصاصات اللجنة", captionEn := "Tenders and Auctions Committee Committee’s Competences",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 213, count := 8, paras := 2, enAligned := true },
+    first := 212, count := 8, paras := 2, enAligned := true },
   -- Reg Art. 12 · مدة العضوية
   { key := "reg-12", doc := .reg, part := .body, num := 12, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "مدة العضوية", captionEn := "Membership Duration",
     amendments := [],
-    first := 221, count := 1, paras := 1, enAligned := true },
+    first := 220, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 13 · طريقة عمل اللجنة
   { key := "reg-13", doc := .reg, part := .body, num := 13, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "طريقة عمل اللجنة", captionEn := "Modus Operandi of theCommittee",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 222, count := 7, paras := 7, enAligned := true },
+    first := 221, count := 7, paras := 7, enAligned := true },
   -- Reg Art. 14 · محاضر ومراسلات اللجنة
   { key := "reg-14", doc := .reg, part := .body, num := 14, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "محاضر ومراسلات اللجنة", captionEn := "Committee’s Correspondences and Minutes",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 229, count := 2, paras := 2, enAligned := true },
+    first := 228, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 15 · تعارض المصالح
   { key := "reg-15", doc := .reg, part := .body, num := 15, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "تعارض المصالح", captionEn := "Conflict of Interests",
     amendments := [],
-    first := 231, count := 3, paras := 3, enAligned := true },
+    first := 230, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 16 · سرية أعمال اللجنة
   { key := "reg-16", doc := .reg, part := .body, num := 16, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "سرية أعمال اللجنة", captionEn := "Confidentiality of the Committee's Works",
     amendments := [],
-    first := 234, count := 1, paras := 1, enAligned := true },
+    first := 233, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 17 · اعتماد توصيات اللجنة
   { key := "reg-17", doc := .reg, part := .body, num := 17, bis := 0,
     chapterAr := "الفصل الثالث - لجنة المناقصات والمزايدات", captionAr := "اعتماد توصيات اللجنة", captionEn := "",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 235, count := 2, paras := 2, enAligned := true },
+    first := 234, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 18 · التأمين المؤقت
   { key := "reg-18", doc := .reg, part := .body, num := 18, bis := 0,
     chapterAr := "الفصل الرابع - التأمين", captionAr := "التأمين المؤقت", captionEn := "The Bond Tender Bond",
     amendments := [],
-    first := 237, count := 7, paras := 4, enAligned := true },
+    first := 236, count := 7, paras := 4, enAligned := true },
   -- Reg Art. 19 · تقديم التأمين المؤقت
   { key := "reg-19", doc := .reg, part := .body, num := 19, bis := 0,
     chapterAr := "الفصل الرابع - التأمين", captionAr := "تقديم التأمين المؤقت", captionEn := "Submission of Tender Bond",
     amendments := [],
-    first := 244, count := 2, paras := 2, enAligned := true },
+    first := 243, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 20 · رد التأمين المؤقت
   { key := "reg-20", doc := .reg, part := .body, num := 20, bis := 0,
     chapterAr := "الفصل الرابع - التأمين", captionAr := "رد التأمين المؤقت", captionEn := "Return of Tender Bond",
     amendments := [],
-    first := 246, count := 2, paras := 2, enAligned := true },
+    first := 245, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 21 · قيمة التأمين النهائي
   { key := "reg-21", doc := .reg, part := .body, num := 21, bis := 0,
     chapterAr := "الفصل الرابع - التأمين", captionAr := "قيمة التأمين النهائي", captionEn := "Value of the Performance Bond",
     amendments := [],
-    first := 248, count := 9, paras := 5, enAligned := true },
+    first := 247, count := 9, paras := 5, enAligned := true },
   -- Reg Art. 22 · الأخطار بالترسية
   { key := "reg-22", doc := .reg, part := .body, num := 22, bis := 0,
     chapterAr := "الفصل الرابع - التأمين", captionAr := "الأخطار بالترسية", captionEn := "Notification of Awarding",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 257, count := 2, paras := 2, enAligned := true },
+    first := 256, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 23 · رد التأمين النهائي
   { key := "reg-23", doc := .reg, part := .body, num := 23, bis := 0,
     chapterAr := "الفصل الرابع - التأمين", captionAr := "رد التأمين النهائي", captionEn := "Return of Performance Bond",
     amendments := [],
-    first := 259, count := 1, paras := 1, enAligned := true },
+    first := 258, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 24 · الفرع الأول - إجراءات الطرح وتقديم العطاءات الإعلان عن المناقصة العامة
   { key := "reg-24", doc := .reg, part := .body, num := 24, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الفرع الأول - إجراءات الطرح وتقديم العطاءات الإعلان عن المناقصة العامة", captionEn := "Public Tender Section One Tendering Procedures and Bids Submission Announcement of Public Tender",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 260, count := 1, paras := 1, enAligned := true },
+    first := 259, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 25 · البيانات التي يتضمنها الاعلان عن المناقصة العامة
   { key := "reg-25", doc := .reg, part := .body, num := 25, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "البيانات التي يتضمنها الاعلان عن المناقصة العامة", captionEn := "",
     amendments := [],
-    first := 261, count := 13, paras := 1, enAligned := true },
+    first := 260, count := 13, paras := 1, enAligned := true },
   -- Reg Art. 26 · مدة سريان العطاءات
   { key := "reg-26", doc := .reg, part := .body, num := 26, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "مدة سريان العطاءات", captionEn := "Bids Validity Period",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 274, count := 2, paras := 2, enAligned := true },
+    first := 273, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 27 · تقديم العطاءات
   { key := "reg-27", doc := .reg, part := .body, num := 27, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "تقديم العطاءات", captionEn := "Bids Submission",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 276, count := 5, paras := 5, enAligned := true },
+    first := 275, count := 5, paras := 5, enAligned := true },
   -- Reg Art. 28 · محتويات العطاءات
   { key := "reg-28", doc := .reg, part := .body, num := 28, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "محتويات العطاءات", captionEn := "Bids Contents",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 281, count := 8, paras := 2, enAligned := true },
+    first := 280, count := 8, paras := 2, enAligned := true },
   -- Reg Art. 29 · مدة تقديم العطاءات
   { key := "reg-29", doc := .reg, part := .body, num := 29, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "مدة تقديم العطاءات", captionEn := "Period of Bids Submission",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 289, count := 3, paras := 3, enAligned := true },
+    first := 288, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 30 · الالتزامات العامة على مقدم العطاء
   { key := "reg-30", doc := .reg, part := .body, num := 30, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الالتزامات العامة على مقدم العطاء", captionEn := "Bidder General Obligations",
     amendments := [],
-    first := 292, count := 2, paras := 2, enAligned := true },
+    first := 291, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 31 · الاستفسارات
   { key := "reg-31", doc := .reg, part := .body, num := 31, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الاستفسارات", captionEn := "Enquiries",
     amendments := [],
-    first := 294, count := 2, paras := 2, enAligned := true },
+    first := 293, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 32 · تفاصيل العطاء المالي
   { key := "reg-32", doc := .reg, part := .body, num := 32, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "تفاصيل العطاء المالي", captionEn := "Financial Bid Details",
     amendments := [],
-    first := 296, count := 6, paras := 2, enAligned := true },
+    first := 295, count := 6, paras := 2, enAligned := true },
   -- Reg Art. 33 · الاعتماد على الاسواق المحلية
   { key := "reg-33", doc := .reg, part := .body, num := 33, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الاعتماد على الاسواق المحلية", captionEn := "Dependence on the Local Markets",
     amendments := [],
-    first := 302, count := 3, paras := 3, enAligned := true },
+    first := 301, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 34 · الرقابة بشأن الالتزام بالاعتماد على الأسواق المحلية
   { key := "reg-34", doc := .reg, part := .body, num := 34, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الرقابة بشأن الالتزام بالاعتماد على الأسواق المحلية", captionEn := "",
     amendments := [],
-    first := 305, count := 3, paras := 3, enAligned := true },
+    first := 304, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 35 · التأمين على الأصناف ومقاولات الأعمال والخدمات
   { key := "reg-35", doc := .reg, part := .body, num := 35, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "التأمين على الأصناف ومقاولات الأعمال والخدمات", captionEn := "",
     amendments := [],
-    first := 308, count := 1, paras := 1, enAligned := true },
+    first := 307, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 36 · التحالفات
   { key := "reg-36", doc := .reg, part := .body, num := 36, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "التحالفات", captionEn := "Consortiums",
     amendments := [],
-    first := 309, count := 1, paras := 1, enAligned := true },
+    first := 308, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 37 · آلية تقديم العطاءات
   { key := "reg-37", doc := .reg, part := .body, num := 37, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "آلية تقديم العطاءات", captionEn := "Bids Submission Mechanism",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 310, count := 2, paras := 2, enAligned := true },
+    first := 309, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 38 · المكان المحدد لتقديم العطاءات
   { key := "reg-38", doc := .reg, part := .body, num := 38, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "المكان المحدد لتقديم العطاءات", captionEn := "Place Specified for Bids Submission",
     amendments := [],
-    first := 312, count := 2, paras := 2, enAligned := true },
+    first := 311, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 39 · الفرع الثاني - فض المظاريف والتقييم الفني آلية فض العطاءات
   { key := "reg-39", doc := .reg, part := .body, num := 39, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الفرع الثاني - فض المظاريف والتقييم الفني آلية فض العطاءات", captionEn := "Section Two Envelopes Opening and Technical Evaluation Opening Envelopes Mechanism",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 314, count := 10, paras := 1, enAligned := true },
+    first := 313, count := 10, paras := 1, enAligned := true },
   -- Reg Art. 40 · أولوية الفض
   { key := "reg-40", doc := .reg, part := .body, num := 40, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "أولوية الفض", captionEn := "Opening Priority",
     amendments := [],
-    first := 324, count := 3, paras := 3, enAligned := true },
+    first := 323, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 41 · إحالة العطاءات للدراسة
   { key := "reg-41", doc := .reg, part := .body, num := 41, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "إحالة العطاءات للدراسة", captionEn := "Bids Study Referral",
     amendments := [],
-    first := 327, count := 1, paras := 1, enAligned := true },
+    first := 326, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 42 · آلية دراسة العطاءات الفنية
   { key := "reg-42", doc := .reg, part := .body, num := 42, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "آلية دراسة العطاءات الفنية", captionEn := "Mechanism for Studying the Technical Bids",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 328, count := 7, paras := 1, enAligned := true },
+    first := 327, count := 7, paras := 1, enAligned := true },
   -- Reg Art. 43 · تشكيل فريق عمل فني لدراسة العطاءات
   { key := "reg-43", doc := .reg, part := .body, num := 43, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "تشكيل فريق عمل فني لدراسة العطاءات", captionEn := "",
     amendments := [],
-    first := 335, count := 1, paras := 1, enAligned := true },
+    first := 334, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 44 · الزامية التوصيات المقدمة للجنة
   { key := "reg-44", doc := .reg, part := .body, num := 44, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الزامية التوصيات المقدمة للجنة", captionEn := "",
     amendments := [],
-    first := 336, count := 1, paras := 1, enAligned := true },
+    first := 335, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 45 · الإعلان عن قرارات اللجنة
   { key := "reg-45", doc := .reg, part := .body, num := 45, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الإعلان عن قرارات اللجنة", captionEn := "Announcement of the Committee Decisions",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 337, count := 1, paras := 1, enAligned := true },
+    first := 336, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 46 · الفرع الثالث - البت في المناقصة الإعلان عن الترسية
   { key := "reg-46", doc := .reg, part := .body, num := 46, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الفرع الثالث - البت في المناقصة الإعلان عن الترسية", captionEn := "Section Three Deciding on Tender Announcement of Awarding",
     amendments := [],
-    first := 338, count := 1, paras := 1, enAligned := true },
+    first := 337, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 47 · الترسية
   { key := "reg-47", doc := .reg, part := .body, num := 47, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الترسية", captionEn := "Awarding",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 339, count := 7, paras := 5, enAligned := true },
+    first := 338, count := 7, paras := 5, enAligned := true },
   -- Reg Art. 48 · تجزئة الترسية
   { key := "reg-48", doc := .reg, part := .body, num := 48, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "تجزئة الترسية", captionEn := "Dividing the Awarding",
     amendments := [],
-    first := 346, count := 2, paras := 2, enAligned := true },
+    first := 345, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 49 · السعر الاجمالي والخطأ الحسابي
   { key := "reg-49", doc := .reg, part := .body, num := 49, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "السعر الاجمالي والخطأ الحسابي", captionEn := "Total Price and Arithmetical Error",
     amendments := [],
-    first := 348, count := 3, paras := 3, enAligned := true },
+    first := 347, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 50 · سكوت مقدم العطاء عن تحديد اسعار احد البنود
   { key := "reg-50", doc := .reg, part := .body, num := 50, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "سكوت مقدم العطاء عن تحديد اسعار احد البنود", captionEn := "",
     amendments := [],
-    first := 351, count := 3, paras := 3, enAligned := true },
+    first := 350, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 51 · رد ثمن المستندات
   { key := "reg-51", doc := .reg, part := .body, num := 51, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "رد ثمن المستندات", captionEn := "Refunding the Documents Price",
     amendments := [],
-    first := 354, count := 2, paras := 2, enAligned := true },
+    first := 353, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 52 · التظلمات
   { key := "reg-52", doc := .reg, part := .body, num := 52, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "التظلمات", captionEn := "Grievances",
     amendments := [],
-    first := 356, count := 1, paras := 1, enAligned := true },
+    first := 355, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 53 · الفرع الرابع - العقود الاطارية حالات العقود الاطارية
   { key := "reg-53", doc := .reg, part := .body, num := 53, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الفرع الرابع - العقود الاطارية حالات العقود الاطارية", captionEn := "Section Four Framework Contracts Framework Contracts Cases",
     amendments := [],
-    first := 357, count := 2, paras := 2, enAligned := true },
+    first := 356, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 54 · بيانات العقود الاطارية
   { key := "reg-54", doc := .reg, part := .body, num := 54, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "بيانات العقود الاطارية", captionEn := "Framework Contracts Data",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 359, count := 10, paras := 4, enAligned := true },
+    first := 358, count := 10, paras := 4, enAligned := true },
   -- Reg Art. 55 · الشراء الجماعي
   { key := "reg-55", doc := .reg, part := .body, num := 55, bis := 0,
     chapterAr := "الفصل الأول - المناقصة العامة", captionAr := "الشراء الجماعي", captionEn := "Collective Purchase",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 369, count := 5, paras := 5, enAligned := true },
+    first := 368, count := 5, paras := 5, enAligned := true },
   -- Reg Art. 56 · الاعلان عن مناقصة على مرحلتين
   { key := "reg-56", doc := .reg, part := .body, num := 56, bis := 0,
     chapterAr := "الفصل الثاني - المناقصة على مرحلتين", captionAr := "الاعلان عن مناقصة على مرحلتين", captionEn := "Two- stage Tender The Announcement of the Two-stage Tender",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 374, count := 4, paras := 4, enAligned := true },
+    first := 373, count := 4, paras := 4, enAligned := true },
   -- Reg Art. 57 · تقييم العطاءات الأولية
   { key := "reg-57", doc := .reg, part := .body, num := 57, bis := 0,
     chapterAr := "الفصل الثاني - المناقصة على مرحلتين", captionAr := "تقييم العطاءات الأولية", captionEn := "The Evaluation of the Initial Bids",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 378, count := 1, paras := 1, enAligned := true },
+    first := 377, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 58 · دعوة الشركات للمرحلة الثانية
   { key := "reg-58", doc := .reg, part := .body, num := 58, bis := 0,
     chapterAr := "الفصل الثاني - المناقصة على مرحلتين", captionAr := "دعوة الشركات للمرحلة الثانية", captionEn := "Companies Invitation for the Second Stage",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 379, count := 2, paras := 2, enAligned := true },
+    first := 378, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 59 · حالات التعاقد بطريق المناقصة المحدودة
   { key := "reg-59", doc := .reg, part := .body, num := 59, bis := 0,
     chapterAr := "الفصل الثالث - المناقصة المحدودة وتاهيل الشركات", captionAr := "حالات التعاقد بطريق المناقصة المحدودة", captionEn := "Limited Tender and Qualifying Companies Cases of contracting by Limited Tender",
     amendments := [],
-    first := 381, count := 2, paras := 2, enAligned := true },
+    first := 380, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 60 · آلية تأهيل الشركات
   { key := "reg-60", doc := .reg, part := .body, num := 60, bis := 0,
     chapterAr := "الفصل الثالث - المناقصة المحدودة وتاهيل الشركات", captionAr := "آلية تأهيل الشركات", captionEn := "The Mechanism of Qualifying Companies",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 383, count := 6, paras := 2, enAligned := true },
+    first := 382, count := 6, paras := 2, enAligned := true },
   -- Reg Art. 61 · وثائق التأهيل
   { key := "reg-61", doc := .reg, part := .body, num := 61, bis := 0,
     chapterAr := "الفصل الثالث - المناقصة المحدودة وتاهيل الشركات", captionAr := "وثائق التأهيل", captionEn := "Qualification Documents",
     amendments := [],
-    first := 389, count := 7, paras := 1, enAligned := true },
+    first := 388, count := 7, paras := 1, enAligned := true },
   -- Reg Art. 62 · الدعوات واستلام العطاءات
   { key := "reg-62", doc := .reg, part := .body, num := 62, bis := 0,
     chapterAr := "الفصل الثالث - المناقصة المحدودة وتاهيل الشركات", captionAr := "الدعوات واستلام العطاءات", captionEn := "Invitations and Receipt of Bids",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 396, count := 1, paras := 1, enAligned := true },
+    first := 395, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 63 · حالات التعاقد بالممارسة
   { key := "reg-63", doc := .reg, part := .body, num := 63, bis := 0,
     chapterAr := "الفصل الرابع - الممارسة", captionAr := "حالات التعاقد بالممارسة", captionEn := "Practice Contracting through Practice Cases",
     amendments := [],
-    first := 397, count := 2, paras := 2, enAligned := true },
+    first := 396, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 64 · توجيه الدعوات للممارسة
   { key := "reg-64", doc := .reg, part := .body, num := 64, bis := 0,
     chapterAr := "الفصل الرابع - الممارسة", captionAr := "توجيه الدعوات للممارسة", captionEn := "Extending Invitations for Practice",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 399, count := 2, paras := 2, enAligned := true },
+    first := 398, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 65 · 
   { key := "reg-65", doc := .reg, part := .body, num := 65, bis := 0,
     chapterAr := "الفصل الخامس - المسابقة", captionAr := "", captionEn := "Competition",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 401, count := 9, paras := 4, enAligned := true },
+    first := 400, count := 9, paras := 4, enAligned := true },
   -- Reg Art. 66 · حالات الانفاق المباشر
   { key := "reg-66", doc := .reg, part := .body, num := 66, bis := 0,
     chapterAr := "الفصل السادس -الإنفاق المباشر", captionAr := "حالات الانفاق المباشر", captionEn := "Direct Agreement Direct Agreement Cases",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 410, count := 11, paras := 3, enAligned := true },
+    first := 409, count := 11, paras := 3, enAligned := true },
   -- Reg Art. 67 · متطلبات الإنفاق المباشر
   { key := "reg-67", doc := .reg, part := .body, num := 67, bis := 0,
     chapterAr := "الفصل السادس -الإنفاق المباشر", captionAr := "متطلبات الإنفاق المباشر", captionEn := "Direct Agreement Requirements",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 421, count := 8, paras := 1, enAligned := true },
+    first := 420, count := 8, paras := 1, enAligned := true },
   -- Reg Art. 68 · التعاقد دون العرض على اللجنة
   { key := "reg-68", doc := .reg, part := .body, num := 68, bis := 0,
     chapterAr := "الفصل السادس -الإنفاق المباشر", captionAr := "التعاقد دون العرض على اللجنة", captionEn := "",
     amendments := [],
-    first := 429, count := 4, paras := 4, enAligned := true },
+    first := 428, count := 4, paras := 4, enAligned := true },
   -- Reg Art. 69 · الإخطار بالترسية
   { key := "reg-69", doc := .reg, part := .body, num := 69, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "الإخطار بالترسية", captionEn := "Contracts Signing and Implementation Notification of Award",
     amendments := [],
-    first := 433, count := 1, paras := 1, enAligned := true },
+    first := 432, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 70 · بداية تنفيذ العقد
   { key := "reg-70", doc := .reg, part := .body, num := 70, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "بداية تنفيذ العقد", captionEn := "",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 434, count := 4, paras := 4, enAligned := true },
+    first := 433, count := 4, paras := 4, enAligned := true },
   -- Reg Art. 71 · 
   { key := "reg-71", doc := .reg, part := .body, num := 71, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "", captionEn := "",
     amendments := [],
-    first := 438, count := 1, paras := 1, enAligned := true },
+    first := 437, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 72 · مكان تسليم الاصناف
   { key := "reg-72", doc := .reg, part := .body, num := 72, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "مكان تسليم الاصناف", captionEn := "The Place of Items Delivery",
     amendments := [],
-    first := 439, count := 7, paras := 2, enAligned := true },
+    first := 438, count := 7, paras := 2, enAligned := true },
   -- Reg Art. 73 · ميعاد التسليم
   { key := "reg-73", doc := .reg, part := .body, num := 73, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "ميعاد التسليم", captionEn := "Delivery Date",
     amendments := [],
-    first := 446, count := 1, paras := 1, enAligned := true },
+    first := 445, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 74 · تسديد الدفعات
   { key := "reg-74", doc := .reg, part := .body, num := 74, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "تسديد الدفعات", captionEn := "Making Payments",
     amendments := [],
-    first := 447, count := 1, paras := 1, enAligned := true },
+    first := 446, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 75 · الاستلام المؤقت
   { key := "reg-75", doc := .reg, part := .body, num := 75, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "الاستلام المؤقت", captionEn := "Provisional Receipt",
     amendments := [],
-    first := 448, count := 1, paras := 1, enAligned := true },
+    first := 447, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 76 · الفحص والمطابقة
   { key := "reg-76", doc := .reg, part := .body, num := 76, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "الفحص والمطابقة", captionEn := "Inspection and Conformity",
     amendments := [],
-    first := 449, count := 2, paras := 2, enAligned := true },
+    first := 448, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 77 · المسؤولية عن العيوب
   { key := "reg-77", doc := .reg, part := .body, num := 77, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "المسؤولية عن العيوب", captionEn := "Defects Liability",
     amendments := [],
-    first := 451, count := 1, paras := 1, enAligned := true },
+    first := 450, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 78 · الأصناف المرفوضة
   { key := "reg-78", doc := .reg, part := .body, num := 78, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "الأصناف المرفوضة", captionEn := "The Rejected Items",
     amendments := [],
-    first := 452, count := 2, paras := 2, enAligned := true },
+    first := 451, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 79 · سداد ثمن الأصناف ومقاولات الأعمال والخدمات
   { key := "reg-79", doc := .reg, part := .body, num := 79, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "سداد ثمن الأصناف ومقاولات الأعمال والخدمات", captionEn := "",
     amendments := [],
-    first := 454, count := 5, paras := 1, enAligned := true },
+    first := 453, count := 5, paras := 1, enAligned := true },
   -- Reg Art. 80 · غرامات التأخير
   { key := "reg-80", doc := .reg, part := .body, num := 80, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "غرامات التأخير", captionEn := "Delay Fines",
     amendments := [],
-    first := 459, count := 5, paras := 3, enAligned := true },
+    first := 458, count := 5, paras := 3, enAligned := true },
   -- Reg Art. 81 · تعديل كميات أو حجم العقود
   { key := "reg-81", doc := .reg, part := .body, num := 81, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "تعديل كميات أو حجم العقود", captionEn := "Adjusting Quantities or Volume of Contracts",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 464, count := 11, paras := 6, enAligned := true },
+    first := 463, count := 11, paras := 6, enAligned := true },
   -- Reg Art. 82 · تعديل نطاق الاعمال
   { key := "reg-82", doc := .reg, part := .body, num := 82, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "تعديل نطاق الاعمال", captionEn := "Adjustment of Works Scope",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 475, count := 2, paras := 2, enAligned := true },
+    first := 474, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 83 · الدفعات المقدمة
   { key := "reg-83", doc := .reg, part := .body, num := 83, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "الدفعات المقدمة", captionEn := "Down Payments",
     amendments := [],
-    first := 477, count := 3, paras := 3, enAligned := true },
+    first := 476, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 84 · صلاحية المواصفات والرسومات
   { key := "reg-84", doc := .reg, part := .body, num := 84, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "صلاحية المواصفات والرسومات", captionEn := "Validity of Specifications and Drawings",
     amendments := [],
-    first := 480, count := 2, paras := 2, enAligned := true },
+    first := 479, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 85 · مبلغ ضمان التنفيذ
   { key := "reg-85", doc := .reg, part := .body, num := 85, bis := 0,
     chapterAr := "الباب الثالث - توقيع العقود وتنفيذها", captionAr := "مبلغ ضمان التنفيذ", captionEn := "Retention Money",
     amendments := [],
-    first := 482, count := 3, paras := 3, enAligned := true },
+    first := 481, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 86 · طرق البيع او التأجير
   { key := "reg-86", doc := .reg, part := .body, num := 86, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "طرق البيع او التأجير", captionEn := "Methods of Selling and Renting",
     amendments := [],
-    first := 485, count := 4, paras := 2, enAligned := true },
+    first := 484, count := 4, paras := 2, enAligned := true },
   -- Reg Art. 87 · لجنة المعاينة والتثمين
   { key := "reg-87", doc := .reg, part := .body, num := 87, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "لجنة المعاينة والتثمين", captionEn := "Inspection and Evaluation Committee",
     amendments := [],
-    first := 489, count := 3, paras := 3, enAligned := true },
+    first := 488, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 88 · ثمن البيع او التأجير
   { key := "reg-88", doc := .reg, part := .body, num := 88, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "ثمن البيع او التأجير", captionEn := "Selling or Renting Price",
     amendments := [],
-    first := 492, count := 4, paras := 4, enAligned := true },
+    first := 491, count := 4, paras := 4, enAligned := true },
   -- Reg Art. 89 · مدة التأجير
   { key := "reg-89", doc := .reg, part := .body, num := 89, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "مدة التأجير", captionEn := "Renting Period",
     amendments := [],
-    first := 496, count := 3, paras := 3, enAligned := true },
+    first := 495, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 90 · ترسية المزايدة
   { key := "reg-90", doc := .reg, part := .body, num := 90, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "ترسية المزايدة", captionEn := "Auction Awarding",
     amendments := [],
-    first := 499, count := 2, paras := 2, enAligned := true },
+    first := 498, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 91 · البيع او التأجير بالممارسة او الاتفاق المباشر
   { key := "reg-91", doc := .reg, part := .body, num := 91, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "البيع او التأجير بالممارسة او الاتفاق المباشر", captionEn := "",
     amendments := [],
-    first := 501, count := 5, paras := 2, enAligned := true },
+    first := 500, count := 5, paras := 2, enAligned := true },
   -- Reg Art. 92 · سداد قيمة البيع او التأجير
   { key := "reg-92", doc := .reg, part := .body, num := 92, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "سداد قيمة البيع او التأجير", captionEn := "Payment of Selling or Renting Value",
     amendments := [],
-    first := 506, count := 3, paras := 3, enAligned := true },
+    first := 505, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 93 · البيع وفقا للأوزان
   { key := "reg-93", doc := .reg, part := .body, num := 93, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "البيع وفقا للأوزان", captionEn := "Selling by Weights",
     amendments := [],
-    first := 509, count := 1, paras := 1, enAligned := true },
+    first := 508, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 94 · بيع او تأجير الأصناف لمقاولي الجهة الحكومية
   { key := "reg-94", doc := .reg, part := .body, num := 94, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "بيع او تأجير الأصناف لمقاولي الجهة الحكومية", captionEn := "",
     amendments := [],
-    first := 510, count := 1, paras := 1, enAligned := true },
+    first := 509, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 95 · تسليم الأصناف
   { key := "reg-95", doc := .reg, part := .body, num := 95, bis := 0,
     chapterAr := "الباب الرابع - بيع الأصناف وتأجير العقارات والمنقولات", captionAr := "تسليم الأصناف", captionEn := "Receipt of Items",
     amendments := [],
-    first := 511, count := 2, paras := 2, enAligned := true },
+    first := 510, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 96 · الالتزام بالتعامل مع المصنفين
   { key := "reg-96", doc := .reg, part := .body, num := 96, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "الالتزام بالتعامل مع المصنفين", captionEn := "Commitment to Dealing with The Classified",
     amendments := [],
-    first := 513, count := 5, paras := 3, enAligned := true },
+    first := 512, count := 5, paras := 3, enAligned := true },
   -- Reg Art. 97 · اختصاصات الادارة في تصنيف المقاولين
   { key := "reg-97", doc := .reg, part := .body, num := 97, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "اختصاصات الادارة في تصنيف المقاولين", captionEn := "",
     amendments := [],
-    first := 518, count := 5, paras := 1, enAligned := false },
+    first := 517, count := 5, paras := 1, enAligned := false },
   -- Reg Art. 98 · اختصاصات الادارة في تقييم الاداء
   { key := "reg-98", doc := .reg, part := .body, num := 98, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "اختصاصات الادارة في تقييم الاداء", captionEn := "",
     amendments := [],
-    first := 523, count := 6, paras := 1, enAligned := true },
+    first := 522, count := 6, paras := 1, enAligned := true },
   -- Reg Art. 99 · مجالات المقاولات الخاضعة للتصنيف
   { key := "reg-99", doc := .reg, part := .body, num := 99, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "مجالات المقاولات الخاضعة للتصنيف", captionEn := "Fields of Contracting Subject to Classification",
     amendments := [],
-    first := 529, count := 6, paras := 1, enAligned := true },
+    first := 528, count := 6, paras := 1, enAligned := true },
   -- Reg Art. 100 · المستندات والبيانات المطلوبة للتصنيف
   { key := "reg-100", doc := .reg, part := .body, num := 100, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "المستندات والبيانات المطلوبة للتصنيف", captionEn := "",
     amendments := [],
-    first := 535, count := 7, paras := 1, enAligned := true },
+    first := 534, count := 7, paras := 1, enAligned := true },
   -- Reg Art. 101 · الية تقديم طلب التصنيف
   { key := "reg-101", doc := .reg, part := .body, num := 101, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "الية تقديم طلب التصنيف", captionEn := "",
     amendments := [],
-    first := 542, count := 3, paras := 3, enAligned := true },
+    first := 541, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 102 · البت في طلب التصنيف
   { key := "reg-102", doc := .reg, part := .body, num := 102, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "البت في طلب التصنيف", captionEn := "Deciding on The Classification Application",
     amendments := [],
-    first := 545, count := 4, paras := 4, enAligned := true },
+    first := 544, count := 4, paras := 4, enAligned := true },
   -- Reg Art. 103 · تحديث بيانات التصنيف
   { key := "reg-103", doc := .reg, part := .body, num := 103, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "تحديث بيانات التصنيف", captionEn := "Updating The Classification Data",
     amendments := [],
-    first := 549, count := 3, paras := 3, enAligned := true },
+    first := 548, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 104 · تعديل المصنف لمركزه القانوني
   { key := "reg-104", doc := .reg, part := .body, num := 104, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "تعديل المصنف لمركزه القانوني", captionEn := "",
     amendments := [],
-    first := 552, count := 2, paras := 2, enAligned := true },
+    first := 551, count := 2, paras := 2, enAligned := true },
   -- Reg Art. 105 · إصدار شهادة التصنيف
   { key := "reg-105", doc := .reg, part := .body, num := 105, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "إصدار شهادة التصنيف", captionEn := "Issuance of Classification Certificate",
     amendments := [],
-    first := 554, count := 3, paras := 3, enAligned := true },
+    first := 553, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 106 · سريان احكام تصنيف المقاول على المورد ومقدم الخدمة
   { key := "reg-106", doc := .reg, part := .body, num := 106, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "سريان احكام تصنيف المقاول على المورد ومقدم الخدمة", captionEn := "and Service Provider",
     amendments := [],
-    first := 557, count := 1, paras := 1, enAligned := true },
+    first := 556, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 107 · الموقع الإلكتروني الموحد لمشتريات الدولة
   { key := "reg-107", doc := .reg, part := .body, num := 107, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "الموقع الإلكتروني الموحد لمشتريات الدولة", captionEn := "",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 558, count := 3, paras := 3, enAligned := true },
+    first := 557, count := 3, paras := 3, enAligned := true },
   -- Reg Art. 108 · الإجراءات والنماذج
   { key := "reg-108", doc := .reg, part := .body, num := 108, bis := 0,
     chapterAr := "الباب الخامس-تصنيف المقاولين وتقييم أدائهم", captionAr := "الإجراءات والنماذج", captionEn := "Procedures and Forms",
     amendments := [],
-    first := 561, count := 1, paras := 1, enAligned := true },
+    first := 560, count := 1, paras := 1, enAligned := true },
   -- Reg Art. 108 bis · الإعفاءات التي تقدم للشركات الصغيرة والمتوسطة
   { key := "reg-108bis", doc := .reg, part := .body, num := 108, bis := 1,
     chapterAr := "الباب السادس - دعم الشركات الصغيرة والمتوسطة", captionAr := "الإعفاءات التي تقدم للشركات الصغيرة والمتوسطة", captionEn := "",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 562, count := 5, paras := 5, enAligned := true },
+    first := 561, count := 5, paras := 5, enAligned := true },
   -- Reg Art. 108 bis (1) · قصر التعاقد على الشركات الصغيرة أو المتوسطة
   { key := "reg-108bis1", doc := .reg, part := .body, num := 108, bis := 2,
     chapterAr := "الباب السادس - دعم الشركات الصغيرة والمتوسطة", captionAr := "قصر التعاقد على الشركات الصغيرة أو المتوسطة", captionEn := "",
     amendments := [{ by_ := { kind := .comDecision, num := 11, year := 2022 }, action := .amended }],
-    first := 567, count := 1, paras := 1, enAligned := true }
+    first := 566, count := 1, paras := 1, enAligned := true }
 ]
 
-/-- The 568 provisions, in order. Arabic verbatim from the official text; English where it is attached provision by provision. -/
+/-- The 567 provisions, in order. Arabic verbatim from the official text; English where it is attached provision by provision. -/
 def provisions : List Provision := [
   -- Law Art. 1 (issuance)
   { art := 0, slot := .para 1, -- #0 ¶1
@@ -1513,1174 +1513,1171 @@ def provisions : List Provision := [
     en := "Bids submission shall be in Arabic language. In exception thereof, by approval of the Committee and in accordance with the requirements of the public interest, documents prepared in another language may be accepted provided that they are accompanied by a summary translated into Arabic language." },
   -- Reg Art. 10
   { art := 60, slot := .para 1, -- #211 ¶1
-    ar := "تتولى الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، وضع القيمة التقديرية لموضوع التعاقد، على أن تكون مماثلة لأسعار السوق عند الطرح، مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة",
+    ar := "تتولى الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، وضع القيمة التقديرية لموضوع التعاقد، على أن تكون مماثلة لأسعار السوق عند الطرح، مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة التعاقد.",
     en := "The Requesting Department shall, in coordination with the Competent Department, undertake to develop the estimated value for the contract subject, provided that it is similar to the market prices at the time of tendering, taking into consideration all affecting elements according to circumstances and nature of the contract." },
-  { art := 60, slot := .para 2, -- #212 ¶2
-    ar := "التعاقد.",
-    en := "" },
   -- Reg Art. 11
-  { art := 61, slot := .para 1, -- #213 ¶1
+  { art := 61, slot := .para 1, -- #212 ¶1
     ar := "«تختص اللجنة بما يلي:",
     en := "The Committee shall be competent to:" },
-  { art := 61, slot := .item 1 1, -- #214 ¶1.1
+  { art := 61, slot := .item 1 1, -- #213 ¶1.1
     ar := "إجراء المناقصات والمزايدات والممارسات والمسابقات والاتفاق المباشر، وفقاً لأحكام القـانون وهذه اللائحة.",
     en := "Conduct the tenders, auctions, practices, competitions, and direct agreement in accordance with the provisions of the Law and this Regulation." },
-  { art := 61, slot := .item 1 2, -- #215 ¶1.2
+  { art := 61, slot := .item 1 2, -- #214 ¶1.2
     ar := "الإعلان عن المناقصات والمسابقات وتوجيه الدعوة للشركات المؤهلة للمناقصات المحدودة وعلى مرحلتين والممارسات، وفقاً لأحكام القانون وهذه اللائحة.",
     en := "Announce tenders and competitions and invite companies qualified for the limited tenders in two phases and practices, in accordance with provisions of the Law and this Regulation." },
-  { art := 61, slot := .item 1 3, -- #216 ¶1.3
+  { art := 61, slot := .item 1 3, -- #215 ¶1.3
     ar := "تلقي وفضّ ودراسة وتقييم العطاءات، بحسب الأحوال، وإبداء التوصية بشأن إرسائها على أفضل عطاء، وفقاً للضوابط والإجراءات المنصوص عليها في القانون وهذه اللائحة.",
     en := "Receive, open, study and evaluate the bids, as the case may be, and make a recommendation on awarding it to the best bid, in accordance with controls and procedures stipulated in the Law and this Regulation." },
-  { art := 61, slot := .item 1 4, -- #217 ¶1.4
+  { art := 61, slot := .item 1 4, -- #216 ¶1.4
     ar := "دراسة وتقييم طلبات تعديل عقود التوريد ومقاولات الأعمال والخدمات والتوجيه بشأنها.",
     en := "Study and evaluate the amendment requests of supply contracts, Work Contracting and Services, and issuing instructions in this regard." },
-  { art := 61, slot := .item 1 5, -- #218 ¶1.5
+  { art := 61, slot := .item 1 5, -- #217 ¶1.5
     ar := "رفع التوصية إلى الرئيس بشأن أية مخالفات تتعلق بتطبيق أحكام القانون وهذه اللائحة.",
     en := "Submit recommendations to the Head regarding any violations related to the application of the provisions of the Law and this Regulation." },
-  { art := 61, slot := .item 1 6, -- #219 ¶1.6
+  { art := 61, slot := .item 1 6, -- #218 ¶1.6
     ar := "دراسة طلبات تسويات العقود المُقدمة من الإدارة المختصة وإبداء الرأي بشأنها، ما لم تتضمن طلب تعويضات من قبل المتعاقد.",
     en := "Study the requests for settlement of contracts submitted by the Competent Department and express opinion thereon unless it includes a request for compensation by the contractor." },
-  { art := 61, slot := .para 2, -- #220 ¶2
+  { art := 61, slot := .para 2, -- #219 ¶2
     ar := "وتُقدم طلبات تسوية العقود من الإدارة المختصة إلى اللجنة بعد الاتفاق مع المتعاقد على إنهاء العقد وذلك بموجب مستند موقع من الجهة الحكومية والمتعاقد يُقدم للجنة موضحاً فيه حقوق والتزامات كل منهما المالية والتعاقدية النهائية بعد تنفيذ العقد.",
     en := "Contract settlement requests shall be submitted by the Competent Department to the Committee after agreeing with the contractor to terminate the contract, according to a document signed by the Government Body and the contractor, submitted to the Committee explaining the final financial and contractual rights and obligations of each of them after the implementation of the contract." },
   -- Reg Art. 12
-  { art := 62, slot := .para 1, -- #221 ¶1
+  { art := 62, slot := .para 1, -- #220 ¶1
     ar := "تكون مدة عضوية اللجنة ثلاث سنوات، قابلة للتجديد لمدة أو مدد أخرى مماثلة.",
     en := "The duration of the Committee membership shall be three years, renewable for further similar period or periods." },
   -- Reg Art. 13
-  { art := 63, slot := .para 1, -- #222 ¶1
+  { art := 63, slot := .para 1, -- #221 ¶1
     ar := "تعقد اللجنة اجتماعاتها، بناء على دعوة من رئيسها أو نائبه، كلما دعت الحاجة، ويُحدد في الدعوة مكان ووقت انعقادها: ويشترط لصحة اجتماعات اللجنة حضور أغلبية أعضائها والعضوين المراقبين، وفي حال غياب رئيس اللجنة ونائبه، تكون رئاسة اللجنة للأعلى درجة وفي حالة تساوي الدرجة تكون الرئاسة لأكبر الأعضاء سناً، ولا يجوز أن يكون أحد الأعضاء مرؤوساً إدارياً لرئيس الاجتماع، كما لا يجوز أن يرأس اجتماعات اللجنة أحد موظفي الإدارة المختصة.",
     en := "The Committee shall hold its meetings, upon an invitation from the Head thereof or the vice-chairman, whenever needed, and venue and time of its holding shall be specified in the invitation. The Committee meetings shall be valid only by attendance of the majority of its members and two observer members. In case of absence of the Head of the Committee and its vice-chairman, the Committee shall be chaired by members with the highest degree, and in case of equal degree, the chairmanship is for the eldest member. It is not permissible for one of the members to be an administrative subordinate to the Head of the meeting, nor it is permitted for the Committee meetings to be chaired by an employee of the Competent Department." },
-  { art := 63, slot := .para 2, -- #223 ¶2
+  { art := 63, slot := .para 2, -- #222 ¶2
     ar := "ويجب إخطار الإدارة وديوان المحاسبة لحضور ممثل عن كل منهما اجتماع اللجنة قبل انعقاده بيوم عمل على الأقل، على أن يتضمن الإخطار جدول الأعمال وما يتعلق به من مرفقات، ويمكن في هذه الحالة استخدام الوسائل الإلكترونية، وتُحدد الإدارة وديوان المحاسبة الطريقة المناسبة لإخطار كل منهما، ويجوز في الحالات الطارئة تقصير مدة الإخطار بحيث تكون قبل انعقاد اللجنة بوقت مناسب.",
     en := "The Department and State Audit Bureau shall be notified of the meeting of the Committee to be attended by representative from each of them, at least one working day before its meeting, provided that the notification includes the agenda and the related attachments. In such case, the electronic means may be used. The Department and State Audit Bureau shall specify the appropriate method for notifying each of them. In emergency cases, the notification period may be reduced so that it will be in due time prior to the Committee meeting." },
-  { art := 63, slot := .para 3, -- #224 ¶3
+  { art := 63, slot := .para 3, -- #223 ¶3
     ar := "وللعضو المراقب الحق في الاطلاع على مستندات الموضوعات المدرجة على جدول أعمال اللجنة قبل اجتماعها، وله توجيه أي سؤال أو استفسار للجنة حول الموضوعات، وإبداء رأيه وملاحظاته وتحفظاته شفوياً أثناء الاجتماع، وإثبات ذلك في محضر أعمال اللجنة وما يصدر عنها من قرارات والتوقيع عليها والحصول على نسخة منها ومن محاضر فتح المظاريف والبت.",
     en := "The observer member is entitled to view the subject documents listed in the agenda of the Committee before its meeting. He may ask any question or enquire from the Committee about the subjects, express his views, observations and reservations orally during the meeting, and confirm such things in the work minutes of the Committee and the decisions issued therefrom, sign them, and obtain a copy of them and of minutes of the envelopes opening and decision." },
-  { art := 63, slot := .para 4, -- #225 ¶4
+  { art := 63, slot := .para 4, -- #224 ¶4
     ar := "وللجنة أن تشكل من بين أعضائها لجنة فرعية أو أكثر، على أن يحضر اجتماعاتها العضوان المراقبان، لفض مظاريف العطاءات أو لدراسة أي من المسائل المعروضة عليها، وفقاً للإجراءات المنصوص عليها في هذه اللائحة، على أن ترفع ما انتهت إليه من توصيات إلى اللجنة لاتخاذ القرار، ويجوز في الحالات التي تُكلف فيها اللجنة الفرعية بفض مظاريف العطاءات أن تُحيل العطاءات بعد فضها إلى الإدارة المختصة مباشرة، وفي جميع الأحوال لا يجوز استبعاد أي عطاء إلا بانعقاد اللجنة وفق الأغلبية المطلوبة لصحة اجتماعاتها.",
     en := "The Committee may form one or more sub-committees from among its members, provided that their meetings are attended by the two observer members, to open bids envelopes or study any matter presented to them, in accordance with the procedures stipulated in this Regulation, provided that they submit their recommendations to the Committee to take the decision. In cases where the sub-committee is assigned to open the bids envelopes, the tenders after they are opened may be referred to the Competent Department directly. In all cases, no tender shall be excluded except by the meeting of the Committee in accordance with the majority required for the validity of its meetings. The Committee shall invite, to attend its meetings, whom it deems helpful from among the Government Body employees or others with expertise in the contract subject, without being entitled to vote." },
-  { art := 63, slot := .para 5, -- #226 ¶5
+  { art := 63, slot := .para 5, -- #225 ¶5
     ar := "وتدعو اللجنة لحضور اجتماعاتها من ترى الاستعانة بهم من موظفي الجهة الحكومية أو من غيرهم من ذوي الخبرة في موضوع التعاقد، دون أن يكون لهم حق التصويت.",
     en := "" },
-  { art := 63, slot := .para 6, -- #227 ¶6
+  { art := 63, slot := .para 6, -- #226 ¶6
     ar := "وتصدر اللجنة توصياتها بأغلبية أصوات الأعضاء الحاضرين، وفي حالة تساوي الأصوات يرجح الجانب الذي منه رئيس الاجتماع.",
     en := "The Committee shall issue its recommendations by the majority of votes of attending members, and in case of an equality of votes, the Head shall have the casting vote." },
-  { art := 63, slot := .para 7, -- #228 ¶7
+  { art := 63, slot := .para 7, -- #227 ¶7
     ar := "ويجوز للجنة أن تصدر توصيتها بالتمرير إذا اقتضت الحاجة لذلك، على أن تمرر التوصية على العضوين المراقبين قبل إصدارها، وأن يدرج الموضوع في الاجتماع اللاحق للتوقيع عليه من قبل الأعضاء، ويجب في هذه الحالة أن يشتمل الموضوع على جميع المستندات والوثائق المتعلقة به، ويكون إصدار التوصيات بالتمرير بالإجماع، بأي وسيلة من وسائل الاتصال الإلكترونية أو المكتوبة، وفقاً للضوابط التي تضعها الإدارة.",
     en := "The Committee may issue its recommendation to pass the recommendation if necessary, provided that the recommendation is passed on to the two observer members prior to its issuance and the subject is included in the next meeting to be signed by the members. In such case, the subject shall contain all papers and documents relating thereto. The recommendation to pass shall be issued unanimously, by any means of electronic or written communication, in accordance with the controls established by the Department." },
   -- Reg Art. 14
-  { art := 64, slot := .para 1, -- #229 ¶1
+  { art := 64, slot := .para 1, -- #228 ¶1
     ar := "يجب أن يُحرر لكل اجتماع من اجتماعات اللجنة محضر، تدون فيه أعمال اللجنة وتوصياتها وقراراتها وتحفظات الأعضاء إن وجدت، ويوقع عليه كل من رئيس الاجتماع والأعضاء الحاضرين بمن فيهم العضوين المراقبين، وأمين السر.",
     en := "Minutes shall be taken for each meeting of the Committee, in which the works, recommendations, and decisions of the Committee and reservations of the members, if any, shall be listed, and it shall be signed by the Head of the meeting and the attending members including the two observer members and the secretary." },
-  { art := 64, slot := .para 2, -- #230 ¶2
+  { art := 64, slot := .para 2, -- #229 ¶2
     ar := "«وتُحفظ المحاضر لدى أمانة سر اللجنة، بحسب تسلسل أرقامها وتواريخ الجلسات الخاصة بها». ويجب أن تكون جميع المراسلات والمكاتبات والمنشورات والتعليمات الخاصة باللجنة موقعة من رئيسها أو نائبه، ويجوز بقرار من اللجنة أن تكون المراسلات الإدارية موقعة من أمين سر اللجنة. وللجنة استخدام الوسائل الإلكترونية في عقد اجتماعاتها وإجراء معاملاتها، بما في ذلك تحرير محاضر اجتماعاتها وإبداء توصياتها وإصدار مكاتباتها على نحو يمكن معه التأكد من صحة توقيع الأعضاء وعلى كافة المحاضر والمراسلات الخاصة باللجنة.",
     en := "The minutes shall be kept with the Committee secretary, according to the sequence of their numbers and dates of their sessions. All correspondences, letters, publications and instructions of the Committee shall be signed by its Head or vice-chairman. By a decision of the Committee, administrative correspondence may be signed by the secretary of the Committee. The Committee may use electronic means in holding its meetings and doing its transaction, including taking the minutes of its meetings, expressing its recommendations and issuing its letters, in a way that ensures validity of signature of the members and on all the minutes and the correspondences of the Committee." },
   -- Reg Art. 15
-  { art := 65, slot := .para 1, -- #231 ¶1
+  { art := 65, slot := .para 1, -- #230 ¶1
     ar := "لا يجوز أن يكون لرئيس اللجنة أو نائبه أو أي عضو من أعضائها مصلحة مباشرة أو غير مباشرة في الموضوعات المعروضة على اللجنة، كما لا يجوز لأي منهم أن يكون شريكاً لأحد المناقصين أو المزايدين أو وكيلاً عنه أو عضواً في مجلس إدارته أو موظفاً لديه، سواءً كان مقدم العطاء شخصاً طبيعياً أم معنوياً.",
     en := "Head or vice-chairman of the Committee or any of its members shall not have direct or indirect interest in the subjects presented to the Committee, and also, none of them shall be a partner with one of the bidders of tenders or auctions, his agent, a member in his board of directors, or an employee with him, whether the bidder is a natural or legal person." },
-  { art := 65, slot := .para 2, -- #232 ¶2
+  { art := 65, slot := .para 2, -- #231 ¶2
     ar := "وفي حالة توافر أي مما ورد في الفقرة السابقة في حق الرئيس أو نائبه أو العضو، فيجب عليه الإفصاح عن ذلك والتنحي عن الاشتراك في إجراءات تلك الموضوعات.",
     en := "If any of the things mentioned in the preceding paragraph is found in relation to the Head, vice-chairman or member, he must disclose that and desist from participating in the proceedings of such subjects." },
-  { art := 65, slot := .para 3, -- #233 ¶3
+  { art := 65, slot := .para 3, -- #232 ¶3
     ar := "ولا يجوز الجمع بين رئاسة أو عضوية اللجنة واعتماد توصياتها.",
     en := "To combine chairmanship or membership of the Committee and approval of its recommendations shall not be allowed." },
   -- Reg Art. 16
-  { art := 66, slot := .para 1, -- #234 ¶1
+  { art := 66, slot := .para 1, -- #233 ¶1
     ar := "جميع أعمال اللجنة ومداولاتها سرية، وعلى جميع العاملين بها المحافظة على تلك السرية وعدم الإفصاح عن أي عمل من أعمالها، ويشمل الالتزام بالمحافظة على السرية أي موظف يكون قد شارك في المناقصات أو اطلع على أي إجراء من إجراءاتها بحكم وظيفته.",
     en := "All works of the Committee and its deliberations shall be confidential, and all its workers shall maintain such confidentiality, and shall not disclose any of its works. The obligation of maintaining confidentiality shall include any employee who participated in the tenders or viewed any of its procedures by virtue of his job." },
   -- Reg Art. 17
-  { art := 67, slot := .para 1, -- #235 ¶1
+  { art := 67, slot := .para 1, -- #234 ¶1
     ar := "مع مراعاة مدة سريان العطاءات، يتعيّن على الرئيس اعتماد توصية اللجنة أو الاعتراض عليها خلال عشرين يوم عمل على الأكثر من تاريخ رفعها إليه.",
     en := "Taking into account the validity period of the bids, the Head shall approve or object to the committee's recommendation within (20) twenty working days as a maximum from the date of its submission thereto. In case of objection of the Head to recommendation of the Committee, within the period provided for in the previous paragraph, the papers shall be returned to the Committee to be studied in the light of this objection, and its recommendation shall be submitted to the Head, within (3) three working days from the date of returning the papers to it. If the Committee insists on its recommendation, the Head must approve the recommendation of the Committee, within (10) ten days." },
-  { art := 67, slot := .para 2, -- #236 ¶2
+  { art := 67, slot := .para 2, -- #235 ¶2
     ar := "وفي حال اعتراض الرئيس على توصية اللجنة خلال المدة المنصوص عليها في الفقرة السابقة، تُعاد الأوراق للجنة لدراستها في ضوء هذا الاعتراض، على أن ترفع توصيتها للرئيس خلال ثلاثة أيام عمل من تاريخ إعادة الأوراق إليها، وإذا أصرت اللجنة على توصيتها، وجب على الرئيس اعتماد توصية اللجنة خلال عشرة أيام. وفي جميع الأحوال، لا يجوز تنفيذ توصيات اللجنة إلا بعد اعتمادها.",
     en := "In all cases, the Committee's recommendations shall not be implemented except after the approval thereof." },
   -- Reg Art. 18
-  { art := 68, slot := .para 1, -- #237 ¶1
+  { art := 68, slot := .para 1, -- #236 ¶1
     ar := "يقدم مع كل عطاء تأمين مؤقت، تُحدد قيمته الإدارة المختصة بالتنسيق مع الإدارة الطالبة، ضمن شروط الإعلان أو الدعوة، بما لا يجاوز (5%) خمسة في المائة من القيمة التقديرية.",
     en := "Tender bond shall be submitted along with every bid. Its value shall be specified by the Competent Department in coordination with the Requesting Department, within the conditions of announcement or invitation, not exceeding (5%) five percent of the estimated value." },
-  { art := 68, slot := .para 2, -- #238 ¶2
+  { art := 68, slot := .para 2, -- #237 ¶2
     ar := "ويُستبعد المناقص الذي لا يقدم التأمين المؤقت المطلوب.",
     en := "The bidder who does not submit the required tender bond shall be excluded." },
-  { art := 68, slot := .para 3, -- #239 ¶3
+  { art := 68, slot := .para 3, -- #238 ¶3
     ar := "ويجوز بموافقة الرئيس، بناءً على توصية مسببة من الإدارة المختصة الإعفاء قبل الطرح من تقديم التأمين المؤقت في الحالات الآتية:",
     en := "By approval of the Head and upon a reasoned recommendation of the Competent Department, exemption from submitting the tender bond may be given before tendering in the following cases:" },
-  { art := 68, slot := .item 3 1, -- #240 ¶3.1
+  { art := 68, slot := .item 3 1, -- #239 ¶3.1
     ar := "المناقصات المتعلقة بالخدمات الاستشارية.",
     en := "Tenders related to consultancy services." },
-  { art := 68, slot := .item 3 2, -- #241 ¶3.2
+  { art := 68, slot := .item 3 2, -- #240 ¶3.2
     ar := "المناقصات المتعلقة بالخدمات الفنية والبحثية والإعلامية والرعاية والتسويق.",
     en := "Tenders related to technical, research, media, sponsorship and marketing services." },
-  { art := 68, slot := .item 3 3, -- #242 ¶3.3
+  { art := 68, slot := .item 3 3, -- #241 ¶3.3
     ar := "المناقصات التي تقل قيمتها عن (500,000) ريال.",
     en := "Tenders the value of which is less than (500,000) Riyals." },
-  { art := 68, slot := .para 4, -- #243 ¶4
+  { art := 68, slot := .para 4, -- #242 ¶4
     ar := "ويجوز، بموافقة اللجنة، في مناقصات التوريدات القابلة للتجزئة، تحديد مبلغ التأمين المؤقت بما لا يجاوز (5%) خمسة في المائة من القيمة التقديرية لكل بند على حده، وفي هذه الحالة يلتزم صاحب العطاء بتقديم التأمين المؤقت المطلوب عن البنود التي يرغب في التناقص عليها.",
     en := "By approval of the Committee, in dividable supply tenders, it is allowed to specify the amount of the tender bond not exceeding (5%) five percent of the estimated value for each item separately, and in such case, the bidder shall submit the required tender bond for the Items he wishes to bid." },
   -- Reg Art. 19
-  { art := 69, slot := .para 1, -- #244 ¶1
+  { art := 69, slot := .para 1, -- #243 ¶1
     ar := "يُقدم التأمين المؤقت باسم الجهة الحكومية إلى اللجنة، بشيك مقبول الدفع، أو بخطاب ضمان مصرفي صادر من بنك محلي أو معتمد، غير مقترن بأي قيد أو شرط، وصالح للأداء بأكمله، وغير قابل للرجوع فيه، على ألا تقل مدة سريانه عن (120) مائة وعشرين يوماً من التاريخ المحدد لتسليم العطاءات.",
     en := "Tender bond shall be submitted in the name of the Government Body to the Committee, in the form of a payable cheque, or a letter of bank guarantee issued by a local or approved bank, which is not associated with any restriction or condition, and is valid for full payment, and is irreversible, provided that its validity period is not less than (120) one hundred and twenty days from the date specified for delivery of bids." },
-  { art := 69, slot := .para 2, -- #245 ¶2
+  { art := 69, slot := .para 2, -- #244 ¶2
     ar := "وتُقبل الشيكات المسحوبة من البنوك الخارجية، بشرط أن يتم التأشير عليها بالقبول من أحد البنوك المحلية أو المعتمدة، وأن يتعهد البنك المحلي أو المعتمد بأن يدفع للجهة الحكومية مبلغاً يوازي التأمين المطلوب، وأنه ملتزم بأدائه بأكمله عند أول طلب منها دون الالتفات إلى أي معارضة من مقدم العطاء.",
     en := "Cheques drawn from external banks shall be accepted, provided that they have been signed by acceptance by one of the local or approved banks and the local or approved bank undertakes to pay to the Government Body an amount equivalent to the required bond and it is committed to pay it in full at its first request without paying attention to any objection from the bidder." },
   -- Reg Art. 20
-  { art := 70, slot := .para 1, -- #246 ¶1
+  { art := 70, slot := .para 1, -- #245 ¶1
     ar := "يُرد التأمين المؤقت إلى أصحاب العطاءات غير المقبولة بغير توقف على طلب منهم، وذلك خلال مدة لا تجاوز سبعة أيام عمل من تاريخ صدور قرار عدم القبول، أو من تاريخ انتهاء سريان التأمين دون تجديده.",
     en := "The tender bond shall be returned to the unaccepted bidders without the need for a request from them, within a period not exceeding seven working days from date of issuing non-acceptance decision, or from the bond expiry date without its renewal." },
-  { art := 70, slot := .para 2, -- #247 ¶2
+  { art := 70, slot := .para 2, -- #246 ¶2
     ar := "ويُرد التأمين المؤقت إلى صاحب العطاء الذي تمت الترسية عليه، خلال مدة لا تجاوز سبعة أيام عمل من تاريخ تحصيل التأمين النهائي.",
     en := "The tender bond shall be returned to the bidder who has been awarded, within a period not exceeding seven working days from the date of collecting the performance bond." },
   -- Reg Art. 21
-  { art := 71, slot := .para 1, -- #248 ¶1
+  { art := 71, slot := .para 1, -- #247 ¶1
     ar := "تُحدد شروط المناقصة المعلن عنها قيمة التأمين النهائي بمبلغ لا يقل عن (10%) عشرة في المائة من قيمة العقد، يتم إيداعه بموجب خطاب ضمان مصرفي مقبول من بنك محلي أو معتمد، غير مقترن بأي قيد أو شرط، وصالح للأداء بأكمله، وغير قابل للرجوع فيه.",
     en := "Value of the performance bond shall be specified in the conditions of the announced tender, in an amount not less than (10%) ten percent of the contract value, and it shall be deposited by an acceptable letter of bank guarantee from a local or approved bank, which is not associated with any restriction or condition, and is valid for full payment, and is irreversible." },
-  { art := 71, slot := .para 2, -- #249 ¶2
+  { art := 71, slot := .para 2, -- #248 ¶2
     ar := "ويجوز قبول التأمين النهائي بموجب شيك مقبول الدفع صادر من بنك محلي أو معتمد، غير مقترن بأي قيد أو شرط، وصالح للأداء بأكمله، وغير قابل للرجوع فيه.",
     en := "The performance bond may be accepted by a certified cheque issued by a local or approved bank, which is not associated with any restriction or condition, and is valid for full payment, and is irreversible." },
-  { art := 71, slot := .para 3, -- #250 ¶3
+  { art := 71, slot := .para 3, -- #249 ¶3
     ar := "وتُقبل الضمانات من البنوك الخارجية بشرط التأشير عليها بالقبول من أحد البنوك المحلية أو المعتمدة، على أن يتعهد البنك المحلي أو المعتمد بأن يدفع للجهة الحكومية مبلغاً يوازي التأمين المطلوب، وأنه ملتزم بأدائه بأكمله عند أول طلب منها دون الالتفات إلى أي معارضة من مقدم العطاء.",
     en := "Guarantees from external banks shall be accepted, provided that they have been signed by acceptance from one of the local or approved banks and the local or approved bank undertakes to pay to the Government Body an amount equivalent to the required bond and it is committed to pay it in full at its first request without paying attention to any objection from the bidder." },
-  { art := 71, slot := .para 4, -- #251 ¶4
+  { art := 71, slot := .para 4, -- #250 ¶4
     ar := "ويجب الاحتفاظ بكامل التأمين النهائي إلى أن يتم تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة طبقاً لشروط المناقصة.",
     en := "The performance bond shall be retained in full until final completion of execution of the contract, including the warranty or maintenance period in accordance with the tender conditions." },
-  { art := 71, slot := .para 5, -- #252 ¶5
+  { art := 71, slot := .para 5, -- #251 ¶5
     ar := "ويجوز بموافقة الرئيس، بناءً على توصية مسببة من الإدارة المختصة الإعفاء قبل الطرح من تقديم التأمين النهائي كلياً أو جزئياً، في المناقصات والمزايدات والممارسات والاتفاق المباشر المتعلقة بما يلي:",
     en := "By approval of the Head and upon a reasoned recommendation of the Competent Department, exemption from submitting the performance bond totally or partially may be given before tendering, in the tenders, auctions, practices and direct agreement related to the following cases:" },
-  { art := 71, slot := .item 5 1, -- #253 ¶5.1
+  { art := 71, slot := .item 5 1, -- #252 ¶5.1
     ar := "الخدمات الاستشارية.",
     en := "Consultancy services." },
-  { art := 71, slot := .item 5 2, -- #254 ¶5.2
+  { art := 71, slot := .item 5 2, -- #253 ¶5.2
     ar := "الخدمات الفنية والبحثية والإعلامية والرعاية والتسويق.",
     en := "Technical, research, media, sponsorship and marketing services." },
-  { art := 71, slot := .item 5 3, -- #255 ¶5.3
+  { art := 71, slot := .item 5 3, -- #254 ¶5.3
     ar := "إذا كانت قيمة العملية تقل عن (500,000) ريال.",
     en := "If the value of the operation is less than (500,000) Riyals." },
-  { art := 71, slot := .item 5 4, -- #256 ¶5.4
+  { art := 71, slot := .item 5 4, -- #255 ¶5.4
     ar := "خدمات الضمان والصيانة.",
     en := "Warranty and maintenance services." },
   -- Reg Art. 22
-  { art := 72, slot := .para 1, -- #257 ¶1
+  { art := 72, slot := .para 1, -- #256 ¶1
     ar := "مع مراعاة حكم المادة (69) من هذه اللائحة، تُخطر الإدارة المختصة المناقص الذي رست عليه المناقصة بالحضور لتقديم التأمين النهائي خلال خمسة عشر يوم عمل من اليوم التالي لإخطاره بالترسية، وتوقيع العقد خلال المدة التي تُحددها له، على أن لا تتجاوز عشرين يوم عمل من تاريخ تقديم التأمين النهائي ويجوز في العقود التي تُبرم مع متعاقد من خارج الدولة أن يكون تقديم التأمين خلال عشرين يوم عمل تبدأ من اليوم التالي لإخطاره بالترسية.",
     en := "Subject to the provision of Article (69) of this Regulation, the Competent Department shall notify the bidder to whom the tender has been awarded to attend to submit the performance bond within (15) fifteen working days from the next day of notifying him of awarding, and to sign the contract within the period it specifies for him, provided that it shall not exceed (20) twenty working days from the date of submission of the performance bond. For the contracts concluded with a contractor from outside the State, the bond may be submitted within (20) twenty working days starting from the next day of notifying him of awarding." },
-  { art := 72, slot := .para 2, -- #258 ¶2
+  { art := 72, slot := .para 2, -- #257 ¶2
     ar := "كما يجوز بموافقة الإدارة المختصة، مد المهلة المحددة لتقديم التأمين النهائي في الحالتين المنصوص عليهما في الفقرتين السابقتين، بما لا يجاوز خمسة أيام عمل.",
     en := "Upon approval of the Competent Department, the specified period for submission of the performance bond may, also, be extended, in the two cases stipulated in the preceding two paragraphs, for no more than five working days." },
   -- Reg Art. 23
-  { art := 73, slot := .para 1, -- #259 ¶1
+  { art := 73, slot := .para 1, -- #258 ¶1
     ar := "يُرد التأمين النهائي أو ما تبقى منه، لصاحبه، بغير توقف على طلب منه، وذلك خلال مدة لا تجاوز سبعة أيام عمل بعد إتمام تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة.",
     en := "The performance bond or the remaining part thereof shall be returned to its owner, without the need of a request from him, within a period not exceeding seven working days after final completion of execution of the contract, including the period of warranty or maintenance." },
   -- Reg Art. 24
-  { art := 74, slot := .para 1, -- #260 ¶1
+  { art := 74, slot := .para 1, -- #259 ¶1
     ar := "مع مراعاة لشروط والقواعد والأحكام المنصوص عليها في القانون وهذه اللائحـة، تتولى اللجنة، الإعلان عن المناقصات العامة بالموقع الإلكتروني الموحد لمشتريات الدولة، وبأي وسيلة إعلان أخرى، وفقاً للضوابط التي تًحددها الإدارة.",
     en := "Subject to the conditions, rules and provisions stipulated in the Law and this Regulation, the Committee shall undertake to announce the public tenders via the integrated website for State procurement and by any other means of announcement, in accordance with the controls specified by the Department." },
   -- Reg Art. 25
-  { art := 75, slot := .para 1, -- #261 ¶1
+  { art := 75, slot := .para 1, -- #260 ¶1
     ar := "يجب أن يتضمن الإعلان عن المناقصة العامة، ما يلي:",
     en := "The announcement of the public tender shall include the following:" },
-  { art := 75, slot := .item 1 1, -- #262 ¶1.1
+  { art := 75, slot := .item 1 1, -- #261 ¶1.1
     ar := "رقم المناقصة وموضوعها.",
     en := "The tender number and the tender subject." },
-  { art := 75, slot := .item 1 2, -- #263 ¶1.2
+  { art := 75, slot := .item 1 2, -- #262 ¶1.2
     ar := "بيان موجز بالأصناف أو مقاولات الأعمال أو الخدمات المطلوب شراؤها أو تنفيذها.",
     en := "A brief statement of the Items, Work Contracting or Services required to be purchases or implemented." },
-  { art := 75, slot := .item 1 3, -- #264 ¶1.3
+  { art := 75, slot := .item 1 3, -- #263 ¶1.3
     ar := "الجهة التي تُطلب منها وثائق المناقصة.",
     en := "The authority from which the tender documents are requested." },
-  { art := 75, slot := .item 1 4, -- #265 ¶1.4
+  { art := 75, slot := .item 1 4, -- #264 ¶1.4
     ar := "ثمن نسخة وثائق المناقصة، وفقاً لما تحدده الإدارة المختصة.",
     en := "Price of copy of the tender documents, as specified by the Competent Department." },
-  { art := 75, slot := .item 1 5, -- #266 ¶1.5
+  { art := 75, slot := .item 1 5, -- #265 ¶1.5
     ar := "نظام تقديم العطاءات (مظروف واحد أو مظروفين).",
     en := "System of bids submission (one envelope or two envelopes)." },
-  { art := 75, slot := .item 1 6, -- #267 ¶1.6
+  { art := 75, slot := .item 1 6, -- #266 ¶1.6
     ar := "الجهة التي تُقدم إليها العطاءات، وآخر موعد لتقديمها.",
     en := "The authority to which the bids shall be submitted and the deadline for submitting them." },
-  { art := 75, slot := .item 1 7, -- #268 ¶1.7
+  { art := 75, slot := .item 1 7, -- #267 ¶1.7
     ar := "المدة المحددة لاستلام الاستفسارات.",
     en := "The period specified for receiving the enquiries." },
-  { art := 75, slot := .item 1 8, -- #269 ¶1.8
+  { art := 75, slot := .item 1 8, -- #268 ¶1.8
     ar := "التاريخ المحدد لفض المظاريف.",
     en := "The date specified for opening the envelopes." },
-  { art := 75, slot := .item 1 9, -- #270 ¶1.9
+  { art := 75, slot := .item 1 9, -- #269 ¶1.9
     ar := "مقدار التأمين المؤقت ومدة سريانه.",
     en := "The amount of the tender bond and its validity period." },
-  { art := 75, slot := .item 1 10, -- #271 ¶1.10
+  { art := 75, slot := .item 1 10, -- #270 ¶1.10
     ar := "مدة سريان العطاء.",
     en := "Validity period of the bid." },
-  { art := 75, slot := .item 1 11, -- #272 ¶1.11
+  { art := 75, slot := .item 1 11, -- #271 ¶1.11
     ar := "التأمين النهائي الواجب تقديمه، ومدة سريانه.",
     en := "Performance bond required to be submitted and its validity period." },
-  { art := 75, slot := .item 1 12, -- #273 ¶1.12
+  { art := 75, slot := .item 1 12, -- #272 ¶1.12
     ar := "النص على حق الجهة الحكومية أثناء مدة العقد، بعد موافقة اللجنة، في زيادة أو خفض مقادير الأصناف أو مقاولات الأعمال أو الخدمات، وفقاً لأحكام القانون وهذه اللائحة.",
     en := "Statement of the right of the Government Body during the period of the contract, upon approval of the Committee, to increase or decrease the quantities of the Items, Work Contracting or Services, according to provisions of the Law and this Regulation." },
   -- Reg Art. 26
-  { art := 76, slot := .para 1, -- #274 ¶1
+  { art := 76, slot := .para 1, -- #273 ¶1
     ar := "تكون مدة سريان العطاءات تسعين يوماً من تاريخ انتهاء المدة المًقررة لتقدمها، ويجوز للإدارة المختصة تخفيض هذه المدة بالنسبة للمناقصات المتعلقة بتوريد الأصناف أو المواد الخاضعة للتداول في البورصات العالمية.",
     en := "The validity period of the bids shall be ninety days from date of expiration of the period prescribed for their submission, and the Competent Department may reduce this period for the tenders related to supplying the Items or materials which are subject to trading in the global stock markets." },
-  { art := 76, slot := .para 2, -- #275 ¶2
+  { art := 76, slot := .para 2, -- #274 ¶2
     ar := "ويجوز للجنة، لاعتبارات المصلحة العامة، أن تطلب من مُقدمي العطاءات مدّ سريان صلاحية العطاءات المُقدمة منهم بما لا يتجاوز عشرة أيام عمل.",
     en := "The Committee may, for considerations of public interest, request the Bidders to extend the validity of the bids submitted thereby by no more than (10) ten working days." },
   -- Reg Art. 27
-  { art := 77, slot := .para 1, -- #276 ¶1
+  { art := 77, slot := .para 1, -- #275 ¶1
     ar := "يكون تقديم العطاءات في مظروفين مُغلقين، أحدهما للعطاء الفني والآخر للعطاء المالي، ويجب أن يحتوي المظروف الفني على التأمين المؤقت وصورة من شهادة التصنيف وعلى البيانات والمستندات التي ترى الإدارة المختصة ضرورة توافرها للتحقق من مطابقة العطاء الفني للشروط والمواصفات المطلوبة، وتوافر الكفاية الفنية والمقدرة المالية لدى مُقدمي العطاءات بما يتناسب مع موضوع التعاقد، كما يجب أن يحتوي العطاء المالي على الأسعار المقدمة للبنود المطلوبة في جداول الكميات.",
     en := "The bids shall be submitted in two closed envelopes, one of them for technical bid and the other for financial bid. The technical envelope shall contain the tender bond, a copy of classification certificate and the data and documents that the Competent Department deems necessary to be provided to verify the matching of the technical bid with the required conditions and specifications, and the availability of the technical competence and financial capability of bidders in a way that is commensurate with the contract subject. The financial bid shall contain the prices submitted for the required Items in the tables of quantities." },
-  { art := 77, slot := .para 2, -- #277 ¶2
+  { art := 77, slot := .para 2, -- #276 ¶2
     ar := "واستثناءً من حكم الفقرة السابقة، يجوز بموافقة اللجنة في حالة الطرح بنظام المظروفين إعطاء مهلة للمتناقص لتقديم التأمين المؤقت على أن لا تتجاوز المهلة خمسة أيام عمل.",
     en := "As an exception to the provision of the preceding paragraph, it shall, with the approval of the Committee, in the case of offering the two-envelope system, give a period to the bidder to submit the tender bond, provided that the period does not exceed (5) five working days." },
-  { art := 77, slot := .para 3, -- #278 ¶3
+  { art := 77, slot := .para 3, -- #277 ¶3
     ar := "ويجوز بموافقة اللجنة، بناءً على اقتراح الإدارة المختصة، تضمين شروط الطرح النص على تقديم العطاءات بنظام المظروف الواحد.",
     en := "Upon approval of the Committee, based on a proposal from the Competent Department, a text may be included in the tender conditions, which states submission of the bids by one envelope system." },
-  { art := 77, slot := .para 4, -- #279 ¶4
+  { art := 77, slot := .para 4, -- #278 ¶4
     ar := "كما يجوز في حالات الطرح التي لا تتطلب تقديم أسعار أن يكون تقديم العطاءات بنظام المظروف الفني فقط، بشرط أن تتضمن الشروط نظام التقييم بالنقاط ويكون تحديد قيمة التأمين المؤقت في هذه الحالة قياساً بدراسة جدوى المشروع المُزمع طرحه على أن لا تزيد قيمة التأمين المؤقت عن النسب المُحددة بالمادة (18) من هذه اللائحة.",
     en := "In cases of the tendering where submission of prices is not required, the bids may be submitted by technical envelope system only, provided that the conditions include evaluation system by points and, in such case, the value of tender bond shall be specified compared to the feasibility of the project intended to be tendered, provided that the value of the tender bond does not exceed the rates specified in Article (18) of this Regulation. In all cases, the bids shall be submitted in one original and at least two copies in one file, and in case of difference between copies, the original copy shall prevail, provided that a copy of the bid shall be kept at the Requesting Department and the other copy at the Committee secretariat, and the original bid shall be kept at the Competent Department." },
-  { art := 77, slot := .para 5, -- #280 ¶5
+  { art := 77, slot := .para 5, -- #279 ¶5
     ar := "وفي جميع الأحوال، يكون تقديم العطاءات من أصل وصورتين على الأقل، في ملف واحد، ويُعتد بالنسخة الأصلية عند حدوث اختلاف بين النسخ، على أن تُحفظ نسخة من العطاء لدى الإدارة الطالبة والنسخة الأخرى لدى أمانة سرّ اللجنة، ويُحفظ أصل العطاء لدى الإدارة المختصة.",
     en := "" },
   -- Reg Art. 28
-  { art := 78, slot := .para 1, -- #281 ¶1
+  { art := 78, slot := .para 1, -- #280 ¶1
     ar := "يجب أن يتضمن العطاء الفني ما يلي:",
     en := "The technical bid shall include the following:" },
-  { art := 78, slot := .item 1 1, -- #282 ¶1.1
+  { art := 78, slot := .item 1 1, -- #281 ¶1.1
     ar := "نموذج العطاء الفني ويشتمل على اسم الشركة باللغة العربية أو الإنجليزية، والسمة التجارية إن وجدت، ورقم السجل التجاري وتاريخ انتهائه إن وجد، والنشاط التجاري، ورقم شهادة التصنيف الصادرة من الإدارة إن وجد، وشهادة براءة ذمة من الديون الضريبية، والشركاء في الشركة، والمدير المسؤول، وعنوان الشركة وبياناتها.",
     en := "Technical bid form, and it shall include name of the company in Arabic or English language, trade name, if any, commercial register number and its expiration date if any, commercial activity, classification certificate number issued by the Department if any, tax debts clearance certificate, company partners, manager in charge, and the company address and its details." },
-  { art := 78, slot := .item 1 2, -- #283 ¶1.2
+  { art := 78, slot := .item 1 2, -- #282 ¶1.2
     ar := "الكتالوجات والرسوم وقوائم الكميات والبيانات الخاصة بأنواع المواد والمهمات والمعدات والأجهزة المطلوب توريدها، وطريقة تشغيلها أو طريقة تنفيذ الأعمال موضوع المناقصة، والجدول الزمني للإنجاز والتسليم، وفترة الضمان والصيانة إذا نصت عليها وثائق المناقصة.",
     en := "Catalogues, fees, lists of quantities, data on types of materials, tasks, equipment, devices required to be supplied, method of operating them or method of implementing tender-subject works, timetable for completion and delivery, and the maintenance and warranty period if it is stipulated in the tender documents." },
-  { art := 78, slot := .item 1 3, -- #284 ¶1.3
+  { art := 78, slot := .item 1 3, -- #283 ¶1.3
     ar := "بيان بالمعدات والأجهزة المتوفرة لدى مقدم العطاء لإنجاز العمل المطلوب.",
     en := "Statement of equipment and devices available to the bidder to accomplish the required work." },
-  { art := 78, slot := .item 1 4, -- #285 ¶1.4
+  { art := 78, slot := .item 1 4, -- #284 ¶1.4
     ar := "قائمة بقطع الغيار ومستلزمات التشغيل، مع بيان معدلات استهلاكها.",
     en := "List of spare parts, operation requirements, with a statement of their consumption rates." },
-  { art := 78, slot := .item 1 5, -- #286 ¶1.5
+  { art := 78, slot := .item 1 5, -- #285 ¶1.5
     ar := "بيانات عن أسماء ووظائف وخبرات الكوادر التي سيسند إليها الإشراف على تنفيذ العملية ومدة خبرة الشركة في مجال عملها.",
     en := "Data on names, jobs and expertise of staff entrusted to oversee implementation of the operation and experience period of the company in field of its work." },
-  { art := 78, slot := .item 1 6, -- #287 ¶1.6
+  { art := 78, slot := .item 1 6, -- #286 ¶1.6
     ar := "اسم الشركة المنتجة للأصناف وبلد المنشأ.",
     en := "Name of the company which produces the Items and country of origin." },
-  { art := 78, slot := .para 2, -- #288 ¶2
+  { art := 78, slot := .para 2, -- #287 ¶2
     ar := "ومع مراعاة حكم المادة (32) من هذه اللائحة، يجب أن يحتوي العطاء المالي على نموذج العطاء المالي مشتملاً على السعر الإجمالي بالأرقام والحروف، ونسخة من الشهادة أو الخطة التي تُحدد القيمة المحلية إن وُجدت، بحسب الأحوال.",
     en := "Subject to Article (32) of this Regulation, the financial bid shall contain the form of financial bid including total price in numbers and letters, and a copy of the certificate or plan specifying the local value, if any, as the case may be." },
   -- Reg Art. 29
-  { art := 79, slot := .para 1, -- #289 ¶1
+  { art := 79, slot := .para 1, -- #288 ¶1
     ar := "يُراعى أن تكون المدة المُحددة لتقديم العطاءات في المناقصات العامة كافية لتمكين المناقصين من تقديم عطاءاتهم، بألاّ تقل عن خمسة عشر يوم عمل من تاريخ الإعلان، ويجوز للجنة تقصير هذه المدة قبل الطرح، إذا اقتضت المصلحة العامة ذلك.",
     en := "The period specified for submitting the bids in public tenders shall be sufficient to enable bidders to submit their bids, and it shall not be less than (15) fifteen working days from date of announcement, and the Committee may shorten this period before offering if the public interest so requires." },
-  { art := 79, slot := .para 2, -- #290 ¶2
+  { art := 79, slot := .para 2, -- #289 ¶2
     ar := "ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة، يجب على اللجنة البت في المناقصة وإبلاغ الإدارة المختصة والمتناقص خلال مدة الستين يوماً الأولى من سريان العطاء.",
     en := "Taking into account the provisions of Article (26 / second paragraph) of this Regulation, The Committee shall decide on the tender and inform the Competent Department and the bidder within the first (60) sixty days of the validity of the bid." },
-  { art := 79, slot := .para 3, -- #291 ¶3
+  { art := 79, slot := .para 3, -- #290 ¶3
     ar := "فإذا انتهت مدة الستين يوماً المنصوص عليها بالفقرة السابقة دون البت في المناقصة لأسباب تتعلق بطبيعتها، وجب على اللجنة البت في المناقصة خلال المدة المتبقية لسريان العطاءات.",
     en := "If the period of (60) sixty days provided for in the preceding paragraph expires without deciding on the tender for reasons related to its nature, the Committee shall decide on the tender during the remaining validity period of the bids." },
   -- Reg Art. 30
-  { art := 80, slot := .para 1, -- #292 ¶1
+  { art := 80, slot := .para 1, -- #291 ¶1
     ar := "يجب على مقدم العطاء الالتزام بالشروط المبينة في وثائق المناقصة، ولا يجوز له إجراء أي تعديل في وثائق المناقصة أياً كان نوعه، وفيما عدا العقود الإطارية، لا تقبل العطاءات إذا لم تشتمل على أسعار إجمالية ثابتة سارية المفعول، للعطاء أو للبنود في المناقصات القابلة للتجزئة، خلال مدة سريان العطاء المحددة بالإعلان عن المناقصة، ولا يجوز لمقدم العطاء الرجوع فيه خلال تلك المدة.",
     en := "The bidder shall abide by the conditions stipulated in the tender documents, and he shall not make any kind of amendments to the tender documents. Except for the Framework Contracts, the bids that do not include valid fixed total prices, for the bid or Items in divisible tenders, during the validity period of the bid specified in announcement of the tender, shall not be accepted. The bidder shall not back out of it during such period." },
-  { art := 80, slot := .para 2, -- #293 ¶2
+  { art := 80, slot := .para 2, -- #292 ¶2
     ar := "وإذا كان لمقدم العطاء أية تحفظات أو اشتراطات، وجب عليه بيانها في العطاء بشكل واضح، على أن يُدون عليها كلمة «تحفظ»، ليتم وضعها في الحسبان عند التقييم.",
     en := "If the bidder has any reservations or conditions, he shall state them clearly in the bid, provided that the word \"reserved\" is written thereon, to be taken into account at the time of evaluation." },
   -- Reg Art. 31
-  { art := 81, slot := .para 1, -- #294 ¶1
+  { art := 81, slot := .para 1, -- #293 ¶1
     ar := "يُعتبر تقديم العطاء إقراراً من مقدمه، بأنه اطلع على كافة شروط المناقصة ومخططات المشروع ومواصفاته وجداول الكميات، وأنه على علم بطبيعة الموقع ومكانه، وجميع الأمور التي تتعلق بتنفيذ العقد وإتمامه وتسليمه طبقاً لأحكام العقد والشروط والمواصفات الفنية.",
     en := "Submission of the bid shall be considered as an acknowledgement from its bidder that he has become acquainted with all the tender conditions, project plans and its specifications, and tables of quantities, and that he is aware of the site nature and its location, and all the matters related to implementation, completion and delivery of the contract in accordance with contract provisions, conditions and technical specifications." },
-  { art := 81, slot := .para 2, -- #295 ¶2
+  { art := 81, slot := .para 2, -- #294 ¶2
     ar := "ويجب تقديم أي استفسار يتعلق بالمناقصة إلى الإدارة المختصة، خلال المدة المحددة في المناقصة لاستلام الاستفسارات وقبل نهاية الموعد المحدد لتقديم العطاءات، وعلى الإدارة المختصة الرد على تلك الاستفسارات قبل نهاية هذا الموعد، وإخطار باقي من استلم وثائق المناقصة بذلك الرد.",
     en := "Any enquiry related to the tender shall be submitted to the Competent Department within the period specified in the tender to receive enquiries and before the end of the date specified for submission of the bids. The Competent Department shall reply to such enquiries before the end of this date and shall notify the rest who received the tender documents of such reply." },
   -- Reg Art. 32
-  { art := 82, slot := .para 1, -- #296 ¶1
+  { art := 82, slot := .para 1, -- #295 ¶1
     ar := "تُقدم الأسعار بالعملة القطرية، ما لم تنص وثائق المناقصة على غير ذلك، ويجب أن يشتمل العطاء على أسعار إجمالية ثابتة.",
     en := "Prices shall be submitted in Qatari currency, unless the tender documents state otherwise, and the bid shall include fixed total prices." },
-  { art := 82, slot := .para 2, -- #297 ¶2
+  { art := 82, slot := .para 2, -- #296 ¶2
     ar := "وعلى مقدم العطاء أن يضع أسعاره في جدول الكميات (قائمة الأسعار)، مع مراعاة ما يلي:",
     en := "The bidder shall put his prices in tables of quantities (list of prices), taking into account the following:" },
-  { art := 82, slot := .item 2 1, -- #298 ¶2.1
+  { art := 82, slot := .item 2 1, -- #297 ¶2.1
     ar := "أن تُكتب الأسعار ومفرداتها بالأرقام والحروف، بطريقة غير قابلة للمحو، ويجوز في حالة تقديم العطاء من شركة غير قطرية أن تُكتب الأسعار بالعملة الأجنبية، على أن يتم معادلتها بالعملة المحلية وفقاً للأسعار المعلنة من مصرف قطر المركزي وقت فض المظاريف.",
     en := "Prices and units thereof shall be written in digits and letters, in inerasable way. In case of submission of the bid by non-Qatari company, prices may be written in foreign currency, provided that they are rated in the local currency according to the prices announced by Qatar Central Bank at the time of envelopes opening." },
-  { art := 82, slot := .item 2 2, -- #299 ¶2.2
+  { art := 82, slot := .item 2 2, -- #298 ¶2.2
     ar := "أن كل تصحيح في الأسعار يجب إعادة كتابته وتوقيعه من مقدم العطاء.",
     en := "Every correction in the prices shall be rewritten and signed by the bidder." },
-  { art := 82, slot := .item 2 3, -- #300 ¶2.3
+  { art := 82, slot := .item 2 3, -- #299 ¶2.3
     ar := "أن الأسعار التي يحددها مقدم العطاء بجدول الأسعار، تشمل جميع المصروفات والالتزامات أيا ً كان نوعها، كما تشمل القيام بإتمام جميع الأعمال، وتسليمها للجهة الحكومية وضمانها طبقاً لشروط العقد، ولا يلتفت إلى أي ادعاء من صاحب العطاء بحصول أي خطأ في عطائه بعد تسليمه للجنة.",
     en := "Prices specified by the bidder in the prices table shall include all expenses and obligations of all kinds. They shall also include the completion of all works, their delivery to the Government Body and their warrantee according to the conditions of the contract. Attention shall not be paid to any claim of the bidder of occurrence of any mistake in his bid after being submitted to the Committee." },
-  { art := 82, slot := .item 2 4, -- #301 ¶2.4
+  { art := 82, slot := .item 2 4, -- #300 ¶2.4
     ar := "يلتزم المناقص بتقديم كشف بأسعار قطع الغيار إذا نصت وثائق المناقصة على ذلك، على أن تكون أسعارها ثابتة خلال المدة المحددة في وثائق المناقصة.",
     en := "The bidder shall submit a list of prices of spare parts, if it is stipulated in the tender documents, provided that their prices are fixed during the period specified in the tender documents." },
   -- Reg Art. 33
-  { art := 83, slot := .para 1, -- #302 ¶1
+  { art := 83, slot := .para 1, -- #301 ¶1
     ar := "مع عدم الإخلال بالاتفاقيات التي تلتزم بها الدولة، يجب أن تتضمن شروط المناقصات ومشروعات العقود المزمع إبرامها مع الشركات غير القطرية لتنفيذ أعمال أو تقديم خدمات داخل الدولة، عدا الخدمات الاستشارية، النص على إلزام تلك الشركات بالاعتماد على الأسوق المحلية، بنسبة لا تقل عن (30%) ثلاثين في المائة من القيمة الإجمالية للعقد، وذلك دون الإخلال بالشروط والمواصفات التي تم التعاقد على أساسها. وتشمل النسبة المشار إليها كلاً من المواد الخام والمواد المصنعة محلياً وخدمات النقل وخدمات الأمن والحراسة والتموين وأي خدمات أخرى يتم تقديمها من قبل شركات محلية لتنفيذ العقد المبرم مع الشركة غير القطرية.",
     en := "Without prejudice to the agreements that the State is bound by, the tender conditions and draft contracts intended to be concluded with non-Qatari companies to execute works or provide services inside the State, except for consultancy services, shall contain a text to obligate those companies to depend on the local markets by a percentage not less than (30%) thirty percent of the total value of the contract, without prejudice to the conditions and specifications on basis of which the contract was made. The percentage referred to shall include raw materials, locally manufactured materials, transportation services, security, guard and catering services and any other services provided by local companies to implement the contract concluded with the non-Qatari company." },
-  { art := 83, slot := .para 2, -- #303 ¶2
+  { art := 83, slot := .para 2, -- #302 ¶2
     ar := "وتلتزم الشركات غير القطرية، قبل صرف مستحقاتها، بتقديم العقود أو الفواتير المتعلقة بالأصناف أو الخدمات أو مقاولات الأعمال التي تم تنفيذها من قبل شركات محلية، بخصوص العقد المبرم مع الشركة غير القطرية.",
     en := "Non-Qatari companies shall, before their reimbursement, submit contracts or invoices related to the Items, Services or Work Contracting that have been implemented by local companies, regarding the contract concluded with the non-Qatari company." },
-  { art := 83, slot := .para 3, -- #304 ¶3
+  { art := 83, slot := .para 3, -- #303 ¶3
     ar := "وتكون الأولوية في الاعتماد على الأسواق المحلية للمشروعات الصغيرة والمتوسطة والصديقة للبيئة. ويجوز، بموافقة رئيس مجلس الوزراء، بناءً على توصية مسببة من الوزير، تعديل النسبة المشار إليها، أو استثناء أي عقد من الالتزام بها أو بجزء منها، نظراً لطبيعة وخصوصية الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة، أو لأغراض المصلحة العامة.",
     en := "Priority in depending on the local markets shall be given to small, medium and environmentally friendly projects. Upon approval of the Prime Minister, based on a reasoned recommendation of the Minister, the percentage referred to may be adjusted or any contract may be exempted from being committed to it or to a part thereof, due to the nature and privacy of the required Items, Work Contracting or Services, or for the public interest purposes." },
   -- Reg Art. 34
-  { art := 84, slot := .para 1, -- #305 ¶1
+  { art := 84, slot := .para 1, -- #304 ¶1
     ar := "يجب أن تتضمن طلبات الدفع الصادرة عن الجهات الحكومية المختصة بنداً خاصاً يبين نسبة ما تحقق من اعتماد الشركات غير القطرية المتعاقد معها على الأسوق المحلية.",
     en := "Payment requests issued by the Competent Government Bodies shall contain a particular clause indicating the percentage of what was achieved by depending on the local markets by the contracted non-Qatari companies." },
-  { art := 84, slot := .para 2, -- #306 ¶2
+  { art := 84, slot := .para 2, -- #305 ¶2
     ar := "وتتولى الوزارة مراقبة صرف الطلبات التي تدفع عن طريقها، وعلى الجهات الحكومية التي تقوم بدفع مستحقات الشركات عن طريقها مباشرة، التحقق من التزام الشركات غير القطرية بالاعتماد على الأسواق المحلية وفقاً للنسبة المقررة.",
     en := "The Ministry shall undertake to monitor the disbursement of requests paid through it, and the Government Bodies, which pay the dues of the companies directly through them, shall verify the commitment of non-Qatari companies to depending on the local markets according to the prescribed percentage." },
-  { art := 84, slot := .para 3, -- #307 ¶3
+  { art := 84, slot := .para 3, -- #306 ¶3
     ar := "ويُعتبر عدم التزام أي شركة غير قطرية بتحقيق النسبة المشار إليها، إخلالاً بالتزاماتها التعاقدية.",
     en := "Lack of commitment of any non-Qatari company to achieve the percentage referred to shall be considered as a breach of its contractual obligations." },
   -- Reg Art. 35
-  { art := 85, slot := .para 1, -- #308 ¶1
+  { art := 85, slot := .para 1, -- #307 ¶1
     ar := "يتعهد المتعاقد بإجراء التأمين اللازم لدى إحدى شركات التأمين الوطنية أو المعتمدة، على الأصناف ومقاولات الأعمال والخدمات الواردة في العقد، والتي تستوجب طبيعتها التأمين عليها، وفقاً لشروط الطرح.",
     en := "The contractor shall undertake to take out the necessary insurance, with one of the national or approved insurance companies, on the Items, Work Contracting and Services mentioned in the contract, the nature of which requires the insurance thereon, according to the tendering conditions." },
   -- Reg Art. 36
-  { art := 86, slot := .para 1, -- #309 ¶1
+  { art := 86, slot := .para 1, -- #308 ¶1
     ar := "يجوز التقدم للمناقصة من قبل تحالف مكون من شركتين أو أكثر بموجب وثيقة تحالف موثقة من الجهات المختصة.",
     en := "A consortium consisted of two or more companies may apply to the tender, under a consortium document certified by competent authorities." },
   -- Reg Art. 37
-  { art := 87, slot := .para 1, -- #310 ¶1
+  { art := 87, slot := .para 1, -- #309 ¶1
     ar := "تُقدم العطاءات خلال الوقت المُحدد بالإعلان، موقعة من أصحابها، على نموذج العطاء المُعد من الجهة الحكومية وجداول الكميات المُرفقة به، وموضوعة داخل مظاريف مُغلقة، ومُدوناً عليها موضوع المناقصة ورقمها وآخر مرعد لتقديم العطاءات، دون أي إشارة إلى مُقدم العطاء.",
     en := "The bids shall be submitted within the time specified in the announcement, signed by their bidders on the bid form prepared by the Government Body and the tables of quantities attached thereto, placed inside closed envelopes, and the tender subject, tender number, and deadline for submitting the bids shall be written thereon, without any indication to the bidder." },
-  { art := 87, slot := .para 2, -- #311 ¶2
+  { art := 87, slot := .para 2, -- #310 ¶2
     ar := "ويتولى مُقدم العطاء أو مندوبه وضع المظاريف في المكان المُعَد لهذا الغرض، بعد توقيع أمين السر على كل مظروف وتسجيل تاريخ التسليم ووقته.",
     en := "The bidder or his delegate shall undertake to put the envelopes in the place prepared for such a purpose after each envelope being signed by the secretary and recording the delivery date and time." },
   -- Reg Art. 38
-  { art := 88, slot := .para 1, -- #312 ¶1
+  { art := 88, slot := .para 1, -- #311 ¶1
     ar := "يُخصص في مقر الجهة الحكومية مكان مناسب لتلقي العطاءات، بما يضمن المحافظة على سريتها، وعدم تمكن موظف واحد منفرداً من الوصول إليها.",
     en := "A suitable place shall be allocated in the headquarters of the Government Body to receive the bids, in a way that ensures the keeping of their confidentiality and preventing them from being accessed by a single employee alone." },
-  { art := 88, slot := .para 2, -- #313 ¶2
+  { art := 88, slot := .para 2, -- #312 ¶2
     ar := "ومع عدم الإخلال بسرية العطاءات، يجوز أن يكون استلام العطاءات وفضها بالوسائل الإلكترونية الحديثة، وفقاً للضوابط والإجراءات التي تحددها الإدارة.",
     en := "Without prejudice to the confidentiality of the bids, the bids may be received and opened by modern electronic means, in accordance with the controls and procedures specified by the Department." },
   -- Reg Art. 39
-  { art := 89, slot := .para 1, -- #314 ¶1
+  { art := 89, slot := .para 1, -- #313 ¶1
     ar := "مع مراعاة طبيعة العطاءات المقدمة إلكترونياً، تقوم اللجنة بفضِّ المظاريف في اليوم والساعة المُحددين لذلك في جلسة واحدة، وعلى اللجنة اتخاذ الإجراءات التالية وفقاً لترتيبها:",
     en := "Taking into account the nature of bids submitted electronically, the Committee shall open envelopes on the day and time specified for that in one session, and the Committee shall take the following actions according to their order:" },
-  { art := 89, slot := .item 1 1, -- #315 ¶1.1
+  { art := 89, slot := .item 1 1, -- #314 ¶1.1
     ar := "إثبات الحالة التي وردت عليها العطاءات بعد التحقق من سلامتها.",
     en := "Confirm the condition on which the bids have been received after verifying their safety." },
-  { art := 89, slot := .item 1 2, -- #316 ¶1.2
+  { art := 89, slot := .item 1 2, -- #315 ¶1.2
     ar := "القيام بحصر العطاءات وإثبات عددها في محضر فض المظاريف.",
     en := "Counting the bids and confirming their number in the minutes of the envelopes opening." },
-  { art := 89, slot := .item 1 3, -- #317 ¶1.3
+  { art := 89, slot := .item 1 3, -- #316 ¶1.3
     ar := "التحقق من وجود مظروفين منفصلين مُقدمين عن كل عطاء، في حالة طرح المناقصة بنظام المظروفين، أحدهما للعطاء الفني والآخر للعطاء المالي، وإثبات ذلك في محضر فض المظاريف.",
     en := "Verifying the existence of two separate envelopes submitted for each bid, in case of two envelopes system tendering, one for technical bid and the other for financial bid, and confirming that in the minutes of the envelopes opening." },
-  { art := 89, slot := .item 1 4, -- #318 ¶1.4
+  { art := 89, slot := .item 1 4, -- #317 ¶1.4
     ar := "فض المظاريف الفنية أو المالية، بحسب الأحوال، بالتتابع، ويُثبت على كل مظررف يتم فضه رقم العطاء بعد ترقيمه على هيئة كسر اعتيادي بسطه رقم العطاء ومقامه عدد العطاءات الواردة.",
     en := "Opening the technical or financial envelopes, as the case may be, sequentially. Each opened envelope shall be marked with the bid number, after numbering it as a common fraction where its numerator shall be the bid’s number and its denominator shall be the number of the submitted bids." },
-  { art := 89, slot := .item 1 5, -- #319 ¶1.5
+  { art := 89, slot := .item 1 5, -- #318 ¶1.5
     ar := "الاحتفاظ بالمظاريف المالية مُغلقة بعد التوقيع عليها داخل مكان محكم الغلق.",
     en := "Keeping the financial envelopes closed after being signed, inside a tightly- sealed place." },
-  { art := 89, slot := .item 1 6, -- #320 ¶1.6
+  { art := 89, slot := .item 1 6, -- #319 ¶1.6
     ar := "توقيع كل من رئيس الاجتماع والأعضاء الحاضرين على العطاءات الفنية أو المالية وتفريغها في محاضر الفض.",
     en := "Having the signatures of the Head of the meeting and attending members on the technical or financial bids and recording them in the minutes of opening." },
-  { art := 89, slot := .item 1 7, -- #321 ¶1.7
+  { art := 89, slot := .item 1 7, -- #320 ¶1.7
     ar := "التأشير بدائرة حول كل شطب أو كشط أو تصحيح في البيانات الواردة بالعطاء، والتوقيع من أحد أعضاء اللجنة على هذه التأشيرات.",
     en := "Marking a circle around each erasure, scratch or correction in the data mentioned in the bid, and one of the members of the Committee shall sign on such marks." },
-  { art := 89, slot := .item 1 8, -- #322 ¶1.8
+  { art := 89, slot := .item 1 8, -- #321 ¶1.8
     ar := "التوقيع من رئيس الاجتماع وأعضاء اللجنة على محاضر فض المظاريف.",
     en := "Having the signatures of the Head of the meeting and the Committee members on minutes of the envelopes opening." },
-  { art := 89, slot := .item 1 9, -- #323 ¶1.9
+  { art := 89, slot := .item 1 9, -- #322 ¶1.9
     ar := "حفظ التأمينات المؤقتة لدى الإدارة المختصة لحين ردها، وفقاً للإجراءات المُقررة في هذه اللائحة.",
     en := "Keeping the tender bonds with the Competent Department until returning them, according to the procedures prescribed in this Regulation." },
   -- Reg Art. 40
-  { art := 90, slot := .para 1, -- #324 ¶1
+  { art := 90, slot := .para 1, -- #323 ¶1
     ar := "في حال تقديم المناقصة بنظام المظروفين، يتم فض المظاريف الفنية ودراستها أولاً، وتفض المظاريف المالية للعطاءات المقبولة فنياً، ويخطر أصحاب العطاءات غير المقبولة بأسباب الاستبعاد، لاستلام التأمين المؤقت في مدة أقصاها سبعة أيام عمل من تاريخ الإخطار.",
     en := "In case of tender submission via a two envelopes system, the technical envelopes shall be opened and studied first, and the financial envelopes for technically accepted bids shall be opened. Bidders of unaccepted bids shall be notified of the reasons of exclusion, to receive the tender bond within a maximum period of seven working days from the date of the notification." },
-  { art := 90, slot := .para 2, -- #325 ¶2
+  { art := 90, slot := .para 2, -- #324 ¶2
     ar := "واستثناءً من ذلك، يجوز للجنة فض المظروفين الفني والمالي في جلسة واحدة، إذا لم يتقدم للمناقصة سوى عطاء وحيد، أو إذا اقتضت المصلحة العامة ذلك، كما يجوز للجنة فتح العطاءات المالية للعطاءات غير المقبولة فنياً للاسترشاد بها بما لا يؤثر على التقييم الفني، بشرط أن يصدر قرار اللجنة بإجماع آراء الأعضاء الحاضرين في الحالتين.",
     en := "As an exception to this, the Committee may open both technical and financial envelopes in a single session, if only one bid has been submitted for the tender, or if the public interest so requires; and also the Committee may open financial bids of the technically unaccepted bids for guidance in a way that does not affect the technical evaluation, provided that the Committee issues its decision by unanimity of views of the attending members in both cases." },
-  { art := 90, slot := .para 3, -- #326 ¶3
+  { art := 90, slot := .para 3, -- #325 ¶3
     ar := "ويجوز بإجماع أراء أعضاء اللجنة الحاضرين فتح جميع العطاءات الفنية والمالية، على أن تحفظ العطاءات المالية لدى اللجنة وإحالة العطاءات الفنية للخمسة الأقل سعراً للدراسة من الناحية الفنية أولاً، ثم المالية للمقبولين فنياً، على أن يتم ذلك تباعاً في حال عدم قبول العطاءات الخمسة الأولى، لحين البت في المناقصة.",
     en := "Upon unanimity of views of the attending members, all the technical and financial bids may be opened, provided that the financial bids are kept with the Committee, and the technical bids of the five lowest price are referred to be studied technically first, then financially, for the technically accepted ones, provided that this shall be done successively in case of non-acceptance of first five bids, till the tender is decided upon." },
   -- Reg Art. 41
-  { art := 91, slot := .para 1, -- #327 ¶1
+  { art := 91, slot := .para 1, -- #326 ¶1
     ar := "تُحال العطاءات الفنية أو المالية، بحسب الأحوال، إلى الإدارة المختصة لتتولى دراستها، بالتنسيق مع الإدارة الطالبة، وتقديم توصيتها إلى اللجنة خلال المدة التي تُحددها لها، على أن لا تتجاوز عشرين يوم عمل لدراسة العطاءات الفنية، وعشرة أيام عمل لدراسة العطاءات المالية.",
     en := "Technical or financial bids, as the case may be, shall be referred to the Competent Department to study them, in coordination with the Requesting Department, and to submit its recommendation to the Committee within the period specified for it, provided that it shall not exceed (20) twenty working days to study the technical bids, and (10) ten working days to study the financial bids." },
   -- Reg Art. 42
-  { art := 92, slot := .para 1, -- #328 ¶1
+  { art := 92, slot := .para 1, -- #327 ¶1
     ar := "يجب على الإدارة المختصة عند دراسة وتقييم العطاءات، مراعاة ما يلي:",
     en := "The Competent Department, while studying and evaluating the bids, shall take into account the following:" },
-  { art := 92, slot := .item 1 1, -- #329 ¶1.1
+  { art := 92, slot := .item 1 1, -- #328 ¶1.1
     ar := "تكليف اثنين على الأقل من موظفيها أو من موظفي الإدارة الطالبة، في حالة طرح المناقصة بنظام المظروفين، بإعداد الدراسة الفنية للعطاءات المقدمة للمناقصة، بالتنسيق مع الإدارة الطالبة.",
     en := "Assigning at least two of its employees or employees of the Requesting Department, in case of tendering via two envelopes system, to prepare technical study for the bids submitted for the tender, in coordination with the Requesting Department." },
-  { art := 92, slot := .item 1 2, -- #330 ¶1.2
+  { art := 92, slot := .item 1 2, -- #329 ¶1.2
     ar := "عدم الاتصال بالمناقصين، إلا من خلال اللجنة، للحصول على الإيضاحات والتأكيدات اللازمة بشأن العطاءات المقدمة منهم، وأن ترفق بالدراسة جميع المراسلات والردود التي تلقتها في هذا الشأن، ودون أن يتضمن ذلك تعديل أو تغيير في العطاءات المقدمة أو الأسعار الواردة بها أو الشروط والمواصفات التي تم الطرح على أساسها.",
     en := "Not communicating with bidders, except through the Committee, to obtain the necessary clarifications and confirmations with regard to the bids submitted by them, and to attach to the study all the correspondence and responses it receives in this regard, without amending or changing the submitted bids, the prices stipulated therein, or the conditions and specifications on which the offer was based." },
-  { art := 92, slot := .item 1 3, -- #331 ¶1.3
+  { art := 92, slot := .item 1 3, -- #330 ¶1.3
     ar := "بيان أية تحفظات أو شروط قد يُوردها المناقص في عطائه، وإبداء الرأي بشأنها.",
     en := "Indicating any reservations or conditions that would be mentioned by the bidder in his bid, and expressing opinion in this regard." },
-  { art := 92, slot := .item 1 4, -- #332 ¶1.4
+  { art := 92, slot := .item 1 4, -- #331 ¶1.4
     ar := "أن تكون دراسة العطاءات واضحة ومستوفية لجميع العناصر الفنية المطلوبة، وأن تتضمن بيانا ً تفصيلياً بالأسباب التي استندت إليها في إصدار توصيتها، وعدم الاكتفاء بعبارات عامة مثل «عدم المطابقة» أو «غير مقبول» أو «مخالف».",
     en := "Bids study shall be clear and shall fulfill all the required technical elements and shall include detailed statement of the reasons on the basis of which it issues its recommendation, and not to suffice with the general expressions such as \"Nonconformity\", \" Rejected\" or \"Violating\"." },
-  { art := 92, slot := .item 1 5, -- #333 ¶1.5
+  { art := 92, slot := .item 1 5, -- #332 ¶1.5
     ar := "في حالة اتباع أسلوب تقييم العطاءات باستخدام النقاط والنسب المئوية، يتعين بيان أسس تطبيق هذا الأسلوب، ومراعاة هذه الأسس والنسب بشكل تام وتطبيقها على جميع المناقصين عند إعداد دراستها.",
     en := "In case of following the method of evaluating the bids by using points and percentages, bases of application of this method shall be indicated, and such bases and percentages shall be fully considered and shall be applied to all bidders when preparing its study." },
-  { art := 92, slot := .item 1 6, -- #334 ¶1.6
+  { art := 92, slot := .item 1 6, -- #333 ¶1.6
     ar := "الالتزام بقواعد الأفضلية المقررة للمنتجات الوطنية والقيمة المحلية، وفقاً للتشريعات الصادرة في هذا الشأن.",
     en := "Abiding by preference rules prescribed for national products and local value, in accordance with the legislation issued in this regard." },
   -- Reg Art. 43
-  { art := 93, slot := .para 1, -- #335 ¶1
+  { art := 93, slot := .para 1, -- #334 ¶1
     ar := "يجوز للجنة في حالة عدم اقتناعها بتوصية الإدارة المختصة، تشكيل فريق عمل فني من الخبراء أو الفنيين أو الاستشاريين من موظفي الجهة الحكومية أو من غيرهم، لدراسة العطاءات المقدمة، وتقديم توصيته للجنة.",
     en := "If not satisfied with the recommendation of the Competent Department, the Committee may form a technical working group of experts, technicians or consultants from among employees of the Government Body or others, to study the submitted bids and submit its recommendation to the Committee." },
   -- Reg Art. 44
-  { art := 94, slot := .para 1, -- #336 ¶1
+  { art := 94, slot := .para 1, -- #335 ¶1
     ar := "لا تكون توصيات الجهات المنصوص عليها في المواد الثلاث السابقة، ملزمة للجنة، ويجب أن يصدر قرار اللجنة المخالف لهذه التوصيات بإجماع آراء الأعضاء الحاضرين، فإذا لم يتوفر هذا الإجماع أو لم تصدر اللجنة قرارها خلال مدة أقصاها سبعة أيام عمل من تاريخ عرض التوصيات عليها، وجب عرض الأمر على الرئيس ويكون قراره في هذا الشأن نهائياً.",
     en := "Recommendations of the bodies stipulated in the preceding three Articles shall not be binding upon the Committee, and the decision of the Committee contrary to such recommendations shall be issued by unanimity of views of the attending members, and if this unanimity is not available or the Committee failed to issue its decision within a maximum period of seven working days from date of presenting the recommendations to it, the matter shall be presented to the Head , and his decision in this regard shall be final." },
   -- Reg Art. 45
-  { art := 95, slot := .para 1, -- #337 ¶1
+  { art := 95, slot := .para 1, -- #336 ¶1
     ar := "تُعلن القرارات المتعلقة بقبول أو ترسية العطاءات أو إلغاء المناقصة على الموقع الإلكتروني الموحد لمشتريات الدولة، وتتولى اللجنة إخطار مُقدمي العطاءات المستبعدة بأسباب الاستبعاد على عناوينهم الواردة بعطاءاتهم.",
     en := "Decisions related to acceptance or awarding of the bids, or cancellation of the tender shall be announced on the integrated website for the State procurement, and the Committee shall undertake to notify the excluded bidders of the reasons of exclusion on their addresses mentioned in their bids." },
   -- Reg Art. 46
-  { art := 96, slot := .para 1, -- #338 ¶1
+  { art := 96, slot := .para 1, -- #337 ¶1
     ar := "تتولى اللجنة، بعد اعتماد توصيتها بالترسية، إعلان الأسعار المقدمة من المناقص الذي تمت الترسية عليه، على الموقع الإلكتروني الموحد لمشتريات الدولة.",
     en := "After approval of its recommendation for awarding, the Committee shall undertake to announce the prices submitted by the bidder who was awarded, on the integrated website for the State procurement." },
   -- Reg Art. 47
-  { art := 97, slot := .para 1, -- #339 ¶1
+  { art := 97, slot := .para 1, -- #338 ¶1
     ar := "تجتمع اللجنة قبل انتهاء الموعد المحدد لسريان العطاءات بوقت كاف لإبداء توصيتها بشأن المناقصة. وتوصي اللجنة بإرساء المناقصة على أفضل عطاء، وتكون الأفضلية، بحسب الأصل، للعطاء الذي قدم أقل سعر إجمالي، إذا كان مستوفياً لجميع الشروط ومطابقاً للمواصفات الفنية المطلوبة، وذلك بعد توحيد أسس المقارنة بين العطاءات من جميع النواحي الفنية والمالية.",
     en := "The Committee shall meet at a time sufficiently prior to the end of the date specified for validity of the bids, to make its recommendation in respect of the tender. The Committee shall recommend to award the tender to the best bid, and the preference shall be, basically, given to the bid which submitted the lowest total price, if it fulfils all the conditions and conforms to the required technical specifications, after unifying the bases of comparison between the bids from all technical and financial aspects." },
-  { art := 97, slot := .para 2, -- #340 ¶2
+  { art := 97, slot := .para 2, -- #339 ¶2
     ar := "ويجوز للجنة، بإجماع آراء أعضائها الحاضرين، أن توصي بإرساء المناقصة على العطاء الأعلى في السعر مباشرة، بموجب توصية مسببة، وذلك في الحالتين التاليتين:",
     en := "By unanimity of views of the attending members, the Committee may recommend to award the tender to the bid of higher price directly, under a justified recommendation, in the following two cases:" },
-  { art := 97, slot := .item 2 1, -- #341 ¶2.1
+  { art := 97, slot := .item 2 1, -- #340 ¶2.1
     ar := "إذا كانت أسعار أقل العطاءات منخفضة بصورة غير واقعية ولا تدعو للاطمئنان.",
     en := "If prices of the lowest bids are low in an unrealistic and non-reassuring way." },
-  { art := 97, slot := .item 2 2, -- #342 ¶2.2
+  { art := 97, slot := .item 2 2, -- #341 ¶2.2
     ar := "إذا كانت مستويات الجودة المقدمة من العطاءات متباينة، وكان الفرق بين السعر الأقل والسعر الأعلى ضئيلاً بالقياس إلى فارق الجودة.",
     en := "If quality levels submitted by the bids are varying, and the difference between the lowest price and the higher price is very tiny in comparison with the difference in quality." },
-  { art := 97, slot := .para 3, -- #343 ¶3
+  { art := 97, slot := .para 3, -- #342 ¶3
     ar := "وفي الحالات التي تكون فيها قيمة العطاء الأفضل أعلى من القيمة التقديرية، يجوز للجنة الترسية على صاحبه.",
     en := "In cases where the value of the best bid is higher than the estimated value, the Committee may award its bidder." },
-  { art := 97, slot := .para 4, -- #344 ¶4
+  { art := 97, slot := .para 4, -- #343 ¶4
     ar := "وفي جميع الأحوال، يجب على اللجنة قبل إبداء التوصية بإرساء المناقصة، التأكد من توفر الاعتمادات المالية اللازمة لها.",
     en := "In all cases, the Committee shall, prior to making its recommendation to award the tender, ensure that the financial allocations necessary for the tender are available." },
-  { art := 97, slot := .para 5, -- #345 ¶5
+  { art := 97, slot := .para 5, -- #344 ¶5
     ar := "واستثناءً مما تقدم، تكون الترسية في المناقصات التي تُطبق فيها القيمة المحلية، على أفضل عطاء، وتكون الأفضلية، للعطاء الذي قدم أقل نتيجة مالية بعد حساب نسبة القيمة المحلية المقدمة من المناقصين، إذا كان مستوفياً لجميع لشروط ومطابقاً للمواصفات الفنية المطلوبة، وذلك بعد توحيد أسس المقارنة بين العطاءات من جميع النواحي الفنية والمالية، على أن تُحدد الإدارة المناقصات والضوابط اللازمة لذلك بعد موافقة الوزير.",
     en := "As an exception to the foregoing, awarding of tenders in which the local value is applied shall be to the best bid, and preference shall be given to the bid that presented the lowest financial result after calculating a percentage of the local value submitted by the bidders if it fulfills all the conditions and conforms to the required technical specifications, after unifying the foundations comparison between bids in all technical and financial aspects, provided that the Department specifies the bids and the necessary controls for this after the approval of the Minister." },
   -- Reg Art. 48
-  { art := 98, slot := .para 1, -- #346 ¶1
+  { art := 98, slot := .para 1, -- #345 ¶1
     ar := "مع عدم الإخلال بالمواصفات والمواعيد المحددة لتوريد الأصناف، يجوز للجنة، إذا تساوت الأسعار بين عطاءين أو أكثر في مناقصات شراء الأصناف، تجزئة الكميات المطلوبة بين هذه العطاءات.",
     en := "Without prejudice to specifications and deadlines specified for delivery of the Items, the Committee may, if two or more bids have the same price in the tenders of purchase of the Items, divide the required quantities between these bids." },
-  { art := 98, slot := .para 2, -- #347 ¶2
+  { art := 98, slot := .para 2, -- #346 ¶2
     ar := "وفي جميع الأحوال، يجوز تجزئة مناقصة شراء واستئجار الأصناف وتقديم الخدمات وإرساؤها على أكثر من مناقص بحسب أقل الأسعار، مع مراعاة عدم الإخلال بالمواصفات وترابط مواد المناقصة.",
     en := "In all cases, the tender of purchasing and hiring the Items and providing Services may be divided and awarded to more than one bidder based on the lowest prices, without prejudice to the specifications and coherence of the tender materials." },
   -- Reg Art. 49
-  { art := 99, slot := .para 1, -- #348 ¶1
+  { art := 99, slot := .para 1, -- #347 ¶1
     ar := "يُعتد بالسعر الإجمالي المبين في نموذج العطاء، ولا يُلتفت إلى الأرقام الأخرى، أو أي خطأ يقع من المناقص أثناء حساب السعر الإجمالي لعطائه، ولا يسمح له بإجراء أي تعديل في هذا السعر بعد تقديم عطائه.",
     en := "Total price indicated in the bid form shall be considered, and the other numbers or any mistake made by the bidder during the calculation of the total price of his bid shall be disregarded, and he is not allowed to make any adjustment to this price after submitting his bid." },
-  { art := 99, slot := .para 2, -- #349 ¶2
+  { art := 99, slot := .para 2, -- #348 ¶2
     ar := "وإذا تبين بعد فحص العطاء والتدقيق الحسابي لمفردات السعر، عدم تطابق السعر الإجمالي الوارد بنموذج العطاء، مع السعر الإجمالي الصحيح، يكون الاعتداد في هذه الحالة بالسعر الإجمالي الأقل. فإذا تجاوز الخطأ الحسابي (5%) خمسة في المائة من قيمة السعر الإجمالي الوارد بنموذج العطاء، وجب استبعاد العطاء إلا إذا رأت اللجنة بإجماع آراء أعضائها الحاضرين قبوله، على أن يكون ذلك بموافقة مقدم العطاء.",
     en := "If it is found, after checking the bid and auditing of the price units, that the total price indicated in the bid form does not match the correct total price, the lowest total price shall be considered in such case. If the arithmetic error exceeds (5%) five percent of the total price value indicated in the bid form, the bid shall be excluded, unless the Committee considers, by unanimity of views of the attending members, to accept it, provided that it is done with the consent of the bidder." },
-  { art := 99, slot := .para 3, -- #350 ¶3
+  { art := 99, slot := .para 3, -- #349 ¶3
     ar := "وتكون العبرة بالسعر الإجمالي المكتوب بالحروف، عند حدوث اختلاف بينه وبين السعر الإجمالي المكتوب بالأرقام.",
     en := "The total price written in letters shall be considered, if there is a difference between it and the total price written in digits." },
   -- Reg Art. 50
-  { art := 100, slot := .para 1, -- #351 ¶1
+  { art := 100, slot := .para 1, -- #350 ¶1
     ar := "إذا سكت مقدم العطاء في مناقصات شراء الأصناف عن تحديد سعر صنف من الأصناف الواردة بجداول الكميات، اعتُبر ذلك امتناعاً منه عن الدخول في المناقصة بالنسبة لهذا الصنف.",
     en := "If the bidder, in the tenders of purchase of the Items, becomes silent on specifying the price of one of the Items mentioned in the tables of quantities, it shall be considered as his refraining from his part from entering into the tender with respect to such item." },
-  { art := 100, slot := .para 2, -- #352 ¶2
+  { art := 100, slot := .para 2, -- #351 ¶2
     ar := "وإذا سكت مقدم العطاء في مقاولات الأعمال عن تحديد سعر لأحد البنود في أعمال المقاولة، فللجنة استبعاد العطاء، إلا إذا كان هذا البند قد كتب أمامه كلمة «متضمناً»، فللجنة أن تطلب تفاصيل قيمة السعر الإفرادي لهذا البند.",
     en := "If the bidder, in Work Contracting, becomes silent on specifying the price for one of the Items in the contract works, the Committee may exclude the bid, except if the word \"included\" has been written next to such item, then the Committee may request details of the individual price value of such item." },
-  { art := 100, slot := .para 3, -- #353 ¶3
+  { art := 100, slot := .para 3, -- #352 ¶3
     ar := "وفي جميع الأحوال، لا يجوز تعديل السعر الإجمالي بالزيادة عما ورد في نموذج العطاء.",
     en := "In all cases, the total price may not be adjusted by increase in what is listed in the bid form." },
   -- Reg Art. 51
-  { art := 101, slot := .para 1, -- #354 ¶1
+  { art := 101, slot := .para 1, -- #353 ¶1
     ar := "إذا تم إلغاء المناقصة قبل الموعد المحدد لفض العطاءات، تعين على الإدارة المختصة رد ثمن المستندات وملحقاتها لمن اشتراها، أما إذا كان الإلغاء بعد الموعد المذكور، فلا يجوز الرد إلا لمن تقدم للمناقصة.",
     en := "If the tender is cancelled before the date specified for bids opening, the Competent Department has to refund the price of the documents and their attachments to those who bought them. However, if the cancellation is after the mentioned date, such price shall be refunded only to those who applied for the tender." },
-  { art := 101, slot := .para 2, -- #355 ¶2
+  { art := 101, slot := .para 2, -- #354 ¶2
     ar := "كما لا يجوز رد ثمن المستندات في حالة إلغاء المناقصة بسبب عدم مطابقة العطاءات للمواصفات أو الشروط أو لارتفاع الأسعار.",
     en := "Also, the price of the documents shall not be refunded if the tender is cancelled for the reason of non-conformity of the bids with specifications or conditions or for high prices." },
   -- Reg Art. 52
-  { art := 102, slot := .para 1, -- #356 ¶1
+  { art := 102, slot := .para 1, -- #355 ¶1
     ar := "لصاحب العطاء المنسحب الذي وقع عليه أي من الجزاءات المنصوص عليها في المادة (12) من القانون، أن يتظلم من هذا القرار إلى الرئيس خلال سبعة أيام عمل من تاريخ إبلاغه به. ويتولى الرئيس البت في التظلم خلال سبعة أيام عمل من تاريخ تقديمه، وتتولى الإدارة المختصة إخطار المتظلم بقرار البت في التظلم، على عنوانه الثابت في العطاء بأي وسيلة تفيد العلم، ويعتبر عدم الرد خلال هذه المدة بمثابة رفض ضمني للتظلم، ويكون قرار الرئيس بالبت في التظلم نهائياً.",
     en := "The withdrawing bidder who has been subjected to any of the sanctions stipulated in Article (12) of the Law, may raise grievance against such decision to the Head within seven working days from date of notifying him thereof. The Head shall undertake to decide on the grievance within seven working days from date of its submission, and the Competent Department shall undertake to notify the grievant of the decision on the grievance, on his address mentioned in the bid by any knowledge proving means. No-reply within such period shall be considered as an implicit rejection of the grievance. The decision of the Head deciding on the grievance shall be final." },
   -- Reg Art. 53
-  { art := 103, slot := .para 1, -- #357 ¶1
+  { art := 103, slot := .para 1, -- #356 ¶1
     ar := "في حالات الشراء المتكرر للأصناف أو مقاولات الأعمال أو الخدمات، أو في حالة عدم إمكانية تحديد كمية أو حجم الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة مسبقاً، يجوز للجهة الحكومية، بعد استطلاع رأي الإدارة، التعاقد عليها من خلال العقود الإطارية.",
     en := "In the cases of frequent purchase of the Items, Work Contracting or Services, or in the case of inability to specify the quantity or volume of the Items, Work Contracting or Services required beforehand, the Government Body, after asking opinion of the Department, may contract thereon through Framework Contracts." },
-  { art := 103, slot := .para 2, -- #358 ¶2
+  { art := 103, slot := .para 2, -- #357 ¶2
     ar := "وتُبرم العقود الإطارية من خلال مناقصة أو ممارسة أو اتفاق مباشر، وتتضمن تحديداً لأسعار الأصناف أو مقاولات الأعمال أو الخدمات خلال مدة زمنية معينة، وذلك وفقاً للضوابط التي تحددها الإدارة.",
     en := "Framework Contracts shall be concluded through tender, practice, or direct agreement and they shall include specifying the prices of the Items, Work Contracting or Services during a specific period of time, in accordance with the controls specified by the Department." },
   -- Reg Art. 54
-  { art := 104, slot := .para 1, -- #359 ¶1
+  { art := 104, slot := .para 1, -- #358 ¶1
     ar := "يجب أن تتضمن العقود الإطارية البيانات التالية:",
     en := "Framework Contracts shall include the following data:" },
-  { art := 104, slot := .item 1 1, -- #360 ¶1.1
+  { art := 104, slot := .item 1 1, -- #359 ¶1.1
     ar := "أطراف العقد.",
     en := "Contract parties." },
-  { art := 104, slot := .item 1 2, -- #361 ¶1.2
+  { art := 104, slot := .item 1 2, -- #360 ¶1.2
     ar := "مدة العقد.",
     en := "Contract term." },
-  { art := 104, slot := .item 1 3, -- #362 ¶1.3
+  { art := 104, slot := .item 1 3, -- #361 ¶1.3
     ar := "الأسعار خلال مدة العقد.",
     en := "Prices during the contract term." },
-  { art := 104, slot := .item 1 4, -- #363 ¶1.4
+  { art := 104, slot := .item 1 4, -- #362 ¶1.4
     ar := "الأصناف أو الأعمال أو الخدمات المطلوبة، والحد الأدنى والأقصى منها، بحسب الأحوال.",
     en := "Required Items, Work Contracting or Services, and their minimum and maximum limit, as the case may be." },
-  { art := 104, slot := .item 1 5, -- #364 ¶1.5
+  { art := 104, slot := .item 1 5, -- #363 ¶1.5
     ar := "آليات التنفيذ.",
     en := "Implementation mechanisms." },
-  { art := 104, slot := .item 1 6, -- #365 ¶1.6
+  { art := 104, slot := .item 1 6, -- #364 ¶1.6
     ar := "طريقة أداء ورد قيمة التأمين النهائي، وفقاً لما تحدده الإدارة.",
     en := "Method of payment and return of the performance bond value, as specified by the Department." },
-  { art := 104, slot := .para 2, -- #366 ¶2
+  { art := 104, slot := .para 2, -- #365 ¶2
     ar := "وفي جميع الأحوال، ودون الإخلال بالأحكام والإجراءات المنصوص عليها في هذه اللائحة ونصوص العقد الإطاري، يجوز للجهات الحكومية، بعد موافقة اللجنة، التعاقد على الأصناف أو مقاولات الأعمال أو الخدمات خارج نطاق العقد الإطاري، إذا تمكنت من الحصول على قيمة أفضل لذات الصنف أو الخدمة أو مقاولات الأعمال المتعاقد عليها.",
     en := "In all cases, without prejudice to the provisions and procedures stipulated in this Regulation and texts of the Framework Contract, the Government Bodies may, after approval of the Committee, contract on Items, Work Contracting or Services outside the scope of the Framework Contract, if they manage to get better value for the same contracted Item, Work Contracting or Service." },
-  { art := 104, slot := .para 3, -- #367 ¶3
+  { art := 104, slot := .para 3, -- #366 ¶3
     ar := "وتحدد الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، قيمة تقديرية للعقد الإطاري تحسب على أساس أسعار الأصناف أو مقاولات الأعمال أو الخدمات محل التعاقد خلال المدة المُحددة فيه، ويتم حساب التأمين المؤقت والنهائي من خُمس قيمة الحد الأقصى من الأصناف أو مقاولات الأعمال أو الخدمات.",
     en := "The Requesting Department shall, in coordination with the Competent Department, specify the estimated value of the Framework Contract, which shall be calculated on the basis of prices of the Items or Work Contracting or Services that are the subject matter of the contract within the period specified therein, and the tender bond and performance bond shall be calculated of the one-fifth of the maximum value of Items or Work Contracting or Services." },
-  { art := 104, slot := .para 4, -- #368 ¶4
+  { art := 104, slot := .para 4, -- #367 ¶4
     ar := "واستثناءً من حكم المادة (47) من هذه اللائحة، يجوز أن تكون الأفضلية في ترسية العقود الإطارية المتعلقة بتوريد أصناف أو خدمات مُحدد سعرها من الدولة أو مصدرها، للمناقص الذي قدم أقل هامش ربح على المبلغ المُحدد، أو أعلى نسبة خصم، بحسب طبيعة المناقصة.",
     en := "As an exception to the provision of Article (47) of this Regulation, preference may be given in awarding Framework Contracts related to the supply of items or services whose price is specified by the State or its source to the tenderer who offered the lowest profit margin on the specified amount or the highest discount rate, depending on the nature of the tender." },
   -- Reg Art. 55
-  { art := 105, slot := .para 1, -- #369 ¶1
+  { art := 105, slot := .para 1, -- #368 ¶1
     ar := "مع مراعاة حكم المادة (31) من القانون، تقوم الجهة الحكومية المعنية، بناء على اقتراح الإدارة، بجمع المعلومات عن السلع والخدمات النمطية وشائعة الاستعمال لدى الجهات الحكومية، وتوحيد مواصفات تلك السلع والخدمات.",
     en := "Subject to the provision of Article (31) of the Law, the concerned Government Body shall, upon the proposal of the Department, collect information on standard and commonly used goods and Services in Government Bodies and standardize specifications of such goods and Services." },
-  { art := 105, slot := .para 2, -- #370 ¶2
+  { art := 105, slot := .para 2, -- #369 ¶2
     ar := "ويجوز بموافقة الرئيس في كل جهة، أن تنوب إحدى الجهات الحكومية عن جهات حكومية أخرى، بناءً على اقتراح الإدارة، في إبرام عقد شراء جماعي، للتعاقد على توريد أصناف أو أداء خدمات من مصدر أو أكثر للحصول على أفضل الأسعار.",
     en := "With the approval of the Head in each authority, one of the Government Bodies may act on behalf of other Government Bodies, upon the proposal of the Department, in concluding a collective purchase contract, to contract on supplying the Items or performing Services from one or more sources to get the best prices." },
-  { art := 105, slot := .para 3, -- #371 ¶3
+  { art := 105, slot := .para 3, -- #370 ¶3
     ar := "ويجوز بموافقة الوزير، بناءً على اقتراح الإدارة، إبرام عقد شراء جماعي، للتعاقد على توريد أصناف أو أداء خدمات لأكثر من جهة حكومية.",
     en := "With the approval of the Minister, upon the proposal of the Department, it is permissible to conclude a collective purchase contract on supplying Items or performing Services for more than one Government Body." },
-  { art := 105, slot := .para 4, -- #372 ¶4
+  { art := 105, slot := .para 4, -- #371 ¶4
     ar := "ويكون للإدارة المختصة بالتنسيق مع الإدارة الطالبة في كل جهة، الشراء بشكل مباشر من المصادر التي تم التعاقد معها بطريق الشراء الجماعي، دون العرض على اللجنة، بشرط توفر الاعتماد المالي لدى تلك الجهة وفقاً لأسعار العقد.",
     en := "The Competent Department may, in coordination with the Requesting Department in each body, purchase directly from the contracted sources by collective purchase, without presenting to the Committee, provided that the appropriation is available to that body according to the contract prices." },
-  { art := 105, slot := .para 5, -- #373 ¶5
+  { art := 105, slot := .para 5, -- #372 ¶5
     ar := "وتُحدد الإدارة بعد موافقة الوزير، ضوابط وإجراءات الشراء الجماعي.",
     en := "After the approval of the Minister, the Department shall set controls and procedures of the collective purchase." },
   -- Reg Art. 56
-  { art := 106, slot := .para 1, -- #374 ¶1
+  { art := 106, slot := .para 1, -- #373 ¶1
     ar := "يكون التعاقد بطريق المناقصة على مرحلتين، بقرار من الرئيس، بناء على توصية مسببة من اللجنة.",
     en := "The two-stage tender contracting shall be made through the decision of the Head, upon a reasoned recommendation of the Committee." },
-  { art := 106, slot := .para 2, -- #375 ¶2
+  { art := 106, slot := .para 2, -- #374 ¶2
     ar := "وتتولى اللجنة في المرحلة الأولى، الإعلان عن طلب تقديم عطاءات أولية غير مقترنة بتحديد أسعار، تتضن اقتراحات فنية للأصناف أو مقاولات الأعمال أو الخدمات المزمع التعاقد عليها، وكذلك اقتراحات تتعلق بشروط التعاقد والتوريد، ومعلومات عن كفاءة ومؤهلات مُقدمي العطاءات، ويجب أن يتضمن الإعلان معايير تقييم العطاءات الأولية المقدمة.",
     en := "In the first stage, the Committee shall announce the request for the submission of initial bids not associated with price fixing, which include technical proposals for the Items, work contracting or Services planned to be contracted, as well as proposals related to conditions of the contract and supply, and information about competency and qualifications of bidders. The announcement shall also include evaluation standards of the submitted initial bids." },
-  { art := 106, slot := .para 3, -- #376 ¶3
+  { art := 106, slot := .para 3, -- #375 ¶3
     ar := "وتُسلم وثائق المناقصة بدون مقابل مالي في المرحلة الأولى، ويجوز لمن تسلمها طلب أي استفسارات أو بيانات عن موضوعها، وذلك خلال الفترة المُحددة في وثائق المناقصة.",
     en := "The tender documents shall be delivered without charge in the first stage, and the receiver of the tender documents may request any enquiries or information about its subject within the period specified in tender documents." },
-  { art := 106, slot := .para 4, -- #377 ¶4
+  { art := 106, slot := .para 4, -- #376 ¶4
     ar := "ويجب على الإدارة المختصة أن تخطر اللجنة وجميع المناقصين بأجوبة الاستفسارات المُشار إليها، فور الانتهاء منها.",
     en := "The Competent Department shall notify the Committee and all bidders of responses to the mentioned enquires once they have been finalized." },
   -- Reg Art. 57
-  { art := 107, slot := .para 1, -- #378 ¶1
+  { art := 107, slot := .para 1, -- #377 ¶1
     ar := "تتولى الإدارة المختصة، بالتنسيق مع الإدارة الطالبة، تقييم العطاءات الأولية التي تم استلامها وفقاً للمعايير والأسس المُعلن عنها، بعد دراستها، وطلب أية معلومات إضافية أو إيضاحات من مُقدمي العطاءات بعد موافقة اللجنة، على أن يتم استبعاد العطاءات الأولية غير المتفقة مع المعايير المذكورة.",
     en := "The Competent Department shall, in coordination with the Requesting Department, evaluate the initial bids received according to the announced standards and bases, after being studied, and requesting any additional information or clarifications from bidders after the approval of the Committee, provided that the initial bids that are inconsistent with the mentioned standards are excluded." },
   -- Reg Art. 58
-  { art := 108, slot := .para 1, -- #379 ¶1
+  { art := 108, slot := .para 1, -- #378 ¶1
     ar := "تتولى الإدارة المختصة، في المرحلة الثانية، بالتنسيق مع الإدارة الطالبة، إعداد الوثائق النهائية للمناقصة مشتملة على المواصفات الفنية التي سيتم توجيه الدعوة على أساسها.",
     en := "In the second stage, in coordination with the Requesting Department, the Competent Department shall prepare final documents of the tender, including technical specifications on the basis of which the invitation is to be sent." },
-  { art := 108, slot := .para 2, -- #380 ¶2
+  { art := 108, slot := .para 2, -- #379 ¶2
     ar := "وتتولى اللجنة الدعوة للمرحلة الثانية، وتقتصر الدعوة في هذه المرحلة على أصحاب العطاءات الأولية المقبولة، وذلك لتقديم عطاءاتهم النهائية، الفنية والمالية إلى اللجنة.",
     en := "The Committee shall undertake the invitation for the second stage, in this stage, the invitation shall be limited to the accepted initial bidders, to submit their final technical and financial bids to the Committee." },
   -- Reg Art. 59
-  { art := 109, slot := .para 1, -- #381 ¶1
+  { art := 109, slot := .para 1, -- #380 ¶1
     ar := "يكون التعاقد بطريق المناقصة المحدودة، بقرار من الرئيس بناءً على توصية مسببة من اللجنة، وذلك في الحالات التي تتطلب طبيعتها قصر الاشتراك فيها على عدد محدود من الموردين أو المقاولين أو مقدمي الخدمات أو الاستشاريين أو الفنيين المعينين بذواتهم، من المصنفين بالإدارة والمقيدين في القوائم التي تعدها الجهة الحكومية لهذا الغرض، وتعتمدها اللجنة، بشرط أن تتوفر فيهم الكفاءة الفنية والمالية وحسن السمعة.",
     en := "Limited tender contracting shall be made through the decision of the Head, upon a reasoned recommendation of the Committee in the cases that the nature thereof requires the participation to be limited to a limited number of certain suppliers, contractors, service providers, consultants, or self-designated technicians, from among those designated by the Department and listed in the lists prepared by the Government Body for such purpose, and the Committee shall adopt it, provided that they have the technical and financial competencies, and good reputation." },
-  { art := 109, slot := .para 2, -- #382 ¶2
+  { art := 109, slot := .para 2, -- #381 ¶2
     ar := "وفي حالة عدم توفر قوائم لشركات مؤهلة لموضوع المناقصة المزمع طرحها، يجب على الجهة الحكومية القيام بتأهيل الشركات المتاحة، كمرحلة أولى، ودعوة الشركات المقبولة، كمرحلة ثانية.",
     en := "In case of the absence of lists of companies qualified for the subject of tender planned to be released, the Government Body shall qualify the available companies, as a first stage, and invite the accepted companies, as a second stage." },
   -- Reg Art. 60
-  { art := 110, slot := .para 1, -- #383 ¶1
+  { art := 110, slot := .para 1, -- #382 ¶1
     ar := "يكون تأهيل الشركات للتقدم للمناقصة المحدودة، وفقاً للإجراءات التالية:",
     en := "Qualifying the Companies to apply for the limited tender, shall be in accordance with the following procedures:" },
-  { art := 110, slot := .item 1 1, -- #384 ¶1.1
+  { art := 110, slot := .item 1 1, -- #383 ¶1.1
     ar := "تتقدم الإدارة المختصة إلى اللجنة برغبتها في تأهيل شركات للمناقصة، على أن تبين في طلبها الشروط والقواعد والأسس التي تتم بناءً عليها عملية التأهيل، فإذا تم إقرارها من قبل اللجنة، يتم الإعلان عن التأهيل، ويجوز تسليم وثائق التأهيل دون مقابل مالي.",
     en := "The Competent Department shall submit its desire to the Committee to qualify the companies for the tender, provided that it indicates in its request the conditions, rules and bases on which the qualifying process will be carried out, and if adopted by the Committee, the qualification shall be announced, and the documents may be delivered free of charge." },
-  { art := 110, slot := .item 1 2, -- #385 ¶1.2
+  { art := 110, slot := .item 1 2, -- #384 ¶1.2
     ar := "تتولى اللجنة الإعلان على الموقع الإلكتروني المُوحد لمشتريات الدولة، عن الرغبة في تأهيل الشركات المتخصصة في مقاولات الأعمال أو الأصناف أو الخدمات المطلوبة، ويجب أن يتضمن الإعلان وصفاً تفصيلياً لموضوع المناقصة والعنوان الذي يمكن الحصول منه على وثائق التأهيل، وآخر موعد لتقديم تلك الوثائق والجهة التي تُسلم إليها، مع ضرورة تحديد فترة زمنية مناسبة لإعداد وثائق التأهيل من قبل الشركات، وتتولى الإدارة المختصة، الرد على كافة الاستفسارات المتعلقة بالتأهيل خلال ثلاثة أيام عمل من تاريخ تقديم الاستفسار، على أن يتم إخطار اللجنة بذلك",
     en := "The Committee shall undertake the announcement on the integrated website for State procurement, the desire thereof to qualify the companies specialized in the Works Contracting, required Items or Services, and the announcement shall include detailed description of tender subject, the address from which qualification documents can be obtained, deadline for submission of these documents and the authority to which they shall be delivered, with the need to specify suitable time period to prepare qualification documents by the companies. And the Competent Department shall respond to all the enquiries relating to the qualifying process within three working days from the date of submission thereof, provided that the Committee shall be notified thereof." },
-  { art := 110, slot := .item 1 3, -- #386 ¶1.3
+  { art := 110, slot := .item 1 3, -- #385 ¶1.3
     ar := "إذا كان التقييم على أساس النقاط، فيجب أن يُراعى تحديد المعايير والأسس ومعامل النقاط ونسبة الحد الأدنى للقبول التي يتم بموجبها التأهيل النهائي للشركات المتقدمة بوثائق التأهيل.",
     en := "If the evaluation is on the basis of points, the specification of standards, bases, points coefficient, percentage of the minimum limit for acceptance, on the basis of which the companies submitting the qualification documents shall be finally qualified, shall be considered." },
-  { art := 110, slot := .item 1 4, -- #387 ¶1.4
+  { art := 110, slot := .item 1 4, -- #386 ¶1.4
     ar := "تتولى الإدارة المختصة عرض القائمة النهائية للشركات المؤهلة على اللجنة، مع بيان أسباب ومبررات عدم قبول تأهيل بعض الشركات، إن وجدت، لتتولى اللجنة اتخاذ الإجراءات اللازمة لتوجيه الدعوة للشركات المؤهلة.",
     en := "The Competent Department shall present the final list of the qualified companies to the Committee, indicating reasons and justifications of non- acceptance the qualification of some companies, if found, so as the Committee undertakes the necessary procedures to invite the qualified companies." },
-  { art := 110, slot := .para 2, -- #388 ¶2
+  { art := 110, slot := .para 2, -- #387 ¶2
     ar := "ويجوز بالإضافة إلى الإعلان على الموقع الإلكتروني، أن يتم الإعلان بأي وسيلة أخرى، وفقاً للضوابط التي تحددها الإدارة.",
     en := "In addition to the announcement on the website, the announcement may be made by any other means, in accordance with the controls specified by the Department." },
   -- Reg Art. 61
-  { art := 111, slot := .para 1, -- #389 ¶1
+  { art := 111, slot := .para 1, -- #388 ¶1
     ar := "يجب أن تشتمل وثائق التأهيل على البيانات والمعلومات الخاصة بالشركات الراغبة في التأهيل، وهي:",
     en := "The qualifying documents shall contain data and information of the companies wishing to be qualified, and which are:" },
-  { art := 111, slot := .item 1 1, -- #390 ¶1.1
+  { art := 111, slot := .item 1 1, -- #389 ¶1.1
     ar := "الخبرة الفنية في الأعمال موضوع المناقصة.",
     en := "Technical experience in the works subject of the tender." },
-  { art := 111, slot := .item 1 2, -- #391 ¶1.2
+  { art := 111, slot := .item 1 2, -- #390 ¶1.2
     ar := "الكادر الفني والإداري.",
     en := "Technical and administrative staff." },
-  { art := 111, slot := .item 1 3, -- #392 ¶1.3
+  { art := 111, slot := .item 1 3, -- #391 ¶1.3
     ar := "قيمة المشروعات التي سبق للشركة تنفيذها.",
     en := "Value of the projects previously implemented by the company." },
-  { art := 111, slot := .item 1 4, -- #393 ¶1.4
+  { art := 111, slot := .item 1 4, -- #392 ¶1.4
     ar := "رخص مزاولة الأعمال الفنية ذات الطبيعة التخصصية.",
     en := "Licenses of practicing technical works of specialized nature." },
-  { art := 111, slot := .item 1 5, -- #394 ¶1.5
+  { art := 111, slot := .item 1 5, -- #393 ¶1.5
     ar := "المقدرة المالية من خلال ميزانية مدققة.",
     en := "Financial ability through an audited budget." },
-  { art := 111, slot := .item 1 6, -- #395 ¶1.6
+  { art := 111, slot := .item 1 6, -- #394 ¶1.6
     ar := "أية بيانات أو معلومات ترى الجهة الحكومية طلبها.",
     en := "Any data or information the Government Body considers requesting." },
   -- Reg Art. 62
-  { art := 112, slot := .para 1, -- #396 ¶1
+  { art := 112, slot := .para 1, -- #395 ¶1
     ar := "تتولى اللجنة توجيه الدعوة للشركات التي تم تأهيلها بموجب كتب مرسلة بالبريد، أو عن طريق الفاكس، أو من خلال وسائل الاتصال الإلكترونية، أو بأي وسيلة أخرى تضمن وصول الدعوة، على أن يكون تقديم العطاءات بمظاريف مُغلقة تُسلم إلى اللجنة، وأن تتضمن الـدعوة كافة البيانات الواجب ذكرها في الإعلان عن المناقصة العامة.",
     en := "The Committee shall invite the companies that have been qualified by letters sent by mail, fax, electronic means of communication or by any other means that ensures the delivery of the invitation, provided that the submission of bids shall be in sealed envelopes handed over to the Committee, and the invitation shall include all data that must have been mentioned in the announcement of the public tender." },
   -- Reg Art. 63
-  { art := 113, slot := .para 1, -- #397 ¶1
+  { art := 113, slot := .para 1, -- #396 ¶1
     ar := "يكون التعاقد بطريق الممارسة، بقرار من الرئيس، بناءً على توصية مسببة من اللجنة، وذلك على شراء الأصناف أو تنفيذ مقاولات الأعمال أو تقديم الخدمات، المطلوبة في الحالات العاجلة، وكذلك الأصناف أو مقاولات الأعمال أو الخدمات التي تم طرحها في مناقصات ولم تقدم عنها عطاءات، أو التي قدمت عنها عطاءات بأسعار غير مقبولة، وكانت هناك حاجة عاجلة إليها لا تسمح بإعادة طرحها في مناقصة أخرى.",
     en := "Contracting through Practice shall be made through a decision of the Head, upon a reasoned recommendation of the Committee, to purchase Items, implement works contracting, or provide Services, required in urgent cases, as well as Items, works contracting or Services offered in tenders and there are no bids submitted for their regard, or there are bids submitted with unacceptable prices, and there is an urgent need for them that does not allow them to be retendered again." },
-  { art := 113, slot := .para 2, -- #398 ¶2
+  { art := 113, slot := .para 2, -- #397 ¶2
     ar := "ويجوز أثناء الطرح عن طريق الممارسة، وقبل الترسية، استكمال الموافقات والتراخيص اللازمة من الجهات المختصة بالدولة طبقاً لنص المادة (8) من هذه اللائحة، وتقدم الإدارة المختصة كافة تلك الموافقات إلى اللجنة عند تقديم دراستها المالية.",
     en := "The necessary approvals and licenses may be completed by the competent authorities in the State, in accordance with the provisions of Article (8) of this Regulation during tendering through practice and prior to the award, and the Competent Department shall submit all such approvals to the Committee when presenting its financial study." },
   -- Reg Art. 64
-  { art := 114, slot := .para 1, -- #399 ¶1
+  { art := 114, slot := .para 1, -- #398 ¶1
     ar := "تتولى اللجنة توجيه الدعوة لتقديم العطاءات في الممارسة إلى أكبر عدد من المشتغلين بنوع النشاط موضوع الممارسة، بموجب كتب مرسلة بالبريد أو عن طريق الفاكس أو من خلال وسائل الاتصال الإلكترونية، أو بأي وسيلة أخرى تضمن وصول الدعوة، وتتضمن الدعوة كافة البيانات الواجب ذكرها في الإعلان عن المناقصة العامة",
     en := "The Committee shall extend an invitation for the submission of bids through Practice to the greatest number of those working in the type of activity subject of the practice, by letters sent by mail, fax, electronic means of communication or by any other means that ensures delivery of the invitation, and the invitation shall include all data that must have been mentioned in the announcement of the public tender." },
-  { art := 114, slot := .para 2, -- #400 ¶2
+  { art := 114, slot := .para 2, -- #399 ¶2
     ar := "وفي جميع الأحوال، يجب ألا يقل عدد المدعوين للممارسة عن ثلاث شركات.",
     en := "In all cases, the number of invitees to the practice shall not be less than three companies." },
   -- Reg Art. 65
-  { art := 115, slot := .para 1, -- #401 ¶1
+  { art := 115, slot := .para 1, -- #400 ¶1
     ar := "يكون التعاقد بطريق المسابقة بقرار من الرئيس، بناءً على توصية مسببة من اللجنة.",
     en := "Contracting through competition shall be conducted by a decision from the Head, upon a reasoned recommendation of the Committee." },
-  { art := 115, slot := .para 2, -- #402 ¶2
+  { art := 115, slot := .para 2, -- #401 ¶2
     ar := "وتتولى اللجنة الإعلان عن المسابقة، على أن يتضمن الإعلان ما يلي:",
     en := "The Committee shall announce the competition, provided that the announcement shall include the following:" },
-  { art := 115, slot := .item 2 1, -- #403 ¶2.1
+  { art := 115, slot := .item 2 1, -- #402 ¶2.1
     ar := "أغراض المشروع ونطاقه ومواصفاته التفصيلية.",
     en := "Purposes, scope and detailed specifications of the project." },
-  { art := 115, slot := .item 2 2, -- #404 ¶2.2
+  { art := 115, slot := .item 2 2, -- #403 ¶2.2
     ar := "قيمة الجوائز أو المكافآت التي تُمنح للفائزين، أو التعويضات التي يمكن منحها لبـاقي المشاركين.",
     en := "Value of the prizes or rewards granted to the winners, or compensations that can be granted to the rest of participants." },
-  { art := 115, slot := .item 2 3, -- #405 ¶2.3
+  { art := 115, slot := .item 2 3, -- #404 ¶2.3
     ar := "المعايير والأسس التي تم اعتمادها للمفاضلة بين العروض المتقدمة للمسابقة.",
     en := "Standards and bases approved for preference between offers submitted to the competition." },
-  { art := 115, slot := .item 2 4, -- #406 ¶2.4
+  { art := 115, slot := .item 2 4, -- #405 ¶2.4
     ar := "مآل ملكية الدراسات أو التصاميم أو المخططات أو المجسمات الفائزة وغير الفائزة.",
     en := "Fate of the ownership of winning and non-winning studies, designs, drawings or prototypes." },
-  { art := 115, slot := .item 2 5, -- #407 ¶2.5
+  { art := 115, slot := .item 2 5, -- #406 ¶2.5
     ar := "موعد ومكان تقديم العروض محل المسابقة.",
     en := "Date and place of depositing offers that are the subject of competition." },
-  { art := 115, slot := .para 3, -- #408 ¶3
+  { art := 115, slot := .para 3, -- #407 ¶3
     ar := "وتتولى اللجنة، بالتنسيق مع الإدارة المختصة، اختيار العروض الفائزة وترتيبها، وفقاً للمعايير والأسس المعلن عنها.",
     en := "The Committee, in coordination with the Competent Department, shall select and sort the winning offers, in accordance with the announced standards and bases." },
-  { art := 115, slot := .para 4, -- #409 ¶4
+  { art := 115, slot := .para 4, -- #408 ¶4
     ar := "ويجوز للجنة، بناءً على توصية الإدارة المختصة، إعفاء المتسابقين من قيمة الوثائق قبل الطرح.",
     en := "The Committee may, upon the recommendation of the Competent Department, exempt the contestants from the value of the documents before the release." },
   -- Reg Art. 66
-  { art := 116, slot := .para 1, -- #410 ¶1
+  { art := 116, slot := .para 1, -- #409 ¶1
     ar := "يكون التعاقد بطريق الاتفاق المباشر، بقرار من الرئيس، بناءً على توصية مسببة من اللجنة، في الحالات التالية:",
     en := "Contracting through direct agreement shall be made through a decision of the Head, upon a reasoned recommendation of the Committee, in the following cases:" },
-  { art := 116, slot := .item 1 1, -- #411 ¶1.1
+  { art := 116, slot := .item 1 1, -- #410 ¶1.1
     ar := "الحالات الطارئة.",
     en := "Emergency cases." },
-  { art := 116, slot := .item 1 2, -- #412 ¶1.2
+  { art := 116, slot := .item 1 2, -- #411 ¶1.2
     ar := "الحالات العاجلة.",
     en := "Urgent cases." },
-  { art := 116, slot := .item 1 3, -- #413 ¶1.3
+  { art := 116, slot := .item 1 3, -- #412 ¶1.3
     ar := "إذا لم تكن الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة متوفرة إلا لدى مصدر وحيد.",
     en := "If the required Items, works contracting or Services are available from only one source." },
-  { art := 116, slot := .item 1 4, -- #414 ¶1.4
+  { art := 116, slot := .item 1 4, -- #413 ¶1.4
     ar := "إذا كانت مقاولات الأعمال أو الأصناف أو الخدمات مطلوبة على سبيل التجربة.",
     en := "If the works contracting, Items or Services are required on trial basis." },
-  { art := 116, slot := .item 1 5, -- #415 ¶1.5
+  { art := 116, slot := .item 1 5, -- #414 ¶1.5
     ar := "إذا اقتضى الأمر اختبار الأصناف المطلوبة وشراءها من أماكن إنتاجها، بسبب طبيعتها المتميزة أو الاحتكارية التي ليس لها بديل.",
     en := "If it is needed to test and purchase the required Items from the places of their production, because of their distinctive or monopolistic nature, which has no alternative." },
-  { art := 116, slot := .item 1 6, -- #416 ¶1.6
+  { art := 116, slot := .item 1 6, -- #415 ¶1.6
     ar := "عند الإعلان والنشر والاشتراك في الصحف والمجلات والدوريات وغيرها من وسائل الإعلان، وشراء الكتب والمراجع العلمية والثقافية اللازمة للجهة الحكومية.",
     en := "When announcing, publishing and subscribing in newspapers, magazines, journals and other means of announcement, and purchasing books, scientific and cultural references necessary for the Government Body." },
-  { art := 116, slot := .item 1 7, -- #417 ¶1.7
+  { art := 116, slot := .item 1 7, -- #416 ¶1.7
     ar := "الأعمال أو الخدمات ذات الطبيعة الفنية أو الثقافية أو التدريبية أو الإبداعية، أو المتعلقة بالخدمات التسويقية.",
     en := "Works or Services of technical, cultural or training or creative nature, or related to marketing services." },
-  { art := 116, slot := .item 1 8, -- #418 ¶1.8
+  { art := 116, slot := .item 1 8, -- #417 ¶1.8
     ar := "في عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها والتي تقتضي فيها الضرورة تنفيذ أعمال أو خدمات لم تكن ضمن العقد الساري، إذا كان تنفيذ الأعمال الجديدة من قبل ذات المتعاقد أمراً جوهرياً لضمان سلامة الأعمال المُنفذة محل العقد، بشرط موافقة الوزير في هذه الحالة.",
     en := "In contracts for building, construction, infrastructure and the consulting services contracts related thereto, in which it is necessary to implement Works or Services that were not within the valid contract if the implementation of new Works by the same contractor is fundamental to ensure the safety of the executed Works the subject of the contract, on condition of the approval of the Minister in this case." },
-  { art := 116, slot := .para 2, -- #419 ¶2
+  { art := 116, slot := .para 2, -- #418 ¶2
     ar := "ويجب عند التعاقد بالاتفاق المباشر في الحالات العاجلة، أن تُصدر اللجنة توصيتها بإجماع آراء أعضائها الحاضرين.",
     en := "In the event of contracting through direct agreement in urgent cases, the Committee shall issue its recommendation by consensus of the opinions of its present members." },
-  { art := 116, slot := .para 3, -- #420 ¶3
+  { art := 116, slot := .para 3, -- #419 ¶3
     ar := "وفي جميع الأحوال، يُشترط ألا تكون الجهة الحكومية قد تسببت في توفر الحالة العاجلة.",
     en := "In all cases, it is required that the Government Body shall not be the cause of the availability of the urgent case." },
   -- Reg Art. 67
-  { art := 117, slot := .para 1, -- #421 ¶1
+  { art := 117, slot := .para 1, -- #420 ¶1
     ar := "يجب على الإدارة المختصة، في حالات التعاقد بالاتفاق المباشر، موافاة اللجنة بما يلي:",
     en := "In cases of contracting through direct agreement, the Competent Department shall provide the Committee with the following:" },
-  { art := 117, slot := .item 1 1, -- #422 ¶1.1
+  { art := 117, slot := .item 1 1, -- #421 ¶1.1
     ar := "بيان بالأسباب والمُبررات التي استدعت طلب الموافقة على التعاقد بالاتفاق المباشر.",
     en := "Statement of the reasons and justifications that have led to the request of approval to contract through direct agreement." },
-  { art := 117, slot := .item 1 2, -- #423 ¶1.2
+  { art := 117, slot := .item 1 2, -- #422 ¶1.2
     ar := "بيان الأعمال المطلوبة على نحو مُحدد ودقيق، وبمواصفات وشروط التنفيذ والمدة ونموذج العقد المزمع إبرامه وقيمة التأمين النهائي.",
     en := "Statement of the required Works in a specific and accurate manner, with specifications and conditions for implementation, the duration, the model of the contract to be concluded, and the value of the performance bond." },
-  { art := 117, slot := .item 1 3, -- #424 ¶1.3
+  { art := 117, slot := .item 1 3, -- #423 ¶1.3
     ar := "العرض الفني وعرض السعر المُقدم للتعاقد على أساسه.",
     en := "Technical presentation and price offer for contracting on the basis thereof." },
-  { art := 117, slot := .item 1 4, -- #425 ¶1.4
+  { art := 117, slot := .item 1 4, -- #424 ¶1.4
     ar := "الدراسة الفنية والمالية للعرض المُقدم والتأكيد على أن الأسعار المُقدمة وفقاً لأسعار السوق، وبيان آلية التحقق من ذلك، وإذا كان موضوع التعاقد قد سبق تنفيذه، فيجب بيان السعر السابق وتاريخ التنفيذ.",
     en := "Technical and financial study of the submitted offer and confirming that the offered prices are in accordance with the market prices, and a statement of the mechanism for the verification thereof. If the subject matter of the contract has been previously executed, the previous price and date of implementation must be indicated." },
-  { art := 117, slot := .item 1 5, -- #426 ¶1.5
+  { art := 117, slot := .item 1 5, -- #425 ¶1.5
     ar := "بيان مُعدل الاستهلاك السنوي والكمية الموجودة بالمخازن للأصناف المطلوب شراؤها عن طريق الاتفاق المباشر إن وُجدت، وذلك في حال توريد الأصناف.",
     en := "Statement of the annual consumption rate and the stored quantity of Items required to be purchased by direct agreement, if there are any, in case the items are supplied." },
-  { art := 117, slot := .item 1 6, -- #427 ¶1.6
+  { art := 117, slot := .item 1 6, -- #426 ¶1.6
     ar := "شهادة الوكيل الحصري، إذا كانت الأصناف أو مقاولات الأعمال أو الخدمات المطلوب التعاقد عليها لا تتوفر إلا لدى مصدر وحيد.",
     en := "Exclusive agent certificate, if the Items, contracting Works or Services required to be contracted are available from only one source." },
-  { art := 117, slot := .item 1 7, -- #428 ¶1.7
+  { art := 117, slot := .item 1 7, -- #427 ¶1.7
     ar := "التأكيد على توفر الاعتماد المالي.",
     en := "Confirming the availability of the financial allocation." },
   -- Reg Art. 68
-  { art := 118, slot := .para 1, -- #429 ¶1
+  { art := 118, slot := .para 1, -- #428 ¶1
     ar := "استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة، يجوز للإدارة المختصة التعاقد بطريق الممارسة أو الاتفاق المباشر، دون العرض على اللجنة، لشراء الأصناف أو تنفيذ مقاولات الأعمال أو تقديم الخدمات التي لا تتجاوز قيمتها الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء لكل جهة على حدة، بناءً على اقتراح الوزير.",
     en := "As an exception to the provisions of Articles (63) and (66) of this Regulation, the Competent Department may contract by practice or direct agreement, without presenting the matter to the Committee, to purchase Items, implement works contracting or provide Services of a value not exceeding the maximum limit issued by a decision from the Head of the Council of Ministers for each body separately, upon the proposal of the Minister." },
-  { art := 118, slot := .para 2, -- #430 ¶2
+  { art := 118, slot := .para 2, -- #429 ¶2
     ar := "وتُشكل الإدارة المختصة فريق عمل من ثلاثة أعضاء على الأقل لإجراء التعاقدات وفقاً لحكم هذه المادة وفقاً للضوابط التي تحددها الإدارة، وتعتمد توصيات فريق العمل من مدير الإدارة المختصة أو من يحدده الرئيس حسب الصلاحيات المالية بالجهة الحكومية.",
     en := "The Competent Department shall set up a working group of at least three members to carry out the contracts in accordance with the provision of this Article, in accordance with the rules specified by the Department. The recommendations of the working group shall be approved by the director of Competent Department or by the person designated by the Head according to the financial powers of the Government Body." },
-  { art := 118, slot := .para 3, -- #431 ¶3
+  { art := 118, slot := .para 3, -- #430 ¶3
     ar := "ويجوز أن يكون السداد في هذه الحالة بطرق الدفع العادية أو من خلال بطاقات الائتمان الإلكترونية. ولا يجوز تقسيم الصفقة الواحدة إلى صفقات، بحيث تكون قيمة كل منها في حدود المبلغ المشار إليه. وتقوم الجهة الحكومية بتقديم تقرير إلى الإدارة كل ثلاثة أشهر يتضمن كافة التعاقدات التي تمت وفقاً لحكم هذه المادة، وذلك وفقاً للنماذج التي تعدها الإدارة.",
     en := "In this case, the payment may be through regular methods or through electronic credit cards. The single deal shall not be divided into deals, so that the value of each one of them is within the mentioned amount limits. The Government Body shall quarterly submit a report to the Department which includes all the contracts concluded in accordance with the provision of this Article, after complying with the forms prepared by the Department." },
-  { art := 118, slot := .para 4, -- #432 ¶4
+  { art := 118, slot := .para 4, -- #431 ¶4
     ar := "واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة، تحدد بقرار من الوزير، لكل جهة على حده، قيمة المصروفات التي لا تتطلب تقديم عطاءات على ألا تتجاوز هذه القيمة نسبة (5%) خمسة في المائة من الحد الأقصى المنصوص عليه في الفقرة الأولى من هذه المادة.",
     en := "As an exemption of the provisions of the first and second paragraphs of this Article, the amount of expenses that do not require the submission of bids shall be specified by a decision of the Minister for each body separately, provided that such value shall not exceed (5%) five percent of the maximum limit stipulated in the first paragraph of this Article." },
   -- Reg Art. 69
-  { art := 119, slot := .para 1, -- #433 ¶1
+  { art := 119, slot := .para 1, -- #432 ¶1
     ar := "مع مراعاة مدة سريان العطاء يخطر أمين سر اللجنة الإدارة المختصة والمتناقص، بإرساء المناقصة خلال يومي عمل من تاريخ اعتماد توصية ترسيتها.",
     en := "Taking into consideration the validity period of the bid, the secretariat of the Committee shall notify the Competent Department and the bidder of awarding the tender within (02) two working days from the date of approving its awarding recommendation." },
   -- Reg Art. 70
-  { art := 120, slot := .para 1, -- #434 ¶1
+  { art := 120, slot := .para 1, -- #433 ¶1
     ar := "تبدأ المدة المُحددة لتنفيذ العقد من تاريخ توقيعه، إلا إذا اتفق على خلاف ذلـك، بشرط ألا يجاوز تسعين يوم عمل من تاريخ توقيع العقد.",
     en := "The period specified for the implementation of the contract shall start from the date of its signing unless otherwise agreed on, provided that it shall not exceed (90) ninety working days from the date of signing the contract." },
-  { art := 120, slot := .para 2, -- #435 ¶2
+  { art := 120, slot := .para 2, -- #434 ¶2
     ar := "وفي عقود مقاولات الأعمال أو الخدمات، تبدأ مدة تنفيذ العقد من التاريخ الذي يُسلم فيه الموقع للمتعاقد خالياً من الموانع، خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة، ويجوز تمديدها لأسباب خارجة عن إرادة أحد الأطراف أو كليهما.",
     en := "In the contracts of works or Services, period of implementation of the contract starts from date of handing over the site to the contractor free of obstacles, during the period provided for in the first paragraph of this Article, and it may be extended for reasons beyond the control of one or both of the parties." },
-  { art := 120, slot := .para 3, -- #436 ¶3
+  { art := 120, slot := .para 3, -- #435 ¶3
     ar := "ويلتزم المتعاقد الذي أرسيت عليه المناقصة بإنجاز مقاولات الأعمال أو توريد الأصناف أو أداء الخدمات خلال المواعيد المحددة في العقد.",
     en := "The contractor awarded the tender shall accomplish Work Contracting, supply Items or perform Services within the dates specified in the contract." },
-  { art := 120, slot := .para 4, -- #437 ¶4
+  { art := 120, slot := .para 4, -- #436 ¶4
     ar := "وتتولى الجهة الحكومية تعيين من تختاره لمراقبة إنجاز الأعمال المطلوبة، وعلى المتعاقد اتباع كافة الإرشادات التي توجه إليه في هذا الشأن.",
     en := "The Government Body shall appoint whom it selects to observe the accomplishment of the required works, and the contractor shall follow all guidelines instructed to him in this regard." },
   -- Reg Art. 71
-  { art := 121, slot := .para 1, -- #438 ¶1
+  { art := 121, slot := .para 1, -- #437 ¶1
     ar := "إذا تمت ترسية المناقصة على شركة غير قطرية، بغرض تنفيذ عقد مقاولات أعمال أو خدمات داخل الدولة، وجب عليها مراعاة أحكام التشريعات النافذة داخل الدولة.",
     en := "If the tender is awarded to a non-Qatari company for the purpose of implementing a contract of Works Contracting or Services within the State, the latter shall take into account the provisions of the legislation in force in the State." },
   -- Reg Art. 72
-  { art := 122, slot := .para 1, -- #439 ¶1
+  { art := 122, slot := .para 1, -- #438 ¶1
     ar := "يكون تسليم الأصناف في المواعيد والأماكن المبينة بجدول الكميات (قائمة الأسعار)، وفقاً لما يلي:",
     en := "Delivery of Items shall be on the dates and at the places indicated in tables of quantities (prices list) according to the following:" },
-  { art := 122, slot := .item 1 1, -- #440 ¶1.1
+  { art := 122, slot := .item 1 1, -- #439 ¶1.1
     ar := "إذا كان تسليم الأصناف بميناء الشحن على ظهر المركب (FOB)، فيجب أن يشمل السعر المبين بالعطاء مصروفات النقل إلى ظهر المركب.",
     en := "If the delivery of Items is at the shipment port on the deck of the ship (FOB), the price indicated in the bid shall include transportation expenses to the deck of the ship." },
-  { art := 122, slot := .item 1 2, -- #441 ¶1.2
+  { art := 122, slot := .item 1 2, -- #440 ¶1.2
     ar := "إذا كان تسليم الأصناف إلى ميناء الوصول (F&C)، فيجب أن يشمل السعر مصاريف الشحن.",
     en := "If the delivery of Items is to the destination port (C&F), the price shall include shipment expenses." },
-  { art := 122, slot := .item 1 3, -- #442 ¶1.3
+  { art := 122, slot := .item 1 3, -- #441 ¶1.3
     ar := "إذا كان تسليم الأصناف يشمل الشحن والتأمين (CIF)، فيجب أن يشمل السعر، بالإضافة إلى مصروفات النقل إلى ظهر المركب وقيمة الشحن، قيمة التأمين.",
     en := "If the delivery of Items includes shipment and insurance (CIF), the price, in addition to transportation expenses to the deck of the ship and value of shipment, shall include the insurance value." },
-  { art := 122, slot := .item 1 4, -- #443 ¶1.4
+  { art := 122, slot := .item 1 4, -- #442 ¶1.4
     ar := "إذا كان التسليم بمخازن الجهة الحكومية (DDP)، فيجب أن يكون السعر شاملاً لجميع المصاريف بما في ذلك النقل والتأمين والرسوم الجمركية والضرائب والتستيف وغيرها من المصاريف، حتى موقع التسليم المحدد في العقد.",
     en := "If the delivery is at stores of Government Body (DDP), the price shall include all expenses including transportation, insurance, customs fees, taxes, stowage and other expenses, to the delivery site specified in the contract." },
-  { art := 122, slot := .item 1 5, -- #444 ¶1.5
+  { art := 122, slot := .item 1 5, -- #443 ¶1.5
     ar := "يجوز أن يكون توريد الأصناف بأي طريقة تسليم أخرى، وفقاً للقواعد الموحدة للشحن الدولي .)INCOTERMS(",
     en := "Supply of Items may be by any other method of delivery, in accordance with the unified rules of international shipping (INCOTERMS)." },
-  { art := 122, slot := .para 2, -- #445 ¶2
+  { art := 122, slot := .para 2, -- #444 ¶2
     ar := "وفي جميع الأحوال، لا تتحمل الإدارة المختصة أية مبالغ إضافية من أي نوع عدا القيمة الإجمالية المتفق عليها في العقد.",
     en := "In all cases, the Competent Department shall not bear any additional amounts of any kind, except the total value agreed upon in the contract." },
   -- Reg Art. 73
-  { art := 123, slot := .para 1, -- #446 ¶1
+  { art := 123, slot := .para 1, -- #445 ¶1
     ar := "مع مراعاة حكم المادة السابقة، يلتزم المتعاقد بتوريد الأصناف المتعاقد عليها في الميعاد أو المواعيد المحددة إلى مخازن الجهة الحكومية أو أي جهة أخرى تحددها له، شاملة كافة الرسوم الجمركية ورسوم الموانئ والضرائب ومصاريف النقل والتفريغ والتستيف وغيرها.",
     en := "Taking into consideration the provision of the previous Article, the contractor shall supply the contracted Items on the specified date or dates to the stores of the Government Body or to the ones of any other Authority the former specifies, including all customs fees, port fees, taxes, transportation, discharge and stowage expenses and others." },
   -- Reg Art. 74
-  { art := 124, slot := .para 1, -- #447 ¶1
+  { art := 124, slot := .para 1, -- #446 ¶1
     ar := "تكون المقادير والأوزان الواردة بجداول الكميات تقريبية قابلة للزيادة أو النقصان تبعاً لطبيعة الأعمال، على أن تسدد الدفعات على أساس الأعمال المنفذة فعلاً، سواءً كانت تلك الأعمال أقل أو أكثر من الواردة بالمقايسة أو الرسومات، وسواءً كانت الزيادة أو النقصان ناشئين عن الخطأ في حساب المقايسة الابتدائية، أو عن تغييرات أدخلت لاحقاً في العمل طبقاً لأحكام العقد، وفي العقود المقطوعية التي يكون التعاقد فيها مع المقاول على سعر محدد للعقد ككل أو على سعر محدد لكل عنصر فيه أو لكل مخرج من مخرجات التنفيذ، تسدد الدفعات وفقاً لأحكام العقد.",
     en := "Quantities and weights mentioned in tables of quantity are approximate values subject to increase or decrease according to nature of works, provided that the payments are made on the basis of the actually implemented works, whether these works are less or more than the ones mentioned in the estimation or drawings, and whether the increase or decrease resulted from a mistake in the calculation of the primary estimation, or from changes made later in the work according to provisions of the contract. In package contracts that have contracted with the contractor on a specific contract price as a whole or on a specific price for each element or in each output of implementation outputs, payments are made in accordance with the provisions of the contract." },
   -- Reg Art. 75
-  { art := 125, slot := .para 1, -- #448 ¶1
+  { art := 125, slot := .para 1, -- #447 ¶1
     ar := "يتم استلام الأصناف الموردة استلاماً مؤقتاً بمعرفة الجهة الحكومية، ولا يترتب على الاستلام المؤقت أي أثر على مسؤولية المتعاقد عن الأصناف الموردة، إلى أن يتم الاستلام النهائي.",
     en := "Supplied Items shall be received provisionally with knowledge of the Government Body, and the provisional receipt shall have no effect on the responsibility of the contractor for the supplied Items, until final receipt." },
   -- Reg Art. 76
-  { art := 126, slot := .para 1, -- #449 ¶1
+  { art := 126, slot := .para 1, -- #448 ¶1
     ar := "تتولى الجهة الحكومية فحص الأصناف أو مقاولات الأعمال أو الخدمات المنجزة لمعرفة مدى مطابقتها للمواصفات المطلوبة أو العينات المقدمة من المتعاقد، وذلك بعد إخطاره بميعاد الفحص ليتمكن هو أو من ينوب عنه من حضور عملية الفحص.",
     en := "The Government Body shall inspect the accomplished Items, work contracting or Services to know the extent of the conformity thereof with the required specifications or the samples submitted by the contractor, after notifying him of the date of inspection to enable him or his representative to attend the inspection process." },
-  { art := 126, slot := .para 2, -- #450 ¶2
+  { art := 126, slot := .para 2, -- #449 ¶2
     ar := "ويوقع المتعاقد أو من ينوب عنه على محضر الفحص، ويكون قرار الجهة الحكومية بنتيجة الفحص نافذاً في حقه ولو لم يحضر عملية الفحص رغم إخطاره، أو إذا امتنع عن التوقيع على المحضر، ويتم الاستلام النهائي للأصناف الموردة بعد قبولها من الجهة الحكومية.",
     en := "The contractor or his representative shall sign on the minutes of inspection, and the decision of the Government Body about the result of the inspection shall be effective, even if he failed to attend the inspection process in spite of his notification, or if he refrained from signing on the minutes, and the final receipt of the supplied Items shall be done after being accepted by the Government Body." },
   -- Reg Art. 77
-  { art := 127, slot := .para 1, -- #451 ¶1
+  { art := 127, slot := .para 1, -- #450 ¶1
     ar := "يكون المتعاقد مسؤولاً عن أية عيوب قد تظهر في الأصناف أو مقاولات الأعمال أو الخدمات موضوع العقد، بعد الاستلام النهائي، إذا تبين للجهة الحكومية أن عدم اكتشاف هذه العيوب عند الاستلام كان نتيجة لغش من المتعاقد، أو لكونها عيوباً خفية، أو لعيب في التصنيع.",
     en := "The contractor shall be liable for any defects that may appear in the Items, work contracting or Services, which are subject of the contract, after final receipt, if the Government Body realizes that failure to discover these defects at the time of receipt is due to fraud from the contractor, they are hidden defects or due to a defect in manufacturing." },
   -- Reg Art. 78
-  { art := 128, slot := .para 1, -- #452 ¶1
+  { art := 128, slot := .para 1, -- #451 ¶1
     ar := "يجب على المتعاقد سحب الأصناف المرفوضة خلال مدة أقصاها خمسة عشر يوماً من تاريخ إخطاره بالرفض، وفي حالة تأخره يلتزم بدفع مصروفات تخزين بواقع (1%) واحد في المائة من قيمة الأصناف عن كل يوم تأخير وبحد أقصى ثلاثين يوماً.",
     en := "The contractor shall withdraw the rejected Items within a maximum period of fifteen days from date of notifying him of the rejection, and in case of his delay, he shall be committed to paying storage expenses at (1%) one percent of the Items value per delayed day and for a maximum period of thirty days." },
-  { art := 128, slot := .para 2, -- #453 ¶2
+  { art := 128, slot := .para 2, -- #452 ¶2
     ar := "وللجهة الحكومية، بعد انقضاء مدة الخمسة عشر يوماً المشار إليها، الحق في بيع الأصناف المرفوضة بالمزايدة على حساب المتعاقد، على أن يخصم من ثمن البيع ما قد يكون مستحقاً على المتعاقد للجهة الحكومية من غرامات أو مصروفات، ولا تكون الجهة الحكومية مسؤولة عن أي ضرر قد يلحق تلك الأصناف لأي سبب حتى تاريخ بيعها بمعرفتها أو سحبها من قبل المتعاقد.",
     en := "After the elapsing of the referred to fifteen-day period, the Government Body has the right to sell the rejected Items in an auction at the expense of the contractor, provided that the possible dues of the contractor to the Government Body, whether they are fines or expenses, are deducted from the sales price, and the Government Body shall not be responsible for any damage to these Items for any reason till date of selling them with its knowledge or being withdrawn by the contractor." },
   -- Reg Art. 79
-  { art := 129, slot := .para 1, -- #454 ¶1
+  { art := 129, slot := .para 1, -- #453 ¶1
     ar := "تتولى الجهة الحكومية سداد ثمن الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها، بعد استلامها نهائياً، وذلك بعد استيفاء المستندات التالية:",
     en := "The Government Body shall pay price of the contracted Items, works or Services, after their final receipt, and after fulfilling the following documents:" },
-  { art := 129, slot := .item 1 1, -- #455 ¶1.1
+  { art := 129, slot := .item 1 1, -- #454 ¶1.1
     ar := "الفواتير المتعلقة بالأصناف الموردة، أو مقاولات الأعمال أو الخدمات المنجزة وتفاصيل أسعارها، مشتملة على قائمة تفصيلية توضح البنود الموردة، أو مقاولات الأعمال والخدمات التي تم إنجازها، مصحوبة بإشعار الاستلام أو الإنجاز النهائي.",
     en := "Invoices of the supplied Items or the accomplished work contracting and Services, and details of their prices, including a detailed list indicating the supplied Items, or the accomplished works and Services, attached with receipt notice or final accomplishment notice." },
-  { art := 129, slot := .item 1 2, -- #456 ¶1.2
+  { art := 129, slot := .item 1 2, -- #455 ¶1.2
     ar := "بوليصة الشحن موقعة ومعتمدة حسب الأصول المتعارف عليها، وذلك فيما يتعلق بالأصناف المستوردة.",
     en := "Bill of lading duly signed and approved as commonly recognized for the imported Items." },
-  { art := 129, slot := .item 1 3, -- #457 ¶1.3
+  { art := 129, slot := .item 1 3, -- #456 ¶1.3
     ar := "بوليصة التأمين إذا كانت الأصناف موردة من خارج الدولة، أو كانت الأعمال المنفذة تستوجب بطبيعتها التأمين عليها.",
     en := "Insurance policy if the Items are imported from abroad, or nature of the implemented works entails being insured." },
-  { art := 129, slot := .item 1 4, -- #458 ¶1.4
+  { art := 129, slot := .item 1 4, -- #457 ¶1.4
     ar := "شهادة منشأة معتمدة من بلد المصدر للمواد في حالة التوريد.",
     en := "Country of origin certificate approved from the country exporting the materials in case of supply." },
   -- Reg Art. 80
-  { art := 130, slot := .para 1, -- #459 ¶1
+  { art := 130, slot := .para 1, -- #458 ¶1
     ar := "يلتزم المتعاقد بتنفيذ العقد خلال المواعيد المحددة، فإذا تأخر في تنفيذ العقد أو جزء منه عن الميعاد المحدد، جاز للجهة الحكومية، إذا رأت مصلحة في ذلك، وبناءً على توصية اللجنة، إعطاء المتعاقد مهلة إضافية لإتمام التنفيذ، على أن توقع عليه غرامة عن مدد التأخير، وذلك وفقاً للنسب والمدد التالية:",
     en := "The contractor shall implement the contract within the specified dates, and in case of delay in the implementation of the contract or a part thereof on the specified date, the Government Body, in case of identifying an interest in that and upon the recommendation of the Committee, may give an additional time period to the contractor to complete the implementation, and it shall impose a fine for the delayed periods, in accordance with the following percentages and periods:" },
-  { art := 130, slot := .item 1 1, -- #460 ¶1.1
+  { art := 130, slot := .item 1 1, -- #459 ¶1.1
     ar := "غرامة عن كل يوم أو جزء من اليوم، بما لا يجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد.",
     en := "A fine per day or a part thereof, not exceeding ten percent (10%) of the total value of the contract." },
-  { art := 130, slot := .item 1 2, -- #461 ¶1.2
+  { art := 130, slot := .item 1 2, -- #460 ¶1.2
     ar := "غرامة عن كل يوم تأخير وبحد أقصى (10%) عشرة في المائة من قيمة الأصناف أو مقاولات الأعمال أو الخدمات التي تأخر المتعاقد في توريدها أو تنفيذها، وذلك إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها، وأن الجزء المتأخر في تنفيذه أو توريده لا يمنع الانتفاع بباقي الأصناف أو مقاولات الأعمال أو الخدمات محل العقد.",
     en := "A fine per delayed day of a maximum of ten percent (10%) of the value of the Items, work contracting or Services delayed in supply or implementation by the contractor, if the Government Body estimated that there is no relation with the contracted Items, work contracting or Services, and the delayed part of implementation or supply does not prevent the use of the rest of contracted Items, works contracting or Services." },
-  { art := 130, slot := .para 2, -- #462 ¶2
+  { art := 130, slot := .para 2, -- #461 ¶2
     ar := "وفي جميع الأحوال، يكون توقيع الغرامة دون تنبيه أو إنذار أو إثبات وقوع ضرر.",
     en := "In all cases, the imposition of the fine shall be without warning, notice or proof of occurrence of damage." },
-  { art := 130, slot := .para 3, -- #463 ¶3
+  { art := 130, slot := .para 3, -- #462 ¶3
     ar := "ويعتبر العقد سارياً طوال مدة المهلة الإضافية المنصوص عليها في الفقرة الأولى من هذه المادة.",
     en := "The contract shall be valid for the duration of the additional time limit period provided for in the first paragraph of this Article." },
   -- Reg Art. 81
-  { art := 131, slot := .para 1, -- #464 ¶1
+  { art := 131, slot := .para 1, -- #463 ¶1
     ar := "للرئيس، بناءً على توصية اللجنة، ووفقاً لمقتضيات المصلحة العامة، تعديل كميات أو حجم العقود المُبرمة وفقاً لأحكام القانون وهذه اللائحة بالزيادة أو النقصان بذات الشروط والأسعار، بنسبة لا تزيد على (20) عشرين في المائة من قيمة العقد أو مدته، فإذا تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال وجب الحصول على موافقة الوزير، وذلك كله وفقاً للضوابط التالية:",
     en := "Upon the recommendation of the Committee and according to the requirements of the public interest, the Head may adjust the quantities or volume of the concluded contracts, in accordance with the provisions of the Law and this Regulation, upward or downward subject to the same conditions and prices, with a percentage not exceeding twenty percent (20%) of the contract value or its duration, and if the total amount of the adjustment exceeds the amount of (50,000,000) fifty million Riyals, the approval of the Minister must be obtained, and all of such shall be in accordance with the following controls:" },
-  { art := 131, slot := .item 1 1, -- #465 ¶1.1
+  { art := 131, slot := .item 1 1, -- #464 ¶1.1
     ar := "أن تقتضي المصلحة العامة عدم طرح مناقصة جديدة، إذا كان التغيير بالزيادة.",
     en := "The public interest necessitates that a new tender shall not be released, if the change is with increase." },
-  { art := 131, slot := .item 1 2, -- #466 ¶1.2
+  { art := 131, slot := .item 1 2, -- #465 ¶1.2
     ar := "أن تتوافر الاعتمادات المالية اللازمة.",
     en := "The necessary financial allocations shall be available." },
-  { art := 131, slot := .item 1 3, -- #467 ¶1.3
+  { art := 131, slot := .item 1 3, -- #466 ¶1.3
     ar := "أن يكون التعديل أثناء مدة تنفيذ الأعمال وقبل بدء فترة الصيانة أو الضمان، واستثناءً من ذلك يجوز للرئيس بناءً على توصية مسببة من اللجنة وبموافقة المتعاقد التعديل أثناء فترة الصيانة أو الضمان.",
     en := "The adjustment shall be during implementation period of the works and before the commencement of maintenance or warranty period, and as an exception therefrom, the Head may, upon a reasoned recommendation of the Committee and with the approval of the contractor, adjust during period of the maintenance and warranty." },
-  { art := 131, slot := .item 1 4, -- #468 ¶1.4
+  { art := 131, slot := .item 1 4, -- #467 ¶1.4
     ar := "أن يكون التعديل ضرورياً وغير متوقع عند إعداد شروط ومواصفات المناقصة الأصلية.",
     en := "The adjustment shall be necessary and unexpected at the time of preparing conditions and specifications of the original tender." },
-  { art := 131, slot := .item 1 5, -- #469 ¶1.5
+  { art := 131, slot := .item 1 5, -- #468 ¶1.5
     ar := "أن يتم تقديم تفاصيل وكميات الطلب، وبيان أسس وقواعد التسعير وإرفاق عقد المناقصة الأصلي.",
     en := "Submitting the details and quantities of the request, indicating the bases and rules of pricing and attaching the original tender contract." },
-  { art := 131, slot := .para 2, -- #470 ¶2
+  { art := 131, slot := .para 2, -- #469 ¶2
     ar := "واستثناءً من نسبة التعديل المُشار إليها، يجوز بقرار من الرئيس، بناء على توصية مسببة من اللجنة، في الحالات العاجلة أو الطارئة، تعديل كميات أو حجم عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها، بالزيادة بنسبة تزيد على (20%) عشرين في المائة من قيمة العقد أو مدته، بشرط موافقة الوزير، والمتعاقد، وتوفر الاعتماد المالي.",
     en := "As an exception to the aforementioned adjustment percentage, it may, by a decision of the Head , based on a reasoned recommendation from the Committee, in urgent or emergency cases, to adjust the quantities or size of contracts for building, construction, infrastructure and related consulting services contracts, by an increase of more than (20%) twenty percent of the value or duration of the contract, subject to the approval of the Minister and the contractor, and the availability of financial allocations." },
-  { art := 131, slot := .para 3, -- #471 ¶3
+  { art := 131, slot := .para 3, -- #470 ¶3
     ar := "كما يجوز للجهة الحكومية، بناء على توصية مسببة من اللجنة، وبموافقة المتعاقد، تعديل كميات أو حجم العقود المبرمة بالتخفيض بنسبة تزيد على (20) عشرين في المائة من قيمة العقـد أو مدته. وفي جميع الأحوال، يجب على الإدارة المختصة دراسة الطلب وتقييمه وإبداء توصيتها المسببة بشأنه، وبيان الرقم التسلسلي للطلب وقيمته ونسبته من القيمة الإجمالية للعقد، ومجموع التغييرات السابقة التي طرأت على العقد وقيمها ونسبتها.",
     en := "The Government Body may also, based on a reasoned recommendation from the Committee and with the approval of the contractor, adjust the quantities or size of the concluded contracts by reducing by more than (20%) twenty percent of the contract value or duration. In all cases, the Competent Department shall study the request, evaluate it and make its reasoned recommendation thereon, and shall indicate the serial number of the request, its value and percentage of the total value of the contract, the total number of the previous changes made on the contract, and its values and percentages." },
-  { art := 131, slot := .para 4, -- #472 ¶4
+  { art := 131, slot := .para 4, -- #471 ¶4
     ar := "ويجوز في عقود توريد قطع الغيار، إذا اقتضت المصلحة العامة، وبما لا يجاوز نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة، وبموافقة اللجنة بإجماع آراء أعضائها الحاضرين، أن يتضمن التعديل إضافة قطع غيار من خارج العقد، بشرط ارتباط الأصناف بموضوع العقد الأصلي، وأن تكون قطع الغيار لدى مصدر وحيد.",
     en := "It is permissible in contracts for the supply of spare parts, if the public interest requires so, and without exceeding the aforementioned adjustment percentage in the first paragraph of this Article, and with the approval of the Committee with the unanimous opinion of its members present, that the adjustment includes the addition of spare parts from outside the contract, provided that the items are related to the subject matter of the original contract, and that the spare parts shall have a single source." },
-  { art := 131, slot := .para 5, -- #473 ¶5
+  { art := 131, slot := .para 5, -- #472 ¶5
     ar := "ويكون حساب تعديل كميات أو حجم العقود بالزيادة منفصلاً عن التعديل بالتخفيض، ولا يجوز حساب نسبة صافي الأوامر التغييرية أو خصم التعديلات التي تمت بالتخفيض من التي تمت بالزيادة.",
     en := "The calculation of the contracts quantity or size upward adjustment shall be separate from the downward adjustment, and it is not permissible to calculate the percentage of the net change orders nor to deduct the adjustment that have taken place by decrease from those that have taken place by increase." },
-  { art := 131, slot := .para 6, -- #474 ¶6
+  { art := 131, slot := .para 6, -- #473 ¶6
     ar := "وتُحدد الإدارة، بعد موافقة الوزير، نسب الأوامر التغييرية التي يُسمح للجهات الحكومية إجراؤها دون العرض على اللجنة.",
     en := "After the approval of the Minister, the Department shall specify the percentage of the change orders allowed to be carried out by the government bodies without submitting them to the Committee." },
   -- Reg Art. 82
-  { art := 132, slot := .para 1, -- #475 ¶1
+  { art := 132, slot := .para 1, -- #474 ¶1
     ar := "لا يجوز تعديل كميات أو حجم العقود المنصوص عليها في المادة السابقة، إلا إذا اقتضت المصلحة العامة ذلك وبمُبررات تقبلها اللجنة.",
     en := "The quantities or size of the contracts provided for in the aforementioned Article shall not be adjusted unless the public interest so requires and with justifications acceptable to the Committee." },
-  { art := 132, slot := .para 2, -- #476 ¶2
+  { art := 132, slot := .para 2, -- #475 ¶2
     ar := "ولا يجوز البدء في تنفيذ أعمال التعديل إلا بعد الحصول على نسخة من قرار الرئيس أو الوزير، بحسب الأحوال، بالموافقة على التعديل، ولا يحق للمتعاقد المطالبة بأي تعويض إذا قام بالتنفيذ قبل الحصول على الموافقة المُشار إليها، ولو كان تنفيذه بناء على أوامر بالتنفيذ بالمخالفة لهذه الأحكام.",
     en := "The adjustment works shall not start executing except after obtaining a copy of the decision of the Head or the Minister, as the case may be, approving the adjustment, and the contractor shall not be entitled to claim any compensation if he carried out the execution before obtaining the aforementioned approval, even if his execution is based on orders for execution in violation of such provisions." },
   -- Reg Art. 83
-  { art := 133, slot := .para 1, -- #477 ¶1
+  { art := 133, slot := .para 1, -- #476 ¶1
     ar := "يجوز بموافقة الرئيس، بناءً على طلب الإدارة المختصة، صرف دفعات مقدمة للمناقصين، بحد أقصى (20%) عشرين في المائة من القيمة الإجمالية للعقد، بشرط تقديم خطاب ضمان بنكي غير مشروط من أحد البنوك المحلية أو المعتمدة في الدولة بقيمة الدفعة، على أن يبقى هذا الضمان ساري المفعول لحين سداد كامل قيمة الدفعة خصماً من مستحقاته أو مقابل ما أنجز من أعمال.",
     en := "Upon an approval of the Head, and on a request of the Competent Department, down payments may be paid to the bidders, to a maximum limit of twenty percent (20%) of the total value of the contract, provided that to submit an unconditional bank letter of guarantee from one of the local or certified banks in the State against the value of the down payment, provided that such guarantee shall be valid until full payment of the down payment by deduction from his dues or against the accomplished works." },
-  { art := 133, slot := .para 2, -- #478 ¶2
+  { art := 133, slot := .para 2, -- #477 ¶2
     ar := "ويجوز بموافقة الوزير، بناءً على طلب الرئيس، تجاوز النسبة المشار إليها.",
     en := "With the approval of the Minister, upon a request of the Head, the referred to percentage may be exceeded." },
-  { art := 133, slot := .para 3, -- #479 ¶3
+  { art := 133, slot := .para 3, -- #478 ¶3
     ar := "وتحدد الجهة الحكومية نسبة الدفعة المقدمة، في شروط المناقصة، طبقاً لطبيعة المشروع وأهميته. على أنه في الحالات التي يكون فيها بدء تنفيذ العقد معلقاً على تحقيق أكثر من واقعة من بينها صرف الدفعة المقدمة، فيراعى ألا يتم صرفها إلا بعد تحقق جميع الوقائع الأخرى.",
     en := "The Government Body shall specify the percentage of the down payment in tender conditions, according to the nature and importance of the project. In the cases that the commencement of the implementation of the contract depends on the achievement of more than one fact, including the payment of the down payment, its payment shall not be done except after the achievement of all other facts." },
   -- Reg Art. 84
-  { art := 134, slot := .para 1, -- #480 ¶1
+  { art := 134, slot := .para 1, -- #479 ¶1
     ar := "يلتزم المتعاقد بأن يتحرى بنفسه وبدقة عن مدى صلاحية المواصفات والرسومات والتصميمات المعتمدة واتفاقها مع الأعمال المطلوب تنفيذها، وعليه إخطار الجهة الحكومية في الوقت المناسب بملاحظاته عليها.",
     en := "The contractor shall accurately investigate the validity of the approved specifications, drawings and designs, and their consistency with the works required to be implemented, and he has to notify the Government Body at the suitable time of his comments thereon. Also, the contractor shall abide by the laws and regulations relevant to the contracting subject, and he shall be responsible for maintaining order at the worksite and implementing orders of the Government Body to exclude whoever neglects or refuses the implementation of instructions, and tries to deceive or violates the provisions and conditions of the contract." },
-  { art := 134, slot := .para 2, -- #481 ¶2
+  { art := 134, slot := .para 2, -- #480 ¶2
     ar := "كما يلتزم المتعاقد باتباع القوانين واللوائح ذات الصلة بموضوع التعاقد، ويكون مسؤولاً عن حفظ النظام بموقع العمل وتنفيذ أوامر الجهة الحكومية بإبعاد كل من يهمل أو يرفض تنفيذ التعليمات أو يحاول الغش أو يخالف أحكام العقد وشروطه.",
     en := "" },
   -- Reg Art. 85
-  { art := 135, slot := .para 1, -- #482 ¶1
+  { art := 135, slot := .para 1, -- #481 ¶1
     ar := "للإدارة المختصة في عقود المقاولات، حجز نسبة لا تجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد يتم الإعلان عنها ضمن شروط المناقصة، ضماناً لتنفيذه، وذلك من خلال خصم مبلغ يعادل ذات النسبة المقرر حجزها من كل طلب دفع، على أن يتم الاحتفاظ بهذا المبلغ لدى الجهة الحكومية.",
     en := "The Competent Department in the contracting contracts, may retain a percentage not exceeding ten percent (10%) of the total value of the contract, which shall be announced in the tender conditions, as a guarantee for the implementation thereof, through the deduction of an amount equal to the same percentage supposed to be retained of each payment request, provided that to keep this amount with the Government Body." },
-  { art := 135, slot := .para 2, -- #483 ¶2
+  { art := 135, slot := .para 2, -- #482 ¶2
     ar := "وتلتزم الإدارة المختصة برد نصف قيمة المبلغ المحجوز، بعد الانتهاء من إنجاز الأعمال المطلوب القيام بها خلال سبعة أيام عمل من تاريخ إصدار شهادة الإنجاز المبدئية دون طلب من المتعاقد، ويحتفظ بالنصف الآخر إلى حين انتهاء فترة الصيانة أو الضمان طبقاً لشروط العقد.",
     en := "The Competent Department shall return half the value of the retained amount, after the accomplishment of the works required to be carried out within seven working days from date of issuance of the primary accomplishment certificate without a request from the contractor, and the other half shall be kept until the expiration of maintenance or warranty period according to contract conditions." },
-  { art := 135, slot := .para 3, -- #484 ¶3
+  { art := 135, slot := .para 3, -- #483 ¶3
     ar := "وللإدارة المختصة، بناءً على طلب المتعاقد، رد ما لا يجاوز (50%) خمسين في المائة من قيمة النصف المحتفظ به قبل انتهاء فترة الصيانة أو الضمان، بشرط تقديمه خطاب ضمان بنكي بذات القيمة غير مشروط من أحد البنوك المحلية أو المعتمدة في الدولة.",
     en := "The Competent Department may, upon the request of the contractor, refund no more than fifty percent (50%) of the value of the half of the value kept before the end of the period of maintenance or guarantee, provided that an unconditional bank guarantee letter of the same value shall be submitted from one of the local or accredited banks in the State." },
   -- Reg Art. 86
-  { art := 136, slot := .para 1, -- #485 ¶1
+  { art := 136, slot := .para 1, -- #484 ¶1
     ar := "تتولى الإدارة المختصة، بعد موافقة الرئيس، تزويد لجنة المعاينة والتثمين بقائمة الأصناف المراد بيعها أو تأجيرها، أو العقارات المراد تأجيرها.",
     en := "The Competent Department, upon approval of the Head, shall provide the inspection and evaluation committee with a list of Items intended to be sold or rented, or properties intended to be rented." },
-  { art := 136, slot := .para 2, -- #486 ¶2
+  { art := 136, slot := .para 2, -- #485 ¶2
     ar := "وبعد تحديد القيمة الأساسية، تقوم الإدارة المختصة قبل الإعلان عن مزايدات البيع أو التأجير بإخطار اللجنة باتباع إحدى الطريقتين التاليتين:",
     en := "After specifying the basic value, prior to the announcement of the selling or renting auctions, the Competent Department shall notify the Committee to follow one of the following methods:" },
-  { art := 136, slot := .item 2 1, -- #487 ¶2.1
+  { art := 136, slot := .item 2 1, -- #486 ¶2.1
     ar := "المزايدة العلنية، ويوضح في الإعلان عن المزايدة العلنية الأصناف المراد بيعها أو تأجيرها أو العقارات المزمع تأجيرها، والزمان والمكان المحددين لإجراء المزايدة وكيفية التسليم وشروطه.",
     en := "Public auction, and in the announcement of public auction the Items intended to be sold or rented, or the properties intended to be rented, and time and place specified for performing the auction and method and conditions of delivery shall be clarified." },
-  { art := 136, slot := .item 2 2, -- #488 ¶2.2
+  { art := 136, slot := .item 2 2, -- #487 ¶2.2
     ar := "المزايدة بالمظاريف المغلقة، ويُعلن عنها بذات طريقة الإعلان عن المناقصة العامة، ويوضح في الإعلان الأصناف المراد بيعها أو تأجيرها أو العقارات المزمع تأجيرها.",
     en := "Sealed envelopes auction, which shall be announced in the same method of announcing the public tender, and in the announcement the Items intended to be sold or rented, or the properties intended to be rented shall be clarified." },
   -- Reg Art. 87
-  { art := 137, slot := .para 1, -- #489 ¶1
+  { art := 137, slot := .para 1, -- #488 ¶1
     ar := "تتولى لجنة المعاينة والتثمين المنصوص عليها في المادة (26) من القانون، معاينة وتثمين الأصناف وتحديد القيمة الإيجارية للعقارات والمنقولات قبل عرضها للبيع أو الإيجار، وتحديد قيمة التأمين المؤقت، وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح.",
     en := "Inspection and evaluation committee provided for in Article (26) of the Law, shall inspect and evaluate Items and specify the rental value of properties and chattels before offering them for sale or rent, and specify tender bond value, and its recommendations on the feasibility extent of bid release and the method of release." },
-  { art := 137, slot := .para 2, -- #490 ¶2
+  { art := 137, slot := .para 2, -- #489 ¶2
     ar := "وتسترشد اللجنة المذكورة في تثمين الأصناف أو تحديد القيمة الإيجارية للعقارات والمنقولات المزمع بيعها أو تأجيرها، بسعر السوق، أو بسعر البيع أو التأجير السابق، وغير ذلك من العناصر المؤثرة، ويُعتبر هذا التقدير ثمناً أساسياً للبيع أو الإيجار.",
     en := "The mentioned committee in evaluation of Items or specifying rental value of properties and chattels, intended to be sold or rented, shall be guided by market price, selling price or previous renting, and other effective elements, and this estimation is considered as basic price for selling or renting." },
-  { art := 137, slot := .para 3, -- #491 ¶3
+  { art := 137, slot := .para 3, -- #490 ¶3
     ar := "وترفع لجنة المعاينة والتثمين القيمة الأساسية في مظروف مغلق وسري، أو بأي وسيلة أخرى تضمن سريتها، إلى رئيس اللجنة قبل طرح المزايدة، كما تُخطر الإدارة المختصة بقيمة التأمين المؤقت وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح.",
     en := "Inspection and evaluation committee shall submit the basic value in a sealed and confidential envelope, or by any other means that guarantees its confidentiality, to the Head of the Committee before the bid release and notify the Competent Department with the tender bond value, and its recommendations on the feasibility extent of bid release and the method of release." },
   -- Reg Art. 88
-  { art := 138, slot := .para 1, -- #492 ¶1
+  { art := 138, slot := .para 1, -- #491 ¶1
     ar := "يجب على كل مزايد أن يدفع تأميناً مؤقتاً، وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.",
     en := "Each bidder shall pay a tender bond in accordance with the provisions and procedures of tender bond applied on the public tender ." },
-  { art := 138, slot := .para 2, -- #493 ¶2
+  { art := 138, slot := .para 2, -- #492 ¶2
     ar := "وبالنسبة للمزايدة العلنية، يلتزم المزايد الذي رست عليه المزايدة أو جزء منها بأن يدفع نقداً مقدم الثمن المحدد في الإعلان، على أن يقوم بسداد باقي قيمة البيع خلال مدة لا تزيد على يومي عمل من تاريخ الترسية.",
     en := "For public auction, the bidder, who was awarded the auction or a part thereof, shall pay, in cash, down payment of the price specified in the announcement, and he shall pay the rest of the selling value within a period not exceeding two working days from date of the award." },
-  { art := 138, slot := .para 3, -- #494 ¶3
+  { art := 138, slot := .para 3, -- #493 ¶3
     ar := "ويلتزم المزايد في مزايدات التأجير بدفع تأمين نهائي بما لا يقل عن (10%) عشرة في المائة من القيمة الإجمالية للعقد، وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.",
     en := "The bidder, in renting auctions, shall pay a performance bond of not less than ten percent (10%) of the total value of the contract, in accordance with the conditions and provisions applied on public tender." },
-  { art := 138, slot := .para 4, -- #495 ¶4
+  { art := 138, slot := .para 4, -- #494 ¶4
     ar := "وفي عقود بيع الأصناف التي تسدد قيمتها وفقاً لوزنها، ولا يمكن مسبقاً تحديد كامل الكمية المباعة منها، يتم تحديد قيمة التأمين النهائي كنسبة من القيمة الإجمالية للكميات المتوقع استلامها خلال مدة العقد، ووفقاً للأسعار المقدمة من المزايد.",
     en := "In contracts of selling of Items that their value is paid according to their weight, and the total quantity sold thereof cannot be specified beforehand, value of the performance bond is specified as a percentage of the total value of the quantities expected to be received within the term of contract, in accordance with the prices submitted by the bidder." },
   -- Reg Art. 89
-  { art := 139, slot := .para 1, -- #496 ¶1
+  { art := 139, slot := .para 1, -- #495 ¶1
     ar := "لا يجوز أن تزيد مدة التأجير في المرة الواحدة على ثلاث سنوات.",
     en := "The rental period at a time shall not exceed three years." },
-  { art := 139, slot := .para 2, -- #497 ¶2
+  { art := 139, slot := .para 2, -- #496 ¶2
     ar := "واستثناءً من ذلك، يجوز للجنة تجاوز هذه المدة إذا كان الانتفاع بالعقار المؤجر يتطلب إنفاق مبالغ مالية كبيرة من المزايد، أو كان ذلك يحقق عائداً مالياً أفضل للدولة.",
     en := "As an exception, however, the Committee may exceed this period if the use of the rented property requires the spending of large amounts of money by the bidder, or if this achieves better financial return to the State." },
-  { art := 139, slot := .para 3, -- #498 ¶3
+  { art := 139, slot := .para 3, -- #497 ¶3
     ar := "وفي جميع الأحوال، يجب قبل انتهاء مدة العقد بـ (90) تسعين يوماً على الأقل أن يتم اتخاذ إجراءات الطرح من جديد.",
     en := "In all cases, before expiration of contract term by at least ninety (90) days, release procedures must have been initiated again." },
   -- Reg Art. 90
-  { art := 140, slot := .para 1, -- #499 ¶1
+  { art := 140, slot := .para 1, -- #498 ¶1
     ar := "تتولى اللجنة إرساء المزايدة على مقدم أعلى سعر مستوف للشروط، بشرط ألا يقل عن القيمة الأساسية، ويعتبر تقدم المزايد للمزايدة إقراراً منه بتمام معاينته للأصناف أو العقارات محل المزايدة، معاينة نافية للجهالة.",
     en := "The Committee shall award the auction to the bidder of the highest price, who fulfilled the conditions, provided that it will not be less than the basic value, and the application of the bidder to the auction is considered to be an acknowledgement from his part of full inspection of auction Items or properties, the subject of the auction, with due diligence. The Committee may divide the auction between more than one bidder according to the highest prices, if the public interest so requires." },
-  { art := 140, slot := .para 2, -- #500 ¶2
+  { art := 140, slot := .para 2, -- #499 ¶2
     ar := "ويجوز للجنة تجزئة المزايدة على أكثر من مزايد وفقاً لأعلى الأسعار، إذا اقتضت المصلحة العامة ذلك. وإذا ألغيت المزايدة لأي سبب من الأسباب المنصوص عليها في المادة (29) من القانون، جاز للجنة إعادة طرح المزايدة بعد تخفيض قيمتها الأساسية، وفقاً لما يتم الاتفاق عليه مع لجنة المعاينة والتثمين.",
     en := "If the auction is cancelled for any of the reasons stipulated in Article (29) of the Law, the Committee may rerelease the auction after reducing its basic value, as agreed on with the inspection and evaluation committee." },
   -- Reg Art. 91
-  { art := 141, slot := .para 1, -- #501 ¶1
+  { art := 141, slot := .para 1, -- #500 ¶1
     ar := "يجوز، بقرار مسبب من الرئيس، بناءً على توصية اللجنة، البيع أو التأجير بطريق الممارسة أو الاتفاق المباشر، في أي من الحالات التالية:",
     en := "With a reasoned decision from the Head, upon a recommendation of the Committee, selling or renting may be done through direct agreement or practice, in any of the following cases:" },
-  { art := 141, slot := .item 1 1, -- #502 ¶1.1
+  { art := 141, slot := .item 1 1, -- #501 ¶1.1
     ar := "الحالات العاجلة أو الطارئة التي لا تحتمل اتباع إجراءات المزايدة.",
     en := "In urgent or emergency cases that do not assume to follow the auction procedures." },
-  { art := 141, slot := .item 1 2, -- #503 ¶1.2
+  { art := 141, slot := .item 1 2, -- #502 ¶1.2
     ar := "إذا لم يتقدم أي عرض للمزايدة.",
     en := "If there is no offer submitted to the auction." },
-  { art := 141, slot := .item 1 3, -- #504 ¶1.3
+  { art := 141, slot := .item 1 3, -- #503 ¶1.3
     ar := "إذا تعذر طرح الأصناف في مزايدة تنافسية سواءً لضآلة قيمتها أو سرعة تلفها أو ارتفاع قيمة تخزينها أو كانت قيمتها الأساسية أقل من تكلفة الإعلان عنها.",
     en := "If the Items cannot be released in a competitive auction either for their low value, quick damage, high value of their storage or their basic value is less than the cost of their announcing." },
-  { art := 141, slot := .para 2, -- #505 ¶2
+  { art := 141, slot := .para 2, -- #504 ¶2
     ar := "وفي جميع الأحوال، يجب ألا تقل قيمة البيع أو التأجير عن القيمة الأساسية التي قدرتها لجنة المعاينة والتثمين المنصوص عليها في المادة (26) من القانون.",
     en := "In all cases, the selling or renting value shall not be less than the basic value estimated by the inspection and evaluation committee provided for in Article (26) of the Law." },
   -- Reg Art. 92
-  { art := 142, slot := .para 1, -- #506 ¶1
+  { art := 142, slot := .para 1, -- #505 ¶1
     ar := "يجب على من ترسو عليه المزايدة بالمظاريف المغلقة، أن يقوم بسداد قيمة الأصناف كاملة أو القسط المستحق من القيمة الإيجارية، خلال سبعة أيام عمل من إخطاره برسو المزايدة عليه، ويكون سداد القيمة الإيجارية على دفعات دورية كل ستة أشهر مقدماً.",
     en := "The winner of the auction by sealed envelopes shall pay full value of the Items or the due installment of the rental value, within seven working days from date of notifying him of the auction award. Rental value shall be paid in periodic installments in advance every six months." },
-  { art := 142, slot := .para 2, -- #507 ¶2
+  { art := 142, slot := .para 2, -- #506 ¶2
     ar := "فإذا تأخر عن السداد دون عذر مقبول، جاز للرئيس، بناءً على توصية اللجنة، إلغاء الترسية، ومصادرة التأمين المؤقت أو النهائي بحسب الأحوال، وذلك دون الإخلال بحق الجهة الحكومية بمطالبته بأي تعويضات أخرى.",
     en := "In case he defaults on payment without acceptable excuse, the Head may, upon the recommendation of the Committee, cancel the award and confiscate tender bond or performance bond, as the case may be, without prejudice to the right of the Government Body to claim any other compensations from him." },
-  { art := 142, slot := .para 3, -- #508 ¶3
+  { art := 142, slot := .para 3, -- #507 ¶3
     ar := "وتتولى الإدارة المختصة، بالتنسيق مع الإدارة الطالبة، تسليم الأصناف المباعة أو العقارات أو الأصناف المؤجرة، إلى المزايد الذي رست عليه المزايدة، بعد التأكد من سداد قيمتها الإجمالية أو القسط المستحق من القيمة الإيجارية.",
     en := "The Competent Department, in coordination with the Requesting Department, shall deliver the sold Items, or rented properties or Items to the winning bidder, after making sure of paying its total value or due installment of the rental value." },
   -- Reg Art. 93
-  { art := 143, slot := .para 1, -- #509 ¶1
+  { art := 143, slot := .para 1, -- #508 ¶1
     ar := "في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها، ولا يمكن تحديد وزنها مسبقاً، تعتبر الكميات والأوزان المعروضة للبيع تحت العجز والزيادة، وتكون العبرة في تحديد الكميات النهائية المباعة بما يسفر عنه التسليم الفعلي لها، وتُسدد قيمة الأصناف وفقاً للكميات المسلمة فعلياً، ووفقاً للأسعار الخاصة التي تمت الترسية بموجبها.",
     en := "In contracts of selling Items that their value is estimated by their weight, and their weight cannot be specified beforehand, quantities and weights offered for sale shall be considered under the deficit and excess, and the essential is that determination of sold final quantities will result from the actual delivery thereof, and Items value shall be paid according to actually delivered quantities, and to the special prices on the basis of which the auction was awarded." },
   -- Reg Art. 94
-  { art := 144, slot := .para 1, -- #510 ¶1
+  { art := 144, slot := .para 1, -- #509 ¶1
     ar := "يجوز للإدارة المختصة بعد موافقة اللجنة، بيع أصناف أو تأجير معدات، بطريق الاتفاق المباشر، إلى مقاولي الجهة الحكومية، إذا نص عقد المقاولة على ذلك، وكان الغرض من بيعها أو تأجيرها استعمالها في تنفيذ مشروعات الجهة وبما يحقق مصالحها.",
     en := "The Competent Department, after approval of the Committee, may sell Items or rent equipment, through direct agreement, to the Government Body contractors, if the contract so stipulates, and the purpose of their selling or renting is to use them in the implementation of the body’s projects and for its interests." },
   -- Reg Art. 95
-  { art := 145, slot := .para 1, -- #511 ¶1
+  { art := 145, slot := .para 1, -- #510 ¶1
     ar := "يجب على من ترسو عليه المزايدة، تسلم الأصناف المباعة كاملة خلال المدة المحددة في مستندات المزايدة، فإذا تأخر دون عذر مقبول، وجب عليه أن يدفع مصروفات تخزين بنسبة (1%) واحد في المائة من قيمة الأصناف التي لم يتسلمها عن كل يوم تأخير وبحد أقصى خمسة عشر يوماً، يتم بعدها بيع الأصناف بالمزايدة على حسابه.",
     en := "The auction winner shall receive the total sold Items within the period specified in auction documents, and if he delayed to do so without acceptable excuse, he shall pay storage expenses of one percent (1%) of the value of the Items that he has not received per delayed day and for a maximum of fifteen days, after that the Items will be sold in auction at his own expense." },
-  { art := 145, slot := .para 2, -- #512 ¶2
+  { art := 145, slot := .para 2, -- #511 ¶2
     ar := "وفي هذه الحالة يتم تحميله قيمة النقص في الثمن، ومصروفات التخزين، والمصروفات الإدارية بواقع (10%) عشرة في المائة من قيمة ثمن البيع الجديد، ولا يرد له أي زيادة تكون قد تحققت في ثمن البيع.",
     en := "In this case, he shall bear the value of decrease in price, storage expenses and administrative expenses of the percentage of ten percent (10%) of value of the new sale price, and any achieved increase in the sale price shall not be paid back to him." },
   -- Reg Art. 96
-  { art := 146, slot := .para 1, -- #513 ¶1
+  { art := 146, slot := .para 1, -- #512 ¶1
     ar := "على الجهات الخاضعة لأحكام القانون وهذه اللائحة، في سبيل الحصول على ما تحتاج إليه من أعمال المقاولات أو الخدمات أو التوريد، أن تتعامل مع المقاولين والموردين ومقدمي الخدمات المصنفين في تخصصات وفئات مختلفة بحسب مقدرتهم المالية وخبرتهم الفنية وكفاءتهم وسابقة أعمالهم، وذلك مع مراعاة ما يلي:",
     en := "The Bodies subject to provisions of the Law and this Regulation, in order to obtain what they need of contracting works, Services or supply, shall deal with the contractors, suppliers and service providers classified in different specializations and categories in accordance with their financial capabilities, technical expertise, competence and previous works, taking into consideration the following:" },
-  { art := 146, slot := .item 1 1, -- #514 ¶1.1
+  { art := 146, slot := .item 1 1, -- #513 ¶1.1
     ar := "أن يتضمن الإعلان عن المناقصة تحديد التخصص والفئة المقررة لكل نوع من أنواع مقاولات الأعمال أو التوريد أو الخدمات، وذلك وفقاً للحدود المالية التي تقررها الإدارة.",
     en := "Tender announcement shall include the specification of the specialization and category specified for each type of works contracting, supply or Services, according to the financial limits determined by the Department." },
-  { art := 146, slot := .item 1 2, -- #515 ¶1.2
+  { art := 146, slot := .item 1 2, -- #514 ¶1.2
     ar := "يجوز أن يتضمن الإعلان عن المناقصة النص على جواز تقدم شركات من فئة أعلى للاشتراك في مناقصات الفئة الأدنى، على أن يتم ذلك بين فئتين متتاليتين.",
     en := "Tender announcement may include a statement that allows the application of companies of higher category to participate in the lower category tenders, provided that this will be done between two consecutive categories." },
-  { art := 146, slot := .para 2, -- #516 ¶2
+  { art := 146, slot := .para 2, -- #515 ¶2
     ar := "ويجوز لتلك الجهات أن تتعامل مع الشركات الأجنبية غير المصنفة في الدولة بشرط تقديم شهادة تصنيف أو ما يعادلها صادرة من الدولة التي تأسست فيها الشركة ومصدقة من سفارة دولة قطر بدولة التأسيس، ووفقاً للضوابط التي تضعها الإدارة.",
     en := "Those Bodies may transact with foreign companies that are not classified in the State, provided that they submit a classification certificate, or its equivalent, issued by the State in which the company was established, and ratified from the embassy of Qatar in the establishing State, and according to controls that the Department sets." },
-  { art := 146, slot := .para 3, -- #517 ¶3
+  { art := 146, slot := .para 3, -- #516 ¶3
     ar := "ويُستثنى من شرط التصنيف الأشخاص الطبيعيون، ويجوز بقرار من الرئيس استثناء الشركات غير القطرية في حالات التعاقد بطريق الاتفاق المباشر أو الممارسة وفي مناقصات التوريد من شرط التصنيف، على أن يتم إخطار اللجنة بهذا القرار.",
     en := "The natural persons may be exempted from the classification requirement. A decision by the Head may exempt non-Qatari companies in cases of contracting through direct agreement or practice and in supply tenders from the classification requirement, provided that the Committee will be notified of this decision." },
   -- Reg Art. 97
-  { art := 147, slot := .para 1, -- #518 ¶1
+  { art := 147, slot := .para 1, -- #517 ¶1
     ar := "تختص الإدارة، فيما يتعلق بتصنيف المقاولين، بما يلي:",
     en := "" },
-  { art := 147, slot := .item 1 1, -- #519 ¶1.1
+  { art := 147, slot := .item 1 1, -- #518 ¶1.1
     ar := "إعداد نظام التصنيف للمقاولين في كافة التخصصات، ويتعين أن يشتمل على ما يلي: • عناصر التقييم. • النقاط. • جداول توزيع النقاط. • المحددات والشروط وآلية التصنيف. • بيانات المقاول. • إجراءات تقييم الطلبات.",
     en := "" },
-  { art := 147, slot := .item 1 2, -- #520 ¶1.2
+  { art := 147, slot := .item 1 2, -- #519 ¶1.2
     ar := "دراسة وتقييم البيانات والمعلومات المقدمة من المقاولين الذين يتقدمون بطلباتهم للتصنيف.",
     en := "" },
-  { art := 147, slot := .item 1 3, -- #521 ¶1.3
+  { art := 147, slot := .item 1 3, -- #520 ¶1.3
     ar := "بحث ودراسة طلبات المقاولين بتعديل تصنيفهم إلى فئات أعلى أو إضافة تخصصات جديدة إلى تخصصاتهم.",
     en := "" },
-  { art := 147, slot := .item 1 4, -- #522 ¶1.4
+  { art := 147, slot := .item 1 4, -- #521 ¶1.4
     ar := "إجراء الدراسات المطلوبة لإضافة تخصصات جديدة إلى التخصصات القائمة.",
     en := "" },
   -- Reg Art. 98
-  { art := 148, slot := .para 1, -- #523 ¶1
+  { art := 148, slot := .para 1, -- #522 ¶1
     ar := "تختص الإدارة، فيما يتعلق بتقييم أداء المقاولين والموردين أو مقدمي الخدمات، بتوفير قاعدة بيانات عن أدائهم في مشاريع الدولة المختلفة، من خلال إعداد نموذج موحد لتقييم الأداء من قبل الجهات الحكومية التي سبق لها التعاقد معهم، وذلك لتقييمهم على أسس موحدة تطبيقاً لمعايير الأداء والشفافية والمساواة، وبما يسهم في تحقيق ما يلي:",
     en := "The Department, regarding evaluating the performance of the contractors and suppliers or service providers, is responsible for providing database about their performance in different State projects, through preparing a unified form to evaluate the performance by the government Bodies, that have previously contracted with them, to be evaluated on unified bases in application of performance, transparency and equality criteria, and which contributes to the achievement of the following:" },
-  { art := 148, slot := .item 1 1, -- #524 ¶1.1
+  { art := 148, slot := .item 1 1, -- #523 ¶1.1
     ar := "إنجاز مشاريع الدولة بالجودة المطلوبة وفي الزمن المحدد.",
     en := "Accomplishing State projects with the required quality and at the specified time." },
-  { art := 148, slot := .item 1 2, -- #525 ¶1.2
+  { art := 148, slot := .item 1 2, -- #524 ¶1.2
     ar := "اختيار أفضل المقاولين والموردين ومقدمي الخدمات من خلال تقرير الأداء الذي يوضح مستواهم.",
     en := "Selecting the best contractors, suppliers and service providers through a performance report, which indicates their level." },
-  { art := 148, slot := .item 1 3, -- #526 ¶1.3
+  { art := 148, slot := .item 1 3, -- #525 ¶1.3
     ar := "ربط مستوى أداء المقاولين والموردين ومقدمي الخدمات بنظام التصنيف.",
     en := "Linking the performance level of contractors, suppliers and service providers with the classification system." },
-  { art := 148, slot := .item 1 4, -- #527 ¶1.4
+  { art := 148, slot := .item 1 4, -- #526 ¶1.4
     ar := "تحسين جودة الأداء للأجهزة الحكومية والشركات على حد سواء.",
     en := "Equally improving performance quality of both government bodies and companies." },
-  { art := 148, slot := .item 1 5, -- #528 ¶1.5
+  { art := 148, slot := .item 1 5, -- #527 ¶1.5
     ar := "معرفة حجم وقيمة الأعمال التي تمت ترسيتها بمعرفة الجهات الحكومية على المقاولين والموردين المحليين والأجانب ومقدمي الخدمات، وتوفير بيانات دقيقة عنها.",
     en := "Knowing the volume and value of works awarded to local and foreign contractors and suppliers and service providers with the knowledge of the government Bodies and providing accurate data about them." },
   -- Reg Art. 99
-  { art := 149, slot := .para 1, -- #529 ¶1
+  { art := 149, slot := .para 1, -- #528 ¶1
     ar := "يتم تصنيف المقاول في مجال أو أكثر من المجالات التالية:",
     en := "The contractor shall be classified in one or more of the following fields:" },
-  { art := 149, slot := .item 1 1, -- #530 ¶1.1
+  { art := 149, slot := .item 1 1, -- #529 ¶1.1
     ar := "المقاولات المدنية المختلفة (مباني، جسور، سدود، أنفاق، إنشاءات خرسانية، هياكل حديدية).",
     en := "Different civil contracting (buildings, bridges, dams, tunnels, concrete constructions, steel structures)." },
-  { art := 149, slot := .item 1 2, -- #531 ¶1.2
+  { art := 149, slot := .item 1 2, -- #530 ¶1.2
     ar := "صيانة المباني بأنواعها المختلفة.",
     en := "Maintenance of different types of buildings." },
-  { art := 149, slot := .item 1 3, -- #532 ¶1.3
+  { art := 149, slot := .item 1 3, -- #531 ¶1.3
     ar := "أعمال الطرق والصرف الصحي والمياه.",
     en := "Road, sanitary drainage and water works." },
-  { art := 149, slot := .item 1 4, -- #533 ¶1.4
+  { art := 149, slot := .item 1 4, -- #532 ¶1.4
     ar := "الأعمال الزراعية.",
     en := "Agricultural works." },
-  { art := 149, slot := .item 1 5, -- #534 ¶1.5
+  { art := 149, slot := .item 1 5, -- #533 ¶1.5
     ar := "أية تخصصات تُستحدث مستقبلاً بقرار من الإدارة.",
     en := "Any specializations updated in the future by a decision from the Department. Documents and Data Required for Classification" },
   -- Reg Art. 100
-  { art := 150, slot := .para 1, -- #535 ¶1
+  { art := 150, slot := .para 1, -- #534 ¶1
     ar := "يتعين على المقاول، عند تقديم طلب التصنيف أو إعادة التصنيف، أن يقدم إلى الإدارة المستندات والبيانات التالية:",
     en := "The contractor, when applying for classification or reclassification, shall submit to the Department the following documents and data:" },
-  { art := 150, slot := .item 1 1, -- #536 ¶1.1
+  { art := 150, slot := .item 1 1, -- #535 ¶1.1
     ar := "مستخرج من السجل التجاري.",
     en := "Extract from the commercial register." },
-  { art := 150, slot := .item 1 2, -- #537 ¶1.2
+  { art := 150, slot := .item 1 2, -- #536 ¶1.2
     ar := "الوضع المالي للشركة من خلال بيانات أو من ميزانية مدققة من قبل مدقق حسابات.",
     en := "Financial status of the company through data or a budget audited by an auditor." },
-  { art := 150, slot := .item 1 3, -- #538 ¶1.3
+  { art := 150, slot := .item 1 3, -- #537 ¶1.3
     ar := "الجهاز الإداري والفني مدعماً بالشهادات الدراسية والسير الذاتية، ومدة عمل كل منهم، وكشف بعدد العمال المتواجدين لديه، معتمد من الجهات المختصة.",
     en := "Administrative and technical staff supported by educational certificates, CVs, work period of each of them, and list of the number of existing workers, approved by the competent authorities." },
-  { art := 150, slot := .item 1 4, -- #539 ¶1.4
+  { art := 150, slot := .item 1 4, -- #538 ¶1.4
     ar := "قائمة بالمعدات والسيارات الخاصة بالشركة، معتمدة من إدارة المرور، ومدعمة بصور استمارات الملكية، وكشف بالمعدات الثابتة التي تمتلكها الشركة على أن تكون معتمدة من مدقق حسابات.",
     en := "List of company's equipment and cars, approved by the Traffic Department, supported with copies of their registration cards, and list of stationary equipment owned by the company, provided that they are approved by an auditor." },
-  { art := 150, slot := .item 1 5, -- #540 ¶1.5
+  { art := 150, slot := .item 1 5, -- #539 ¶1.5
     ar := "الخبرة العملية للمقاول من واقع الأعمال التي نفذها، على أن يتم إرفاق عقود المشاريع وشهادات الإنجاز، مبيناً بها اسم المشروع وقيمته وتاريخ البدء وتاريخ الانتهاء.",
     en := "Practical experience of the contractor according to the works he implemented, provided that the projects' contracts and accomplishment certificates are attached, indicating name and value of the project, and starting and ending dates." },
-  { art := 150, slot := .item 1 6, -- #541 ¶1.6
+  { art := 150, slot := .item 1 6, -- #540 ¶1.6
     ar := "أية مستندات أو بيانات أخرى ترى الإدارة ضرورة تقديمها.",
     en := "Any other documents or data that the Department deems necessary to be submitted." },
   -- Reg Art. 101
-  { art := 151, slot := .para 1, -- #542 ¶1
+  { art := 151, slot := .para 1, -- #541 ¶1
     ar := "تُقدم طلبات التصنيف أو إعادة التصنيف إلكترونياً بالموقع الموحد لمشتريات الدولة، مشتملة على البيانات والمستندات المنصوص عليها في المادة السابقة.",
     en := "Classification or reclassification applications shall be submitted electronically through the unified website for the State procurement, including data and documents stipulated in the previous Article." },
-  { art := 151, slot := .para 2, -- #543 ¶2
+  { art := 151, slot := .para 2, -- #542 ¶2
     ar := "وتتولى الإدارة فحص طلب التصنيف وإعادة التصنيف والتأكد من استيفاء مقدم الطلب كافة البيانات والمستندات المشار إليها، ولها في سبيل ذلك، الانتقال إلى مقار الشركات ومواقع العمل في الأحوال التي تستدعي ذلك.",
     en := "The Department shall examine the classification and reclassification application and make sure that the applicant has fulfilled all the referred to data and documents, and to this end, it may move to companies’ headquarters and worksites in cases that require to do so." },
-  { art := 151, slot := .para 3, -- #544 ¶3
+  { art := 151, slot := .para 3, -- #543 ¶3
     ar := "ويكون تصنيف مقدم الطلب وفقاً للمعايير والنسب والمحددات التي يصدر بها قرار من الوزير، بناءً على اقتراح الإدارة.",
     en := "The applicant classification shall be in accordance with the criteria, percentages and determinants issued by a decision from the Minister, upon a proposal of the Department." },
   -- Reg Art. 102
-  { art := 152, slot := .para 1, -- #545 ¶1
+  { art := 152, slot := .para 1, -- #544 ¶1
     ar := "تتولى الإدارة البت في طلبات التصنيف التي تقدم إليها خلال خمسة عشر يوم عمل من تاريخ إتمام مقدم الطلب لكافة المتطلبات المنصوص عليها في هذه اللائحة.",
     en := "The Department shall decide on classification applications submitted thereto within fifteen working days from the date of the completion of the applicant of all the requirements stipulated in this Regulation." },
-  { art := 152, slot := .para 2, -- #546 ¶2
+  { art := 152, slot := .para 2, -- #545 ¶2
     ar := "وتسلم الإدارة شهادة التصنيف لمقدم الطلب خلال سبعة أيام عمل من تاريخ صدورها، وله أن يتظلم من قرار التصنيف إلى الوزير خلال سبعة أيام عمل من تاريخ استلامه الشهادة.",
     en := "The Department shall hand over the classification certificate to the applicant within seven working days from the date of its issuance, and he may raise a grievance against the classification decision to the Minister within seven working days from the date of receiving the certificate." },
-  { art := 152, slot := .para 3, -- #547 ¶3
+  { art := 152, slot := .para 3, -- #546 ¶3
     ar := "ويبت الوزير في التظلم خلال خمسة عشر يوماً من تاريخ تقديمه، ويُعتبر انقضاء المدة المشار إليها دون رد رفضاً ضمنياً للتظلم، ويكون قرار البت في التظلم نهائياً.",
     en := "The Minister shall decide on the grievance within fifteen days from the date of his submission, and the expiration of the period referred to without a response shall be considered an implied rejection of the grievance and deciding on the grievance decision shall be final." },
-  { art := 152, slot := .para 4, -- #548 ¶4
+  { art := 152, slot := .para 4, -- #547 ¶4
     ar := "وللمصنف أن يطلب من الإدارة إعادة النظر في قرار تصنيفه، وفي حال كان تقديم ذلك الطلب قبل مرور ستة أشهر على صدور قرار التصنيف، يلتزم المصنف بدفع ضعف قيمة الرسم المقرر لإصدار شهادة التصنيف.",
     en := "The classified may ask the Department to reconsider the decision of the classification thereof. In case the submission of that application was before the passing of six months on the issuance of the classification decision, the classified shall pay twice the amount of the fee for issuing the classification certificate." },
   -- Reg Art. 103
-  { art := 153, slot := .para 1, -- #549 ¶1
+  { art := 153, slot := .para 1, -- #548 ¶1
     ar := "للإدارة، في أي وقت، أن تطلب من المصنف تحديث بيانات التصنيف الخاصة به.",
     en := "The Department, at any time, may request the classified to update his respective classification data." },
-  { art := 153, slot := .para 2, -- #550 ¶2
+  { art := 153, slot := .para 2, -- #549 ¶2
     ar := "وتُخطر الإدارة المصنف لتقديم بياناته المحدثة خلال المدة التي تحددها له.",
     en := "The Department shall notify the classified to submit his updated data within the period it identifies therefor." },
-  { art := 153, slot := .para 3, -- #551 ¶3
+  { art := 153, slot := .para 3, -- #550 ¶3
     ar := "ويترتب على إخلال المصنف بالوفاء بالتزاماته المشار إليها، انتهاء صلاحية شهادة التصنيف الممنوحة له.",
     en := "The failure of the classified to fulfill the referred to obligations, shall lead to expiration of validity of the classification certificate granted to him." },
   -- Reg Art. 104
-  { art := 154, slot := .para 1, -- #552 ¶1
+  { art := 154, slot := .para 1, -- #551 ¶1
     ar := "يجب على المصنف عند القيام بأي تصرف قانوني يترتب عليه تعديل في مركزه القانوني بما يخل بالفئة أو المجالات التي تم تصنيفه فيها، أن يخطر الإدارة بهذا التعديل خلال خمسة عشر يوماً من تاريخ إجراء هذا التصرف.",
     en := "The classified, upon taking any legal action that leads to the adjustment in his legal position which affects the category or fields he has been classified therein, shall notify the Department of such adjustment within fifteen days from date of taking such action. The failure of the classified to fulfill the referred to obligations shall lead to expiration of validity of the classification certificate granted to him." },
-  { art := 154, slot := .para 2, -- #553 ¶2
+  { art := 154, slot := .para 2, -- #552 ¶2
     ar := "ويترتب على إخلال المصنف بالتزاماته المشار إليها انتهاء صلاحية شهادة التصنيف الممنوحة له. وفي جميع الأحوال، تتولى الإدارة إعادة التصنيف وفقاً للمركز القانوني الجديد للمصنف.",
     en := "In all cases, the Department shall reclassify according to the classified's new legal position." },
   -- Reg Art. 105
-  { art := 155, slot := .para 1, -- #554 ¶1
+  { art := 155, slot := .para 1, -- #553 ¶1
     ar := "تُصدر الإدارة بعد استيفاء الرسم المقرر، شهادة التصنيف، سواءً بالطرق العادية أو الإلكترونية، يبين فيها اسم المصنف، ورقم تسلسل الشهادة، والتخصصات والفئات التي تم تصنيفه فيها.",
     en := "After fulfilling the prescribed fee, the Department shall issue a certificate of classification, either by regular or electronic means, which indicates the classified’s name, certificate's serial number, specializations and categories in which he has been classified . The certificate shall be valid for two years from the issuance date thereof." },
-  { art := 155, slot := .para 2, -- #555 ¶2
+  { art := 155, slot := .para 2, -- #554 ¶2
     ar := "وتكون مدة صلاحية الشهادة سنتين من تاريخ صدورها.",
     en := "" },
-  { art := 155, slot := .para 3, -- #556 ¶3
+  { art := 155, slot := .para 3, -- #555 ¶3
     ar := "ويُلغى التصنيف إذا كان قد تم بناءً على معلومات أو مستندات غير صحيحة عن الأوضاع المالية أو الفنية أو الإدارية للمصنف.",
     en := "Classification shall be cancelled if it is submitted based on incorrect information or documents on the financial, technical or administrative status of the classified." },
   -- Reg Art. 106
-  { art := 156, slot := .para 1, -- #557 ¶1
+  { art := 156, slot := .para 1, -- #556 ¶1
     ar := "تسري على تصنيف الموردين ومقدمي الخدمات في فئات وتخصصات مختلفة، القواعد والضوابط والإجراءات المنصوص عليها في هذا الباب، وذلك بما يتناسب مع طبيعة التوريد وتقديم الخدمات.",
     en := "The rules, controls and procedures set forth in this part shall apply to the classification of suppliers and service providers in different categories and specializations in a way that complies with the nature of supply and service provision." },
   -- Reg Art. 107
-  { art := 157, slot := .para 1, -- #558 ¶1
+  { art := 157, slot := .para 1, -- #557 ¶1
     ar := "يُنشأ موقع إلكتروني يُسمى (الموقع الإلكتروني الموحد لمشتريات الدولة)، تتولى الإدارة من خلاله تطوير نظام المشتريات الحكومية وجمع قاعدة بيانات له، وتلتزم الجهات الحكومية الخاضعة لأحكام القانون بالإعلان عليه عن المناقصات ونتائج فتح المظاريف وترسيتها، وتوفير أية بيانات ترى الإدارة ضرورة إتاحتها على الموقع.",
     en := "A website called \"The Unified Website for the State Procurement \" shall be established through which the Department shall develop a government procurement system and collect a database therefor. Government Bodies subject to the provisions of the Law shall be obliged to announce such site the tenders and the results of opening and awarding envelopes, and to provide any data deemed necessary for the Department to make them available on the website." },
-  { art := 157, slot := .para 2, -- #559 ¶2
+  { art := 157, slot := .para 2, -- #558 ¶2
     ar := "وتتولى الإدارة إعداد قائمة في الموقع المُشار إليه، تشمل المتعاقدين الذين صدر بحقهم قرار بإيقاف التعامل معهم من قبل أي جهة حكومية ،لأي من الأسباب المنصوص عليها في القانون أو اللائحة، أو بناء على تقارير تقييم الأداء، وفقاً للضوابط التي تضعها الإدارة لذلك.",
     en := "The Department shall prepare a list on the aforementioned website, including contractors against whom a decision was issued to stop dealing therewith by any Government Body, for any of the reasons provided for in the Law or Regulation, or based on performance evaluation reports, in accordance with the controls set by the Department therefor." },
-  { art := 157, slot := .para 3, -- #560 ¶3
+  { art := 157, slot := .para 3, -- #559 ¶3
     ar := "ويجوز للإدارة إيقاف المناقصات التي لم تلتزم فيها الجهات بإجراءات الطرح وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة.",
     en := "The Department may stop the tenders in which the bodies did not comply with the offering procedures and announce the decisions on the unified website for State procurement." },
   -- Reg Art. 108
-  { art := 158, slot := .para 1, -- #561 ¶1
+  { art := 158, slot := .para 1, -- #560 ¶1
     ar := "تحدد الإدارة الإجراءات، وتضع النماذج اللازمة لتنفيذ هذه اللائحة بالتنسيق مع الجهات الحكومية والتي تلتزم بتلك الإجراءات والنماذج بهدف توحيد وتبسيط الإجراءات.",
     en := "The Department shall determine the procedures and shall establish the necessary forms for the implementation of this Regulation in coordination with the government Bodies, which shall abide by those procedures and forms with a view to standardizing and simplifying the procedures." },
   -- Reg Art. 108 bis
-  { art := 159, slot := .para 1, -- #562 ¶1
+  { art := 159, slot := .para 1, -- #561 ¶1
     ar := "في المناقصات التي تقل قيمتها عن مليون ريال، تُعفى الشركات متناهية الصغر الوطنية، من تقديم التأمين المؤقت والنهائي.",
     en := "Tenders whose value is less than (1,000,000) one million Riyals, national micro-sized companies shall be exempted from providing Tender and Performance bond." },
-  { art := 159, slot := .para 2, -- #563 ¶2
+  { art := 159, slot := .para 2, -- #562 ¶2
     ar := "وتُعفى الشركات متناهية الصغر والصغيرة والمتوسطة من سداد قيمة وثائق المناقصات التي تقل قيمتها عن مليون ريال.",
     en := "Micro, small and medium-sized companies shall be exempted from paying the value of tender documents whose value is less than (1,000,000) one million Riyals." },
-  { art := 159, slot := .para 3, -- #564 ¶3
+  { art := 159, slot := .para 3, -- #563 ¶3
     ar := "وتدفع الشركات متناهية الصغر والصغيرة نصف قيمة الرسم المُقرر للتصنيف.",
     en := "Micro and small-sized companies shall pay half of the prescribed fee for classification. The determination of micro, small and medium-sized companies shall be in accordance with the provisions of the aforementioned Minister of Economy and Trade decision No. (250) of 2018." },
-  { art := 159, slot := .para 4, -- #565 ¶4
+  { art := 159, slot := .para 4, -- #564 ¶4
     ar := "ويكون تحديد الشركات متناهية الصغر والصغيرة والمتوسطة وفقاً لأحكام قرار وزير الاقتصاد والتجارة رقم (250) لسنة 2018 المُشار إليه.",
     en := "" },
-  { art := 159, slot := .para 5, -- #566 ¶5
+  { art := 159, slot := .para 5, -- #565 ¶5
     ar := "وللوزير تعديل المبالغ المنصوص عليها في هذه المادة.",
     en := "The Minister may adjust the amounts provided for in this Article." },
   -- Reg Art. 108 bis (1)
-  { art := 160, slot := .para 1, -- #567 ¶1
+  { art := 160, slot := .para 1, -- #566 ¶1
     ar := "في المناقصات التي تقل قيمتها عن خمسة ملايين ريال، يجوز للجهة الحكومية أن تُقصر الاشتراك فيها على الشركات متناهية الصغر أو الصغيرة أو المتوسطة أو جميعهم، المصنفين بالوزارة.",
     en := "In tenders that the value thereof is less than (5,000,000) five million Riyals, the Government Body may limit participation therein to micro, small, or medium-sized companies, or all of them, that are classified in the Ministry." }
 ]

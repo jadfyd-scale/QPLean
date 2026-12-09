@@ -1,0 +1,93 @@
+{
+  "file": "reg-065.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-65.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence rule (يكون … بقرار من الرئيس) as the Head's power, reasoned Committee recommendation then Head decision: right. No cross-reference in the text, so no edge: right."
+    },
+    {
+      "id": "reg-65.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى read as a duty of the Committee: right. The refers edge to reg-65.1 is functional (the words name the competition, not a provision); harmless."
+    },
+    {
+      "id": "reg-65.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Lead-in duty on the announcement's contents, items split out as their own norms: right."
+    },
+    {
+      "id": "reg-65.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 1, purposes, scope and detailed specifications: right."
+    },
+    {
+      "id": "reg-65.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 2 faithful, including the أو between prizes and compensation and the optional يمكن for non-winners. Unit qar assumed for both unstated amounts (no currency named), as the note says; acceptable."
+    },
+    {
+      "id": "reg-65.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 3, criteria and bases adopted for comparing entries: right; note correctly flags that the adopting body is not named."
+    },
+    {
+      "id": "reg-65.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 4, fate of ownership of winning and non-winning entries: right; مجسمات = models, not prototypes, correctly noted."
+    },
+    {
+      "id": "reg-65.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 5, date and place of submission: right; no period is fixed, so none recorded."
+    },
+    {
+      "id": "reg-65.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Committee in coordination with the Competent Department to select and rank winners; 'according to the announced criteria' correctly treated as manner (refers edge to reg-65.6), not a condition: right."
+    },
+    {
+      "id": "reg-65.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "wrong",
+      "comment": "Kind (Committee's power), statement and recommendation step right; unit qar assumed for the documents' price (noted). Conditions: قبل الطرح is a timing condition on the waiver (it must be granted before release) and is only in the statement/note; add conditions [{\"quote\": \"قبل الطرح\"}]. Edges: the functional exception targets the article key 'reg-8', but reg-8 is encoded and the text does not name it; the target should be the specific norm reg-8.3 (documents delivered after paying the fee fixed in the announcement). The note's 'reg-8 ¶2' is that norm."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶4 presupposes a price for competition documents, but reg-65 nowhere says documents are sold or the price is fixed; it comes only from reg-8 ¶2 via Law Art. 2 ¶3. reg-65 ¶4 and reg-8 ¶3 give the same waiver, one with and one without 'before release'.",
+    "No minimum period between the competition announcement and the submission date (¶2.5); whether reg-29's fifteen working days apply residually through Law Art. 2 ¶3 is unstated.",
+    "¶2.3 criteria 'that have been adopted' (تم اعتمادها): the adopting body is not named.",
+    "English 'prototypes' for مجسمات (models), here and in Law Art. 7."
+  ]
+}

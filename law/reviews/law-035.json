@@ -1,0 +1,18 @@
+{
+  "file": "law-035.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-35.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب على الجهة الحكومية إعلان القرارات النهائية: duty, the four listed decision types, the website, 2 working days (workingDays, within) from approval by the Committee or the Head: right. Website treated as manner, not condition: right. Refers reg-107 (the website) and reg-45 (announcement controls) are right; reg-45.1 would be a more precise target but the text names the Regulation generally."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Law Art. 35 (2024) requires announcement of exclusion decisions and a 2-working-day limit; Reg Art. 45 (2022) lists only acceptance, award and cancellation, has no period, and has the Committee notify excluded bidders individually instead. 'Final decisions' is undefined."
+  ]
+}

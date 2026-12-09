@@ -1,0 +1,49 @@
+{
+  "article": "reg-64",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-64.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee invites the largest possible number of those working in the activity that is the subject of the practice to submit bids, by letters sent by post, by fax, by electronic means of communication, or by any other means that ensures the invitation arrives.",
+      "quote": "تتولى اللجنة توجيه الدعوة لتقديم العطاءات في الممارسة إلى أكبر عدد من المشتغلين بنوع النشاط موضوع الممارسة، بموجب كتب مرسلة بالبريد أو عن طريق الفاكس أو من خلال وسائل الاتصال الإلكترونية، أو بأي وسيلة أخرى تضمن وصول الدعوة",
+      "note": "The means are a manner, not conditions. 'The largest number' has no figure; the floor of three is in ¶2 (reg-64.3). Unlike Reg Art. 62 for the limited tender, nothing requires sealed envelopes in a practice."
+    },
+    {
+      "id": "reg-64.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The invitation must contain all the data that must be stated in the announcement of a public tender.",
+      "quote": "وتتضمن الدعوة كافة البيانات الواجب ذكرها في الإعلان عن المناقصة العامة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-25.1",
+          "quote": "البيانات الواجب ذكرها في الإعلان عن المناقصة العامة"
+        }
+      ],
+      "note": "Present-tense command. The data of a public-tender announcement are listed in Reg Art. 25 (reg-25.1 and its items), not named by number."
+    },
+    {
+      "id": "reg-64.3",
+      "at": "¶2",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "In all cases, the number of companies invited to a practice must not be fewer than three.",
+      "quote": "وفي جميع الأحوال، يجب ألا يقل عدد المدعوين للممارسة عن ثلاث شركات",
+      "amounts": [
+        {
+          "value": 3,
+          "unit": "count",
+          "bound": "atLeast",
+          "of": "the companies invited to the practice",
+          "quote": "ألا يقل عدد المدعوين للممارسة عن ثلاث شركات"
+        }
+      ],
+      "note": "Law Art. 6 (law-6) requires the choice to be made 'from among at least three' suppliers, contractors or service providers who can supply; the Regulation turns this into at least three invitees, so a practice with fewer than three bids received is not addressed. 'Companies' (شركات) is narrower than the Law's suppliers, contractors and service providers. 'In all cases' admits no exception, including urgent ones. Kind: «يجب ألا» (must not) is a prohibition (fix after the checker learned يجب ألا)."
+    }
+  ]
+}

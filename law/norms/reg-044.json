@@ -1,0 +1,66 @@
+{
+  "article": "reg-44",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-44.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The recommendations of the Competent Department and of a technical working group under Reg Arts. 41 to 43 do not bind the Committee, which may decide otherwise, by a unanimous decision of the members present (reg-44.2).",
+      "quote": "لا تكون توصيات الجهات المنصوص عليها في المواد الثلاث السابقة، ملزمة للجنة",
+      "edges": [
+        {"kind": "refers", "target": "reg-41.3", "quote": "توصيات الجهات المنصوص عليها في المواد الثلاث السابقة"},
+        {"kind": "refers", "target": "reg-43.2", "quote": "توصيات الجهات المنصوص عليها في المواد الثلاث السابقة"}
+      ],
+      "note": "Read as a power: the Committee may depart from the recommendations. 'The three preceding articles' are Arts. 41 to 43; Art. 42 sets rules for the Competent Department's study and adds no recommending body of its own (its ¶1.1 employees prepare the Department's study), so the edges point to the two recommendations, of the Competent Department (reg-41.3) and of the working group (reg-43.2)."
+    },
+    {
+      "id": "reg-44.2",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "committee",
+      "statement": "A Committee decision contrary to those recommendations is valid only if issued by unanimity of the members present.",
+      "quote": "ويجب أن يصدر قرار اللجنة المخالف لهذه التوصيات بإجماع آراء الأعضاء الحاضرين",
+      "votes": [
+        {"what": "decision", "rule": "unanimity", "of": "present", "quote": "بإجماع آراء الأعضاء الحاضرين"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-44.1", "quote": "لهذه التوصيات"}
+      ],
+      "note": "A gate on reg-44.1: the departure operates only by unanimity of members present. A decision that follows the recommendations needs only the ordinary decision rule."
+    },
+    {
+      "id": "reg-44.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "If the unanimity is not reached, or the Committee does not issue its decision within at most seven working days of the recommendations being presented to it, the matter must be put to the Head.",
+      "quote": "وجب عرض الأمر على الرئيس",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "فإذا لم يتوفر هذا الإجماع"},
+        {"quote": "أو لم تصدر اللجنة قرارها خلال مدة أقصاها سبعة أيام عمل من تاريخ عرض التوصيات عليها"}
+      ],
+      "periods": [
+        {"n": 7, "unit": "workingDays", "bound": "atMost", "from": "the date the recommendations are presented to the Committee", "quote": "خلال مدة أقصاها سبعة أيام عمل من تاريخ عرض التوصيات عليها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-44.2", "quote": "هذا الإجماع"}
+      ],
+      "note": "Passive (وجب عرض الأمر); the Committee, whose failure triggers the referral, is taken as actor. The seven working days are a deadline whose lapse triggers referral; the text does not separately command the Committee to decide within them. The 'unanimity' failing is the one for a contrary decision (reg-44.2); read literally, it is the Committee wanting to depart without unanimity."
+    },
+    {
+      "id": "reg-44.4",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "When the matter is put to the Head, the Head decides it, and the Head's decision on it is final.",
+      "quote": "ويكون قراره في هذا الشأن نهائياً",
+      "edges": [
+        {"kind": "refers", "target": "reg-44.3", "quote": "في هذا الشأن"}
+      ],
+      "note": "Final within the administrative process; the text does not say whether it bars a grievance by bidders under the Law. The Head is not bound by the recommendations or by any vote."
+    }
+  ]
+}

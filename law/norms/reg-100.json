@@ -1,0 +1,171 @@
+{
+  "article": "reg-100",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-100.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "A contractor applying for classification or reclassification must submit to the Department the documents and data listed in items 1 to 6.",
+      "quote": "يتعين على المقاول، عند تقديم طلب التصنيف أو إعادة التصنيف، أن يقدم إلى الإدارة المستندات والبيانات التالية",
+      "conditions": [
+        {
+          "quote": "عند تقديم طلب التصنيف أو إعادة التصنيف"
+        }
+      ],
+      "note": "The Arabic says المقاول (the contractor), meaning the company seeking classification, not a party to a public contract; hence an 'other' actor rather than 'contractor'. Items 1 to 5 are the documents themselves, encoded as reg-100.2 to reg-100.6; they are the content of the duty, not conditions on it. Item 6 lets the Department ask for more (reg-100.7). Reg Art. 106 extends this to suppliers and service providers."
+    },
+    {
+      "id": "reg-100.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must include an extract from the commercial register.",
+      "quote": "مستخرج من السجل التجاري",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ]
+    },
+    {
+      "id": "reg-100.3",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must show the company's financial position, through data or through a balance sheet audited by an auditor.",
+      "quote": "الوضع المالي للشركة من خلال بيانات أو من ميزانية مدققة من قبل مدقق حسابات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "Read as two alternatives: 'data' (unaudited) or an audited balance sheet. The audit requirement (مدققة) grammatically qualifies only the balance sheet, so financial data need not be audited. ميزانية is rendered 'budget' in the English; in context it is a balance sheet."
+    },
+    {
+      "id": "reg-100.4",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must describe the administrative and technical staff, supported by educational certificates, CVs and each person's length of service.",
+      "quote": "الجهاز الإداري والفني مدعماً بالشهادات الدراسية والسير الذاتية، ومدة عمل كل منهم",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "The statement of the number of workers in the same item is a second document (reg-100.8). The approval by the competent authorities (معتمد) is masculine singular: it agrees with كشف (the workers' statement) but may equally qualify the whole item (الجهاز, also masculine); the reading is open. Second reading: the attachments were wrongly listed as conditions; they are content of the duty and now sit in the statement and quote."
+    },
+    {
+      "id": "reg-100.5",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must include a list of the company's equipment and vehicles, approved by the Traffic Department and supported by copies of the registration cards.",
+      "quote": "قائمة بالمعدات والسيارات الخاصة بالشركة، معتمدة من إدارة المرور، ومدعمة بصور استمارات الملكية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "The text asks for Traffic Department approval of the whole list of 'equipment and vehicles', though that Department registers only vehicles; non-road equipment cannot be so approved. The approval and registration copies are attributes of the document, not conditions (second reading). The fixed-equipment statement in the same item is a separate document (reg-100.9)."
+    },
+    {
+      "id": "reg-100.6",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must set out the contractor's practical experience from works it has carried out, attaching the project contracts and completion certificates, showing each project's name, value, start date and end date.",
+      "quote": "الخبرة العملية للمقاول من واقع الأعمال التي نفذها، على أن يتم إرفاق عقود المشاريع وشهادات الإنجاز، مبيناً بها اسم المشروع وقيمته وتاريخ البدء وتاريخ الانتهاء",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "The attached contracts and completion certificates, and the details they must show, are required content of the submission, not conditions on the duty (second reading)."
+    },
+    {
+      "id": "reg-100.7",
+      "at": "¶1.6",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department may require any other documents or data it considers necessary for the classification application.",
+      "quote": "أية مستندات أو بيانات أخرى ترى الإدارة ضرورة تقديمها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "The item is part of the applicant's list, but its operative content is the Department's discretion to add requirements, so it is encoded as the Department's power. No limit on what may be required."
+    },
+    {
+      "id": "reg-100.8",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must include a statement of the number of workers employed, approved by the competent authorities.",
+      "quote": "وكشف بعدد العمال المتواجدين لديه، معتمد من الجهات المختصة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "A second document within item 3, split from reg-100.4. The 'competent authorities' are not named (presumably the labour ministry). Whether معتمد also qualifies the staff documents of reg-100.4 is open."
+    },
+    {
+      "id": "reg-100.9",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The application must include a statement of the fixed equipment the company owns, approved by an auditor.",
+      "quote": "وكشف بالمعدات الثابتة التي تمتلكها الشركة على أن تكون معتمدة من مدقق حسابات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "at": "¶1",
+          "quote": "المستندات والبيانات التالية"
+        }
+      ],
+      "note": "A second document within item 4, split from reg-100.5. معتمدة (feminine) agrees with المعدات الثابتة, so the auditor approves the fixed-equipment statement only."
+    }
+  ]
+}

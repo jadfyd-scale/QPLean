@@ -1,0 +1,66 @@
+{
+  "article": "reg-38",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-38.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "A suitable place must be set aside at the Government Body's headquarters for receiving bids.",
+      "quote": "يُخصص في مقر الجهة الحكومية مكان مناسب لتلقي العطاءات",
+      "note": "Passive (يُخصص); the Government Body, at whose headquarters the place is, is taken as actor."
+    },
+    {
+      "id": "reg-38.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The place for receiving bids must keep them confidential and ensure that no single employee can reach them alone.",
+      "quote": "بما يضمن المحافظة على سريتها، وعدم تمكن موظف واحد منفرداً من الوصول إليها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-38.1",
+          "quote": "بما يضمن"
+        }
+      ],
+      "note": "The standard the place must meet, split from reg-38.1 as its own duty rather than read as a condition. It amounts to a two-person rule for access to bids."
+    },
+    {
+      "id": "reg-38.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "Without prejudice to the confidentiality of bids, bids may be received and opened by modern electronic means, under the controls and procedures set by the Department.",
+      "quote": "يجوز أن يكون استلام العطاءات وفضها بالوسائل الإلكترونية الحديثة",
+      "edges": [
+        {
+          "kind": "withoutPrejudice",
+          "target": "reg-38.2",
+          "quote": "ومع عدم الإخلال بسرية العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-38.4",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها الإدارة"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-38.1",
+          "quote": "بالوسائل الإلكترونية الحديثة"
+        }
+      ],
+      "note": "Impersonal (يجوز أن يكون); the Government Body, which receives bids, is taken as the one who may choose electronic means. The exception edge is functional (no استثناء word): electronic receipt replaces the physical place. It also displaces the envelope mechanics of reg-37 ¶1–¶2, which the text does not adjust. The confidentiality saved is the one stated in ¶1 (reg-38.2)."
+    },
+    {
+      "id": "reg-38.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the controls and procedures for receiving and opening bids electronically.",
+      "quote": "للضوابط والإجراءات التي تحددها الإدارة",
+      "note": "Implied by a relative clause, not a command: read as the Department's competence. No period is set for issuing them. Kind: duty, by the project-wide convention for «الضوابط التي تحددها/تضعها الإدارة»: the Department must set the controls; only their content is left to it (as reg-13.32, reg-53.4)."
+    }
+  ]
+}

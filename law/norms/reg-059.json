@@ -1,0 +1,52 @@
+{
+  "article": "reg-59",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-59.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "The Head may decide, on a reasoned recommendation of the Committee, to contract by limited tender where the nature of the case requires participation to be confined to a limited number of individually designated suppliers, contractors, service providers, consultants or technicians, drawn from those classified with the Department and entered in the lists the Government Body prepares for the purpose and the Committee approves, and provided they have technical and financial competence and a good reputation.",
+      "quote": "يكون التعاقد بطريق المناقصة المحدودة، بقرار من الرئيس بناءً على توصية مسببة من اللجنة",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في الحالات التي تتطلب طبيعتها قصر الاشتراك فيها على عدد محدود من الموردين أو المقاولين أو مقدمي الخدمات أو الاستشاريين أو الفنيين المعينين بذواتهم"},
+        {"quote": "من المصنفين بالإدارة والمقيدين في القوائم التي تعدها الجهة الحكومية لهذا الغرض، وتعتمدها اللجنة"},
+        {"quote": "بشرط أن تتوفر فيهم الكفاءة الفنية والمالية وحسن السمعة"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "reasoned": true, "quote": "بناءً على توصية مسببة من اللجنة"},
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "note": "Read as the Head's power to choose the limited-tender method (يكون التعاقد ... بقرار من الرئيس). Implements Law Art. 5 ¶1 (law-5), which the text does not cite, so no edge; the Regulation adds the Head's decision, the Committee's reasoned recommendation, 'a limited number' and classification with the Department, none of which is in law-5. Law-5 also admits those 'previously qualified'; this paragraph names only the lists, the qualified route being ¶2. 'تعدها الجهة الحكومية ... وتعتمدها اللجنة' is a relative clause describing the lists, read as part of the condition, not as a separate command; the English renders it as 'the Committee shall adopt it'. English 'self-designated technicians' mistranslates المعينين بذواتهم (individually designated), which qualifies the whole list of participants; 'designated by the Department' renders المصنفين بالإدارة (classified with the Department). No exception edge to the public-tender rule: the text has no override word."
+    },
+    {
+      "id": "reg-59.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Where there are no lists of companies qualified for the subject of the limited tender to be issued, the Government Body must, as a first stage, qualify the available companies.",
+      "quote": "يجب على الجهة الحكومية القيام بتأهيل الشركات المتاحة، كمرحلة أولى",
+      "conditions": [
+        {"quote": "وفي حالة عدم توفر قوائم لشركات مؤهلة لموضوع المناقصة المزمع طرحها"}
+      ],
+      "note": "The qualification procedure is in Reg Art. 60 (reg-60), which this paragraph does not cite, so no edge. Reg Art. 60 assigns the steps to the Competent Department and the Committee, organs of the Government Body."
+    },
+    {
+      "id": "reg-59.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "In that case the Government Body must, as a second stage, invite the companies accepted in the qualification.",
+      "quote": "ودعوة الشركات المقبولة، كمرحلة ثانية",
+      "conditions": [
+        {"quote": "وفي حالة عدم توفر قوائم لشركات مؤهلة لموضوع المناقصة المزمع طرحها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-59.2", "quote": "الشركات المقبولة"}
+      ],
+      "note": "The modal يجب in the same sentence governs both stages (القيام بتأهيل ... ودعوة); split into two norms. Reg Art. 62 (reg-62) gives the invitation to the Committee."
+    }
+  ]
+}

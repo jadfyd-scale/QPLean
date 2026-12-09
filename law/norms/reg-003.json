@@ -1,0 +1,116 @@
+{
+  "article": "reg-3",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-3.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Tendering must stay within the limits of the actual needs as estimated by the Government Body.",
+      "quote": "يكون الطرح في حدود الاحتياجات الفعلية التي تُقدرها الجهة الحكومية",
+      "note": "Present-tense command (يكون الطرح) read as a duty; the Government Body, which estimates the needs and tenders, is taken as the one bound. 'Actual needs' echoes Reg Art. 2 ¶1 (reg-2.2), but the text makes no reference to it, so no edge."
+    },
+    {
+      "id": "reg-3.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Tendering must be on the basis of accurate and detailed technical specifications, drawn up by the Competent Department in coordination with the Requesting Department.",
+      "quote": "وعلى أساس مواصفات فنية دقيقة ومُفصلة، تضعها الإدارة المختصة، بالتنسيق مع الإدارة الطالبة",
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "requestingDept",
+          "quote": "بالتنسيق مع الإدارة الطالبة"
+        }
+      ]
+    },
+    {
+      "id": "reg-3.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In drawing up the specifications, the Qatari standard specifications, and other specifications issued or approved by the competent technical bodies, must be taken into account.",
+      "quote": "وتُراعى المواصفات القياسية القطرية وغيرها من المواصفات التي تصدرها أو تعتمدها الجهات الفنية المختصة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "المواصفات القياسية القطرية وغيرها من المواصفات التي تصدرها أو تعتمدها الجهات الفنية المختصة"
+        }
+      ],
+      "note": "Passive (تُراعى); the Competent Department, which draws up the specifications (reg-3.2), is taken as actor. تُراعى is 'taken into account', weaker than 'complied with'. The standards are external instruments, so the edge targets 'words'."
+    },
+    {
+      "id": "reg-3.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The tender specifications may include a maximum price limit for the items, works or services to be contracted, in the case of projects that require creative ideas.",
+      "quote": "ويجوز تضمين مواصفات الطرح حد سعري أقصى للأصناف أو مقاولات الأعمال أو الخدمات المراد التعاقد عليها",
+      "conditions": [
+        {
+          "quote": "ويكون الطرح بهذا الأسلوب في حالة المشاريع التي تتطلب أفكاراً إبداعية"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the price of the items, works or services to be contracted (a ceiling, fixed in the specifications)",
+          "quote": "حد سعري أقصى"
+        }
+      ],
+      "note": "Impersonal (يجوز تضمين); the Competent Department, which draws up the specifications (reg-3.2), is taken as actor. The second sentence (ويكون الطرح بهذا الأسلوب في حالة المشاريع التي تتطلب أفكاراً إبداعية) is read as limiting the price-cap method to creative-idea projects; it could also be read as requiring the method in such projects, or as merely describing its usual use. The ceiling has no figure; it is fixed tender by tender."
+    },
+    {
+      "id": "reg-3.5",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The Competent Department may, in coordination with the Department, include in the tender conditions a requirement to comply with environmental, social and corporate-governance practices.",
+      "quote": "كما يجوز للإدارة المختصة بالتنسيق مع الإدارة، تضمين شروط الطرح التقيد بالممارسات البيئية والاجتماعية وحوكمة الشركات",
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "department",
+          "quote": "بالتنسيق مع الإدارة"
+        }
+      ],
+      "note": "Added by CoM Decision 11/2022. Coordination is with الإدارة (the Ministry's procurement department), where ¶1 coordinates with the Requesting Department; the English 'the department' (lower case) blurs this."
+    },
+    {
+      "id": "reg-3.6",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By decision of the Head, on a submission from the Competent Department, a specialised technical committee may be formed to draw up the required specifications, in cases that require it.",
+      "quote": "ويجوز بقرار من الرئيس، بناءً على عرض الإدارة المختصة، تشكيل لجنة فنية متخصصة لوضع المواصفات المطلوبة",
+      "conditions": [
+        {
+          "quote": "في الحالات التي تتطلب ذلك"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "competentDept",
+          "quote": "بناءً على عرض الإدارة المختصة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "بقرار من الرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-3.2",
+          "quote": "لوضع المواصفات المطلوبة"
+        }
+      ],
+      "note": "عرض (a submission) is recorded as a proposal step. The text does not say whether the technical committee replaces the Competent Department in drawing up the specifications under reg-3.2 or assists it, so the edge is refers, not exception. Who judges that a case 'requires it' is not stated (presumably the Head)."
+    }
+  ]
+}

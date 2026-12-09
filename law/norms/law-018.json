@@ -1,0 +1,101 @@
+{
+  "article": "law-18",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-18.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "On the Committee's recommendation and as the public interest requires, the Head may increase or decrease the quantities or volume of a concluded contract on the same terms and prices, under the controls and within the limits the Regulation sets.",
+      "quote": "للرئيس بناء على توصية اللجنة، ووفقاً لمقتضيات المصلحة العامة، تعديل كميات أو حجم العقود المبرمة وفقاً لأحكام هذا القانون واللائحة بالزيادة أو النقصان بذات الشروط والأسعار",
+      "conditions": [
+        {
+          "quote": "ووفقاً لمقتضيات المصلحة العامة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناء على توصية اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً لأحكام هذا القانون واللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.1",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.2",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.3",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.4",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.5",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-82.1",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-82.2",
+          "quote": "وفقًا للضوابط وفي الحدود التي تبينها اللائحة"
+        }
+      ],
+      "note": "The Law fixes no percentage; the 20% cap, the QAR 50m Minister threshold and the other controls come from Reg Art. 81 (reg-81.1, reg-81.2 and following). As in reg-81.1, 'وفقاً لأحكام هذا القانون واللائحة' may qualify المبرمة (contracts concluded under the Law) or the adjustment; edge to 'words'. The closing 'وفقًا للضوابط وفي الحدود التي تبينها اللائحة' is read as governing the whole power, not only the no-compensation clause. Second reading: the controls and limits are the set in Reg Arts. 81 and 82, so the edge reaches reg-81.1 to reg-81.5 and reg-82.1, reg-82.2."
+    },
+    {
+      "id": "law-18.2",
+      "at": "¶1",
+      "kind": "liability",
+      "actor": "govBody",
+      "statement": "The Government Body owes no compensation for an adjustment of quantities or volume made under ¶1: the contractor has no right to claim any compensation for it.",
+      "quote": "دون أن يكون للمتعاقد مع الجهة الحكومية الحق في المطالبة بأي تعويض عن ذلك",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-18.1",
+          "quote": "عن ذلك"
+        }
+      ],
+      "note": "A negative liability: the text denies the contractor a claim rather than assigning a loss. Actor is the Government Body, which is relieved of compensation. The bar covers only adjustments made within the Regulation's controls and limits (the clause ends with 'وفقًا للضوابط وفي الحدود التي تبينها اللائحة'); the text does not say whether compensation is owed for an adjustment beyond them. The English 'submit a claim to the Government Authority' renders المتعاقد مع الجهة الحكومية (the contractor with the Government Body)."
+    },
+    {
+      "id": "law-18.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "The scope of the works or services of a contract may also be amended, under the controls the Regulation sets.",
+      "quote": "كما يجوز تعديل نطاق الأعمال أو الخدمات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-82",
+          "quote": "وفقاً للضوابط التي تحددها اللائحة"
+        }
+      ],
+      "note": "Impersonal (يجوز تعديل); no actor named. The Head is taken from ¶1, which gives the adjustment power (كما, 'also'). The text does not say whether the no-compensation rule of ¶1 (law-18.2) extends to scope changes, nor whether the Committee recommends. The edge points to Reg Art. 82, titled 'Adjustment of Works Scope', although its text speaks of quantities or volume. Edge kept on the article key reg-82: no single norm fits, since reg-82.1 to reg-82.3 govern quantities or volume, not scope; the Regulation in effect sets no scope controls."
+    }
+  ]
+}

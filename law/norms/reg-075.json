@@ -1,0 +1,28 @@
+{
+  "article": "reg-75",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-75.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Supplied items are received provisionally by the Government Body.",
+      "quote": "يتم استلام الأصناف الموردة استلاماً مؤقتاً بمعرفة الجهة الحكومية",
+      "note": "بمعرفة means 'by' (through) the Government Body; the English 'with knowledge of' mistranslates it, as in Reg Art. 78 ¶2. The text sets no period between provisional and final receipt."
+    },
+    {
+      "id": "reg-75.2",
+      "at": "¶1",
+      "kind": "liability",
+      "actor": "contractor",
+      "statement": "Provisional receipt does not affect the contractor's responsibility for the supplied items; that responsibility continues until final receipt.",
+      "quote": "ولا يترتب على الاستلام المؤقت أي أثر على مسؤولية المتعاقد عن الأصناف الموردة، إلى أن يتم الاستلام النهائي",
+      "edges": [
+        {"kind": "refers", "target": "reg-75.1", "quote": "الاستلام المؤقت"},
+        {"kind": "refers", "target": "reg-76.5", "quote": "إلى أن يتم الاستلام النهائي"}
+      ],
+      "note": "The text does not say what the responsibility covers (risk of loss, conformity, defects). After final receipt, liability continues only as Reg Art. 77 provides (reg-77.1)."
+    }
+  ]
+}

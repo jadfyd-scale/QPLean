@@ -1,0 +1,36 @@
+{
+  "file": "reg-062.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-62.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Committee's duty to invite the qualified companies by post, fax, electronic means or any means that ensures arrival; means read as manner: kind and statement right. Edge target wrong: reg-60 is encoded and the text does not name the whole article; الشركات التي تم تأهيلها are the companies on the final list, so target reg-60.12 (or reg-60.13, which already commits the Committee to invite them)."
+    },
+    {
+      "id": "reg-62.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Proviso on bid submission in sealed envelopes delivered to the Committee, as a duty on the invited bidders: right."
+    },
+    {
+      "id": "reg-62.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Duty that the invitation carry all data required in a public-tender announcement: kind and statement right. Edge target wrong: reg-25 is encoded and the target is its chapeau norm, so target reg-25.1, not the article key."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Sealed envelopes handed to the Committee sit uneasily with electronic invitation and the unified e-procurement platform; the 2022 amendment did not resolve it.",
+    "No minimum number of invitees and no bid-submission period are set for the limited tender, unlike the practice (reg-64 ¶2: at least three).",
+    "Only companies qualified under reg-60 are addressed; no provision governs inviting companies taken from the approved lists of reg-59 ¶1."
+  ]
+}

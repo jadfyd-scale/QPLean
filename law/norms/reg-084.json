@@ -1,0 +1,80 @@
+{
+  "article": "reg-84",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-84.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must himself, and accurately, investigate whether the approved specifications, drawings and designs are fit and consistent with the works to be carried out.",
+      "quote": "يلتزم المتعاقد بأن يتحرى بنفسه وبدقة عن مدى صلاحية المواصفات والرسومات والتصميمات المعتمدة واتفاقها مع الأعمال المطلوب تنفيذها",
+      "note": "'Himself and accurately' (بنفسه وبدقة) is the manner of the duty, not a condition. The text sets no consequence for failing to investigate (for example, whether the contractor then bears defects in the approved designs). The English merges ¶1 and ¶2 into one paragraph."
+    },
+    {
+      "id": "reg-84.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must notify the Government Body in good time of his comments on the specifications, drawings and designs.",
+      "quote": "وعليه إخطار الجهة الحكومية في الوقت المناسب بملاحظاته عليها",
+      "periods": [
+        {"bound": "unstated", "quote": "في الوقت المناسب"}
+      ],
+      "note": "'In good time' (في الوقت المناسب) sets a time with no figure and no start. The text sets no duty on the Government Body to answer the comments."
+    },
+    {
+      "id": "reg-84.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must also follow the laws and regulations relevant to the subject of the contract.",
+      "quote": "كما يلتزم المتعاقد باتباع القوانين واللوائح ذات الصلة بموضوع التعاقد",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "القوانين واللوائح ذات الصلة بموضوع التعاقد"}
+      ]
+    },
+    {
+      "id": "reg-84.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor is responsible for keeping order at the work site.",
+      "quote": "ويكون مسؤولاً عن حفظ النظام بموقع العمل",
+      "note": "Recorded as a duty, not a liability: يكون مسؤولاً here assigns a task (keeping order), not a loss. It may also imply that the contractor answers for disorder on site; the text does not say so."
+    },
+    {
+      "id": "reg-84.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must carry out the Government Body's orders to remove from the site anyone who neglects or refuses to carry out instructions, attempts fraud, or breaches the contract's provisions and conditions.",
+      "quote": "وتنفيذ أوامر الجهة الحكومية بإبعاد كل من",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "يهمل أو يرفض تنفيذ التعليمات"},
+        {"quote": "أو يحاول الغش"},
+        {"quote": "أو يخالف أحكام العقد وشروطه"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-84.6", "quote": "أوامر الجهة الحكومية"}
+      ],
+      "note": "Governed by the same يكون مسؤولاً … و (responsible for … and carrying out), read as a duty. الغش is fraud or cheating; the English says 'tries to deceive'."
+    },
+    {
+      "id": "reg-84.6",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may order the contractor to remove anyone who neglects or refuses to carry out instructions, attempts fraud, or breaches the contract's provisions and conditions.",
+      "quote": "أوامر الجهة الحكومية بإبعاد كل من يهمل أو يرفض تنفيذ التعليمات أو يحاول الغش أو يخالف أحكام العقد وشروطه",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "يهمل أو يرفض تنفيذ التعليمات"},
+        {"quote": "أو يحاول الغش"},
+        {"quote": "أو يخالف أحكام العقد وشروطه"}
+      ],
+      "note": "Implied power: the text states it only through the contractor's duty to obey such orders (reg-84.5). 'Anyone' (كل من) is not limited to the contractor's staff."
+    }
+  ]
+}

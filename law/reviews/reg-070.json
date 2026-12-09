@@ -1,0 +1,70 @@
+{
+  "file": "reg-070.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-70.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Default start of the performance period (تبدأ المدة المحددة لتنفيذ العقد من تاريخ توقيعه): definition, instrument. Right."
+    },
+    {
+      "id": "reg-70.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "إلا إذا اتفق على خلاف ذلك as a permission of both parties, functional exception to reg-70.1, with the proviso بشرط ألا يجاوز تسعين يوم عمل as condition and period (90 workingDays, atMost, from signing). The start-deferral reading of the subject-less ألا يجاوز is defensible and stated in the note; the English (cap on the whole period) is flagged. Right."
+    },
+    {
+      "id": "reg-70.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Works/services contracts: period runs from handover of the site free of obstacles; functional exception to reg-70.1; refers reg-70.2 for the ¶1 period, figure carried over correctly as 90 workingDays from signing. Right as a definition. But the bound خلال المدة المنصوص عليها في الفقرة الأولى also commands the handover itself; see 'missing'."
+    },
+    {
+      "id": "reg-70.4",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Kind power, actor govBody (impersonal يجوز), condition لأسباب خارجة عن إرادة أحد الأطراف أو كليهما, exception edge to reg-70.3: right on the reading taken. The statement is wrong: 'The period may be extended' does not stand alone and does not say which period, though the note and the edge read ها as the ¶1 handover window. It should read: 'The ninety-working-day period of ¶1 within which the site must be handed over may be extended for reasons beyond the control of one or both parties' (and the note should keep the alternative reading, extension of the performance period itself)."
+    },
+    {
+      "id": "reg-70.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يلتزم المتعاقد الذي أرسيت عليه المناقصة بإنجاز … خلال المواعيد المحددة في العقد: duty, contractor, all three objects (works, items, services). Right."
+    },
+    {
+      "id": "reg-70.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وتتولى الجهة الحكومية تعيين من تختاره لمراقبة إنجاز الأعمال المطلوبة: duty to appoint, choice of the person left to the Body. Right."
+    },
+    {
+      "id": "reg-70.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وعلى المتعاقد اتباع كافة الإرشادات … في هذا الشأن: duty, contractor; refers reg-70.6 for 'in this regard'. Right."
+    }
+  ],
+  "missing": [
+    "reg-70 ¶2: the Government Body's duty to hand over the site to the contractor free of obstacles (خالياً من الموانع) within the period of ¶1 (90 working days from signing). reg-70.3 treats the bound only as fixing when the period starts; a lawyer would read خلال المدة المنصوص عليها في الفقرة الأولى as a time limit on the handover, which the extension in reg-70.4 then relaxes. Encode as a duty of govBody, period 90 workingDays atMost from signing (refers reg-70.2), with reg-70.4 as exception to it."
+  ],
+  "drafting": [
+    "¶1 proviso بشرط ألا يجاوز تسعين يوم عمل has no stated subject: it may cap the deferred start (encoder's reading) or, as the English reads, the whole performance period, which cannot work for long works contracts.",
+    "¶2 ويجوز تمديدها: ها can refer to the ¶1 handover window (nearer) or to مدة تنفيذ العقد (the subject of the sentence); the text names no one who extends, sets no limit and requires no approval.",
+    "The extension power in ¶2 is limited to works and services contracts; supply contracts get no corresponding extension in this article."
+  ]
+}

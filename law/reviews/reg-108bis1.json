@@ -1,0 +1,19 @@
+{
+  "file": "reg-108bis1.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-108bis1.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Government Body's power to limit participation in tenders under QAR 5,000,000 to classified micro/small/medium companies (or all): kind, statement, condition and amount (lessThan) right. Edges: refers reg-108bis.4 right. The functional exception target law-3 is wrong in form: law-3 is encoded, so target law-3.2 (equality, equal opportunity, free competition)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The SME definition (reg-108bis.4) is stated for 'this article' (Art. 108 bis), so its application to 108 bis (1) is by reading only.",
+    "Whether the Minister's power to amend 'the amounts in this article' (reg-108bis.5) reaches the QAR 5,000,000 threshold is unstated."
+  ]
+}

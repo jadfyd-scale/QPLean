@@ -1,0 +1,154 @@
+{
+  "article": "reg-54",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-54.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "A framework contract must state: the parties; the term; the prices during the term; the items, works or services required, with their minimum and maximum as the case may be; the implementation mechanisms; and how the performance bond is paid and returned.",
+      "quote": "يجب أن تتضمن العقود الإطارية البيانات التالية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "at": "¶1.1",
+          "quote": "أطراف العقد"
+        },
+        {
+          "at": "¶1.2",
+          "quote": "مدة العقد"
+        },
+        {
+          "at": "¶1.3",
+          "quote": "الأسعار خلال مدة العقد"
+        },
+        {
+          "at": "¶1.4",
+          "quote": "الأصناف أو الأعمال أو الخدمات المطلوبة، والحد الأدنى والأقصى منها، بحسب الأحوال"
+        },
+        {
+          "at": "¶1.5",
+          "quote": "آليات التنفيذ"
+        },
+        {
+          "at": "¶1.6",
+          "quote": "طريقة أداء ورد قيمة التأمين النهائي"
+        }
+      ],
+      "edges": [
+        {
+          "at": "¶1.6",
+          "kind": "refers",
+          "target": "reg-54.2",
+          "quote": "وفقاً لما تحدده الإدارة"
+        }
+      ],
+      "note": "The listed items are required contents, all of them (logic all), recorded as conditions per the convention for list items. The grammatical subject is the contract; the Government Body, which concludes it (Reg Art. 53), is taken as actor. 'Minimum and maximum, as the case may be' (¶1.4) leaves open when a minimum or maximum may be omitted, yet ¶3 computes the bonds from the maximum."
+    },
+    {
+      "id": "reg-54.2",
+      "at": "¶1.6",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department specifies the method of paying and returning the performance bond under a framework contract.",
+      "quote": "وفقاً لما تحدده الإدارة",
+      "note": "Implied by the reference (relative clause, present tense), read as a duty as in reg-81.11. It displaces, for framework contracts, the general manner of lodging and returning the performance bond (Reg Arts. 21 to 23) only as far as the Department so specifies; the text does not say so expressly."
+    },
+    {
+      "id": "reg-54.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "In all cases, and without prejudice to the Regulation's provisions and procedures and the framework contract's terms, Government Bodies may, with the Committee's approval, contract for items, works or services outside the framework contract if they can obtain better value for the same contracted item, service or works.",
+      "quote": "يجوز للجهات الحكومية، بعد موافقة اللجنة، التعاقد على الأصناف أو مقاولات الأعمال أو الخدمات خارج نطاق العقد الإطاري",
+      "conditions": [
+        {
+          "quote": "إذا تمكنت من الحصول على قيمة أفضل لذات الصنف أو الخدمة أو مقاولات الأعمال المتعاقد عليها"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "committee",
+          "quote": "بعد موافقة اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "withoutPrejudice",
+          "target": "words",
+          "quote": "ودون الإخلال بالأحكام والإجراءات المنصوص عليها في هذه اللائحة ونصوص العقد الإطاري"
+        }
+      ],
+      "note": "دون الإخلال is the same override as مع عدم الإخلال. Its target is the Regulation generally and the terms of the framework contract, so 'words'. Tension: contracting outside the framework contract while leaving its terms unaffected; if the contract guarantees a minimum quantity (¶1.4) or exclusivity, buying outside may breach it. 'Better value' (قيمة أفضل) is not defined (price only, or value for money). 'Outside the scope' (خارج نطاق) could also be read as items the framework contract does not cover, but the condition 'for the same contracted item' shows the same items bought elsewhere."
+    },
+    {
+      "id": "reg-54.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "The Requesting Department, in coordination with the Competent Department, must fix an estimated value for the framework contract, computed from the prices of the contracted items, works or services over the period the contract specifies.",
+      "quote": "وتحدد الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، قيمة تقديرية للعقد الإطاري",
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "competentDept",
+          "quote": "بالتنسيق مع الإدارة المختصة"
+        }
+      ],
+      "note": "'Computed on the basis of the prices … during the period specified in it' (تحسب على أساس أسعار … خلال المدة المُحددة فيه) is the method, kept in the statement, not a condition. The text does not say which quantities the prices are multiplied by (minimum, maximum or expected)."
+    },
+    {
+      "id": "reg-54.5",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "For a framework contract, the tender bond and the performance bond are computed on one fifth of the value of the maximum quantity of the items, works or services.",
+      "quote": "ويتم حساب التأمين المؤقت والنهائي من خُمس قيمة الحد الأقصى من الأصناف أو مقاولات الأعمال أو الخدمات",
+      "amounts": [
+        {
+          "value": 20,
+          "unit": "percent",
+          "bound": "exactly",
+          "of": "the value of the maximum quantity of the items, works or services under the framework contract (the base on which the bonds are computed)",
+          "quote": "خُمس قيمة الحد الأقصى من الأصناف أو مقاولات الأعمال أو الخدمات"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-18.2",
+          "quote": "حساب التأمين المؤقت"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-21.1",
+          "quote": "والنهائي"
+        }
+      ],
+      "note": "The Arabic says خُمس (one fifth), recorded as 20 percent. Read as fixing the base: the bonds are computed from (من) one fifth of the maximum value, so the ordinary rates (up to 5% for the tender bond, reg-18.2; at least 10% for the performance bond, reg-21.1) apply to that base, not to the estimated value or contract value. A reading in which each bond equals one fifth is grammatically possible but unlikely. Functional exceptions (no استثناء word) to the bases in reg-18.2 and reg-21.1. The base (maximum value) differs from the estimated value fixed in reg-54.4."
+    },
+    {
+      "id": "reg-54.6",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "As an exception to Reg Art. 47, in framework contracts for the supply of items or services whose price is fixed by the State or by their source, preference in award may go to the bidder offering the lowest profit margin on the fixed amount or the highest discount rate, depending on the nature of the tender.",
+      "quote": "يجوز أن تكون الأفضلية في ترسية العقود الإطارية",
+      "conditions": [
+        {
+          "quote": "المتعلقة بتوريد أصناف أو خدمات مُحدد سعرها من الدولة أو مصدرها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-47.3",
+          "quote": "واستثناءً من حكم المادة (47) من هذه اللائحة"
+        }
+      ],
+      "note": "Impersonal (يجوز أن تكون الأفضلية); the Committee, which recommends award on the best bid under Reg Art. 47, is taken as actor. The exception is to Art. 47 ¶1's default preference for the lowest total price (reg-47.3), the norm the text displaces although it names Art. 47 as a whole. 'Lowest profit margin or highest discount, depending on the nature of the tender' is the criterion, in the statement. مصدرها ('its source') is read as the manufacturer or supplier that sets the price; the English 'or its source' is equally unclear."
+    }
+  ]
+}

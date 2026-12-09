@@ -1,0 +1,33 @@
+{
+  "article": "reg-43",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-43.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the Committee is not satisfied with the Competent Department's recommendation, it may form a technical working group of experts, technicians or consultants, from the Government Body's employees or from outside it, to study the submitted bids.",
+      "quote": "يجوز للجنة في حالة عدم اقتناعها بتوصية الإدارة المختصة، تشكيل فريق عمل فني من الخبراء أو الفنيين أو الاستشاريين من موظفي الجهة الحكومية أو من غيرهم",
+      "conditions": [
+        {"quote": "في حالة عدم اقتناعها بتوصية الإدارة المختصة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-41.3", "quote": "بتوصية الإدارة المختصة"}
+      ],
+      "note": "The text sets no reasons requirement for the Committee's dissatisfaction, no size for the group and no period for its work (contrast the 20/10 working-day caps of reg-41.4). 'Or from others' (أو من غيرهم) allows outsiders, with no rule on their selection or engagement."
+    },
+    {
+      "id": "reg-43.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "technical working group"},
+      "statement": "A technical working group so formed must study the submitted bids and submit its recommendation to the Committee.",
+      "quote": "لدراسة العطاءات المقدمة، وتقديم توصيته للجنة",
+      "edges": [
+        {"kind": "refers", "target": "reg-43.1", "quote": "توصيته"}
+      ],
+      "note": "Purpose clause of the formation (لدراسة … وتقديم), read as the group's task. Its recommendation does not bind the Committee (Reg Art. 44)."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "file": "law-036bis2.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-36bis2.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز منح … مزايا وإعفاءات وتسهيلات، وفقاً لما تحدده اللائحة: impersonal; Council of Ministers as actor (it issues the Regulation) is defensible and noted; power right. Refers to reg-108bis.1-.3 and reg-108bis1 right in substance; reg-108bis1 is encoded with one norm, so reg-108bis1.1 would be the consistent target alongside the reg-108bis norm ids (not a substantive defect)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 36 bis (2) (2024) adds environmentally friendly projects; the Regulation (2022, Reg Arts. 108 bis, 108 bis (1)) provides for SMEs only, so the eco-project limb has no implementing rule."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "reg-071.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-71.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وجب عليها مراعاة أحكام التشريعات النافذة داخل الدولة: duty of the awarded non-Qatari company; both conditions (award to a non-Qatari company; purpose of performing a works or services contract within the State), logic all; refers 'words' for external legislation. The note that مراعاة is stronger than 'take into account' is right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "English 'take into account' understates مراعاة (comply with/observe).",
+    "The duty is stated only for non-Qatari companies and only for works and services; it adds nothing to the general duty of anyone to obey Qatari law, and says nothing of supply contracts performed in the State."
+  ]
+}

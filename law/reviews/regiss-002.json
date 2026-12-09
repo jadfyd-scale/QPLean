@@ -1,0 +1,18 @@
+{
+  "file": "regiss-002.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "regiss-2.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يُلغى قرار مجلس الوزراء رقم (22) لسنة 2016: repeal as scope, refers 'words' (an instrument, not a provision): right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No transitional rule for procedures begun under Decision No. 22 of 2016."
+  ]
+}

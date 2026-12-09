@@ -1,0 +1,19 @@
+{
+  "file": "reg-094.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-94.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Competent Department, after Committee approval (approval step), direct agreement, to the Body's contractors; conditions all: the works contract so provides, and the purpose is use in the Body's projects in a way that serves its interests. وبما يحقق مصالحها sits inside the إذا … وكان الغرض clause, so treating it as part of the condition is acceptable. Functional exception to reg-91.1 is reasonable; it is equally a departure from the auction rule law-26.1, which the note covers."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-94 vs law-26 ¶2: the Law allows practice or direct agreement only 'by a reasoned decision of the Head on the Committee's recommendation'. reg-94 lets the Competent Department sell or lease by direct agreement with only the Committee's approval and no Head decision. The Regulation departs from the Law's procedure (possible ultra vires).",
+    "reg-94 is silent on the basic-value floor (law-26 ¶4, reg-91 ¶2) for these direct sales/leases to the Body's contractors."
+  ]
+}

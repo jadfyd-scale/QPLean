@@ -1,0 +1,33 @@
+{
+  "article": "reg-4",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-4.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The specifications on which tendering is based must be general, without naming a country of origin or a particular brand, and without specifications that only fit special or distinctive models.",
+      "quote": "يُراعى أن تكون المواصفات التي يتم الطرح على أساسها، عامة دون تحديد بلد المنشأ أو علامة معينة أو مواصفات مما تنطبق على نماذج خاصة أو مميزة",
+      "edges": [
+        {"kind": "refers", "target": "reg-3.2", "quote": "المواصفات التي يتم الطرح على أساسها"}
+      ],
+      "note": "Passive (يُراعى); the Competent Department, which draws up the specifications (reg-3.2), is taken as actor. علامة معينة is a particular trade mark or brand (English 'specific mark')."
+    },
+    {
+      "id": "reg-4.2",
+      "at": "¶2",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The generality rule of ¶1 does not apply to needs for maintenance services, spare parts, or software linked to devices and equipment used within the Government Body.",
+      "quote": "ولا يسري حكم الفقرة السابقة",
+      "conditions": [
+        {"quote": "على الاحتياجات المتعلقة بتوفير خدمات الصيانة وقطع الغيار أو البرامج المرتبطة بأجهزة ومعدات تستخدم داخل الجهة الحكومية"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-4.1", "quote": "ولا يسري حكم الفقرة السابقة"}
+      ],
+      "note": "The text itself lifts ¶1 for a class of needs, so scope (what a provision does not apply to); the exception edge is functional (no استثناء word). It is unclear whether 'linked to devices and equipment used within the Government Body' qualifies only software (البرامج) or also maintenance and spare parts; read as qualifying all three, since spare parts and maintenance only make sense for existing equipment."
+    }
+  ]
+}

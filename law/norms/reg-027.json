@@ -1,0 +1,169 @@
+{
+  "article": "reg-27",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-27.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Bids are submitted in two sealed envelopes, one for the technical bid and the other for the financial bid.",
+      "quote": "يكون تقديم العطاءات في مظروفين مُغلقين، أحدهما للعطاء الفني والآخر للعطاء المالي",
+      "note": "Present-tense command (يكون تقديم), read as a duty on the bidder. This is the default system; ¶3 (reg-27.6) allows one envelope and ¶4 (reg-27.7) a technical envelope only."
+    },
+    {
+      "id": "reg-27.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The technical envelope must contain the tender bond, a copy of the classification certificate, and the data and documents the Competent Department deems necessary.",
+      "quote": "ويجب أن يحتوي المظروف الفني على التأمين المؤقت وصورة من شهادة التصنيف وعلى البيانات والمستندات التي ترى الإدارة المختصة ضرورة توافرها",
+      "edges": [
+        {"kind": "refers", "target": "reg-18.1", "quote": "التأمين المؤقت"},
+        {"kind": "refers", "target": "reg-27.3", "quote": "البيانات والمستندات التي ترى الإدارة المختصة ضرورة توافرها"}
+      ],
+      "note": "The copy of the classification certificate is required without qualification here, while reg-28 ¶1.1 (reg-28.2) asks for the certificate number only 'if any' (إن وجد)."
+    },
+    {
+      "id": "reg-27.3",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The Competent Department decides which data and documents the technical envelope must contain, as needed to verify that the technical bid conforms to the required conditions and specifications and that the bidders have technical competence and financial capability commensurate with the subject of the contract.",
+      "quote": "ترى الإدارة المختصة ضرورة توافرها للتحقق من مطابقة العطاء الفني للشروط والمواصفات المطلوبة، وتوافر الكفاية الفنية والمقدرة المالية لدى مُقدمي العطاءات بما يتناسب مع موضوع التعاقد",
+      "note": "The purposes (verifying conformity, technical competence and financial capability, proportionate to the contract) limit the power; they are not conditions on its exercise, so they are kept in the quote and statement rather than as conditions."
+    },
+    {
+      "id": "reg-27.4",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The financial bid must contain the prices offered for the items required in the bills of quantities.",
+      "quote": "كما يجب أن يحتوي العطاء المالي على الأسعار المقدمة للبنود المطلوبة في جداول الكميات"
+    },
+    {
+      "id": "reg-27.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "As an exception to ¶1, where tendering is by the two-envelope system, the bidder may, with the Committee's approval, be given a grace period of no more than five working days to submit the tender bond.",
+      "quote": "يجوز بموافقة اللجنة في حالة الطرح بنظام المظروفين إعطاء مهلة للمتناقص لتقديم التأمين المؤقت",
+      "conditions": [
+        {"quote": "في حالة الطرح بنظام المظروفين"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "committee", "quote": "بموافقة اللجنة"}
+      ],
+      "periods": [
+        {"n": 5, "unit": "workingDays", "bound": "atMost", "quote": "على أن لا تتجاوز المهلة خمسة أيام عمل"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-27.2", "quote": "واستثناءً من حكم الفقرة السابقة"}
+      ],
+      "note": "The text does not name who grants the grace period; the Competent Department is taken, with the Committee approving (as in reg-18.5). The period has no stated start; read as running from the bid submission deadline, but the text does not say so. The English says 'it shall ... give a period', a duty; the Arabic يجوز is a power. The exception is to the duty to put the bond in the technical envelope (reg-27.2); the text does not say how it relates to the exclusion of a bidder without a bond (reg-18.3)."
+    },
+    {
+      "id": "reg-27.6",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "With the Committee's approval, on the Competent Department's proposal, the tender conditions may provide for bids to be submitted in a single envelope.",
+      "quote": "ويجوز بموافقة اللجنة، بناءً على اقتراح الإدارة المختصة، تضمين شروط الطرح النص على تقديم العطاءات بنظام المظروف الواحد",
+      "steps": [
+        {"kind": "proposal", "by": "competentDept", "quote": "بناءً على اقتراح الإدارة المختصة"},
+        {"kind": "approval", "by": "committee", "quote": "بموافقة اللجنة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-27.1", "quote": "تقديم العطاءات بنظام المظروف الواحد"}
+      ],
+      "note": "Passive as to who inserts the clause; the Competent Department, which proposes it and drafts the tender conditions, is taken as actor. No criteria are given for choosing one envelope. The exception edge is functional: no استثناء word."
+    },
+    {
+      "id": "reg-27.7",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "In tenders that do not require prices to be submitted, bids may be submitted in a technical envelope only, provided the conditions include a points-based evaluation system.",
+      "quote": "كما يجوز في حالات الطرح التي لا تتطلب تقديم أسعار أن يكون تقديم العطاءات بنظام المظروف الفني فقط",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في حالات الطرح التي لا تتطلب تقديم أسعار"},
+        {"quote": "بشرط أن تتضمن الشروط نظام التقييم بالنقاط"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-27.1", "quote": "بنظام المظروف الفني فقط"}
+      ],
+      "note": "Passive; the Competent Department, which drafts the tender conditions, is taken as actor. Unlike ¶3, no approval or proposal step is stated. The text does not say which tenders 'do not require prices'. The exception edge is functional."
+    },
+    {
+      "id": "reg-27.8",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In a technical-envelope-only tender, the tender bond's value is fixed by reference to the feasibility study of the project to be tendered, and may not exceed the rates set in Reg Art. 18.",
+      "quote": "ويكون تحديد قيمة التأمين المؤقت في هذه الحالة قياساً بدراسة جدوى المشروع المُزمع طرحه",
+      "conditions": [
+        {"quote": "في هذه الحالة"}
+      ],
+      "amounts": [
+        {"value": 5, "unit": "percent", "bound": "atMost", "of": "the measure taken from the project's feasibility study (the base is not stated)", "quote": "على أن لا تزيد قيمة التأمين المؤقت عن النسب المُحددة بالمادة (18) من هذه اللائحة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-27.7", "quote": "في هذه الحالة"},
+        {"kind": "exception", "target": "reg-18.2", "quote": "قياساً بدراسة جدوى المشروع المُزمع طرحه"},
+        {"kind": "refers", "target": "reg-18.2", "quote": "النسب المُحددة بالمادة (18) من هذه اللائحة"},
+        {"kind": "refers", "target": "reg-18.5", "quote": "النسب المُحددة بالمادة (18) من هذه اللائحة"}
+      ],
+      "note": "The Competent Department is taken as actor because it fixes the bond under reg-18.2. The 5% figure is not in this text: it is imported from reg-18 (¶1 and ¶4), which the text names as 'the rates' (plural). The base the rate applies to is unclear: reg-18 applies it to the estimated value, here the value is 'measured against' the feasibility study. The exception to reg-18.2 is functional: a different basis for the bond's value."
+    },
+    {
+      "id": "reg-27.9",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "In all cases, a bid is submitted as an original and at least two copies, in one file.",
+      "quote": "وفي جميع الأحوال، يكون تقديم العطاءات من أصل وصورتين على الأقل، في ملف واحد",
+      "amounts": [
+        {"value": 2, "unit": "count", "bound": "atLeast", "of": "copies of the bid, besides the original", "quote": "وصورتين على الأقل"}
+      ],
+      "note": "The English places ¶5 at the end of its ¶4; ¶5 has no English of its own."
+    },
+    {
+      "id": "reg-27.10",
+      "at": "¶5",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Where the copies of a bid differ, the original prevails.",
+      "quote": "ويُعتد بالنسخة الأصلية",
+      "conditions": [
+        {"quote": "عند حدوث اختلاف بين النسخ"}
+      ]
+    },
+    {
+      "id": "reg-27.11",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "One copy of the bid is kept with the Requesting Department.",
+      "quote": "على أن تُحفظ نسخة من العطاء لدى الإدارة الطالبة",
+      "note": "Passive custody rule; the holder is taken as actor. The text says 'a copy' and 'the other copy', as if exactly two copies were lodged, though reg-27.9 allows more; the destination of further copies is not stated."
+    },
+    {
+      "id": "reg-27.12",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "committeeSecretary",
+      "statement": "The other copy of the bid is kept with the Committee's secretariat.",
+      "quote": "والنسخة الأخرى لدى أمانة سرّ اللجنة",
+      "note": "أمانة سرّ اللجنة is the Committee's secretariat; mapped to committeeSecretary, the nearest actor in the closed list."
+    },
+    {
+      "id": "reg-27.13",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The original of the bid is kept with the Competent Department.",
+      "quote": "ويُحفظ أصل العطاء لدى الإدارة المختصة"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "file": "law-023.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-23.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deemed rescission by operation of law in either of two cases (logic any), encoded as a penalty on the contractor, withoutPrejudice to other legal liability (target 'words'): right. شرع reaching attempts and the ambiguity of إضراراً are well noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 23: ثبت (is proven) names no one who establishes the fraud or bribery and no standard (court judgment or administrative finding); since rescission is automatic, the moment it takes effect is unclear."
+  ]
+}

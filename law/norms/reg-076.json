@@ -1,0 +1,70 @@
+{
+  "article": "reg-76",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-76.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The Government Body inspects the completed items, works or services for conformity with the required specifications or the contractor's samples, after notifying the contractor of the inspection date.",
+      "quote": "تتولى الجهة الحكومية فحص الأصناف أو مقاولات الأعمال أو الخدمات المنجزة",
+      "steps": [
+        {"kind": "notification", "by": "govBody", "quote": "وذلك بعد إخطاره بميعاد الفحص"}
+      ],
+      "note": "The purpose of inspection (لمعرفة مدى مطابقتها للمواصفات المطلوبة أو العينات المقدمة من المتعاقد) is its subject matter, not a condition. The notification must come before the inspection; the text sets no minimum notice period."
+    },
+    {
+      "id": "reg-76.2",
+      "at": "¶1",
+      "kind": "permission",
+      "actor": "contractor",
+      "statement": "The contractor, or its representative, may attend the inspection.",
+      "quote": "ليتمكن هو أو من ينوب عنه من حضور عملية الفحص",
+      "edges": [
+        {"kind": "refers", "target": "reg-76.1", "quote": "عملية الفحص"}
+      ],
+      "note": "Stated as the purpose of the notice (ليتمكن), read as a right to attend."
+    },
+    {
+      "id": "reg-76.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor or its representative signs the inspection minutes.",
+      "quote": "ويوقع المتعاقد أو من ينوب عنه على محضر الفحص",
+      "note": "Present-tense command. reg-76.4 makes the result binding even if the contractor refuses to sign, so the duty has no sanction of its own."
+    },
+    {
+      "id": "reg-76.4",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Government Body's decision on the result of the inspection binds the contractor, even if, having been notified, it did not attend the inspection, or if it refused to sign the minutes.",
+      "quote": "ويكون قرار الجهة الحكومية بنتيجة الفحص نافذاً في حقه ولو لم يحضر عملية الفحص رغم إخطاره، أو إذا امتنع عن التوقيع على المحضر",
+      "conditions": [
+        {"quote": "رغم إخطاره"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-76.1", "quote": "بنتيجة الفحص"},
+        {"kind": "refers", "target": "reg-76.3", "quote": "امتنع عن التوقيع على المحضر"}
+      ],
+      "note": "Fixes the legal effect of the decision. The 'even if' limbs (did not attend, refused to sign) widen the rule and are not conditions. The one condition is prior notice: an absent contractor is bound only if it was notified (رغم إخطاره). The text gives no route to contest the result."
+    },
+    {
+      "id": "reg-76.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Final receipt of supplied items takes place after the Government Body accepts them.",
+      "quote": "ويتم الاستلام النهائي للأصناف الموردة",
+      "conditions": [
+        {"quote": "بعد قبولها من الجهة الحكومية"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "govBody", "quote": "بعد قبولها من الجهة الحكومية"}
+      ],
+      "note": "Passive (يتم الاستلام); the Government Body, which receives, is taken as actor. The sentence covers supplied items only; it is silent on final receipt of works and services, though Reg Arts. 77 and 79 refer to it. No period for acceptance is set."
+    }
+  ]
+}

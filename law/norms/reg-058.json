@@ -1,0 +1,39 @@
+{
+  "article": "reg-58",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-58.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In the second stage, the Competent Department, in coordination with the Requesting Department, prepares the final tender documents, including the technical specifications on which the invitation will be issued.",
+      "quote": "تتولى الإدارة المختصة، في المرحلة الثانية، بالتنسيق مع الإدارة الطالبة، إعداد الوثائق النهائية للمناقصة",
+      "steps": [
+        {"kind": "coordination", "by": "requestingDept", "quote": "بالتنسيق مع الإدارة الطالبة"}
+      ],
+      "note": "'Including the technical specifications on which the invitation will be based' (مشتملة على المواصفات الفنية …) is the required content, in the statement. The article does not say that the specifications must draw on the first-stage proposals, nor whether the evaluation criteria may change."
+    },
+    {
+      "id": "reg-58.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee issues the invitation to the second stage.",
+      "quote": "وتتولى اللجنة الدعوة للمرحلة الثانية"
+    },
+    {
+      "id": "reg-58.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The second-stage invitation is limited to the holders of accepted initial bids, who are invited to submit their final technical and financial bids to the Committee.",
+      "quote": "وتقتصر الدعوة في هذه المرحلة على أصحاب العطاءات الأولية المقبولة، وذلك لتقديم عطاءاتهم النهائية، الفنية والمالية إلى اللجنة",
+      "edges": [
+        {"kind": "refers", "target": "reg-58.2", "quote": "وتقتصر الدعوة في هذه المرحلة"},
+        {"kind": "refers", "target": "reg-57.3", "quote": "العطاءات الأولية المقبولة"}
+      ],
+      "note": "A limit on the Committee's invitation (reg-58.2): no one else may be invited. 'Accepted' initial bids are those not excluded under reg-57.3. The text does not say whether the final bids are submitted in separate technical and financial envelopes, nor whether a bidder may withdraw from the second stage."
+    }
+  ]
+}

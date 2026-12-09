@@ -1,0 +1,214 @@
+{
+  "article": "reg-65",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-65.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "Contracting by competition is decided by the Head, on a reasoned recommendation of the Committee.",
+      "quote": "يكون التعاقد بطريق المسابقة بقرار من الرئيس، بناءً على توصية مسببة من اللجنة",
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "بقرار من الرئيس"
+        }
+      ],
+      "note": "A competence rule (يكون … بقرار من الرئيس): the Head decides whether to contract by competition; read as a power. The Regulation does not restate the purposes for which competition may be used; Law Art. 7 ¶1 gives them (studies, designs, drawings, models and other technical work for a given project). No cross-reference in the text, so no edge."
+    },
+    {
+      "id": "reg-65.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee must announce the competition.",
+      "quote": "وتتولى اللجنة الإعلان عن المسابقة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.1",
+          "quote": "الإعلان عن المسابقة"
+        }
+      ],
+      "note": "تتولى (undertakes) read as a duty. The announcement follows the Head's decision in reg-65.1; the text does not say so in terms, hence only a refers edge on the words naming the competition."
+    },
+    {
+      "id": "reg-65.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The competition announcement must include the five matters listed in ¶2 items 1–5 (purposes, scope and specifications; prizes and compensation; evaluation criteria; ownership of entries; date and place of submission).",
+      "quote": "على أن يتضمن الإعلان ما يلي",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.2",
+          "quote": "الإعلان"
+        }
+      ],
+      "note": "The lead-in to the list of required contents. Each item is encoded as its own norm (reg-65.4 to reg-65.8): the items are contents that must all be included, not conditions on this norm. Law Art. 7 ¶1 requires the purposes, scope and specifications to be fixed before the announcement; item 1 puts them in it."
+    },
+    {
+      "id": "reg-65.4",
+      "at": "¶2.1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The competition announcement must state the project's purposes, scope and detailed specifications.",
+      "quote": "أغراض المشروع ونطاقه ومواصفاته التفصيلية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.3",
+          "at": "¶2",
+          "quote": "على أن يتضمن الإعلان ما يلي"
+        }
+      ]
+    },
+    {
+      "id": "reg-65.5",
+      "at": "¶2.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The competition announcement must state the value of the prizes or rewards to be granted to the winners, or of the compensation that may be granted to the other participants.",
+      "quote": "قيمة الجوائز أو المكافآت التي تُمنح للفائزين، أو التعويضات التي يمكن منحها لبـاقي المشاركين",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the prizes or rewards granted to the winners",
+          "quote": "قيمة الجوائز أو المكافآت التي تُمنح للفائزين"
+        },
+        {
+          "bound": "unstated",
+          "of": "the compensation that may be granted to the other participants",
+          "quote": "التعويضات التي يمكن منحها لبـاقي المشاركين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.3",
+          "at": "¶2",
+          "quote": "على أن يتضمن الإعلان ما يلي"
+        }
+      ],
+      "note": "The Regulation fixes no figure; the announcement does. No currency is named, so no unit is recorded. Compensation for non-winners is optional (يمكن منحها), and the Arabic joins prizes and compensation with أو, so on its face the announcement may state either; read as: state the prizes, and any compensation that may be granted. Neither text says the Regulation's own rules on prize money elsewhere apply."
+    },
+    {
+      "id": "reg-65.6",
+      "at": "¶2.3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The competition announcement must state the criteria and bases adopted for comparing the entries.",
+      "quote": "المعايير والأسس التي تم اعتمادها للمفاضلة بين العروض المتقدمة للمسابقة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.3",
+          "at": "¶2",
+          "quote": "على أن يتضمن الإعلان ما يلي"
+        }
+      ],
+      "note": "تم اعتمادها (that have been adopted): the criteria are adopted before the announcement; the text does not say by whom."
+    },
+    {
+      "id": "reg-65.7",
+      "at": "¶2.4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The competition announcement must state who will own the winning and non-winning studies, designs, drawings or models.",
+      "quote": "مآل ملكية الدراسات أو التصاميم أو المخططات أو المجسمات الفائزة وغير الفائزة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.3",
+          "at": "¶2",
+          "quote": "على أن يتضمن الإعلان ما يلي"
+        }
+      ],
+      "note": "المجسمات is 'models'; the English gloss says 'prototypes'."
+    },
+    {
+      "id": "reg-65.8",
+      "at": "¶2.5",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The competition announcement must state the date and place for submitting the entries.",
+      "quote": "موعد ومكان تقديم العروض محل المسابقة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.3",
+          "at": "¶2",
+          "quote": "على أن يتضمن الإعلان ما يلي"
+        }
+      ],
+      "note": "No minimum period between announcement and submission is set for competitions (cf. reg-29 ¶1, fifteen working days for public tenders, which may apply residually through Law Art. 2). The date is left to the announcement; no period is recorded."
+    },
+    {
+      "id": "reg-65.9",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee, in coordination with the Competent Department, must select and rank the winning entries according to the announced criteria and bases.",
+      "quote": "وتتولى اللجنة، بالتنسيق مع الإدارة المختصة، اختيار العروض الفائزة وترتيبها",
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "competentDept",
+          "quote": "بالتنسيق مع الإدارة المختصة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.6",
+          "quote": "وفقاً للمعايير والأسس المعلن عنها"
+        }
+      ],
+      "note": "'According to the announced criteria' is the manner of selection, recorded as a refers edge to the criteria item (reg-65.6), not as a condition. The text does not say whether the selection needs the Head's approval."
+    },
+    {
+      "id": "reg-65.10",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may, on the Competent Department's recommendation and before release, exempt contestants from paying the price of the competition documents.",
+      "quote": "ويجوز للجنة، بناءً على توصية الإدارة المختصة، إعفاء المتسابقين من قيمة الوثائق قبل الطرح",
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "competentDept",
+          "quote": "بناءً على توصية الإدارة المختصة"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the price of the competition documents",
+          "quote": "قيمة الوثائق"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-8.3",
+          "quote": "إعفاء المتسابقين من قيمة الوثائق"
+        }
+      ],
+      "note": "Must be granted before release (قبل الطرح), now a condition. The recommendation is not required to be reasoned. No استثناء word: the exception edge is functional, against reg-8.3 (documents delivered after payment of the fee fixed in the announcement, reg-8 ¶2), which applies to competitions through Law Art. 2. Reg-8 ¶3 (reg-8.4) gives the Committee the same waiver for tenders without the words 'before release'. No currency is named for the documents' price, so no unit is recorded.",
+      "conditions": [
+        {
+          "quote": "قبل الطرح"
+        }
+      ]
+    }
+  ]
+}

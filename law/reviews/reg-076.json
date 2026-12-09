@@ -1,0 +1,51 @@
+{
+  "file": "reg-076.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-76.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Government Body to inspect completed items, works or services for conformity with specifications or samples, with prior notification as a step: right. Purpose rightly not a condition."
+    },
+    {
+      "id": "reg-76.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ليتمكن هو أو من ينوب عنه من حضور عملية الفحص read as the contractor's permission to attend: right."
+    },
+    {
+      "id": "reg-76.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويوقع المتعاقد أو من ينوب عنه على محضر الفحص: present-tense duty. Right."
+    },
+    {
+      "id": "reg-76.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Binding effect of the Body's decision on the inspection result, even if the contractor stayed away despite notice or refused to sign: definition, right. رغم إخطاره strictly qualifies only the absence limb; as a flat condition it is harmless because ¶1 requires notice before every inspection. Edges right."
+    },
+    {
+      "id": "reg-76.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويتم الاستلام النهائي للأصناف الموردة بعد قبولها: duty of govBody (passive, noted). Acceptance appears both as condition and approval step: redundant, not wrong."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Final receipt is regulated only for supplied items; Arts. 77 and 79 rely on final receipt of works and services too, which no article here governs.",
+    "No minimum notice before inspection and no route to contest the inspection result; no period for acceptance."
+  ]
+}

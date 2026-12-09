@@ -1,0 +1,37 @@
+{
+  "file": "reg-059.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-59.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head to choose limited tender on the Committee's reasoned recommendation: right (يكون التعاقد ... بقرار من الرئيس). The three conditions (nature requires confining participation to individually designated persons; drawn from those classified with the Department and on the Government Body's lists approved by the Committee; technical/financial competence and good reputation), logic all, match the Arabic. Reading تعدها ... وتعتمدها as a relative clause, not a command, is correct. No override words, so no edge; law-5.1 implemented but not cited. Mistranslations (المعينين بذواتهم, المصنفين بالإدارة) correctly noted."
+    },
+    {
+      "id": "reg-59.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Government Body, on the absence of qualified-company lists for the subject, to qualify the available companies as stage one: right. No edge to reg-60 is correct, as the text cites none."
+    },
+    {
+      "id": "reg-59.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Second act under the same يجب, invite the accepted companies as stage two: right. Refers edge to reg-59.2 for الشركات المقبولة is apt."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-59 ¶2 puts both qualification and invitation on the Government Body, while reg-60 splits them between the Competent Department and the Committee and reg-62 gives the invitation to the Committee: same acts, different actors.",
+    "reg-59 ¶1 adds to law-5 ¶1 the Head's decision, the Committee's reasoned recommendation, 'a limited number' and classification with the Department, and drops law-5's 'previously qualified' route from ¶1 (it reappears only as the no-lists fallback in ¶2).",
+    "No provision says who prepares or updates the lists, how often, or how the Committee approves them; the lists are only described.",
+    "English: 'self-designated technicians' mistranslates المعينين بذواتهم (individually designated, qualifying all the listed persons); 'designated by the Department' renders المصنفين بالإدارة (classified with the Department); 'the Committee shall adopt it' turns a relative clause on the lists into a free-standing command."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "file": "reg-051.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-51.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تعين: duty of the Competent Department to refund document price and attachments to all buyers when cancellation precedes the opening date. Condition right; no period stated, correctly not invented. Right."
+    },
+    {
+      "id": "reg-51.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Follows the Arabic (لا يجوز الرد إلا لمن تقدم: a prohibition with a carve-out) over the English, which reads as a duty to refund bidders; the difference is noted. Condition and refers edge to reg-51.1 for 'the mentioned date' right."
+    },
+    {
+      "id": "reg-51.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition, two cancellation grounds with logic any (non-conformity with specifications or conditions; high prices). Functional exception to reg-51.2 is right, since both grounds presuppose opened bids. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1: the Arabic only forbids refunding non-bidders after the opening date; the English ('shall be refunded only to those who applied') implies a right of bidders to a refund. Whether bidders are entitled is unsettled.",
+    "No period is set for the refund in either case; 'high prices' is not tied to the estimated value."
+  ]
+}

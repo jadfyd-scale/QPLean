@@ -1,0 +1,66 @@
+{
+  "article": "law-33",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-33.1",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": {"other": "procurement employee"},
+      "statement": "Employees of a Government Body whose duties relate to the contracts that body makes must not have any direct or indirect interest in those contracts.",
+      "quote": "يُحظر على موظفي الجهة الحكومية، ممن يتولون مهام واختصاصات وظيفية تتعلق بالتعاقدات التي تجريها هذه الجهة، أن يكون لأي منهم مصلحة مباشرة أو غير مباشرة في تلك التعاقدات",
+      "conditions": [
+        {"quote": "ممن يتولون مهام واختصاصات وظيفية تتعلق بالتعاقدات التي تجريها هذه الجهة"}
+      ],
+      "note": "'Procurement employee' names the class in the condition: employees whose functions relate to the body's contracting, not all employees."
+    },
+    {
+      "id": "law-33.2",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": {"other": "procurement employee"},
+      "statement": "No such employee may be a partner of a tenderer or auction bidder, or its agent, a member of its board, or its employee.",
+      "quote": "كما لا يجوز لأي منهم أن يكون شريكاً لأحد المناقصين أو المزايدين أو وكيلاً عنه أو عضواً في مجلس إدارته أو موظفاً لديه",
+      "conditions": [
+        {"quote": "ممن يتولون مهام واختصاصات وظيفية تتعلق بالتعاقدات التي تجريها هذه الجهة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-33.1", "quote": "لأي منهم"}
+      ],
+      "note": "Unlike law-33.1, not limited to the body's own contracts: the bar covers any tenderer or auction bidder."
+    },
+    {
+      "id": "law-33.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "procurement employee"},
+      "statement": "Such employees must declare any interest of theirs that may conflict with the nature of their contracting functions.",
+      "quote": "ويجب عليهم في هذه الحالة التصريح بأي مصلحة لهم قد تتداخل مع طبيعة اختصاصاتهم المشار إليها",
+      "conditions": [
+        {"quote": "في هذه الحالة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-33.1", "quote": "اختصاصاتهم المشار إليها"}
+      ],
+      "note": "'In this case' has no clear antecedent: read as 'being employees with contracting functions'. Read literally, as the case of a prohibited interest, it would require declaring what may not exist. To whom, when and in what form the declaration is made is not said."
+    },
+    {
+      "id": "law-33.4",
+      "at": "¶2",
+      "kind": "exemption",
+      "actor": {"other": "procurement employee"},
+      "statement": "Where necessary, the body may buy books such employees have written, or assign them technical work related to the body's work, provided they take no part in the purchase or assignment procedure and the work is not within, or an extension of, their job functions.",
+      "quote": "ويُستثنى من ذلك، في حالة الضرورة، شراء الكتب التي من تأليفهم، أو تكليفهم بالقيام بأعمال فنية ذات صلة بالأعمال المصلحية",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في حالة الضرورة"},
+        {"quote": "على ألا يشاركوا بأي صورة من الصور في إجراءات الشراء أو التكليف"},
+        {"quote": "وألا يكون العمل المطلوب داخلاً ضمن الاختصاص الوظيفي للموظف أو يعتبر امتداداً له"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-33.1", "quote": "ويُستثنى من ذلك"}
+      ],
+      "note": "'يُستثنى من ذلك' is an exception word the checker does not flag. 'ذلك' is read as the bar on an interest in the body's contracts (law-33.1); whether it also lifts law-33.2 is not said. The last condition speaks of 'the required work', so it bites on the assignment of technical work, not the purchase of books. Who judges necessity is not said."
+    }
+  ]
+}

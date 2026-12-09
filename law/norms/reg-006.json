@@ -1,0 +1,114 @@
+{
+  "article": "reg-6",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-6.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Samples must be returned to the bidders whose bids were rejected within seven working days of the date of rejection.",
+      "quote": "يجب أن تُرد العينات لأصحاب العطاءات المرفوضة خلال سبعة أيام عمل من تاريخ الرفض",
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date of rejection of the bid",
+          "quote": "خلال سبعة أيام عمل من تاريخ الرفض"
+        }
+      ],
+      "note": "Passive (تُرد); the Competent Department, given the power over uncollected samples in the same paragraph and custody in ¶2, is taken as actor."
+    },
+    {
+      "id": "reg-6.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "If the rejected bidders do not collect their samples despite being notified, the Competent Department may destroy or donate them, as it sees fit.",
+      "quote": "جاز للإدارة المختصة إتلافها أو التبرع بها، وفقاً لما تراه مناسباً",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا لم يتسلموها"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "competentDept",
+          "quote": "رغم إخطارهم بذلك"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-6.1",
+          "quote": "فإذا لم يتسلموها"
+        }
+      ],
+      "note": "The notification is a precondition: the power arises only once the bidders have been notified and still not collected. No period is given between notification and destruction, nor the form of the notice. 'As it sees fit' (وفقاً لما تراه مناسباً) is discretion, not a reference."
+    },
+    {
+      "id": "reg-6.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Samples submitted by the contractor are kept by the Competent Department or the Requesting Department throughout the term of the contract.",
+      "quote": "وتُحفظ العينات المقدمة من المتعاقد معه، لدى الإدارة المختصة أو الإدارة الطالبة، طوال مدة سريان العقد",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "طوال مدة سريان العقد"
+        }
+      ],
+      "note": "Passive (تُحفظ); the text lets either the Competent Department or the Requesting Department hold them. The Competent Department is recorded as actor (the schema takes one); the Requesting Department is an alternative custodian. The period is the contract's term: no figure, and no start beyond the contract itself."
+    },
+    {
+      "id": "reg-6.4",
+      "at": "¶2",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The rules on returning rejected bidders' samples (return within seven working days; destruction or donation if not collected after notice) apply to the return of the contractor's samples.",
+      "quote": "وتسري بشأن رد تلك العينات ذات الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-6.1",
+          "quote": "الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-6.2",
+          "quote": "الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة"
+        }
+      ],
+      "note": "A renvoi: tells which rules apply, so scope. The seven working days of reg-6.1 run from the date of rejection, which has no counterpart for a contractor; the start of the period (end of the contract, presumably) is not stated."
+    },
+    {
+      "id": "reg-6.5",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "If the contractor's samples are damaged for any reason during the supply period, the Competent Department or the Requesting Department must keep part of the supplied and accepted items as substitute samples, to guide the receipt of the remaining items.",
+      "quote": "يتعين على الإدارة المختصة أو الإدارة الطالبة الاحتفاظ بجزء من الأصناف الموردة، والتي تم قبولها، كعينات بديلة للاسترشاد بها في استلام الأصناف المتبقية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "وفي حال تلف العينات المقدمة من المتعاقد لأي سبب من الأسباب"
+        },
+        {
+          "quote": "أثناء مدة التوريد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-6.3",
+          "quote": "العينات المقدمة من المتعاقد"
+        }
+      ],
+      "note": "The duty falls on either department (أو); the Competent Department is recorded as actor, as in reg-6.3. How much of the supply may be kept, and whether the contractor is paid for it, is not stated."
+    }
+  ]
+}

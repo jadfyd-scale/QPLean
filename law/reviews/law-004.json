@@ -1,0 +1,16 @@
+{
+  "file": "law-004.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-4.1",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "KIND: gate is right. Arts 4–8 do not oblige anyone to use a method when its case arises: law-2.2 makes the choice a يجوز for the Head, and an urgent case meets both Art. 6 and Art. 8, so a duty reading would oblige two methods at once. Nor are they definitions: except for Art. 6's three-provider rule and Art. 7's announcement, they say when a method is open, not what it is. They work as the limits on when law-2.2 is open for each method, and since that power is an exception to public tender, the cases are exhaustive: a gate. Condition (the Government Body cannot prepare detailed technical specifications) right; the purpose clause correctly kept out. Edges right (refers law-2.2; refers reg-56, though the Regulation's procedure runs Reg Arts 56–58). STATEMENT: The statement restates the literal يكون التعاقد بطريق … في الحالات, which reads as a mandatory rule (contract by two-stage tender whenever the case holds) — the duty reading the encoder rejects. It does not name the Head, does not say what is gated (law-2.2) and omits the exclusivity ('only') that makes it a gate. Fix: 'The Head may choose two-stage tender under law-2.2 only where the Government Body cannot prepare detailed technical specifications for the items, works or services; the method aims at the solutions that best meet its needs and follows the Regulation's controls and procedures.' (compare law-26.3, 'Items may be sold only in one of these cases')."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

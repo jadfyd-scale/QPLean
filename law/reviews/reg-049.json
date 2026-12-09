@@ -1,0 +1,60 @@
+{
+  "file": "reg-049.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-49.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Form total counts; other figures and the bidder's calculation errors disregarded: definition, right. Tension with ¶2 noted."
+    },
+    {
+      "id": "reg-49.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "لا يسمح له بإجراء أي تعديل read as a prohibition on the bidder after submission. Right."
+    },
+    {
+      "id": "reg-49.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Lower of form total and correct total counts after an arithmetic check; condition right; the functional exception to reg-49.1 is a fair reading. Right."
+    },
+    {
+      "id": "reg-49.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وجب استبعاد العطاء as a penalty on the bidder; >5% (moreThan) of the form total, correctly following the Arabic base. The exception is carried on reg-49.5. Right."
+    },
+    {
+      "id": "reg-49.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Committee, unanimity of members present, bidder's consent as a consent step, exception to reg-49.4 on إلا إذا. Right."
+    },
+    {
+      "id": "reg-49.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Words prevail over figures for the total: definition with condition. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 says the bidder's calculation errors are disregarded and the form total counts; ¶2 corrects them and takes the lower total. The two conflict on their face.",
+    "¶2 does not say whether the 5% is measured in either direction, or at which price a bid accepted by unanimity stands (presumably the lower total).",
+    "¶3 (words over figures) and ¶2 (lower of form and correct total) can point to different totals; the order in which they apply is not stated."
+  ]
+}

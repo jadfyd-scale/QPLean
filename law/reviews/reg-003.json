@@ -1,0 +1,60 @@
+{
+  "file": "reg-003.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-3.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يكون الطرح في حدود الاحتياجات الفعلية التي تُقدرها الجهة الحكومية: a duty on the Government Body; no edge to reg-2.2 is right, since the text makes no reference. Right."
+    },
+    {
+      "id": "reg-3.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Accurate and detailed technical specifications, drawn up by the Competent Department in coordination with the Requesting Department: actor and coordination step right."
+    },
+    {
+      "id": "reg-3.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُراعى read as 'take into account', correctly weaker than 'comply with'; Competent Department as actor (it draws up the specifications) is a stated inference. The 'words' refers edge to external standards is fine."
+    },
+    {
+      "id": "reg-3.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to include a maximum price limit, limited to projects requiring creative ideas. Treating ويكون الطرح بهذا الأسلوب في حالة المشاريع التي تتطلب أفكاراً إبداعية as a limiting condition is the most natural reading and the alternatives are recorded in the note. Competent Department as actor is a reasonable inference (impersonal يجوز تضمين). Right."
+    },
+    {
+      "id": "reg-3.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Competent Department, coordination with الإدارة (the Ministry's procurement department), not the Requesting Department: correctly distinguished from ¶1. ESG content right."
+    },
+    {
+      "id": "reg-3.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head by decision on the Competent Department's submission (عرض, recorded as proposal), 'in cases that require it' as condition. The refers edge to reg-3.2 rather than an exception is right: the text does not say the technical committee displaces the Competent Department."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-3 ¶2: ويكون الطرح بهذا الأسلوب في حالة المشاريع التي تتطلب أفكاراً إبداعية can be read as limiting the price-cap method to creative-idea projects or as mandating it there; the English 'shall be in the case of' leaves the same doubt. A ceiling price fits design competitions, but the limit to them should be stated as 'only'.",
+    "reg-3 ¶3: coordination is with الإدارة (the Ministry department), where ¶1 and ¶4 involve the Requesting Department and the Head; the English 'the department' in lower case loses the distinction.",
+    "reg-3 ¶4: the relationship between a specialised technical committee and the Competent Department's duty to draw up specifications (reg-3.2) is not stated (replace or assist), nor who judges that a case 'requires' one."
+  ]
+}

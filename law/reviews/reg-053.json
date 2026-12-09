@@ -1,0 +1,43 @@
+{
+  "file": "reg-053.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-53.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body; two alternative cases (repeated purchase; quantity not determinable in advance), logic any; استطلاع رأي correctly a consultation, not approval. Right."
+    },
+    {
+      "id": "reg-53.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تُبرم read as a duty on the Government Body restricting the methods to tender, practice or direct agreement; refers edge to the Department's controls (reg-53.4) right."
+    },
+    {
+      "id": "reg-53.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty that the framework contract fix prices for a specific period; period 'unstated' with no figure or start, correctly. Right."
+    },
+    {
+      "id": "reg-53.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's controls read as a duty, consistent with reg-81.11 and the guide's duty-vs-power test. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 does not say whether a practice or direct agreement used for a framework contract still needs its own grounds under the Law, and does not list limited or two-stage tenders.",
+    "Unlike reg-55 ¶5, the Department's controls here need no Minister's approval."
+  ]
+}

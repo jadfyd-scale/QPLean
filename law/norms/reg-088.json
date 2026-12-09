@@ -1,0 +1,180 @@
+{
+  "article": "reg-88",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-88.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Every auction bidder must pay a tender bond, under the tender-bond provisions and procedures that apply to public tenders.",
+      "quote": "يجب على كل مزايد أن يدفع تأميناً مؤقتاً",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-18.1",
+          "quote": "وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-18.3",
+          "quote": "وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-19.1",
+          "quote": "وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-19.2",
+          "quote": "وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-20.1",
+          "quote": "وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-20.2",
+          "quote": "وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة"
+        }
+      ],
+      "note": "مزايد (auction bidder) mapped to bidder. The reference imports the tender-bond regime: lodging (reg-18.1), exclusion for no bond (reg-18.3), form and validity (reg-19.1, 19.2), return (reg-20.1, 20.2). Its value is fixed by the Inspection and Valuation Committee (reg-87.2), not by the Competent Department as in reg-18.2. Whether the reg-18.4 exemptions carry over is not said."
+    },
+    {
+      "id": "reg-88.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "In a public auction, the bidder awarded the auction or part of it must pay in cash the advance on the price fixed in the announcement.",
+      "quote": "يلتزم المزايد الذي رست عليه المزايدة أو جزء منها بأن يدفع نقداً مقدم الثمن المحدد في الإعلان",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "وبالنسبة للمزايدة العلنية"
+        },
+        {
+          "quote": "الذي رست عليه المزايدة أو جزء منها"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the advance on the price, as fixed in the announcement",
+          "quote": "مقدم الثمن المحدد في الإعلان"
+        }
+      ],
+      "note": "The advance has no figure in the text: it is the one fixed in the announcement. The text does not say when it is due (presumably at the award). Non-payment falls under Law Art. 29 ¶2.3. Second reading: unit dropped, since the text does not say whether the advance is a sum or a percentage."
+    },
+    {
+      "id": "reg-88.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The awarded bidder must pay the rest of the sale value within at most 2 working days from the date of award.",
+      "quote": "على أن يقوم بسداد باقي قيمة البيع",
+      "conditions": [
+        {
+          "quote": "وبالنسبة للمزايدة العلنية"
+        }
+      ],
+      "periods": [
+        {
+          "n": 2,
+          "unit": "workingDays",
+          "bound": "atMost",
+          "from": "the date of award",
+          "quote": "خلال مدة لا تزيد على يومي عمل من تاريخ الترسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-88.2",
+          "quote": "باقي قيمة البيع"
+        }
+      ],
+      "note": "Split from reg-88.2: a second payment duty. 'Sale value' (قيمة البيع) fits sale auctions only; the text does not say how the price is paid in public lease auctions or in sealed-envelope auctions. Non-payment lets the Committee cancel and re-offer, or award to the next bidder (Law Art. 29 ¶2.3, ¶3); forfeiture of the bond is not stated here."
+    },
+    {
+      "id": "reg-88.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "In lease auctions, the bidder must pay a performance bond of at least 10% of the total contract value, under the conditions and provisions that apply to public tenders.",
+      "quote": "ويلتزم المزايد في مزايدات التأجير بدفع تأمين نهائي",
+      "conditions": [
+        {
+          "quote": "في مزايدات التأجير"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 10,
+          "unit": "percent",
+          "bound": "atLeast",
+          "of": "the total value of the contract",
+          "quote": "بما لا يقل عن (10%) عشرة في المائة من القيمة الإجمالية للعقد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-21.1",
+          "quote": "وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-21.2",
+          "quote": "وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-21.5",
+          "quote": "وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-22.1",
+          "quote": "وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة"
+        }
+      ],
+      "note": "Read as binding the bidder awarded the lease, though the text says only المزايد. The 10% floor matches the public-tender performance bond (reg-21.1); the reference also imports its form (reg-21.2), retention (reg-21.5) and the period for lodging it (reg-22.1)."
+    },
+    {
+      "id": "reg-88.5",
+      "at": "¶4",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "In contracts for the sale of items paid for by weight, where the full quantity sold cannot be fixed in advance, the performance bond is fixed as a percentage of the total value of the quantities expected to be collected during the contract term, at the prices the bidder offered.",
+      "quote": "يتم تحديد قيمة التأمين النهائي كنسبة من القيمة الإجمالية للكميات المتوقع استلامها خلال مدة العقد، ووفقاً للأسعار المقدمة من المزايد",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "وفي عقود بيع الأصناف التي تسدد قيمتها وفقاً لوزنها"
+        },
+        {
+          "quote": "ولا يمكن مسبقاً تحديد كامل الكمية المباعة منها"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "unit": "percent",
+          "of": "the total value of the quantities expected to be collected during the contract term, at the bidder's prices",
+          "quote": "كنسبة من القيمة الإجمالية للكميات المتوقع استلامها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-21.1",
+          "quote": "قيمة التأمين النهائي"
+        }
+      ],
+      "note": "Fixes the base of the bond, not its rate: the text gives no percentage. It presupposes a performance bond in sale contracts, which ¶3 requires only in lease auctions; the text does not say who fixes the rate."
+    }
+  ]
+}

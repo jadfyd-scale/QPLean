@@ -1,0 +1,59 @@
+{
+  "file": "reg-037.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-37.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تُقدم as a bidder duty; time set by the announcement as unstated bound: right."
+    },
+    {
+      "id": "reg-37.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Signature and use of the Government Body's bid form and bills of quantities: right; the Body's preparation of the form is presupposed, not commanded, as noted."
+    },
+    {
+      "id": "reg-37.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Closed envelopes marked with subject, number and deadline: right."
+    },
+    {
+      "id": "reg-37.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No indication of the bidder on the envelopes, as a prohibition: right (عليها = the envelopes)."
+    },
+    {
+      "id": "reg-37.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يتولى as a duty of the bidder or its delegate; the secretary's signature and recording as a precondition; functional refers to reg-38.1 for the place: right."
+    },
+    {
+      "id": "reg-37.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Secretary's implied duty to sign each envelope and record delivery date and time, split out: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Amended in 2022 yet still describes paper envelopes only; how ¶1–¶2 apply to electronic submission (reg-38 ¶2) is not stated.",
+    "Typo مرعد for موعد in ¶1."
+  ]
+}

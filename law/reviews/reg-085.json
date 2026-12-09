@@ -1,0 +1,60 @@
+{
+  "file": "reg-085.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-85.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power (للإدارة المختصة) in works contracts to retain up to 10% of total value; announcement in the tender conditions read as a condition, purpose (ضماناً لتنفيذه) correctly left out. Right."
+    },
+    {
+      "id": "reg-85.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Method of retention by deduction from each payment request: definition right; refers reg-85.1 right."
+    },
+    {
+      "id": "reg-85.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Amount held with the Government Body: right."
+    },
+    {
+      "id": "reg-85.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to return half automatically within 7 working days (not days) from issue of the preliminary completion certificate, after completion: right."
+    },
+    {
+      "id": "reg-85.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Other half kept until end of maintenance or warranty under the contract: right; the note on no stated time for returning it is good."
+    },
+    {
+      "id": "reg-85.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power on the contractor's request to release up to 50% of the kept half before the period ends, against an unconditional bank guarantee of the same value; functional exception to reg-85.5 right; 25% of the total correctly computed."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2: خلال سبعة أيام عمل can grammatically attach to إنجاز الأعمال (works to be done within 7 working days), and the English reads that way; the intended meaning is the return period. Worth clarifying.",
+    "No time is set for returning the second half once the maintenance or warranty period ends, and the text does not say expressly that it is returned.",
+    "Retention runs alongside the performance bond, which reg-21.5 also keeps until final performance including maintenance: double security on the same obligation with no stated relation."
+  ]
+}

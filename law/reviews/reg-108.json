@@ -1,0 +1,24 @@
+{
+  "file": "reg-108.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-108.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to set procedures and forms in coordination with Government Bodies: right."
+    },
+    {
+      "id": "reg-108.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Government Bodies' duty to follow them; purpose rightly not a condition: right."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

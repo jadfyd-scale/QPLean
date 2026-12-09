@@ -1,0 +1,52 @@
+{
+  "file": "reg-086.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-86.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Duty (تتولى) of the Competent Department, after the Head's approval, to supply the list to the Inspection and Valuation Committee: kind, statement, step right. Edges wrong: Art. 86 does not cite Law Art. 26; the functional edge uses the article key although law-26 is encoded and the committee is a specific norm. Fix: target law-26.5 (or drop the edge)."
+    },
+    {
+      "id": "reg-86.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to notify the Committee of the method before the announcement, after the basic value is fixed; refers to reg-87.5, reg-86.3, reg-86.4 right. Right."
+    },
+    {
+      "id": "reg-86.3",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contents of the public-auction announcement and the condition right. Actor wrong: the Competent Department notifies the Committee before the announcement (¶2), so the announcing body is the Committee (as for public tenders, reg-24.1), not the Competent Department. Fix: actor committee."
+    },
+    {
+      "id": "reg-86.4",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Sealed-envelope auctions announced in the same way as a public tender: substance right. Actor wrong as in reg-86.3: announcing in the public-tender manner puts it on the Committee (reg-24.1). Fix: actor committee. Edges wrong: reg-24 is encoded. Fix: refers reg-24.1 (and reg-24.2 for the controls), plus reg-25.1 if the contents rule is meant."
+    },
+    {
+      "id": "reg-86.5",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contents of the sealed-envelope announcement right; the note on missing time, place and delivery terms is good. Actor wrong as in reg-86.3. Fix: actor committee."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 offers only public and sealed-envelope auctions; practice and direct agreement allowed by Law Art. 26 ¶2 are not mentioned.",
+    "The sealed-envelope announcement (¶2.2) need not state time, place or delivery terms, unlike ¶2.1, unless the public-tender rules supply them.",
+    "The Competent Department must act 'after the basic value is fixed', but the basic value goes sealed to the Committee Chair (reg-87.6), so it can know only that it was fixed."
+  ]
+}

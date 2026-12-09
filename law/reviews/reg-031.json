@@ -1,0 +1,44 @@
+{
+  "file": "reg-031.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-31.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deeming provision (يُعتبر) as a definition; full list of matters acknowledged; refers 'words' to the contract and specifications. Right."
+    },
+    {
+      "id": "reg-31.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive duty to submit enquiries to the Competent Department within the enquiry period and before the bid deadline; both limits carried as unstated periods, functional edges to reg-25.9 and reg-25.8. Actor bidder is an inference, noted (anyone who obtained the documents). Right."
+    },
+    {
+      "id": "reg-31.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وعلى + verbal noun as a duty; هذا الموعد correctly resolved to the bid deadline. Right."
+    },
+    {
+      "id": "reg-31.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Notify the reply to the other holders of the documents. Extending 'before the end of this date' to the notification is a reading (it sits after الرد), disclosed in the note; defensible since both acts hang on one وعلى. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The article is captioned 'Enquiries' but ¶1 is the deemed acknowledgement of the bidder.",
+    "No minimum lead time between the reply (and its circulation) and the bid deadline, and no power to extend the deadline when a reply changes the tender.",
+    "The enquiry period has no minimum anywhere (Reg Art. 25 ¶1.7 only requires it to be announced)."
+  ]
+}

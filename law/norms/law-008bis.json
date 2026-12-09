@@ -1,0 +1,22 @@
+{
+  "article": "law-8bis",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-8bis.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The Law's provisions on the tender bond do not apply to practice or direct agreement.",
+      "quote": "لا تسري على الممارسة والاتفاق المباشر الأحكام المتعلقة بالتأمين المؤقت المنصوص عليها في هذا القانون",
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-13.1",
+          "quote": "لا تسري على الممارسة والاتفاق المباشر الأحكام المتعلقة بالتأمين المؤقت"
+        }
+      ],
+      "note": "Functional exception (no استثناء word) to the tender-bond duty (law-13.1), which law-2.4 would otherwise carry over. The tender-bond forfeiture (law-12.2) falls away with it; no edge drawn. Only the tender bond is disapplied, unlike law-7.4 for competitions, so the performance bond (law-13.2) still applies to practice and direct agreement (Reg Art. 21 ¶5 lets the Head exempt it before tendering)."
+    }
+  ]
+}

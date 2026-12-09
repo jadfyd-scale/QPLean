@@ -1,0 +1,26 @@
+{
+  "file": "law-034.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-34.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز لطرفي العقد … الاتفاق على تسويته عن طريق التحكيم، بموافقة الوزير، بناءً على عرض الرئيس: the act is a joint agreement with the private party, so permission with actor 'contract parties' is defensible and explained. Condition (a dispute arising out of the contract) and steps (Head's submission, then Minister's approval) right."
+    },
+    {
+      "id": "law-34.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "مع التزام كل طرف بالاستمرار في تنفيذ التزاماته الناشئة عن العقد: duty to continue performance, right; refers law-34.1 acceptable."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 34 speaks of a dispute that has arisen: whether an arbitration clause may be agreed at signature, and on what approval, is not addressed."
+  ]
+}

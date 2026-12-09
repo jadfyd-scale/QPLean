@@ -1,0 +1,138 @@
+{
+  "article": "law-10",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-10.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Tendering must be within the actual needs estimated by the Government Body, within the financial allocations made to it, and on the basis of precise and detailed technical specifications of the items, works or services required.",
+      "quote": "يكون الطرح في حدود الاحتياجات الفعلية التي تقدرها الجهة الحكومية، وفي حدود الاعتمادات المالية المخصصة لها، وعلى أساس مواصفات فنية دقيقة ومفصلة للأصناف أو مقاولات الأعمال أو الخدمات المطلوبة",
+      "note": "Present-tense command (يكون الطرح). The three limits (actual needs, financial allocations, precise specifications) are what the duty requires of every tender, not triggers, so they are in the operative words, not conditions (fix after second reading). Reg Art. 3 ¶1 restates ¶1 but omits the financial allocations."
+    },
+    {
+      "id": "law-10.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "Supply contracts and periodic service contracts may be concluded for a period exceeding the fiscal year, provided this does not increase the obligations in any following fiscal year above what is budgeted for the fiscal year in which the contract was made.",
+      "quote": "ويجوز إبرام عقود التوريدات والخدمات الدورية لمدة تجاوز السنة المالية",
+      "conditions": [
+        {
+          "quote": "بشرط ألا يترتب عليها زيادة الالتزامات في إحدى السنوات المالية التالية عما هو مقرر في السنة المالية التي تم فيها التعاقد"
+        }
+      ],
+      "periods": [
+        {
+          "n": 1,
+          "unit": "years",
+          "bound": "moreThan",
+          "quote": "لمدة تجاوز السنة المالية"
+        }
+      ],
+      "note": "Impersonal (يجوز إبرام); the Government Body, the contracting party, is taken as actor. The period is 'exceeding the fiscal year', recorded as more than one year; the text may mean running past the end of the current fiscal year rather than a duration over twelve months. No start is stated. Whether 'periodic' (الدورية) qualifies supplies as well as services is ambiguous; the English attaches it to services only."
+    },
+    {
+      "id": "law-10.3",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Regulation must set the rules and procedures for tendering, preparing the tender documents and submitting bids, by ordinary or electronic means, and for fixing the tender's estimated value.",
+      "quote": "وتُحدد اللائحة الضوابط والإجراءات المتعلقة بطرح المناقصة وإعداد وثائقها وتقديم العطاءات، سواء كان ذلك بالطرق العادية أو الإلكترونية، وكذلك المتعلقة بتحديد القيمة التقديرية للمناقصة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "lawiss-3.1",
+          "quote": "وتُحدد اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-24.1",
+          "quote": "بطرح المناقصة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-25.1",
+          "quote": "بطرح المناقصة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-4.1",
+          "quote": "وإعداد وثائقها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-5.1",
+          "quote": "وإعداد وثائقها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-7.1",
+          "quote": "وإعداد وثائقها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-8.2",
+          "quote": "وإعداد وثائقها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-8.5",
+          "quote": "وإعداد وثائقها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-9.1",
+          "quote": "وإعداد وثائقها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-27.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-28.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-29.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-30.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-32.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-37.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-38.1",
+          "quote": "وتقديم العطاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-38.3",
+          "quote": "سواء كان ذلك بالطرق العادية أو الإلكترونية"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-10.1",
+          "quote": "بتحديد القيمة التقديرية للمناقصة"
+        }
+      ],
+      "note": "A delegation to the Regulation, read as a duty of the Council of Ministers (lawiss-3.1, the text-stated target); no delegation kind exists. Map of the delegated matters, by chapeau or first norm: tendering reg-24.1 (announcement), reg-25.1 (its contents); tender documents reg-4.1 (specifications), reg-5.1 (samples), reg-7.1 (points evaluation), reg-8.2 and reg-8.5 (preparation and contents), reg-9.1 (language); bid submission reg-27.1, reg-28.1, reg-29.1, reg-30.1, reg-32.1, reg-37.1, reg-38.1; electronic means reg-38.3; estimated value reg-10.1. These reg-* refers edges are implementation links, not stated by the text, which names only 'the Regulation'."
+    }
+  ]
+}

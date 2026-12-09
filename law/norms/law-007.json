@@ -1,0 +1,85 @@
+{
+  "article": "law-7",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-7.1",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "head",
+      "statement": "The Head may choose competition under law-2.2 only for studies, designs, plans, models or other technical works needed for a particular project, under the Regulation's controls and procedures.",
+      "quote": "يكون التعاقد بطريق المسابقة",
+      "conditions": [
+        {
+          "quote": "بغرض إجراء دراسات أو إعداد تصاميم أو مخططات أو مجسمات وغير ذلك من الأعمال الفنية اللازمة لمشروع معين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-2.2",
+          "quote": "يكون التعاقد بطريق المسابقة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-65.1",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "Gate on law-2.2 for competition (see law-4.1). The case is defined by subject (studies, designs and other technical works for a given project), not by urgency."
+    },
+    {
+      "id": "law-7.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A competition must be conducted by public announcement.",
+      "quote": "عن طريق الإعلان",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-65.2",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "No actor named; the Committee is taken from Reg Art. 65 ¶2 (reg-65.2), which gives it the announcement of competitions."
+    },
+    {
+      "id": "law-7.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Before a competition is announced, the purposes, scope and specifications of the project must be determined.",
+      "quote": "على أن يسبق الإعلان عنها تحديد أغراض ونطاق ومواصفات المشروع",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-7.2",
+          "quote": "الإعلان عنها"
+        }
+      ],
+      "note": "No actor named; the Government Body whose project it is is taken. Reg Art. 65 ¶2.1 (reg-65.4) requires the announcement to state the project's purposes, scope and detailed specifications."
+    },
+    {
+      "id": "law-7.4",
+      "at": "¶2",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The Law's provisions on the tender bond and the performance bond do not apply to a competition.",
+      "quote": "ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي المنصوص عليها في هذا القانون",
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-13.1",
+          "quote": "ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي"
+        },
+        {
+          "kind": "exception",
+          "target": "law-13.2",
+          "quote": "ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي"
+        }
+      ],
+      "note": "Functional exception (no استثناء word) to the tender-bond duty (law-13.1) and the performance-bond duty (law-13.2), which law-2.4 would otherwise carry over to competitions. The bond forfeitures of law-12.2 and law-12.3 fall away with them, having no bond to bite on; no edge is drawn to them, since refers would misstate the relation. Only bond provisions 'in this Law' are named; the Regulation's bond chapter (Reg Arts. 18 to 23) implements them and presumably falls away with them. The English places this paragraph's text at the end of ¶1 and leaves ¶2 empty."
+    }
+  ]
+}

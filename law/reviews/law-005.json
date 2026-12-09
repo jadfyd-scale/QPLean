@@ -1,0 +1,37 @@
+{
+  "file": "law-005.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-5.1",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "KIND gate right. STATEMENT: The statement restates the literal يكون التعاقد بطريق … في الحالات, which reads as a mandatory rule (contract by limited tender whenever the case holds) — the duty reading the encoder rejects. It does not name the Head, does not say what is gated (law-2.2) and omits the exclusivity ('only') that makes it a gate. Fix: 'The Head may choose limited tender under law-2.2 only where the nature of the case requires participation to be restricted to particular, individually identified suppliers, contractors, service providers, consultants or technicians.' (compare law-26.3, 'Items may be sold only in one of these cases'). CONDITIONS: only the first condition (the nature of the case requires restriction to specific participants) fixes when the method is open. The second (من المقيدين في القوائم … أو ممن سبق تأهيلهم) and third (بشرط أن تتوافر فيهم الكفاءة الفنية والمالية وحسن السمعة) qualify who may be invited (فيهم = the participants), not the case. As gate conditions they would make the method's availability turn on an individual invitee's reputation. Fix: keep condition 1 on the gate; move conditions 2 and 3 to a separate norm (see missing). Edges right."
+    },
+    {
+      "id": "law-5.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Implied power of the Government Body to keep lists approved by the Committee: reasonable reading of the relative clause (prequalification is the alternative, so lists are not compulsory); approval step right."
+    },
+    {
+      "id": "law-5.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وتُحدد اللائحة …: delegation read as a duty of the Regulation's author, the Council of Ministers (consistent with law-13.3). Edges right; the qualification rules also include Reg Art. 61."
+    }
+  ],
+  "missing": [
+    "law-5 ¶1: eligibility of limited-tender participants. Duty (actor committee, which invites under Reg Art. 62): only participants who are entered on lists drawn up by the Government Body for the purpose and approved by the Committee, or who have been prequalified for the tender (any), and who have technical and financial competence and a good reputation (all), may be invited to a limited tender. Quotes: من المقيدين في القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة، أو ممن سبق تأهيلهم للاشتراك في المناقصة / بشرط أن تتوافر فيهم الكفاءة الفنية والمالية وحسن السمعة; refers law-5.2."
+  ],
+  "drafting": [
+    "The official English renders معينين بذواتهم (specific, individually identified) as 'self-designated technicians', which is wrong and attaches it to technicians only.",
+    "Reg Art. 59 ¶1 narrows the Law: participants must also be classified with the Department and be a limited number, and the prequalified alternative moves to ¶2 as a duty that applies only where no lists exist."
+  ]
+}

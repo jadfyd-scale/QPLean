@@ -1,0 +1,68 @@
+{
+  "file": "reg-087.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-87.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Inspection, valuation and rental value before offering: duty of the Inspection and Valuation Committee; refers law-26 right, since the text names Art. (26) of the Law."
+    },
+    {
+      "id": "reg-87.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Fixing the tender bond value split from the same تتولى: right; functional refers reg-88.1 fine."
+    },
+    {
+      "id": "reg-87.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Recommendations on feasibility and method: right."
+    },
+    {
+      "id": "reg-87.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Guidance factors as manner, not conditions: right. The Arabic lists them as alternatives (أو); the statement's 'and' is a gloss the note corrects."
+    },
+    {
+      "id": "reg-87.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Deeming the valuation the basic price: definition right. Edges wrong: the functional edge uses the article key law-26 though law-26 is encoded and the basic value is a specific norm. Fix: target law-26.4 (sale or rental at the basic value) and/or law-26.5."
+    },
+    {
+      "id": "reg-87.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Sealed transmission of the basic value to the Chair of the (Tenders and Auctions) Committee before the auction: right; the ambiguity of رئيس اللجنة / 'Head of the Committee' is well noted."
+    },
+    {
+      "id": "reg-87.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Notification to the Competent Department of bond value and recommendations: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 says ثمن أساسي and ¶3 says القيمة الأساسية for the same figure.",
+    "رئيس اللجنة (¶3) and the English 'Head of the Committee' can be misread as the Head (الرئيس).",
+    "For auctions the Inspection and Valuation Committee fixes the tender bond (¶1), while reg-88.1 applies the public-tender bond rules, under which the Competent Department fixes it (reg-18.2)."
+  ]
+}

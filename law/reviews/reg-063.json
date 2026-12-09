@@ -1,0 +1,38 @@
+{
+  "file": "reg-063.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-63.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head's power to choose practice on the Committee's reasoned recommendation: right. Two alternative cases, logic any, the second carrying both failed-tender limbs plus the urgent need that rules out retendering in one quote: right, and the scope ambiguity of وكانت هناك حاجة عاجلة is noted. The note's comparison with law-6.1 is correct."
+    },
+    {
+      "id": "reg-63.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز for an authority, so power; actor competentDept inferred from reg-8 ¶1 and stated. Refers edge to reg-8 is right with the article key: reg-8 is not encoded and the text names the article. Functional exception to reg-8 (its ¶1 'before tendering') is right and noted. English misreading of من الجهات المختصة correctly flagged."
+    },
+    {
+      "id": "reg-63.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competent Department's duty to submit all the approvals to the Committee when presenting its financial study: right. Small point outside the four fields: the period's `from` records a moment (عند, 'at the time of'), not a start; better as bound unstated with the event in the note, or no period at all."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 first case ('required in urgent cases') drops law-6's qualifier 'that cannot bear the tender procedure' (لا تحتمل إجراء المناقصة), so read literally it is wider than the Law.",
+    "'Unacceptable prices' (أسعار غير مقبولة) is not defined; and it is unclear whether the urgent-need requirement attaches to both failed-tender limbs or only the second.",
+    "¶2 relaxes reg-8 ¶1's 'before tendering' while saying the approvals are completed 'in accordance with Article 8' (طبقاً لنص المادة (8)): the cross-reference cuts both ways.",
+    "¶2 second sentence requires submitting the approvals (الموافقات) only; the licences (التراخيص) of the first sentence are not mentioned. 'Its financial study' is not defined for the practice.",
+    "English 'may be completed by the competent authorities' misreads من الجهات المختصة: the approvals are obtained from those bodies."
+  ]
+}

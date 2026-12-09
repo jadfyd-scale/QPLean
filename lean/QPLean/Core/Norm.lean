@@ -9,7 +9,8 @@ the layer `lean-canadian-law` calls the rules layer (its unit F6). We take its t
 what Qatari procurement law turns on.
 
 * **Kind.** Canada's seven kinds (duty, prohibition, permission, power, definition, penalty,
-  exemption), plus `scope`, `gate` and `saving`. Its pilot report asked for the last two.
+  exemption), plus `scope`, `gate` and `saving`. Its pilot report asked for the last two. And
+  `liability`, which the pilot's encoders asked for: who answers for a loss or a defect.
 * **Actor**, from a closed list that follows Article 1 of the Law and of the Regulation.
 * **Procedure.** The chain of acts the norm requires: a reasoned recommendation of the
   Committee, the approval of the Minister, a decision of the Head. Most of this law is such
@@ -44,6 +45,7 @@ inductive Kind where
   | penalty      -- the consequence of a breach: exclusion, forfeiture, a fine, a ban
   | gate         -- a condition on whether another provision operates at all
   | saving       -- another rule is left unaffected
+  | liability    -- who answers for a loss, a defect or a debt: يكون مسؤولاً، يتحمل
   deriving DecidableEq, Repr
 
 /-- Who a norm addresses or empowers. Terms defined in Article 1 come first. `instrument` is
@@ -95,12 +97,15 @@ structure Step where
 
 inductive TimeUnit where
   | workingDays | days | weeks | months | years | hours
+  | unstated      -- the text gives no unit («فور الانتهاء»)
   deriving DecidableEq, Repr
 
 inductive Bound where
   | within | atLeast | atMost | exactly | lessThan | moreThan
+  | unstated      -- the text gives a time or a sum without a figure; `n` / `value` is then 0
   deriving DecidableEq, Repr
 
+/-- A period. `from_` is empty when the text names no start. -/
 structure Period where
   n : Nat
   unit : TimeUnit
@@ -111,6 +116,7 @@ structure Period where
 
 inductive AmountUnit where
   | qar | percent | count
+  | unstated      -- a sum the text names without a figure or unit («كامل التعويض»)
   deriving DecidableEq, Repr
 
 structure Amount where
@@ -142,6 +148,30 @@ structure Edge where
   span : Span
   deriving Repr
 
+/-- What a vote rule governs: whether a meeting is valid (quorum), or how it decides. -/
+inductive VoteWhat where
+  | quorum | decision
+  deriving DecidableEq, Repr
+
+inductive VoteRule where
+  | majority | absoluteMajority | twoThirds | unanimity
+  deriving DecidableEq, Repr
+
+/-- Counted over the members present, or over all members. -/
+inductive VoteBase where
+  | present | members
+  deriving DecidableEq, Repr
+
+/-- A quorum or a decision rule, such as «بأغلبية أصوات الأعضاء الحاضرين». `chairCasts` is
+    set when the chair's side prevails on a tie. -/
+structure Vote where
+  what : VoteWhat
+  rule : VoteRule
+  of_ : VoteBase
+  chairCasts : Bool
+  span : Span
+  deriving Repr
+
 /-- How a norm's conditions combine: every one ("الضوابط التالية") or any one
     ("في الحالات الآتية"). -/
 inductive CondLogic where
@@ -161,11 +191,12 @@ structure Norm where
   periods : List Period
   amounts : List Amount
   edges : List Edge
+  votes : List Vote := []
   deriving Repr
 
 def Norm.spans (n : Norm) : List Span :=
   n.span :: n.conditions ++ n.steps.map (·.span) ++ n.periods.map (·.span) ++
-    n.amounts.map (·.span) ++ n.edges.map (·.span)
+    n.amounts.map (·.span) ++ n.edges.map (·.span) ++ n.votes.map (·.span)
 
 /-! ## Checks -/
 
@@ -229,12 +260,14 @@ structure MarkerWords where
   raghm : List Nat          -- الرغم، بالرغم
   lam : List Nat            -- لم
   ma : List Nat             -- ما، وما
+  ala : List Nat            -- ألا: after a "must" word it makes a prohibition (يجب ألا)
   deriving Repr
 
 /-- The marker word `w` makes, given the words around it. -/
 def MarkerWords.classify (M : MarkerWords) (prev w next : Nat) : Option Marker :=
   if M.may.contains w then (if M.neg.contains prev then some .mayNot else some .may)
-  else if M.must.contains w then (if M.neg.contains prev then none else some .must)
+  else if M.must.contains w then
+    (if M.neg.contains prev then none else if M.ala.contains next then some .mayNot else some .must)
   else if M.forbid.contains w then some .mayNot
   else if M.istithna.contains w && M.min.contains next then some .exception
   else if M.muraat.contains w && M.ma3.contains prev then some .subjectTo
@@ -253,7 +286,7 @@ def MarkerWords.scan (M : MarkerWords) (ws : List Nat) : List (Nat × Marker) :=
 def Marker.fitsKind : Marker → Kind → Bool
   | .may, k => [Kind.permission, .power, .exemption, .scope, .gate, .penalty, .definition].contains k
   | .mayNot, k => [Kind.prohibition, .exemption, .gate].contains k
-  | .must, k => [Kind.duty, .penalty, .gate, .definition].contains k
+  | .must, k => [Kind.duty, .penalty, .gate, .definition, .liability].contains k
   | _, _ => false
 
 def Marker.edgeKind : Marker → Option EdgeKind

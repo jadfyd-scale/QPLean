@@ -1,0 +1,19 @@
+{
+  "file": "reg-077.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-77.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Liability for defects appearing after final receipt, if the Body finds non-detection was due to fraud, a hidden defect or a manufacturing defect: kind, statement right; three causes as 'any' with the finding recorded as a decision step is a fair workaround for the nested all/any, and noted. Refers reg-76.5 right (though reg-76.5 covers items only)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No period after final receipt within which the defect must appear or be claimed (cf. the Civil Code decennial liability for buildings), and no statement of what the liability entails.",
+    "Final receipt for works and services, on which the article turns, is not defined anywhere in this Part (reg-76.5 covers items only)."
+  ]
+}

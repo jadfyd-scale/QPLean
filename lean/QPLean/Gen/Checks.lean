@@ -14,7 +14,7 @@ namespace QP.Gen
 open QP
 
 /-- The articles that carry norms, by position. Computed once; `encodedArts_eq` proves it. -/
-def encodedArts : List Nat := [5, 51, 67, 68, 69, 70, 71, 72, 73, 76, 79, 119, 128, 130, 131, 159]
+def encodedArts : List Nat := [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160]
 
 theorem encodedArts_eq : (encoded articles norms) = encodedArts := by decide +kernel
 
@@ -22,7 +22,7 @@ theorem encodedArts_eq : (encoded articles norms) = encodedArts := by decide +ke
 theorem article_count : (articles.length) = 161 := by decide +kernel
 
 /-- Provisions: paragraphs, items and definitions. -/
-theorem provision_count : (provisions.length) = 568 := by decide +kernel
+theorem provision_count : (provisions.length) = 567 := by decide +kernel
 
 /-- Every provision has its word ids. -/
 theorem words_cover : (words.length == provisions.length) = true := by decide +kernel
@@ -64,7 +64,7 @@ theorem ref_divergence : (refDivergence articles provisions refs) = [] := by dec
 theorem external_refs : (externalRefs refs) = [12, 66] := by decide +kernel
 
 /-- Norms: generated definitions plus encoded norms. -/
-theorem norm_count : (norms.length) = 96 := by decide +kernel
+theorem norm_count : (norms.length) = 789 := by decide +kernel
 
 /-- Every span lies inside a provision of the norm's own article. (Ids are unique because each norm is a Lean definition named after its id.) -/
 theorem norm_spans : (spanFaults provisions words norms) = [] := by decide +kernel
@@ -74,8 +74,8 @@ theorem norm_edges : (edgeFaults articles norms) = [] := by decide +kernel
 
 /-- The articles that carry norms (positions).
 
-    Law Art. 1; Reg Art. 1; Reg Art. 17; Reg Art. 18; Reg Art. 19; Reg Art. 20; Reg Art. 21; Reg Art. 22; Reg Art. 23; Reg Art. 26; Reg Art. 29; Reg Art. 69; Reg Art. 78; Reg Art. 80; Reg Art. 81; Reg Art. 108 bis -/
-theorem encoded_articles : (encodedArts) = [5, 51, 67, 68, 69, 70, 71, 72, 73, 76, 79, 119, 128, 130, 131, 159] := by decide +kernel
+    Law Art. 1 (issuance); Law Art. 2 (issuance); Law Art. 3 (issuance); Law Art. 4 (issuance); Law Art. 5 (issuance); Law Art. 1; Law Art. 2; Law Art. 3; Law Art. 4; Law Art. 5; Law Art. 6; Law Art. 7; Law Art. 8; Law Art. 8 bis; Law Art. 9; Law Art. 10; Law Art. 11; Law Art. 12; Law Art. 13; Law Art. 14; Law Art. 15; Law Art. 16; Law Art. 17; Law Art. 17 bis; Law Art. 18; Law Art. 19; Law Art. 20; Law Art. 21; Law Art. 22; Law Art. 23; Law Art. 24; Law Art. 25; Law Art. 26; Law Art. 27; Law Art. 28; Law Art. 29; Law Art. 30; Law Art. 31; Law Art. 32; Law Art. 33; Law Art. 34; Law Art. 35; Law Art. 36; Law Art. 36 bis; Law Art. 36 bis (1); Law Art. 36 bis (2); Law Art. 37; Law Art. 38; Reg Art. 1 (issuance); Reg Art. 2 (issuance); Reg Art. 3 (issuance); Reg Art. 1; Reg Art. 2; Reg Art. 3; Reg Art. 4; Reg Art. 5; Reg Art. 6; Reg Art. 7; Reg Art. 8; Reg Art. 9; Reg Art. 10; Reg Art. 11; Reg Art. 12; Reg Art. 13; Reg Art. 14; Reg Art. 15; Reg Art. 16; Reg Art. 17; Reg Art. 18; Reg Art. 19; Reg Art. 20; Reg Art. 21; Reg Art. 22; Reg Art. 23; Reg Art. 24; Reg Art. 25; Reg Art. 26; Reg Art. 27; Reg Art. 28; Reg Art. 29; Reg Art. 30; Reg Art. 31; Reg Art. 32; Reg Art. 33; Reg Art. 34; Reg Art. 35; Reg Art. 36; Reg Art. 37; Reg Art. 38; Reg Art. 39; Reg Art. 40; Reg Art. 41; Reg Art. 42; Reg Art. 43; Reg Art. 44; Reg Art. 45; Reg Art. 46; Reg Art. 47; Reg Art. 48; Reg Art. 49; Reg Art. 50; Reg Art. 51; Reg Art. 52; Reg Art. 53; Reg Art. 54; Reg Art. 55; Reg Art. 56; Reg Art. 57; Reg Art. 58; Reg Art. 59; Reg Art. 60; Reg Art. 61; Reg Art. 62; Reg Art. 63; Reg Art. 64; Reg Art. 65; Reg Art. 66; Reg Art. 67; Reg Art. 68; Reg Art. 69; Reg Art. 70; Reg Art. 71; Reg Art. 72; Reg Art. 73; Reg Art. 74; Reg Art. 75; Reg Art. 76; Reg Art. 77; Reg Art. 78; Reg Art. 79; Reg Art. 80; Reg Art. 81; Reg Art. 82; Reg Art. 83; Reg Art. 84; Reg Art. 85; Reg Art. 86; Reg Art. 87; Reg Art. 88; Reg Art. 89; Reg Art. 90; Reg Art. 91; Reg Art. 92; Reg Art. 93; Reg Art. 94; Reg Art. 95; Reg Art. 96; Reg Art. 97; Reg Art. 98; Reg Art. 99; Reg Art. 100; Reg Art. 101; Reg Art. 102; Reg Art. 103; Reg Art. 104; Reg Art. 105; Reg Art. 106; Reg Art. 107; Reg Art. 108; Reg Art. 108 bis; Reg Art. 108 bis (1) -/
+theorem encoded_articles : (encodedArts) = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160] := by decide +kernel
 
 /-- Provisions of encoded articles that no norm quotes. -/
 theorem coverage : (coverageFaults articles words norms) = [] := by decide +kernel
@@ -87,7 +87,7 @@ theorem markers : (markerFaults markerWords articles words norms) = [] := by dec
 theorem markers_total : (markersIn markerWords articles words (List.range articles.length)) = 263 := by decide +kernel
 
 /-- Of those, the ones in articles not yet encoded. -/
-theorem markers_left : (markersIn markerWords articles words ((List.range articles.length).filter fun i => !encodedArts.contains i)) = 227 := by decide +kernel
+theorem markers_left : (markersIn markerWords articles words ((List.range articles.length).filter fun i => !encodedArts.contains i)) = 0 := by decide +kernel
 
 /-- Precedence edges between norms that break the rank certificate. -/
 theorem precedence_rank : (rankFaults (precedence norms) precedenceRank) = [] := by decide +kernel

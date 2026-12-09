@@ -55,6 +55,7 @@ A norm:
 | `periods` | no | list of `{"n", "unit", "bound", "from", "quote"}` |
 | `amounts` | no | list of `{"value", "unit", "bound", "of", "quote"}` |
 | `edges` | no | list of `{"kind", "target", "quote"}`: relations to other norms or articles |
+| `votes` | no | list of `{"what", "rule", "of", "chair_casts", "quote"}`: a quorum or decision rule |
 | `note` | no | a reading choice, an ambiguity, an Arabic/English difference |
 | `occurrence` | no | in any quote object: which occurrence, if the words appear more than once in that provision |
 
@@ -77,6 +78,7 @@ a quote is not found.
 | `penalty` | the consequence of a breach: exclusion, forfeiture, a fine, a ban | يُستبعد…، يُصادر التأمين…، غرامة |
 | `gate` | a condition on whether another provision operates at all | لا تسري أحكام … إلا إذا… |
 | `saving` | another rule is expressly left unaffected | لا يخل ذلك بـ… |
+| `liability` | who answers for a loss, a defect, a debt or compensation | يكون مسؤولاً، يتحمل، يلتزم بالتعويض، بطريق التضامن |
 
 Choices that come up:
 - **Power or exemption?** If an authority must decide to relieve someone, it is a `power` (the
@@ -86,6 +88,13 @@ Choices that come up:
   act at all, it is a `power`.
 - **Definition or duty?** "The bid validity period is ninety days" fixes a period. That is a
   `definition`, actor `instrument`.
+- **Liability or duty?** "The contractor is liable for any defect" assigns who bears a loss:
+  `liability`. "The contractor must repair the defect" commands an act: `duty`. A sentence often
+  holds both; split them.
+- **Issuance articles** (`lawiss-*`, `regiss-*`): "the attached law applies" is `scope`; "any
+  provision contrary to it is repealed" is `scope` (what no longer applies), with a `notwithstanding`
+  edge only if the text says so; "the competent authorities shall implement it" is a `duty`;
+  "published in the Official Gazette, in force from …" is a `definition` (when it takes effect).
 
 ## Actors
 
@@ -118,6 +127,24 @@ recommendation first, approval last.
 - `from`: the event the period runs from, in English ("the day after notification of award").
 - `amounts.unit`: `qar`, `percent`, `count`. `of`: what it is an amount or percentage of.
 - Record each figure the norm turns on: 120 days, 5%, QAR 500,000.
+- **No figure.** When the text sets a time or a sum but gives no number («فور الانتهاء»، «في
+  أقرب وقت»، «المدة التي تحددها اللجنة»، «قيمة الأضرار»), use `"bound": "unstated"` and leave out
+  `n` (or `value`). Give `unit` only if the text states one; otherwise leave it out too.
+- **No start.** When the text names no event a period runs from, leave `from` out and say so in
+  `note`. Don't supply one from the context unless the context fixes it.
+
+## Votes
+
+For a quorum («يشترط لصحة اجتماعات اللجنة حضور أغلبية أعضائها») or a decision rule («تصدر اللجنة
+توصياتها بأغلبية أصوات الأعضاء الحاضرين»):
+
+- `what`: `quorum` or `decision`;
+- `rule`: `majority`, `absoluteMajority`, `twoThirds`, `unanimity`;
+- `of`: `present` (الأعضاء الحاضرين) or `members` (all members, أعضائها);
+- `chair_casts`: `true` when, on a tie, the chair's side prevails («يرجح الجانب الذي منه الرئيس»).
+
+Put the vote on the norm that it governs (the quorum is a `gate`; the decision rule sits on the
+Committee's power or duty to recommend). Quote the words of the rule.
 
 ## Edges
 
@@ -132,7 +159,9 @@ recommendation first, approval last.
 
 `target` is one of:
 - a norm id (`reg-18.1`), when the target is a norm you are encoding or already encoded;
-- an article key (`reg-69`, `law-12`), when it names an article that is not encoded yet;
+- an article key (`reg-69`, `law-12`), when the text names a whole article («المادة السابقة»،
+  «حكم المادة (32)») or the article is not encoded yet. Where the text means one provision of an
+  encoded article, name that norm instead;
 - `"words"`, when it names something that is not a provision ("the validity of the bid", "the
   context").
 
@@ -147,8 +176,8 @@ relieves. Quote the words that relieve, and say so in `note`.
    يلتزم، لا يجوز، يحظر, and each استثناءً من، مع مراعاة، مع عدم الإخلال، بالرغم، ما لم, must fall
    inside one of two things:
    - the `quote` of a norm of a fitting kind (يجوز → permission, power, exemption, scope, gate,
-     penalty, definition; لا يجوز → prohibition, exemption, gate; يجب → duty, penalty, gate,
-     definition);
+     penalty, definition; لا يجوز and يجب ألا → prohibition, exemption, gate; يجب → duty,
+     penalty, gate, definition, liability);
    - the `quote` of an edge of the matching kind.
 
    So quote the modal verb, and give each override phrase its edge.

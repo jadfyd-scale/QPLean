@@ -1,0 +1,60 @@
+{
+  "file": "law-038.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-38.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تختص لجنة فض المنازعات بالفصل بقرار مسبب، على وجه الاستعجال: competence → power, reasoned decision step, urgency as an unstated period, the two limits (pre-contract; arising from the Law and Regulation) as conditions, logic all. Refers law-37.1 right."
+    },
+    {
+      "id": "law-38.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وللجنة إيقاف إجراءات المناقصة لحين البت في التظلم: power, refers law-38.1: right; the grievance/dispute and tender/other-procedures mismatch is noted."
+    },
+    {
+      "id": "law-38.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وتكون القرارات الصادرة من لجنة فض المنازعات واجبة النفاذ: legal effect fixed by the text, definition: right."
+    },
+    {
+      "id": "law-38.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ولذوي الشأن الطعن … أمام الدائرة الإدارية المختصة بمحكمة الاستئناف: permission of the parties concerned, refers law-38.1: right."
+    },
+    {
+      "id": "law-38.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ولا يترتب على الطعن وقف تنفيذ القرار: definition, refers law-38.3, unless law-38.6 for ما لم تقرر الدائرة المختصة غير ذلك: right."
+    },
+    {
+      "id": "law-38.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Implied power of the Court of Appeal chamber to suspend enforcement, from the ما لم clause: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 38 ¶1 speaks of 'grievance' (التظلم) and 'tender' procedures where the competence is over all pre-contract 'disputes' (auctions, practices, direct agreements too).",
+    "No time limit is set for the Committee ('urgently') or for the challenge before the Court of Appeal.",
+    "The Regulation's grievance route to the Head (Reg Art. 52, 2022) is not reconciled with the 2024 Disputes Settlement Committee."
+  ]
+}

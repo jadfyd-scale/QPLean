@@ -1,0 +1,31 @@
+{
+  "article": "law-31",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-31.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "Government Bodies may contract with one another without following the procedures of this Law and the Regulation, without prejudice to the principle of value for money.",
+      "quote": "يجوز للجهات الحكومية التعاقد فيما بينها دون التقيد بالإجراءات المنصوص عليها في هذا القانون واللائحة",
+      "edges": [
+        {"kind": "withoutPrejudice", "target": "law-1.def11", "quote": "مع عدم الإخلال بمبدأ القيمة مقابل الثمن"},
+        {"kind": "exception", "target": "words", "quote": "دون التقيد بالإجراءات المنصوص عليها في هذا القانون واللائحة"}
+      ],
+      "note": "Value for money is defined (Law Art. 1, def. 11) as a balancing made by the Committee; here it binds contracts made outside the Committee's procedures, and who makes the balancing is not said. The exception edge is functional and targets 'words': it relieves of the Law's and Regulation's procedures as a whole."
+    },
+    {
+      "id": "law-31.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "Government Bodies may also act for one another in procuring their needs, with the approval of the Head of each body.",
+      "quote": "كما يجوز لها أن تنوب عن بعضها في تدبير احتياجاتها",
+      "steps": [
+        {"kind": "approval", "by": "head", "quote": "وذلك بموافقة الرئيس في كل جهة"}
+      ],
+      "note": "'The Head in each body' is read as the Heads of both the acting and the represented body. Whether the acting body is freed from the Law's procedures (as in ¶1) or must follow them when buying from third parties is not said."
+    }
+  ]
+}

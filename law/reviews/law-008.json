@@ -1,0 +1,19 @@
+{
+  "file": "law-008.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-8.1",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "KIND gate right. Conditions right: two alternatives (any): an emergency or urgent case that cannot bear either a tender or a practice; or the nature and particularity of what is required. Edges right (refers law-1, not encoded; reg-66). STATEMENT: The statement restates the literal يكون التعاقد بطريق … في الحالات, which reads as a mandatory rule (contract by direct agreement whenever the case holds) — the duty reading the encoder rejects. It does not name the Head, does not say what is gated (law-2.2) and omits the exclusivity ('only') that makes it a gate. Fix: 'The Head may choose direct agreement under law-2.2, with a single supplier, contractor, consultant or service provider for specified items, works or services, only in emergency or urgent cases that cannot bear tender or practice procedures, or because of the nature and particularity of what is required.' (compare law-26.3, 'Items may be sold only in one of these cases')."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Reg Art. 66 ¶1.1 and ¶1.2 list emergency and urgent cases without the Law's 'cannot bear tender or practice' qualifier, widening direct agreement beyond Law Art. 8.",
+    "Law Art. 1 defines an emergency case as one that 'cannot be dealt with by the normal tender procedures', so Art. 8's qualifier repeats the definition for emergencies but adds a real limit for urgent cases."
+  ]
+}

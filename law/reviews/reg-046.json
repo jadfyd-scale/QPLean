@@ -1,0 +1,18 @@
+{
+  "file": "reg-046.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-46.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee named; duty to publish the awarded bidder's prices after approval of its award recommendation; refers to reg-47.2. Not naming the approver is correct, since the text does not. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Reg Art. 46 charges the Committee with an announcement on the unified website while Law Art. 35 charges the Government Body with announcing award decisions there; two actors, and no period in the Regulation."
+  ]
+}

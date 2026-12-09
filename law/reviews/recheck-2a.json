@@ -1,0 +1,414 @@
+{
+ "file": [
+  "reg-002.json",
+  "reg-010.json",
+  "reg-013.json",
+  "reg-024.json",
+  "reg-025.json",
+  "reg-028.json",
+  "reg-032.json",
+  "reg-038.json",
+  "reg-039.json",
+  "reg-040.json",
+  "reg-045.json",
+  "reg-047.json",
+  "reg-050.json",
+  "reg-055.json",
+  "reg-060.json",
+  "reg-061.json",
+  "law-004.json",
+  "law-005.json",
+  "law-006.json",
+  "law-007.json",
+  "law-008.json",
+  "law-008bis.json",
+  "law-009.json",
+  "law-010.json",
+  "law-017bis.json",
+  "law-018.json",
+  "law-021.json",
+  "law-024.json",
+  "law-027.json"
+ ],
+ "reviewer": "claude, re-read after fix cycle",
+ "norms": [
+  {
+   "id": "reg-2.5",
+   "file": "reg-002.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وفي جميع الأحوال، يجب ألا يكون التعاقد بقصد استنفاد الاعتمادات: a negative command, now a prohibition as the review asked. Government Body as the one bound, 'in all cases' and the intent test (بقصد) right; no conditions or edges in the text."
+  },
+  {
+   "id": "reg-10.2",
+   "file": "reg-010.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "على أن تكون مماثلة لأسعار السوق عند الطرح: mandatory proviso on reg-10.1, duty of the Requesting Department; refers reg-10.1 right. The review objected to the subjectTo edge for مع مراعاة جميع العناصر المؤثرة; the fix keeps it because the guide requires every مع مراعاة to carry a subjectTo edge, the target is 'words' (no precedence over any norm), and the note records that the phrase is a manner of setting the value. Under the guide as written that is right; the checker gap is a tooling point, not an encoding error."
+  },
+  {
+   "id": "reg-13.20",
+   "file": "reg-013.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وللجنة أن تشكل من بين أعضائها لجنة فرعية أو أكثر: power. The purposes (لفض مظاريف العطاءات / لدراسة أي من المسائل) are now in the statement, not conditions, as the review asked. The observers' proviso is reg-13.21 (checked); refers 'words' for وفقاً للإجراءات المنصوص عليها في هذه اللائحة right."
+  },
+  {
+   "id": "reg-24.2",
+   "file": "reg-024.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وفقاً للضوابط التي تحددها الإدارة: the Department's charge to set the announcement controls. The review accepted power; the fix moved it to duty under the project convention for «الضوابط التي تحددها الإدارة» (the announcement under reg-24.1 cannot run without them, so only content is left to the Department). That fits the guide's duty-or-power test and is not an over-correction; noted."
+  },
+  {
+   "id": "reg-25.14",
+   "file": "reg-025.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "النص على حق الجهة الحكومية … بعد موافقة اللجنة … في زيادة أو خفض المقادير: duty on the announcement, right. Edges now cover the Law (law-18.1) and the Regulation's variation norms reg-81.1, reg-81.4, reg-81.5, as the review asked; all checked and fitting. reg-81.3 (adjustment during warranty) and reg-81.8 (spare parts) could also be listed, but the functional map is noted as such and is adequate."
+  },
+  {
+   "id": "reg-28.9",
+   "file": "reg-028.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يجب أن يحتوي العطاء المالي على نموذج العطاء المالي مشتملاً على السعر الإجمالي بالأرقام والحروف: duty of the bidder. ومع مراعاة حكم المادة (32) names Art. 32 as a whole, so subjectTo the article key reg-32 is right (one of the two fixes the review offered; the checker accepts article keys)."
+  },
+  {
+   "id": "reg-32.6",
+   "file": "reg-032.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "على أن يتم معادلتها بالعملة المحلية: duty, Committee as an inferred actor (noted). Conditions now non-Qatari company AND prices written in foreign currency (all), as the review asked; refers reg-32.5 (the permission to price in foreign currency, checked) and 'words' for the Central Bank rate at envelope opening right."
+  },
+  {
+   "id": "reg-38.4",
+   "file": "reg-038.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وفقاً للضوابط والإجراءات التي تحددها الإدارة: the Department sets the e-receipt and e-opening controls. Moved from power to duty under the project convention (cf. reg-24.2); defensible by the guide's test, since reg-38.3's electronic route depends on them. Statement and absence of edges right."
+  },
+  {
+   "id": "reg-39.2",
+   "file": "reg-039.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وعلى اللجنة اتخاذ الإجراءات التالية وفقاً لترتيبها: duty to take the ¶1.1–¶1.9 actions in order. The added subjectTo reg-38.3 for مع مراعاة طبيعة العطاءات المقدمة إلكترونياً (heading all of ¶1) is right and matches reg-39.1."
+  },
+  {
+   "id": "reg-40.5",
+   "file": "reg-040.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "واستثناءً من ذلك، يجوز للجنة فض المظروفين الفني والمالي في جلسة واحدة: power, single bid OR public interest (any), unanimity of members present. Exception edges now to both reg-40.1 (technical first) and reg-40.2 (financial only for technically accepted), as asked; both checked."
+  },
+  {
+   "id": "reg-40.8",
+   "file": "reg-040.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ويجوز بإجماع أراء أعضاء اللجنة الحاضرين فتح جميع العطاءات الفنية والمالية: ungrounded power by unanimity of members present. Functional exception edges to reg-40.1 and reg-40.2 right (financial bids opened before technical acceptance); the note records the functional basis."
+  },
+  {
+   "id": "reg-45.1",
+   "file": "reg-045.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "تُعلن القرارات المتعلقة بقبول أو ترسية العطاءات أو إلغاء المناقصة على الموقع الإلكتروني الموحد: duty. Actor now govBody, taken from law-35.1 (checked: the Government Body announces these final decisions within two working days), as the review asked; the note records the passive voice and the differences from Law Art. 35. No edge stated by the text."
+  },
+  {
+   "id": "reg-47.4",
+   "file": "reg-047.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ويجوز للجنة، بإجماع آراء أعضائها الحاضرين، أن توصي بإرساء المناقصة على العطاء الأعلى في السعر مباشرة: power. Statement now reads مباشرة as qualifying الأعلى في السعر ('the bid immediately higher in price'), as the review asked, with the other reading kept in the note. Two cases (any), reasoned recommendation, unanimity of present members, functional exception to reg-47.3 (the lowest-price default) right."
+  },
+  {
+   "id": "reg-50.3",
+   "file": "reg-050.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "فللجنة أن تطلب تفاصيل قيمة السعر الإفرادي لهذا البند: power. Conditions now works contracts + the bidder's silence on an item's price + the «متضمناً» marking (all), as the review asked; exception to reg-50.2 (the exclusion power, checked) right."
+  },
+  {
+   "id": "reg-50.4",
+   "file": "reg-050.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وفي جميع الأحوال، لا يجوز تعديل السعر الإجمالي بالزيادة: prohibition, Committee as actor for the impersonal form (noted). 'In all cases' now refers to reg-50.1, reg-50.2 and reg-50.3, spanning items and works tenders as the review asked."
+  },
+  {
+   "id": "reg-55.3",
+   "file": "reg-055.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ويجوز بموافقة الرئيس في كل جهة، أن تنوب إحدى الجهات الحكومية عن جهات حكومية أخرى، بناءً على اقتراح الإدارة: power, proposal then each Head's approval. Functional refers now targets law-31.2 (bodies acting for one another with each Head's approval, checked), as asked."
+  },
+  {
+   "id": "reg-55.5",
+   "file": "reg-055.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ويكون للإدارة المختصة … الشراء بشكل مباشر … دون العرض على اللجنة: power, funds condition, coordination step, refers reg-55.3/55.4 right. Functional exception now targets reg-11.2 (the Committee conducts tenders … and direct agreements, checked), as asked."
+  },
+  {
+   "id": "reg-60.1",
+   "file": "reg-060.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون تأهيل الشركات للتقدم للمناقصة المحدودة، وفقاً للإجراءات التالية: chapeau duty, Government Body from reg-59.2. The 'words' edge is dropped, as for reg-25.1, one of the review's two fixes; the note maps ¶1.1–¶1.4 to reg-60.2–reg-60.13."
+  },
+  {
+   "id": "reg-61.1",
+   "file": "reg-061.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يجب أن تشتمل وثائق التأهيل على البيانات والمعلومات الخاصة بالشركات الراغبة في التأهيل: chapeau duty with no conditions now, items split out as the review asked. Actor 'qualification applicant' with the alternative (Government Body forms) recorded in the note. Minor: reg-61.2 is ¶1.6 and so out of text order, as the review itself proposed."
+  },
+  {
+   "id": "reg-61.3",
+   "file": "reg-061.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "الخبرة الفنية في الأعمال موضوع المناقصة: content item as its own duty, refers the chapeau reg-61.1. Right."
+  },
+  {
+   "id": "reg-61.4",
+   "file": "reg-061.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "الكادر الفني والإداري: content item as its own duty, refers reg-61.1. Right."
+  },
+  {
+   "id": "reg-61.5",
+   "file": "reg-061.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "قيمة المشروعات التي سبق للشركة تنفيذها: content item as its own duty, refers reg-61.1; the note that no look-back period is fixed is right."
+  },
+  {
+   "id": "reg-61.6",
+   "file": "reg-061.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "رخص مزاولة الأعمال الفنية ذات الطبيعة التخصصية: content item as its own duty, refers reg-61.1. Right."
+  },
+  {
+   "id": "reg-61.7",
+   "file": "reg-061.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "المقدرة المالية من خلال ميزانية مدققة: content item as its own duty, refers reg-61.1; ميزانية مدققة as audited balance sheet (English 'budget' a mistranslation) right."
+  },
+  {
+   "id": "law-4.1",
+   "file": "law-004.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون التعاقد بطريق المناقصة على مرحلتين في الحالات التي يتعذر فيها … إعداد مواصفات فنية مفصلة: gate on law-2.2. Statement now names the Head, the gated power and the exclusivity ('only'), as asked. Condition right, purpose kept out. Refers law-2.2 and reg-56.1 (the Head's decision on a reasoned recommendation, checked) right."
+  },
+  {
+   "id": "law-5.1",
+   "file": "law-005.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون التعاقد بطريق المناقصة المحدودة في الحالات التي تتطلب طبيعتها قصر الاشتراك …: gate on law-2.2 with only the nature-of-the-case condition now; the statement names the Head, the gated power and 'only', and points to law-5.4 for eligibility. Both review points answered."
+  },
+  {
+   "id": "law-5.4",
+   "file": "law-005.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "New norm from the review's missing list: who may be invited (listed by the Government Body and approved by the Committee, OR prequalified; AND competent and reputable). Duty of the Committee, which invites under reg-62.1. The disjunction quoted whole inside logic 'all' is the honest workaround for flat logic and is noted. Refers law-5.2 (the lists, checked) and reg-62.1 right. No over-reach beyond what the review set out and the text supports."
+  },
+  {
+   "id": "law-6.1",
+   "file": "law-006.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون التعاقد بطريق الممارسة في الحالات العاجلة التي لا تحتمل إجراء المناقصة: gate on law-2.2, statement fixed (Head, law-2.2, 'only'). Condition right. Refers law-2.2, law-1.def13 (the generated definition of الحالة العاجلة, verified as def 13) and reg-63.1 right."
+  },
+  {
+   "id": "law-7.1",
+   "file": "law-007.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون التعاقد بطريق المسابقة … بغرض إجراء دراسات أو إعداد تصاميم …: gate on law-2.2, statement fixed as asked. Subject-matter condition right; the announcement and the prior definition of the project are law-7.2/7.3. Refers law-2.2 and reg-65.1 right."
+  },
+  {
+   "id": "law-7.4",
+   "file": "law-007.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي: scope. Exception edges now to law-13.1 (tender bond) and law-13.2 (performance bond), as asked; both checked. No refers to law-12.2/12.3, with a reason in the note; the review made that optional."
+  },
+  {
+   "id": "law-8.1",
+   "file": "law-008.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون التعاقد بطريق الاتفاق المباشر …: gate on law-2.2, statement fixed (Head, 'only', both cases). Conditions (any) right. Refers law-1.def12 and law-1.def13 (emergency and urgent case, both generated definitions) and reg-66.1 right."
+  },
+  {
+   "id": "law-8bis.1",
+   "file": "law-008bis.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "لا تسري على الممارسة والاتفاق المباشر الأحكام المتعلقة بالتأمين المؤقت: scope. Exception now targets law-13.1, as asked; the note rightly keeps the performance bond (law-13.2) applying."
+  },
+  {
+   "id": "law-9.7",
+   "file": "law-009.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وتُحدد اللائحة الاختصاصات الأخرى للجنة … وضوابط العضوية فيها: delegation as a duty of the Council of Ministers, refers lawiss-3.1. The implementation map now adds reg-14.1 (minutes), reg-16.1 (confidentiality), reg-15.1 and reg-15.5 (conflict of interest; no one both sits and approves), as asked; all checked, noted as not text-stated."
+  },
+  {
+   "id": "law-10.1",
+   "file": "law-010.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يكون الطرح في حدود الاحتياجات الفعلية … وفي حدود الاعتمادات … وعلى أساس مواصفات فنية دقيقة ومفصلة: duty of the Government Body. The three limits are now the operative words (whole ¶1 quoted), not conditions, as asked."
+  },
+  {
+   "id": "law-10.3",
+   "file": "law-010.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "وتُحدد اللائحة الضوابط والإجراءات المتعلقة بطرح المناقصة وإعداد وثائقها وتقديم العطاءات …: delegation duty, refers lawiss-3.1. The map now covers tender documents (reg-4.1, 5.1, 7.1, 8.2, 8.5, 9.1), bid submission (reg-27.1–38.1), electronic means (reg-38.3) and estimated value (reg-10.1), as asked; targets checked."
+  },
+  {
+   "id": "law-17bis.1",
+   "file": "law-017bis.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "لكل صاحب عطاء الحق في التظلم من قرار الترسية، أمام لجنة فض المنازعات: permission, 5 working days from the day after announcement. Refers now law-37.1 (establishment of the Disputes Settlement Committee), as asked."
+  },
+  {
+   "id": "law-17bis.3",
+   "file": "law-017bis.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ولا يجوز للإدارة المختصة استكمال إجراءات الترسية: prohibition without conditions now; the release events moved to law-17bis.6 with an exception edge back, the review's second fix. Note on the silent cases right."
+  },
+  {
+   "id": "law-17bis.6",
+   "file": "law-017bis.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "إلا بعد انتهاء هذه المدة دون تظلم، أو صدور قرار من لجنة فض المنازعات بصحة قرار الترسية: power of the Competent Department implied by لا … إلا (as law-16). Conditions (any), exception to law-17bis.3, refers law-17bis.1 (the period) and law-17bis.2 (the DSC decision) right. Not an over-correction: it is the structure the review proposed."
+  },
+  {
+   "id": "law-18.1",
+   "file": "law-018.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "للرئيس بناء على توصية اللجنة، ووفقاً لمقتضيات المصلحة العامة، تعديل كميات أو حجم العقود: power. 'وفقًا للضوابط وفي الحدود التي تبينها اللائحة' now refers reg-81.1–81.5 and reg-82.1/82.2, as asked; checked. reg-81.6–81.11 are further controls that could be listed, but the set matches the review's fix and the note."
+  },
+  {
+   "id": "law-21.3",
+   "file": "law-021.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "على أن توقع عليه غرامة عن مدة التأخير: penalty on the contractor, conditional on the extension. Refers now reg-80.3, reg-80.4, reg-80.5 (fine per day up to 10%, per-item rate, no warning or proof of damage), and amounts bound 'unstated' added, both as asked."
+  },
+  {
+   "id": "law-24.6",
+   "file": "law-024.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "ويجوز بموافقة الوزير، بناءً على اقتراح الإدارة، إيقاف التعامل … في كافة الجهات الحكومية: power, any-logic over ¶4.1/¶4.2. The ¶4.1 edge now targets law-12.4 (suspension of the withdrawing bidder, the specific norm, rather than the article key the review gave), plus law-11.3/11.4; note corrected. Right."
+  },
+  {
+   "id": "law-27.1",
+   "file": "law-027.json",
+   "kind": "right",
+   "statement": "right",
+   "conditions": "right",
+   "edges": "right",
+   "comment": "يجب على من ترسو عليه المزايدة، أن يقوم بدفع قيمة الأصناف كاملة أو قيمة القسط المستحق: duty of the auction winner. Refers now reg-88.2, reg-88.3 (public auction advance and balance in 2 working days) and reg-92.1 (sealed-envelope, 7 working days); note corrected, as asked."
+  }
+ ]
+}

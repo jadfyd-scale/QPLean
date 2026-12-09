@@ -1,0 +1,204 @@
+{
+  "article": "law-21",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-21.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must perform the contract by the date fixed for it.",
+      "quote": "يجب على المتعاقد تنفيذ العقد في الميعاد المحدد له",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "في الميعاد المحدد له"
+        }
+      ],
+      "note": "The date is the contract's own; the Law states no figure and no start. Restated in Reg Art. 80 ¶1 (reg-80.1)."
+    },
+    {
+      "id": "law-21.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "If the contractor is late, the Government Body may, for reasons of public interest, give it an additional period to complete performance.",
+      "quote": "جاز للجهة الحكومية لدواعي المصلحة العامة إعطاؤه مهلة إضافية لإتمام التنفيذ",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر عن ذلك"
+        },
+        {
+          "quote": "لدواعي المصلحة العامة"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "مهلة إضافية لإتمام التنفيذ"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-21.1",
+          "quote": "تأخر عن ذلك"
+        }
+      ],
+      "note": "No length or cap for the additional period, in the Law or in Reg Art. 80 (reg-80.2). Granting it is discretionary; without it, Art. 22 (rescission or execution at the contractor's expense) is the remedy for the breach."
+    },
+    {
+      "id": "law-21.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "Where an additional period is given, a fine for the period of delay must be imposed on the contractor, under the controls, bases and rates the Regulation sets.",
+      "quote": "على أن توقع عليه غرامة عن مدة التأخير",
+      "conditions": [
+        {
+          "quote": "إعطاؤه مهلة إضافية لإتمام التنفيذ"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-21.2",
+          "quote": "إعطاؤه مهلة إضافية"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-80.3",
+          "quote": "وفقاً للضوابط والأسس والنسب التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-80.4",
+          "quote": "وفقاً للضوابط والأسس والنسب التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-80.5",
+          "quote": "وفقاً للضوابط والأسس والنسب التي تحددها اللائحة"
+        }
+      ],
+      "note": "على أن makes the fine a term of the extension: the body that extends must fine (the Government Body imposes it). The Law fixes no rate (unstated amount, no unit); the controls, bases and rates are Reg Art. 80's: reg-80.3 (per day of delay), reg-80.4 (rate on the late part only), reg-80.5 (without warning or proof of damage).",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the delay fine (rate left to the Regulation)",
+          "quote": "غرامة عن مدة التأخير"
+        }
+      ]
+    },
+    {
+      "id": "law-21.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "If it is proven that the delay was due to causes beyond the contractor's control, the contractor is exempted from the fine, in whole or in part, by decision of the Head after taking the Committee's opinion.",
+      "quote": "ويُعفى المتعاقد من الغرامة أو جزء منها، بقرار من الرئيس",
+      "conditions": [
+        {
+          "quote": "إذا ثبت أن التأخير لأسباب خارجة عن إرادته"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "consultation",
+          "by": "committee",
+          "quote": "بعد أخذ رأي اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "بقرار من الرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-21.3",
+          "quote": "ويُعفى المتعاقد من الغرامة أو جزء منها"
+        }
+      ],
+      "note": "Read as a duty, not a power: the indicative يُعفى ('is exempted') with a proven condition, against ¶3's وللرئيس ('the Head may'). The Head decides only the extent (whole or part). The text does not say who must prove the cause, nor to whom. The Committee's opinion is consultative, not a recommendation. Functional exception to the fine (law-21.3); no استثناء word."
+    },
+    {
+      "id": "law-21.5",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "head",
+      "statement": "The Head may, on a reasoned recommendation of the Committee and after seeking the Competent Department's opinion, exempt the contractor from the fine if the delay caused no damage.",
+      "quote": "وللرئيس، بناءً على توصية مسببة من اللجنة، وبعد استطلاع رأي الإدارة المختصة، إعفاء المتعاقد من الغرامة",
+      "conditions": [
+        {
+          "quote": "إذا لم ينتج عن التأخير ضرر"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "consultation",
+          "by": "competentDept",
+          "quote": "وبعد استطلاع رأي الإدارة المختصة"
+        },
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "وللرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-21.3",
+          "quote": "إعفاء المتعاقد من الغرامة"
+        }
+      ],
+      "note": "Exemption in full only (no 'or part', unlike ¶2). Step order inferred: the text does not say whether the Competent Department's opinion is sought by the Committee or the Head; it is placed first. Sits uneasily with Reg Art. 80 ¶3 (reg-80.5), which imposes the fine without proof of damage: the fine does not need damage, but its absence can lift it. Functional exception; no استثناء word."
+    },
+    {
+      "id": "law-21.6",
+      "at": "¶4",
+      "kind": "saving",
+      "actor": "govBody",
+      "statement": "Imposing the delay fine does not prejudice the Government Body's right to recover from the contractor full compensation for the damage the delay caused it.",
+      "quote": "ولا يخل توقيع الغرامة بحق الجهة الحكومية في الرجوع على المتعاقد",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-21.3",
+          "quote": "توقيع الغرامة"
+        },
+        {
+          "kind": "withoutPrejudice",
+          "target": "law-21.7",
+          "quote": "بحق الجهة الحكومية في الرجوع على المتعاقد"
+        }
+      ],
+      "note": "The fine and compensation are cumulative: the text does not say the fine is credited against the compensation."
+    },
+    {
+      "id": "law-21.7",
+      "at": "¶4",
+      "kind": "liability",
+      "actor": "contractor",
+      "statement": "The contractor is liable to the Government Body for full compensation for the damage caused it by the delay.",
+      "quote": "بكامل التعويض المستحق عما أصابها من أضرار بسبب التأخير",
+      "note": "Split from law-21.6: the saving presupposes a liability. 'Full' (كامل) compensation, so not capped by the fine; the sum has no figure (unstated amount, no unit).",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "compensation for the damage caused by the delay",
+          "quote": "بكامل التعويض المستحق"
+        }
+      ]
+    }
+  ]
+}

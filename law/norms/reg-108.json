@@ -1,0 +1,29 @@
+{
+  "article": "reg-108",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-108.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the procedures and drafts the forms needed to implement the Regulation, in coordination with the Government Bodies.",
+      "quote": "تحدد الإدارة الإجراءات، وتضع النماذج اللازمة لتنفيذ هذه اللائحة بالتنسيق مع الجهات الحكومية",
+      "steps": [
+        {"kind": "coordination", "by": "govBody", "quote": "بالتنسيق مع الجهات الحكومية"}
+      ]
+    },
+    {
+      "id": "reg-108.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Government Bodies must follow those procedures and forms, so that procedures are standardised and simplified.",
+      "quote": "والتي تلتزم بتلك الإجراءات والنماذج",
+      "edges": [
+        {"kind": "refers", "target": "reg-108.1", "quote": "بتلك الإجراءات والنماذج"}
+      ],
+      "note": "The purpose (بهدف توحيد وتبسيط الإجراءات) is a stated aim, not a condition. Read as attaching to the whole sentence."
+    }
+  ]
+}

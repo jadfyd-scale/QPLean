@@ -1,0 +1,43 @@
+{
+  "file": "law-027.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-27.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "يجب على من ترسو عليه المزايدة أن يقوم بدفع قيمة الأصناف كاملة أو قيمة القسط المستحق من القيمة الإيجارية: duty, bidder as actor, right. Edges incomplete: وفقاً للإجراءات التي تحددها اللائحة is implemented by two Regulation articles, reg-92 (sealed-envelope auctions, 7 working days) and reg-88 ¶2 (public auctions: cash advance and the balance within 2 working days of award, reg-88.2 and reg-88.3). Add refers reg-88.3 (and reg-88.2). The note's statement that the Regulation sets a time only for sealed-bid auctions is wrong for the same reason."
+    },
+    {
+      "id": "law-27.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "فإذا تأخر … عن الدفع دون عذر مقبول، جاز للرئيس، بناءً على توصية اللجنة، إلغاء الترسية عليه: power of the Head, two cumulative conditions, Committee recommendation step, refers law-27.1: right. A decision step by the Head could be added for symmetry with law-27.3; not wrong."
+    },
+    {
+      "id": "law-27.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ومصادرة التأمين المؤقت أو النهائي بحسب الأحوال under the same جاز: penalty with the penalised winner as actor follows the guide. Same conditions and steps; discretionary nature noted. Right. (Consistency: the Regulation's twin, reg-92.4, is encoded as a power of the Head; one of the two should be aligned.)"
+    },
+    {
+      "id": "law-27.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "مع عدم الإخلال بحق الجهة الحكومية في مطالبته بأية تعويضات أخرى: saving, withoutPrejudice to 'words' (a general-law right, not a provision). Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 27 says 'late' but the Law fixes no time; the Regulation fixes 2 working days for public auctions (Reg Art. 88 ¶2) and 7 working days for sealed-envelope auctions (Reg Art. 92 ¶1).",
+    "Art. 27 (Head cancels the award for late payment, on recommendation) overlaps Art. 29 ¶2.3 (the Committee cancels the auction and re-tenders for failure to pay within the period): two authorities for one default."
+  ]
+}

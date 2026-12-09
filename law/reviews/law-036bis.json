@@ -1,0 +1,26 @@
+{
+  "file": "law-036bis.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-36bis.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز بقرار من مجلس الوزراء بناءً على اقتراح الوزير تحديد الأصناف: power of the Council of Ministers, steps in order: right."
+    },
+    {
+      "id": "law-36bis.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "التي تلتزم الجهات الحكومية بتوفيرها من المنتجات الوطنية: duty of Government Bodies, conditional on designation, refers law-36bis.1: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "'National products' is undefined, and the article does not say what happens where no national product is available."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "article": "reg-94",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-94.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "After the Committee's approval, the Competent Department may sell items or lease equipment by direct agreement to the Government Body's contractors, if the contracting (works) contract provides for it and the purpose is their use in carrying out the Body's projects, in a way that serves its interests.",
+      "quote": "يجوز للإدارة المختصة بعد موافقة اللجنة، بيع أصناف أو تأجير معدات، بطريق الاتفاق المباشر، إلى مقاولي الجهة الحكومية",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "إذا نص عقد المقاولة على ذلك"},
+        {"quote": "وكان الغرض من بيعها أو تأجيرها استعمالها في تنفيذ مشروعات الجهة"},
+        {"quote": "وبما يحقق مصالحها"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "committee", "quote": "بعد موافقة اللجنة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-91.1", "quote": "بطريق الاتفاق المباشر، إلى مقاولي الجهة الحكومية"}
+      ],
+      "note": "The exception edge is functional (no استثناء word): direct-agreement sale or lease to the Body's own contractors needs neither a reasoned decision of the Head nor one of the cases in reg-91.1. Law Art. 26 ¶2 (law-26) requires a reasoned decision of the Head on the Committee's recommendation for any practice or direct agreement; here the Competent Department acts with the Committee's approval only. Covers items and equipment, not real property. The text does not say whether the basic-value floor (reg-91.2, law-26 ¶4) applies."
+    }
+  ]
+}

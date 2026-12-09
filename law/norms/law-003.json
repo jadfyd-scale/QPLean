@@ -1,0 +1,59 @@
+{
+  "article": "law-3",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-3.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "A public tender is the set of procedures, announced under the conditions set out in the Law and the Regulation, aimed at reaching the bidder who submits the best bid.",
+      "quote": "المناقصة العامة هي مجموع الإجراءات المعلن عنها وفقاً للأوضاع المبينة في هذا القانون واللائحة، بهدف الوصول إلى المناقص الذي يتقدم بأفضل عطاء",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً للأوضاع المبينة في هذا القانون واللائحة"
+        }
+      ],
+      "note": "The purpose (بهدف الوصول إلى المناقص الذي يتقدم بأفضل عطاء) is part of the definition, not a condition. 'Best bid' is not defined here; Law Art. 1 defines value for money, and award rules elsewhere (Reg Art. 47) give it content."
+    },
+    {
+      "id": "law-3.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "A public tender is governed by the principles of justice, openness, equality, equal opportunity, free competition, transparency and value for money.",
+      "quote": "وتخضع المناقصة العامة لمبادئ العدالة والعلانية والمساواة وتكافؤ الفرص وحرية المنافسة والشفافية والقيمة مقابل الثمن",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-1.def11",
+          "quote": "والقيمة مقابل الثمن"
+        }
+      ],
+      "note": "A statement of governing principles, read as a duty to conduct public tenders in conformity with them. The text names no actor; the Government Body, which runs the tender through its Committee, is taken. Value for money is defined in Law Art. 1 as a balancing the Committee conducts. Through law-2.4 the principles extend to the other contracting methods, absent a special provision."
+    },
+    {
+      "id": "law-3.3",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A public tender must be announced in accordance with the controls and procedures set by the Regulation.",
+      "quote": "ويكون الإعلان عن المناقصة العامة، وفقاً للضوابط والإجراءات التي تُحددها اللائحة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-24.1",
+          "quote": "وفقاً للضوابط والإجراءات التي تُحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-25.1",
+          "quote": "وفقاً للضوابط والإجراءات التي تُحددها اللائحة"
+        }
+      ],
+      "note": "No actor named; the Committee is taken from Reg Art. 24 ¶1 (reg-24.1), which gives it the announcement of public tenders. The text names only the Regulation; its controls on the announcement are reg-24.1 (where and how) and reg-25.1 (contents), so the edge points at both."
+    }
+  ]
+}

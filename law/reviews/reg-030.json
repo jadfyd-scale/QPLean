@@ -1,0 +1,61 @@
+{
+  "file": "reg-030.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-30.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to comply with the conditions of the documents. Right."
+    },
+    {
+      "id": "reg-30.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on any amendment to the documents. Right."
+    },
+    {
+      "id": "reg-30.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "لا تقبل العطاءات as non-acceptance, kind penalty on the bidder: acceptable. Framework-contract carve-out recorded as a negative condition (disclosed); breach condition includes the per-item case for divisible tenders and the announced validity period. Functional edges to reg-32.2 and reg-25.12 right. Right."
+    },
+    {
+      "id": "reg-30.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No withdrawal during تلك المدة, correctly resolved to the announced validity period; edge reg-25.12 right. A functional link to law-11.2 (same prohibition in the Law) would be useful but is not stated by the text. Right."
+    },
+    {
+      "id": "reg-30.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Conditional duty to state reservations clearly, marked «تحفظ»; 'clearly' and the marking correctly treated as manner. Right."
+    },
+    {
+      "id": "reg-30.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The purpose clause ليتم وضعها في الحسبان عند التقييم read as a duty on the evaluator; not mistaken for a condition of reg-30.5. Actor Committee is an inference, and the note rightly flags that technical evaluation may sit elsewhere. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No line is drawn between a permitted reservation (¶2) and a prohibited amendment of the tender documents (¶1), nor between a reservation and the duty to comply with the conditions.",
+    "The fixed-total-price rule is stated here (with the framework-contract carve-out and the non-acceptance sanction) and again in Reg Art. 32 ¶1 (without either).",
+    "¶1 restates Law Art. 11's no-withdrawal rule without citing it or its consequence.",
+    "English renders «تحفظ» as 'reserved'; the word to be marked is 'reservation'."
+  ]
+}

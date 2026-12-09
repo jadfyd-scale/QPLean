@@ -1,0 +1,68 @@
+{
+  "file": "reg-107.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-107.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive يُنشأ read as the Department's duty to establish the site; the alternative reading (the text itself establishes it, a definition) is noted. Acceptable."
+    },
+    {
+      "id": "reg-107.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to develop the procurement system and database through the site: right."
+    },
+    {
+      "id": "reg-107.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Government Bodies' duty to announce tenders, opening results and awards on the site: right; the English 'awarding envelopes' misreading noted."
+    },
+    {
+      "id": "reg-107.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Government Bodies' duty to provide data the Department considers necessary: right."
+    },
+    {
+      "id": "reg-107.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Department's duty to keep the list of suspended contractors; alternative grounds with logic any right. Edge targets wrong: law-12, law-24 and reg-98 are encoded, so target norms: law-12.4 (suspension of a withdrawing bidder), law-24.4 and law-24.6 (suspension of a contractor), and reg-98.1 (the performance database / reports; or reg-98.3). The وفقاً للضوابط التي تضعها الإدارة words belong to this norm too; at least a refers edge to reg-107.6 would place the reference on the norm whose words state it."
+    },
+    {
+      "id": "reg-107.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department sets the controls for the list: power acceptable; refers reg-107.5 right."
+    },
+    {
+      "id": "reg-107.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's discretion to stop tenders where bodies failed the offering procedures and the announcement of decisions on the site. Penalty with the Government Body as the party penalised is acceptable under the guide (a power of the Department would also do). Condition right; the English misreading noted. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶3 English 'and announce the decisions' makes the Department the announcer; in the Arabic the bodies failed to announce. ¶3 also says الجهات, not الجهات الحكومية.",
+    "¶2: the list covers contractors (المتعاقدين) only, though Law Art. 12 suspends bidders; the Regulation's own suspension grounds are not identified.",
+    "¶3: no procedure, hearing, period or resumption after cure."
+  ]
+}

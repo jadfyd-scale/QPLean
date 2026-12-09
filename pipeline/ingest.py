@@ -247,7 +247,9 @@ def ar_structure(key: str, rows: list[dict]) -> list[dict]:
             brk = True
         elif prev is not None:
             if prev["page"] == r["page"] and (r["y0"] - prev["y0"]) > gap[r["page"]] + 2.5:
-                brk = True
+                # a wide gap ends a paragraph, unless the line above stops mid-sentence and
+                # runs to the margin (Reg Art. 10: «… وفقاً لظروف وطبيعة» / «التعاقد.»)
+                brk = ends_sentence(prev) or short(prev)
             else:
                 brk = short(prev) and ends_sentence(prev)
         if brk:

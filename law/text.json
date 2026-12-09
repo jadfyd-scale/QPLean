@@ -2443,18 +2443,10 @@
    "en_text": "The Requesting Department shall, in coordination with the Competent Department, undertake to develop the estimated value for the contract subject, provided that it is similar to the market prices at the time of tendering, taking into consideration all affecting elements according to circumstances and nature of the contract.",
    "paras": [
     {
-     "ar": "تتولى الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، وضع القيمة التقديرية لموضوع التعاقد، على أن تكون مماثلة لأسعار السوق عند الطرح، مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة",
+     "ar": "تتولى الإدارة الطالبة، بالتنسيق مع الإدارة المختصة، وضع القيمة التقديرية لموضوع التعاقد، على أن تكون مماثلة لأسعار السوق عند الطرح، مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة التعاقد.",
      "items": [],
      "defs": [],
-     "en": "The Requesting Department shall, in coordination with the Competent Department, undertake to develop the estimated value for the contract subject, provided that it is similar to the market prices at the time of tendering, taking into consideration all affecting elements according to circumstances and nature of the contract.",
-     "en_shared": true
-    },
-    {
-     "ar": "التعاقد.",
-     "items": [],
-     "defs": [],
-     "en": "",
-     "en_shared": true
+     "en": "The Requesting Department shall, in coordination with the Competent Department, undertake to develop the estimated value for the contract subject, provided that it is similar to the market prices at the time of tendering, taking into consideration all affecting elements according to circumstances and nature of the contract."
     }
    ]
   },
@@ -6535,10 +6527,6 @@
   {
    "key": "reg-5",
    "groups": "Arabic ¶1 ↔ English ¶1–2"
-  },
-  {
-   "key": "reg-10",
-   "groups": "Arabic ¶1–2 ↔ English ¶1"
   },
   {
    "key": "reg-13",

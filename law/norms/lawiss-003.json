@@ -1,0 +1,36 @@
+{
+  "article": "lawiss-3",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "lawiss-3.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Council of Ministers issues the Executive Regulation of the attached Law, on the proposal of the Minister of Finance.",
+      "quote": "يُصدر مجلس الوزراء، بناءً على اقتراح وزير المالية، اللائحة التنفيذية للقانون المرفق",
+      "steps": [
+        {"kind": "proposal", "by": "minister", "quote": "بناءً على اقتراح وزير المالية"},
+        {"kind": "decision", "by": "councilOfMinisters", "quote": "يُصدر مجلس الوزراء"}
+      ],
+      "note": "Present-tense command (يُصدر), read as a duty. No deadline is set for issuing the Regulation, so no period is recorded. The Regulation was issued as Council of Ministers Decision No. 16 of 2019. وزير المالية is the Minister as defined in Law Art. 1."
+    },
+    {
+      "id": "lawiss-3.2",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "Until the Executive Regulation is issued, the decisions and regulations in force at the time continue to apply, to the extent they do not conflict with the issuing Law and the attached Law.",
+      "quote": "يستمر العمل بالقرارات واللوائح المعمول بها حالياً",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "وإلى حين صدور هذه اللائحة"},
+        {"quote": "بما لا يتعارض مع أحكام هذا القانون والقانون المرفق"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "lawiss-3.1", "quote": "صدور هذه اللائحة"}
+      ],
+      "note": "Transitional. The first condition is temporal (the norm lapses when the Regulation issues); the second limits which earlier rules survive, and works as a subjection of those rules to the two Laws as wholes, so it is a condition rather than an edge to a provision. 'Currently' (حالياً) is read as at the issuing Law's entry into force; the text does not say whether it means publication or entry into force (lawiss-5.2)."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "file": "reg-102.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-102.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to decide within 15 working days from completion of all requirements; unit and start right. Refers targets reg-100.1/reg-101.1 for 'requirements of this Regulation' are a stated reading. Right."
+    },
+    {
+      "id": "reg-102.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Hand over the certificate within 7 working days of issue: right."
+    },
+    {
+      "id": "reg-102.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Applicant's permission to grieve to the Minister within 7 working days of receiving the certificate: right; the refusal gap is well noted."
+    },
+    {
+      "id": "reg-102.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minister's duty within 15 days (calendar, يوماً) from submission: right."
+    },
+    {
+      "id": "reg-102.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deemed implied rejection on expiry: definition right."
+    },
+    {
+      "id": "reg-102.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Finality of the grievance decision: definition right."
+    },
+    {
+      "id": "reg-102.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Permission to request reconsideration from the Department: right."
+    },
+    {
+      "id": "reg-102.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Duty to pay twice the fee if the request precedes six months: kind, statement, condition, period (lessThan 6 months) and amount (200%) right. Edge target wrong: law-36 is encoded; target the fee norm law-36.2 (Minister fixes the classification-certificate fee), not the article key."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1: the 15-working-day period names only classification applications, not reclassification; no consequence of the Department's silence (contrast ¶3).",
+    "¶2: the grievance period runs from receipt of the certificate, so a refusal (no certificate) has no stated start.",
+    "¶3: 15 calendar days for the Minister while every other period of the article is in working days; English 'his submission' should be 'its' (the grievance); English 'deciding on the grievance decision shall be final' is garbled.",
+    "¶4: no time limit or answer period for reconsideration; relation to a finally decided grievance unstated; for micro/small companies paying half the fee (reg-108bis.3), 'twice the fee' is ambiguous."
+  ]
+}

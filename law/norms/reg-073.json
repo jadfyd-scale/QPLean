@@ -1,0 +1,38 @@
+{
+  "article": "reg-73",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-73.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "Subject to Reg Art. 72, the contractor must supply the contracted items on the fixed date or dates to the Government Body's stores or to any other place the Government Body designates.",
+      "quote": "يلتزم المتعاقد بتوريد الأصناف المتعاقد عليها في الميعاد أو المواعيد المحددة إلى مخازن الجهة الحكومية أو أي جهة أخرى تحددها له",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-72",
+          "quote": "مع مراعاة حكم المادة السابقة"
+        }
+      ],
+      "note": "The text says 'the provision of the previous article' as a whole, so the edge targets the article key reg-72 (fix cycle: replaced a selection of reg-72 norms). In practice it bites where Art. 72 departs from delivery to the stores: the places in the bill of quantities (reg-72.1) and the FOB, C&F, CIF and other delivery terms (reg-72.2, .3, .4, .6). أي جهة أخرى is any other place or entity; the English 'the ones of any other Authority' adds 'stores' and reads جهة as a public authority."
+    },
+    {
+      "id": "reg-73.2",
+      "at": "¶1",
+      "kind": "liability",
+      "actor": "contractor",
+      "statement": "Subject to Reg Art. 72, the items are supplied inclusive of all customs duties, port fees, taxes, and carriage, unloading, stowage and other costs, which the contractor bears.",
+      "quote": "شاملة كافة الرسوم الجمركية ورسوم الموانئ والضرائب ومصاريف النقل والتفريغ والتستيف وغيرها",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-72",
+          "quote": "مع مراعاة حكم المادة السابقة"
+        }
+      ],
+      "note": "Split from reg-73.1: the duty to deliver, and who bears the costs of delivery. As a default this is DDP; under FOB, C&F or CIF (reg-72.2 to .4) the price covers less, and Art. 72 prevails by the opening مع مراعاة, which names the whole article (edge to reg-72; fix cycle: replaced a selection of reg-72 norms)."
+    }
+  ]
+}

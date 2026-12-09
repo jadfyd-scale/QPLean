@@ -1,0 +1,36 @@
+{
+  "article": "reg-24",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-24.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Subject to the conditions, rules and provisions of the Law and this Regulation, the Committee announces public tenders on the Unified Website for State Procurement and by any other means of announcement, in accordance with the controls the Department sets.",
+      "quote": "تتولى اللجنة، الإعلان عن المناقصات العامة بالموقع الإلكتروني الموحد لمشتريات الدولة، وبأي وسيلة إعلان أخرى",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "words",
+          "quote": "مع مراعاة لشروط والقواعد والأحكام المنصوص عليها في القانون وهذه اللائحـة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-24.2",
+          "quote": "وفقاً للضوابط التي تًحددها الإدارة"
+        }
+      ],
+      "note": "تتولى read as a duty: the Committee is charged with announcing. Announcement on the Unified Website is required; 'any other means' is read as in addition to the website, not instead of it (the conjunction is و). The subjectTo edge names the Law and the Regulation as a whole, not a provision, so its target is 'words'. The Arabic reads «مع مراعاة لشروط», evidently a typo for «للشروط». Reg Art. 107 ¶1 puts the duty to announce tenders on the Unified Website on the government bodies, not the Committee; the two are not reconciled in the text."
+    },
+    {
+      "id": "reg-24.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the controls governing the announcement of public tenders; only their content is left to it.",
+      "quote": "للضوابط التي تًحددها الإدارة",
+      "note": "Implied by «وفقاً للضوابط التي تحددها الإدارة». Encoded as a duty, following the project-wide convention that «الضوابط التي تحددها الإدارة» charges the Department with setting the controls and leaves it only their content (first pass had power). The form of the controls (circular, decision) is not stated."
+    }
+  ]
+}

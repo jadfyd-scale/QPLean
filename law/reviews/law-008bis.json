@@ -1,0 +1,16 @@
+{
+  "file": "law-008bis.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-8bis.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Disapplication of the tender-bond provisions to practice and direct agreement: scope right; statement right, and the note is right that the performance bond still applies. EDGES: target is the article key law-13 although the relieved norm is specific and encoded. Fix: exception edge to law-13.1 (law-12.2, forfeiture of the tender bond, may be added as refers)."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

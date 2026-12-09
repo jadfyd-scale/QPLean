@@ -1,0 +1,76 @@
+{
+  "file": "reg-014.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-14.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minutes for every meeting: duty, Committee as actor (passive) noted. Right."
+    },
+    {
+      "id": "reg-14.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Contents: works, recommendations, decisions, members' reservations if any; إن وجدت rightly not a condition. Right."
+    },
+    {
+      "id": "reg-14.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Signatures of the meeting chair, members present including both observers, and the secretary: right; the bearing on observer counting is properly flagged."
+    },
+    {
+      "id": "reg-14.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minutes kept with the secretariat in number/date order; follows the Arabic أمانة سر over the English 'secretary'. Right."
+    },
+    {
+      "id": "reg-14.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "All correspondence, letters, publications and instructions signed by the chair or vice-chair: right (the English 'Head' here means the Committee chair, رئيسها)."
+    },
+    {
+      "id": "reg-14.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "By Committee decision, administrative correspondence may be signed by the secretary; power, decision step, functional exception to reg-14.5. Right."
+    },
+    {
+      "id": "reg-14.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to use electronic means for meetings and business, including minutes, recommendations and letters: right."
+    },
+    {
+      "id": "reg-14.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The manner (على نحو يمكن معه التأكد من صحة توقيع الأعضاء…) encoded as an attached duty, not a condition: right; reading of the stray و noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2: electronic meetings are allowed but the quorum (Reg Art. 13 ¶1) speaks of حضور (attendance); the Regulation does not say remote participation counts as attendance.",
+    "¶1: 'الأعضاء الحاضرين بمن فيهم العضوين المراقبين' counts observers among members present, unlike Reg Art. 13 ¶1 (see reg-013 drafting).",
+    "¶1: no consequence if a member or observer refuses to sign the minutes."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "article": "reg-103",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-103.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department may at any time ask a classified company to update its classification data.",
+      "quote": "للإدارة، في أي وقت، أن تطلب من المصنف تحديث بيانات التصنيف الخاصة به"
+    },
+    {
+      "id": "reg-103.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "When it asks for an update, the Department must notify the classified company to submit its updated data within a period the Department sets.",
+      "quote": "وتُخطر الإدارة المصنف لتقديم بياناته المحدثة",
+      "periods": [
+        {"bound": "unstated", "quote": "خلال المدة التي تحددها له"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-103.1", "quote": "بياناته المحدثة"}
+      ],
+      "note": "The period is left to the Department; no figure, minimum or start is stated (presumably the notification)."
+    },
+    {
+      "id": "reg-103.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": {"other": "classified company"},
+      "statement": "The classified company must submit its updated data within the period the Department has set.",
+      "quote": "لتقديم بياناته المحدثة خلال المدة التي تحددها له",
+      "periods": [
+        {"bound": "unstated", "quote": "خلال المدة التي تحددها له"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-103.2", "quote": "خلال المدة التي تحددها له"}
+      ],
+      "note": "The duty is implicit in the notification (لتقديم, 'to submit') and confirmed by ¶3, which speaks of the classified company's 'obligations referred to'. No start is stated for the period."
+    },
+    {
+      "id": "reg-103.4",
+      "at": "¶3",
+      "kind": "penalty",
+      "actor": {"other": "classified company"},
+      "statement": "If the classified company fails to submit the updated data as required, its classification certificate ceases to be valid.",
+      "quote": "انتهاء صلاحية شهادة التصنيف الممنوحة له",
+      "conditions": [
+        {"quote": "ويترتب على إخلال المصنف بالوفاء بالتزاماته المشار إليها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-103.3", "quote": "بالتزاماته المشار إليها"},
+        {"kind": "exception", "target": "reg-105.3", "quote": "انتهاء صلاحية شهادة التصنيف الممنوحة له"}
+      ],
+      "note": "The consequence follows by operation of the text (يترتب), with no decision, hearing or cure period. Functional exception (no استثناء word) to the two-year validity of reg-105.3."
+    }
+  ]
+}

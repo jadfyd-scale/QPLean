@@ -1,0 +1,27 @@
+{
+  "article": "reg-79",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-79.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The Government Body pays the price of the contracted items, works or services after final receipt and once the following documents are complete: the invoices with a detailed list and the notice of receipt or final completion; for imported items, the duly signed and approved bill of lading; the insurance policy where items come from abroad or the works by their nature require insurance; and, for supplies, a certificate of origin approved by the exporting country.",
+      "quote": "تتولى الجهة الحكومية سداد ثمن الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "بعد استلامها نهائياً"},
+        {"quote": "وذلك بعد استيفاء المستندات التالية"},
+        {"at": "¶1.1", "quote": "الفواتير المتعلقة بالأصناف الموردة، أو مقاولات الأعمال أو الخدمات المنجزة وتفاصيل أسعارها، مشتملة على قائمة تفصيلية توضح البنود الموردة، أو مقاولات الأعمال والخدمات التي تم إنجازها، مصحوبة بإشعار الاستلام أو الإنجاز النهائي"},
+        {"at": "¶1.2", "quote": "بوليصة الشحن موقعة ومعتمدة حسب الأصول المتعارف عليها، وذلك فيما يتعلق بالأصناف المستوردة"},
+        {"at": "¶1.3", "quote": "بوليصة التأمين إذا كانت الأصناف موردة من خارج الدولة، أو كانت الأعمال المنفذة تستوجب بطبيعتها التأمين عليها"},
+        {"at": "¶1.4", "quote": "شهادة منشأة معتمدة من بلد المصدر للمواد في حالة التوريد"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-76.5", "quote": "بعد استلامها نهائياً"}
+      ],
+      "note": "¶1.2 to ¶1.4 are each required only in their own case (imported items; items from abroad or works needing insurance; supplies), stated inside each condition. No period for payment is set. The text ties payment of the price to final receipt, while Reg Art. 74 speaks of payments (الدفعات) on works performed; the two are not reconciled. ¶1.4 reads شهادة منشأة (an establishment's certificate) where شهادة منشأ (certificate of origin) is meant; the English has 'country of origin certificate'."
+    }
+  ]
+}

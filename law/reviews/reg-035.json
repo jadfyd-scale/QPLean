@@ -1,0 +1,18 @@
+{
+  "file": "reg-035.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-35.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يتعهد as a contractor duty; national or approved insurer; condition that the item's nature requires insurance; tendering conditions as a 'words' refers edge: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The text does not say who approves an insurer (المعتمدة) or who decides which items' nature requires insurance."
+  ]
+}

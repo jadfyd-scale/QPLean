@@ -1,0 +1,148 @@
+{
+  "file": "reg-008.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-8.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب على الإدارة المختصة قبل الطرح الحصول على الموافقات والتراخيص: actor, timing and source (concerned State authorities) right; approval step by those authorities right."
+    },
+    {
+      "id": "reg-8.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تعد الإدارة المختصة وثائق الطرح قبل بدئه بوقت كاف: present-tense duty, unstated lead time. Right."
+    },
+    {
+      "id": "reg-8.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The purpose clause ليتم تسليمها لمن يطلبها بعد سداد المقابل النقدي المقرر بالإعلان read as a duty to deliver to any requester once the fee is paid: a fair reading (documents are open to all who pay); request and payment as conditions, fee unstated. Right."
+    },
+    {
+      "id": "reg-8.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجوز للجنة بناءً على توصية الإدارة المختصة الإعفاء من قيمة الوثائق: power of the Committee (not the Head), recommendation step, functional exception to reg-8.3. Right."
+    },
+    {
+      "id": "reg-8.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجب أن تشتمل الوثائق على ما يلي: duty, Competent Department as stated actor; items split into their own norms because they are contents. Right."
+    },
+    {
+      "id": "reg-8.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.1 announcement form. Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.2 tender (bid) form. Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.3 general instructions and conditions, defined as the legal provisions the bidder must observe. Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The relative clause التي يجب أن يراعيها المناقص عند تقديم عطائه is a real bidder duty; splitting it from reg-8.8 is right, refers edge right."
+    },
+    {
+      "id": "reg-8.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.4 special conditions (the technical matters particular to each tender by type). Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.5 tender bond and performance bond forms (التأمين المؤقت والنهائي). Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.6 detailed and accurate bills of quantities showing the items' components; the gloss over the English 'charts' is correct. Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.13",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.7 complete detailed drawings and specifications. Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.14",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.8 contract form. Listed content under ويجب أن تشتمل الوثائق على ما يلي: duty, with the refers edge to reg-8.5 at ¶3. Right."
+    },
+    {
+      "id": "reg-8.15",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.9 evaluation elements and bases, details and bases for points; refers edge to reg-7.1 right. The note's 'required where points evaluation applies' is a reading not in the text (¶3.9 is unconditional); the statement does not add the condition, so the fields stand. See drafting."
+    },
+    {
+      "id": "reg-8.16",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.10 general conditions of contracting prepared by the Government Body after notifying the Department; notification step, and the note that notice is not approval, right. Folding the inclusion duty and the Government Body's prepare-after-notice into one norm with actor govBody is acceptable (the Competent Department is part of the Government Body)."
+    },
+    {
+      "id": "reg-8.17",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶3.11 open item: power of الإدارة (the Ministry department), after coordination with the Competent Department, to add other relevant documents. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-8 ¶3.9 makes evaluation elements and points a mandatory content of every tender's documents, while reg-7 ¶1 requires them only where the technical nature calls for points evaluation; the two should be reconciled ('where applicable').",
+    "reg-8 ¶2: the documents fee is 'the sum fixed in the announcement', but no provision here says who fixes it or on what basis.",
+    "reg-8 ¶3.11: the Ministry department (الإدارة), not the Government Body, decides what other documents to add to a Government Body's tender documents; the English 'the Department deems necessary' keeps this, but the allocation is unusual and may be an intended central control."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "article": "law-29",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-29.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By a reasoned decision, the Head may cancel an auction after it is announced and before a recommendation on it is made, if it is no longer needed at all or the public interest requires.",
+      "quote": "يجوز، بقرار مسبب من الرئيس، إلغاء المزايدة بعد الإعلان عنها وقبل إبداء التوصية بشأنها",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "إذا استغني عنها نهائياً"
+        },
+        {
+          "quote": "أو اقتضت المصلحة العامة ذلك"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "head",
+          "reasoned": true,
+          "quote": "بقرار مسبب من الرئيس"
+        }
+      ],
+      "note": "The window (after announcement, before the recommendation) is part of the power itself, quoted in the operative words; the two grounds are alternatives. The English joins ¶1 and the lead of ¶2."
+    },
+    {
+      "id": "law-29.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may cancel an auction and put it out again if only one compliant bid was submitted; if the result does not reach the basic value; or if the winning bidder withdraws, fails to pay the value of the items or the instalment due of the rent, or refuses to sign the contract, within the period fixed for him.",
+      "quote": "كما يجوز للجنة إلغاء المزايدة وإعادة طرحها من جديد في أي من الحالات التالية",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "at": "¶2.1",
+          "quote": "إذا لم يتقدم للمزايدة سوى عطاء وحيد مستوف للشروط"
+        },
+        {
+          "at": "¶2.2",
+          "quote": "إذا لم تصل نتيجة المزايدة إلى القيمة الأساسية"
+        },
+        {
+          "at": "¶2.3",
+          "quote": "إذا انسحب المزايد الذي تمت الترسية عليه، أو لم يقم بسداد قيمة الأصناف، أو القسط المستحق من القيمة الإيجارية، أو امتنع عن توقيع العقد، في المدة المحددة له"
+        }
+      ],
+      "periods": [
+        {
+          "at": "¶2.3",
+          "bound": "unstated",
+          "quote": "في المدة المحددة له"
+        }
+      ],
+      "edges": [
+        {
+          "at": "¶2.2",
+          "kind": "refers",
+          "target": "law-26.4",
+          "quote": "القيمة الأساسية"
+        }
+      ],
+      "note": "¶2.3 gives no period and no start; the period 'fixed for him' comes from the auction documents or the Regulation: 2 working days from award for the balance in a public auction (reg-88.3), 7 working days from notification in a sealed-envelope auction (reg-92.1). ¶2.3 overlaps law-27.2, under which the Head, not the Committee, cancels the award for late payment."
+    },
+    {
+      "id": "law-29.3",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In the case of ¶2.3, the Committee may instead award the auction to the next bidder in price or rent, having regard to the basic value and the bid validity period.",
+      "quote": "يجوز للجنة إرساء المزايدة على المزايد التالي له في السعر أو القيمة الإيجارية",
+      "conditions": [
+        {
+          "quote": "وفي الحالة الأخيرة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-29.2",
+          "quote": "وفي الحالة الأخيرة"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "law-26.4",
+          "quote": "مع مراعاة القيمة الأساسية"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-26.1",
+          "quote": "ومدة صلاحية العطاء"
+        }
+      ],
+      "note": "'The last case' is ¶2.3. The next bid must not fall below the basic value and must still be valid. The bid validity period is the tender rule (reg-26.1), applied to auctions by Law Art. 30 unless the Regulation's auction articles provide otherwise."
+    }
+  ]
+}

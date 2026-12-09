@@ -1,0 +1,26 @@
+{
+  "file": "law-031.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-31.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز للجهات الحكومية التعاقد فيما بينها دون التقيد بالإجراءات: power (authorities), right. مع عدم الإخلال بمبدأ القيمة مقابل الثمن → withoutPrejudice law-1.def11 (القيمة مقابل الثمن) is the right target. Functional exception to 'words' (the Law's and Regulation's procedures as a whole) is right."
+    },
+    {
+      "id": "law-31.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "كما يجوز لها أن تنوب عن بعضها في تدبير احتياجاتها، وذلك بموافقة الرئيس في كل جهة: power, approval of the Head of each body as a step: right. The open question whether the agent body is also freed from the procedures is correctly left in the note."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Value for money is defined (Art. 1) as a balancing the Committee makes, but Art. 31 ¶1 applies it to contracts made outside the Committee's procedures; who makes it is not said."
+  ]
+}

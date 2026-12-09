@@ -1,0 +1,44 @@
+{
+  "file": "reg-050.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-50.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deeming rule (اعتُبر) as a definition, actor instrument; three conditions (items tenders, silence, item in the bills of quantities), logic all; refusal limited to that item. Right."
+    },
+    {
+      "id": "reg-50.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "فللجنة is a discretion: power of the Committee to exclude the whole bid in works contracts when an item is unpriced; conditions complete. The 'included' carve-out sits on reg-50.3 as an exception to this norm. Right."
+    },
+    {
+      "id": "reg-50.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Kind, statement and exception edge to reg-50.2 right. Conditions wrong: the same sentence attaches this power to works contracts and to the bidder's silence on an item's price; only the «متضمناً» marking is listed, so standing alone the norm would reach any item marked 'included', priced or not, in any tender. Fix: add the conditions 'في مقاولات الأعمال' and 'وإذا سكت مقدم العطاء … عن تحديد سعر لأحد البنود في أعمال المقاولة' (logic all) alongside the 'included' condition."
+    },
+    {
+      "id": "reg-50.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Prohibition on increasing the total price beyond the bid form; Committee as actor for an impersonal لا يجوز is reasonable and noted. Edges wrong: 'في جميع الأحوال' spans both ¶1 (items tenders) and ¶2 (works, including the 'included' breakdown), as the statement itself says; a refers edge to reg-50.3 alone narrows it to the breakdown case. Fix: refers edges to reg-50.1, reg-50.2 and reg-50.3 (or drop the edge and leave the scope in the statement)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 and ¶2 treat silence differently: deemed partial refusal in items tenders, possible exclusion of the whole bid in works; the text does not say whether a partially priced items bid is compared with complete bids.",
+    "¶2 sets no consequence if the bidder fails to give the unit-price breakdown of an 'included' item, nor whether 'included' means priced within another item.",
+    "¶3 overlaps reg-49.2 (no change to the total price after submission) and bars only increases; a decrease is not addressed."
+  ]
+}

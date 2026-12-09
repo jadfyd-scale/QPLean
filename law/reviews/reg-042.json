@@ -1,0 +1,107 @@
+{
+  "file": "reg-042.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-42.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Chapeau duty carrying يجب for ¶1.1–¶1.6, items encoded as separate norms: right."
+    },
+    {
+      "id": "reg-42.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty, ≥2 employees (count atLeast 2), coordination step. The two-envelope phrase sits between the assignees and the task, so its scope (whole item vs. only the Requesting-Department alternative) is genuinely ambiguous; the encoder's whole-item reading is defensible and the ambiguity is noted. Right."
+    },
+    {
+      "id": "reg-42.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "عدم الاتصال under the chapeau's يجب read as a prohibition with 'except through the Committee' as the permitted channel; purpose correctly not a condition. Right."
+    },
+    {
+      "id": "reg-42.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to attach all correspondence and replies; في هذا الشأن correctly refers to the clarification exchange (reg-42.3). Right."
+    },
+    {
+      "id": "reg-42.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "دون أن يتضمن ذلك read as a prohibition on the exchange amending bids, prices, or the tender's conditions and specifications; all three objects kept. Right."
+    },
+    {
+      "id": "reg-42.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to state reservations or conditions in the bid. Right."
+    },
+    {
+      "id": "reg-42.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to give an opinion on them; refers to reg-42.6. Right."
+    },
+    {
+      "id": "reg-42.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty that the study be clear and cover all required technical elements. Right."
+    },
+    {
+      "id": "reg-42.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Detailed reasons and the ban on general expressions kept together; examples correctly read as illustrative; غير مقبول = 'unacceptable' (English 'Rejected') noted. Right."
+    },
+    {
+      "id": "reg-42.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يتعين بيان: impersonal duty, actor from the chapeau, condition = points-and-percentages method. Right."
+    },
+    {
+      "id": "reg-42.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Same condition; full observance and uniform application to all bidders; refers to reg-42.10. Right."
+    },
+    {
+      "id": "reg-42.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to apply national-product and local-value preference rules; refers edge to 'words' for unnamed legislation is right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1.1: the scope of 'في حالة طرح المناقصة بنظام المظروفين' is ambiguous (whole item, or only the option of using Requesting-Department staff); single-envelope tenders get no rule on who prepares the technical study.",
+    "¶1.5: does not say whether the points-and-percentages bases must be set out in the tender documents before bidding, or only in the study."
+  ]
+}

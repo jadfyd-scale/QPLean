@@ -1,0 +1,58 @@
+{
+  "article": "reg-41",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-41.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The technical or financial bids, as the case may be, must be referred to the Competent Department for study.",
+      "quote": "تُحال العطاءات الفنية أو المالية، بحسب الأحوال، إلى الإدارة المختصة",
+      "note": "Passive (تُحال); the text names no one who refers. The Committee, which receives and opens the bids and to which the recommendation returns, is taken as actor; this is an inference. 'As the case may be' (بحسب الأحوال) covers the two-envelope system, where technical and financial bids are studied separately (cf. Reg Art. 42 ¶1.1)."
+    },
+    {
+      "id": "reg-41.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must study the bids referred to it, in coordination with the Requesting Department.",
+      "quote": "لتتولى دراستها، بالتنسيق مع الإدارة الطالبة",
+      "steps": [
+        {"kind": "coordination", "by": "requestingDept", "quote": "بالتنسيق مع الإدارة الطالبة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-41.1", "quote": "لتتولى دراستها"}
+      ],
+      "note": "Purpose clause (لتتولى) of the referral, read as the Competent Department's duty. The manner of the study is regulated by Reg Art. 42."
+    },
+    {
+      "id": "reg-41.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must submit its recommendation on the bids to the Committee within the period the Committee fixes for it (at most 20 working days for technical bids and 10 for financial bids, reg-41.4).",
+      "quote": "وتقديم توصيتها إلى اللجنة خلال المدة التي تُحددها لها",
+      "periods": [
+        {"bound": "unstated", "quote": "خلال المدة التي تُحددها لها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-41.4", "quote": "المدة التي تُحددها لها"}
+      ],
+      "note": "The period has no figure of its own; it is the one the Committee fixes, capped by reg-41.4. The text names no event the period runs from (presumably the referral); `from` is left out."
+    },
+    {
+      "id": "reg-41.4",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee fixes the period for the Competent Department's study and recommendation, which must not exceed twenty working days for technical bids and ten working days for financial bids.",
+      "quote": "المدة التي تُحددها لها، على أن لا تتجاوز عشرين يوم عمل لدراسة العطاءات الفنية، وعشرة أيام عمل لدراسة العطاءات المالية",
+      "periods": [
+        {"n": 20, "unit": "workingDays", "bound": "atMost", "quote": "لا تتجاوز عشرين يوم عمل لدراسة العطاءات الفنية"},
+        {"n": 10, "unit": "workingDays", "bound": "atMost", "quote": "وعشرة أيام عمل لدراسة العطاءات المالية"}
+      ],
+      "note": "The subject of تُحددها is the Committee (the period 'it fixes for her', the Department). Read as a duty: the Committee must fix a period, and only its length is left to it, within the caps. Working days, not days. The text names no start for either period (presumably the referral to the Department); `from` is left out. Reg Art. 43 gives the Committee's technical working group no period at all."
+    }
+  ]
+}

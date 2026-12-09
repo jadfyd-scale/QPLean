@@ -1,0 +1,59 @@
+{
+  "file": "reg-092.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-92.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the winner; limited to sealed-envelope auctions (condition right); 7 working days from notification of award: right. The open-auction deadline is in reg-88 ¶2 (balance within two working days of award), so the encoder's 'not set here' is accurate and there is no gap. No textual edge to law-27 is right."
+    },
+    {
+      "id": "reg-92.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Six-monthly rent instalments in advance as a definition (method fixed by the text): acceptable; no start stated, noted. Note it applies to all leases, not only sealed-envelope ones."
+    },
+    {
+      "id": "reg-92.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head on Committee recommendation to cancel the award, on late payment without acceptable excuse: right; consistent with law-27.2."
+    },
+    {
+      "id": "reg-92.4",
+      "kind": "wrong",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Statement, condition, step and edge right. Kind wrong: forfeiture of the tender or performance bond is a sanction for breach and the guide lists forfeiture under penalty (جاز is allowed for penalty). The Law's identical sentence is encoded law-27.3 as penalty, actor bidder. Fix: kind penalty, actor bidder (the defaulting winner), keep the Head's recommendation step."
+    },
+    {
+      "id": "reg-92.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Saving of the Government Body's right to further compensation, withoutPrejudice to 'words': right; matches law-27.4."
+    },
+    {
+      "id": "reg-92.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty (تتولى) of the Competent Department, coordination with the Requesting Department, delivery only after verifying payment of the total value or the rent instalment due: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-92 ¶1 sets the payment deadline only for sealed-envelope auctions; open auctions are governed by reg-88 ¶2 (two working days). law-27 is general. Not a gap, but the two deadlines live in two articles with no cross-reference.",
+    "reg-92 ¶2 (and law-27) joins cancellation and forfeiture with و; neither says whether the bond may be forfeited without cancelling the award, nor which bond is meant at the payment stage for a sale (a performance bond is required only for leases, reg-88 ¶3)."
+  ]
+}

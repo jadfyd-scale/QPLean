@@ -1,0 +1,85 @@
+{
+  "file": "reg-067.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-67.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب على الإدارة المختصة … موافاة اللجنة: duty, actor, condition and refers edge to reg-66.1 right."
+    },
+    {
+      "id": "reg-67.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 1, reasons and justifications: right."
+    },
+    {
+      "id": "reg-67.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 2 complete (works stated precisely, specifications and conditions of performance, duration, contract form, performance bond value). Bond value unstated, unit qar assumed (money value); acceptable. Note on الأعمال only and the reg-21 ¶1 10% floor is accurate."
+    },
+    {
+      "id": "reg-67.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 3, technical offer and price offer: right."
+    },
+    {
+      "id": "reg-67.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 4 first sentence: study, market-price confirmation and verification mechanism: right."
+    },
+    {
+      "id": "reg-67.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Split on its own فيجب with the condition وإذا كان موضوع التعاقد قد سبق تنفيذه: right."
+    },
+    {
+      "id": "reg-67.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 5 with the condition 'in case of supply of items'; إن وُجدت kept in the statement as qualifying the stock: a reasonable reading. Right."
+    },
+    {
+      "id": "reg-67.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 6 conditioned on single source: right. The second refers edge to reg-66.1 is functional (the words echo case 3, not a cross-reference); harmless."
+    },
+    {
+      "id": "reg-67.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Item 7, confirmation of the financial allocation: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1.2 speaks only of الأعمال (works), though direct agreement covers items and services too.",
+    "¶1.6 asks only for an exclusive agent's certificate; a single source may be the maker or a sole service provider with no agent, and the text gives no alternative proof.",
+    "No time is fixed for providing the file, and nothing says the Committee may not recommend until it is complete.",
+    "The file is required for direct agreement only; practice under reg-63 has no equivalent list (e.g. market-price check), though it is used in the same urgent cases."
+  ]
+}

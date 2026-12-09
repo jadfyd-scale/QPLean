@@ -1,0 +1,62 @@
+{
+  "article": "law-11",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-11.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Submitted bids remain valid for the period specified in the tender announcement.",
+      "quote": "تبقى العطاءات المقدمة سارية المفعول للمدة المحددة بالإعلان عن المناقصة",
+      "periods": [
+        {"bound": "unstated", "quote": "للمدة المحددة بالإعلان عن المناقصة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "المحددة بالإعلان عن المناقصة"}
+      ],
+      "note": "No figure and no start: the period is whatever the announcement states. Reg Art. 26 ¶1 (reg-26.1) instead fixes it at ninety days from the end of the submission period, so the Law defers to the announcement while the Regulation fixes the figure."
+    },
+    {
+      "id": "law-11.2",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "bidder",
+      "statement": "A bidder may not withdraw its bid during the bid's validity period.",
+      "quote": "ولا يجوز لصاحب العطاء الرجوع فيه خلال مدة سريانه",
+      "edges": [
+        {"kind": "refers", "target": "law-11.1", "quote": "خلال مدة سريانه"}
+      ]
+    },
+    {
+      "id": "law-11.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "A bidder who withdraws its bid during its validity period is deemed to have withdrawn, and so becomes subject to the sanctions of Law Art. 12.",
+      "quote": "وإلا اعتبر منسحباً",
+      "edges": [
+        {"kind": "refers", "target": "law-11.2", "quote": "وإلا"}
+      ],
+      "note": "The consequence of breaching law-11.2. Being deemed withdrawn (منسحب) is the status law-12.1 attaches sanctions to."
+    },
+    {
+      "id": "law-11.4",
+      "at": "¶2",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "An awarded bidder who refrains from lodging the performance bond and signing the contract within the period the Government Body sets is also deemed to have withdrawn.",
+      "quote": "كما يعتبر منسحباً صاحب العطاء الذي تمت الترسية عليه",
+      "conditions": [
+        {"quote": "وامتنع عن تقديم التأمين النهائي وتوقيع العقد خلال المدة التي تحددها الجهة الحكومية"}
+      ],
+      "periods": [
+        {"bound": "unstated", "quote": "خلال المدة التي تحددها الجهة الحكومية"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-13.2", "quote": "تقديم التأمين النهائي"}
+      ],
+      "note": "The period is set by the Government Body; the text gives no figure and no start. Reg Art. 22 (reg-22.1, reg-22.2) fixes 15 working days for the bond and up to 20 working days for signing, set by the Competent Department. The Arabic joins the two refusals with و (lodging the bond and signing); the text does not say whether refusing either one alone suffices."
+    }
+  ]
+}

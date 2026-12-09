@@ -1,0 +1,47 @@
+{
+  "article": "law-17",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-17.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "Before it is decided, the tender must be cancelled by decision of the Head if it is no longer needed at all, or if the public interest requires it.",
+      "quote": "تُلغى المناقصة قبل البت فيها، بقرار من الرئيس",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "إذا استغني عنها نهائياً"},
+        {"quote": "أو اقتضت المصلحة العامة ذلك"}
+      ],
+      "steps": [
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "note": "Present-tense command (تُلغى), read as a duty: once a ground holds, the tender is cancelled. 'Before it is decided' (قبل البت فيها) is a time limit on the duty, kept in the quote rather than as a condition, since the two grounds are alternatives (any) and the schema cannot mix 'all' with 'any'. No Committee recommendation is required, unlike ¶2. The English 'shall be cancelled' agrees."
+    },
+    {
+      "id": "law-17.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By reasoned decision, on the Committee's recommendation, the Head may cancel the tender and put it out again if only one bid was submitted or only one remains after exclusions, if the best bid's value exceeds the estimated value, or if all or most bids carry reservations.",
+      "quote": "ويجوز بقرار مسبب من الرئيس، بناءً على توصية اللجنة، إلغاء المناقصة وإعادة طرحها من جديد",
+      "conditions_logic": "any",
+      "conditions": [
+        {"at": "¶2.1", "quote": "إذا لم يقدم سوى عطاء وحيد"},
+        {"at": "¶2.1", "quote": "أو لم يبق بعد العطاءات المستبعدة إلا عطاء واحد"},
+        {"at": "¶2.2", "quote": "إذا كانت قيمة العطاء الأفضل تزيد على القيمة التقديرية"},
+        {"at": "¶2.3", "quote": "إذا اقترنت العطاءات كلها أو أكثرها بتحفظات"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "quote": "بناءً على توصية اللجنة"},
+        {"kind": "decision", "by": "head", "reasoned": true, "quote": "بقرار مسبب من الرئيس"}
+      ],
+      "amounts": [
+        {"at": "¶2.1", "value": 1, "unit": "count", "bound": "exactly", "of": "the bids submitted", "quote": "سوى عطاء وحيد"},
+        {"at": "¶2.1", "value": 1, "unit": "count", "bound": "exactly", "of": "the bids remaining after excluded bids", "quote": "إلا عطاء واحد"}
+      ],
+      "note": "The reasons are required of the Head's decision (قرار مسبب), not of the Committee's recommendation. It is a discretion: the Head may instead proceed with the single bid. ¶2.2 overlaps law-16.5 (negotiating the price down) and ¶2.3 overlaps law-16.3 (negotiating a waiver of reservations); the text does not say which comes first. 'Most' (أكثرها) is not quantified."
+    }
+  ]
+}

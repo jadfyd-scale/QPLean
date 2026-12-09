@@ -1,0 +1,272 @@
+{
+  "file": "reg-013.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-13.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Meetings on invitation of the chair or vice-chair, whenever needed; present tense as duty with both as conditions (all): acceptable. The chair's/vice-chair's power to convene is carried inside the condition; not wrong."
+    },
+    {
+      "id": "reg-13.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Invitation must state place and time; passive, chair as actor inferred and noted. Right."
+    },
+    {
+      "id": "reg-13.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Quorum gate: majority of members AND both observers, logic all; vote quorum/majority/members. Right. The observer-counting ambiguity is properly noted (see drafting)."
+    },
+    {
+      "id": "reg-13.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Substitute chair of highest grade when both chair and vice-chair are absent: definition, right."
+    },
+    {
+      "id": "reg-13.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Tie-break by age when the highest grade is shared; functional exception to reg-13.4 is a reasonable reading. Statement stays neutral between 'eldest of the tied' and 'eldest overall'; right."
+    },
+    {
+      "id": "reg-13.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on a member being the administrative subordinate of the meeting chair. The text is impersonal; Head as bound party (he names all members, law-9.8) is defensible and noted. The statement itself is faithfully impersonal. Right."
+    },
+    {
+      "id": "reg-13.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No Competent Department employee may chair: right, including the note that it also bars a substitute chair and not membership."
+    },
+    {
+      "id": "reg-13.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to notify the Department and the State Audit Bureau ≥1 working day before the meeting (workingDays, atLeast, counted back from the meeting); purpose 'so a representative attends' correctly kept out of conditions. Right."
+    },
+    {
+      "id": "reg-13.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Notification must include the agenda and its attachments: right."
+    },
+    {
+      "id": "reg-13.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يمكن read as a discretion to use electronic means for the notification: right."
+    },
+    {
+      "id": "reg-13.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department fixes the method of notifying it; split per addressee: right."
+    },
+    {
+      "id": "reg-13.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "State Audit Bureau fixes the method of notifying it: right."
+    },
+    {
+      "id": "reg-13.13",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Emergency shortening of the notice to 'a suitable time': power, condition, unstated bound, functional exception to reg-13.8. Right."
+    },
+    {
+      "id": "reg-13.14",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Observer's right to inspect agenda documents before the meeting; power (observer acts for a public body) rather than permission: right."
+    },
+    {
+      "id": "reg-13.15",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Right to put questions to the Committee: right."
+    },
+    {
+      "id": "reg-13.16",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Right to express opinion, observations, reservations orally during the meeting: right."
+    },
+    {
+      "id": "reg-13.17",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Right to have them recorded in the minutes and in the decisions issued; refers to reg-13.16 via وإثبات ذلك: right."
+    },
+    {
+      "id": "reg-13.18",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Right to sign the minutes and decisions: right; consistency with reg-14.3 properly noted."
+    },
+    {
+      "id": "reg-13.19",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Right to a copy of minutes, decisions, and minutes of envelope opening and of determination (البت): right."
+    },
+    {
+      "id": "reg-13.20",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Power to form sub-committees from among the members: right. But لفض مظاريف العطاءات / أو لدراسة أي من المسائل المعروضة عليها are the PURPOSES of the sub-committee (لـ + verbal noun), not conditions on the power; and 'any matter presented to it' is not a state of facts that can hold or fail. Drop the conditions (and conditions_logic 'any'); the purposes are already in the statement, which is enough."
+    },
+    {
+      "id": "reg-13.21",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على أن proviso: both observers must attend sub-committee meetings; Committee as actor, and the absence of an invalidity rule, properly noted. Right."
+    },
+    {
+      "id": "reg-13.22",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Sub-committee submits its recommendations to the Committee, which decides; recommendation and decision steps in order. Right."
+    },
+    {
+      "id": "reg-13.23",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to refer opened bids directly to the Competent Department where the sub-committee was charged with opening; sub-committee as actor (feminine تُحيل after اللجنة الفرعية) is the natural reading; functional exception to reg-13.22 is reasonable. Right."
+    },
+    {
+      "id": "reg-13.24",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No bid excluded except by the Committee convened with the quorum majority; vote quorum/majority/members and refers edge to reg-13.3 are right. Actor 'committee' fits (it binds the Committee not to exclude via sub-committee or outside a meeting; the statement is impersonal and so also covers the sub-committee and Competent Department)."
+    },
+    {
+      "id": "reg-13.25",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "من ترى makes the invitation of experts discretionary: power, right; note that the English runs ¶5 into ¶4 is correct."
+    },
+    {
+      "id": "reg-13.26",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Invitees have no vote: prohibition is an acceptable kind for a denied right. Right."
+    },
+    {
+      "id": "reg-13.27",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Decision rule: majority of votes of members present, tie to the side of رئيس الاجتماع (chair_casts true). Correctly follows the Arabic over the English 'Head'. The refers edge to reg-11.4 is not stated by the text and is narrower than the rule (which also governs reg-11.6 recommendations and the exclusions of reg-13.24); harmless, but better dropped or widened."
+    },
+    {
+      "id": "reg-13.28",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Circulation power 'if the need requires'; vote unanimity of members (no members 'present' in a circulation) is the natural reading of بالإجماع and is noted; functional exception to reg-13.27; refers to reg-13.32 for the Department's controls. Means kept as manner in the statement. Right."
+    },
+    {
+      "id": "reg-13.29",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Circulation to both observers before issue: right."
+    },
+    {
+      "id": "reg-13.30",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Placing the matter at the next meeting for members' signature: right."
+    },
+    {
+      "id": "reg-13.31",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب: the circulated matter must carry all its papers and documents: right."
+    },
+    {
+      "id": "reg-13.32",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department sets the controls for circulation, from the relative clause: duty, right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Observers and 'members': ¶1 requires أغلبية أعضائها AND the two observers (so observers are outside 'members'), but Reg Art. 14 ¶1 says الأعضاء الحاضرين بمن فيهم العضوين المراقبين (observers counted among members present). If observers are members present, they would count in the ¶6 majority of votes; the Regulation should say observers do not vote and are not counted.",
+    "¶6: the English gives the casting vote to 'the Head' (الرئيس, the defined term for the approving authority); the Arabic gives it to رئيس الاجتماع (whoever chairs the meeting). The English should be corrected.",
+    "¶7 vs ¶4 and Law Art. 9 ¶3: a recommendation by circulation has no meeting, yet validity of meetings requires the observers' attendance and bids may be excluded only 'by the Committee convening'; the text does not say whether exclusions may be decided by circulation.",
+    "¶1: no rule for who presides when only the chair is absent (the vice-chair, implied but unstated); no consequence stated if the substitute chair by grade is a member's administrative superior or a Competent Department employee (next in grade? meeting invalid?).",
+    "¶4: sub-committee meetings require the observers but no quorum of sub-committee members is set, and no invalidity follows from their absence.",
+    "¶2: 'emergency' is undefined and no one is named to decide it; 'a suitable time' has no floor.",
+    "English: ¶5 is run into ¶4, and ¶7's بالتمرير (by circulation) is rendered 'to pass the recommendation'."
+  ]
+}

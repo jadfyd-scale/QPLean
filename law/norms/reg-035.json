@@ -1,0 +1,27 @@
+{
+  "article": "reg-35",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-35.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "The contractor must take out the necessary insurance, with a national or approved insurance company, on the items, works and services in the contract whose nature requires insurance, according to the tendering conditions.",
+      "quote": "يتعهد المتعاقد بإجراء التأمين اللازم لدى إحدى شركات التأمين الوطنية أو المعتمدة، على الأصناف ومقاولات الأعمال والخدمات الواردة في العقد",
+      "conditions": [
+        {
+          "quote": "والتي تستوجب طبيعتها التأمين عليها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً لشروط الطرح"
+        }
+      ],
+      "note": "يتعهد (undertakes) is read as a duty. The text does not say who approves an insurer (معتمدة) or who decides which items' nature requires insurance; the tendering conditions are not a provision, so the edge targets 'words'."
+    }
+  ]
+}

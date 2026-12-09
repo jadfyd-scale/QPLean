@@ -1,0 +1,93 @@
+{
+  "file": "reg-028.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-28.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Chapeau duty; functional refers to reg-27.2. Right."
+    },
+    {
+      "id": "reg-28.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Technical bid form particulars, the three إن وجد qualifying single particulars, not the duty. Right."
+    },
+    {
+      "id": "reg-28.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Catalogues, drawings (الرسوم, correctly not 'fees'), quantities, data, method, timetable. Right."
+    },
+    {
+      "id": "reg-28.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Warranty and maintenance period conditional on the documents (عليها, feminine singular → فترة). The narrower reading is the more natural one and the alternative is noted. Right."
+    },
+    {
+      "id": "reg-28.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Equipment available to the bidder. Right."
+    },
+    {
+      "id": "reg-28.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Spare parts list with consumption rates, unconditional in the text. Right."
+    },
+    {
+      "id": "reg-28.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Supervising staff and company experience. Right."
+    },
+    {
+      "id": "reg-28.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Manufacturer and country of origin. Right."
+    },
+    {
+      "id": "reg-28.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Kind, statement right. Edges wrong: مع مراعاة حكم المادة (32) names Art. 32 as a whole, and the chosen subset omits norms that bear directly on the financial bid's prices: reg-32.6 (conversion of foreign-currency prices, which governs the total price of a foreign-currency bid), reg-32.3 (prices in the BoQ), reg-32.7 (signed corrections) and reg-32.8 (prices inclusive of all costs). Fix: target the article key reg-32 (the text names the whole article), or list every norm of reg-32."
+    },
+    {
+      "id": "reg-28.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Local-value certificate or plan, إن وُجدت as the condition, بحسب الأحوال as manner: right. The 'subject to Art. 32' governs the whole sentence; with a whole-article target it would sit here too, but omitting it has no legal effect on this item."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "English ¶1.2 renders الرسوم (drawings) as 'fees' and المهمات (supplies) as 'tasks'.",
+    "¶1.4 requires a spare parts list unconditionally, while Reg Art. 32 ¶2.4 requires spare parts prices only if the documents so provide.",
+    "¶1.1 asks for the classification certificate number 'if any'; Reg Art. 27 ¶1 requires a copy of the certificate without qualification.",
+    "¶1.6 (manufacturer, origin) and ¶1.4 (spare parts) are framed for every tender, though they fit only supply tenders."
+  ]
+}

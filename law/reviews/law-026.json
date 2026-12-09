@@ -1,0 +1,68 @@
+{
+  "file": "law-026.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-26.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يكون بيع وتأجير الأصناف وتأجير العقارات عن طريق مزايدة علنية أو بالمظاريف المغلقة: a mandatory default method, duty; Government Body as actor for the passive is noted. بعد موافقة الرئيس as an approval step is right. وفقاً للضوابط والإجراءات التي تحددها اللائحة names the Regulation in general; pointing at reg-86 (the article that implements the two methods) is acceptable."
+    },
+    {
+      "id": "law-26.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجوز بقرار مسبب من الرئيس، بناءً على توصية اللجنة: power of the Head, steps in the right order, reasoned flagged. The functional exception to law-26.1 and refers reg-91 (the Regulation's practice/direct-agreement article) are right."
+    },
+    {
+      "id": "law-26.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويكون بيع الأصناف في الحالات التالية with six alternative cases, logic any: right. Gate on the sale limb only (not renting or letting) is the correct reading; the exhaustive reading without لا…إلا is flagged in the note. Refers law-26.1 is right."
+    },
+    {
+      "id": "law-26.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to sell or let وفقاً للقيمة الأساسية; subjectTo law-29.2 is the right target (Art. 29 ¶2 is the Committee's cancel-and-re-tender power, encoded as law-29.2). Refers law-26.5 and reg-87 right. On the note: the cross-reference is less odd than it says. Read with Reg Art. 90 ¶2 (reg-90.4), a cancellation under Art. 29 (including ¶2.2, result below the basic value) lets the Committee re-tender after reducing the basic value, which is a qualification of the basic-value rule."
+    },
+    {
+      "id": "law-26.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "التي تحددها لجنة المعاينة والتثمين المشكلة بالوزارة لهذا الغرض: the Inspection and Valuation Committee fixes the basic value; duty is right since it must act."
+    },
+    {
+      "id": "law-26.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويصدر بتشكيل اللجنة المشار إليها ونظام عملها وتحديد مكافأتها قرار من الوزير: duty of the Minister to issue the decision, decision step, refers law-26.5 for اللجنة المشار إليها: right."
+    },
+    {
+      "id": "law-26.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "واستثناءً من أحكام هذه المادة: the text names the whole article, so the article-key target law-26 is right. Power, PM approval on the Minister's proposal (steps in order), all or some Government Bodies, one or more companies. على أن تشتمل الموافقة على بيان آلية اختيارها وطريقة عملها as a condition (a proviso on the content of the approval) is acceptable."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 26 ¶3 lists the cases in which items are sold but has no 'only' (لا…إلا); the exhaustive reading is the natural one but is not stated.",
+    "Art. 26 ¶4 'subject to Art. 29 ¶2' is coherent only via Reg Art. 90 ¶2 (re-tender at a reduced basic value after a cancellation under Art. 29); Art. 28 (sale without regard to the basic value) is the provision that actually departs from ¶4 and is not cited.",
+    "Art. 26 ¶6 excepts companies from 'the provisions of this article' without saying which (Head approval, ¶3 cases, basic value) still bind them."
+  ]
+}

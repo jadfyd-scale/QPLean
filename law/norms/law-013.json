@@ -1,0 +1,124 @@
+{
+  "article": "law-13",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-13.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "A tender bond must be submitted with every bid.",
+      "quote": "يجب أن يُقدم مع كل عطاء تأمين مؤقت",
+      "note": "Restated in the Regulation as reg-18.1."
+    },
+    {
+      "id": "law-13.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The bidder to whom the tender is awarded must lodge a performance bond.",
+      "quote": "كما يجب على صاحب العطاء الذي تمت الترسية عليه أن يقدم تأميناً نهائياً",
+      "conditions": [
+        {
+          "quote": "الذي تمت الترسية عليه"
+        }
+      ],
+      "note": "Applies only once the award is made. The Regulation sets the form and period (reg-21.2, reg-22.1)."
+    },
+    {
+      "id": "law-13.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Regulation must set the rules, procedures and dates for the tender and performance bonds, the value of each and how it is lodged and returned, and the cases of exemption from them.",
+      "quote": "وتحدد اللائحة الضوابط والإجراءات والمواعيد الخاصة بالتأمين المؤقت والتأمين النهائي، وقيمة وكيفية أداء كل منهما وردهما وحالات الإعفاء منهما",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "lawiss-3.1",
+          "quote": "وتحدد اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-19.2",
+          "quote": "والمواعيد"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-22.1",
+          "quote": "والمواعيد"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-18.2",
+          "quote": "وقيمة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-21.1",
+          "quote": "وقيمة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-19.1",
+          "quote": "وكيفية أداء كل منهما"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-21.2",
+          "quote": "وكيفية أداء كل منهما"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-20.1",
+          "quote": "وردهما"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-23.1",
+          "quote": "وردهما"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-18.4",
+          "quote": "وحالات الإعفاء منهما"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-21.6",
+          "quote": "وحالات الإعفاء منهما"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-108bis.1",
+          "quote": "وحالات الإعفاء منهما"
+        }
+      ],
+      "note": "A delegation to the Regulation, read as a duty of the Council of Ministers (lawiss-3.1); no delegation kind exists. The reg edges point at the norms that carry each delegated matter; they are implementation links, not stated by the text. Exemptions also come from the Law itself (law-14.1). The delegation covers exemption cases, but reg-108bis.1 exempts national micro companies directly, where law-14.1 covers only small and medium enterprises and needs a Head's decision and a QDB pledge."
+    },
+    {
+      "id": "law-13.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may withhold a percentage of the total value of certain contracts to secure their performance, under the rules and procedures the Regulation sets.",
+      "quote": "ويجوز للجهة الحكومية حجز نسبة من القيمة الإجمالية لبعض العقود لضمان تنفيذها",
+      "amounts": [
+        {
+          "unit": "percent",
+          "bound": "unstated",
+          "of": "the total value of the contract",
+          "quote": "نسبة من القيمة الإجمالية لبعض العقود"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-85.1",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "The Law sets no percentage and does not say which contracts ('some contracts'). Reg Art. 85 ¶1 (reg-85.1) gives the Competent Department, in works contracts, a retention of up to 10%; the edge is an implementation link, not stated by the text, which cites only 'the Regulation'."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "article": "reg-45",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-45.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Decisions accepting or awarding bids, or cancelling the tender, must be announced on the unified State procurement website.",
+      "quote": "تُعلن القرارات المتعلقة بقبول أو ترسية العطاءات أو إلغاء المناقصة على الموقع الإلكتروني الموحد لمشتريات الدولة",
+      "note": "Passive (تُعلن); Reg 45 names no one for the announcement (the Committee is named only for the notice to excluded bidders in the next clause). The Government Body is taken from Law Art. 35 ¶1 (law-35, as amended by Law 17/2024), which makes it the one that must announce these final decisions on the same website, within two working days of the decision's approval by the Committee or the Head. Reg 45 sets no period and does not list exclusion decisions, which Law 35 adds. Second reading said the actor was wrong (first pass had the Committee); corrected. Reg Art. 46 still gives the Committee the announcing of the awarded prices."
+    },
+    {
+      "id": "reg-45.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee must notify the bidders whose bids were excluded of the reasons for the exclusion, at the addresses given in their bids.",
+      "quote": "وتتولى اللجنة إخطار مُقدمي العطاءات المستبعدة بأسباب الاستبعاد على عناوينهم الواردة بعطاءاتهم",
+      "note": "No period for the notification is set. The bidders' addresses in their bids are the place of notice; the text does not say whether notice there counts as received."
+    }
+  ]
+}

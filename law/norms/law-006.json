@@ -1,0 +1,72 @@
+{
+  "article": "law-6",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-6.1",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "head",
+      "statement": "The Head may choose practice under law-2.2 only in urgent cases that cannot bear the tender procedure, under the Regulation's controls and procedures.",
+      "quote": "يكون التعاقد بطريق الممارسة",
+      "conditions": [
+        {
+          "quote": "في الحالات العاجلة التي لا تحتمل إجراء المناقصة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-2.2",
+          "quote": "يكون التعاقد بطريق الممارسة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-1.def13",
+          "quote": "الحالات العاجلة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-63.1",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "Gate on law-2.2 for practice (see law-4.1). Urgent case is defined in Law Art. 1. The condition is double: the case must be urgent, and the urgency must be such that a tender cannot be run. Reg Art. 63 ¶1 adds cases where a tender drew no bids or only unacceptable prices and an urgent need bars re-tendering; these fit the Law only through the urgency limb."
+    },
+    {
+      "id": "law-6.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A practice must select from among at least three suppliers, contractors or service providers who have the items to be purchased or can carry out the works or perform the services required.",
+      "quote": "للاختيار من بين ثلاثة على الأقل من الموردين أو المقاولين أو مقدمي الخدمات",
+      "conditions": [
+        {
+          "quote": "ممن تتوافر لديهم الأصناف المطلوب شراؤها، أو يمكن لهم تنفيذ الأعمال أو أداء الخدمات المطلوب القيام بها"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 3,
+          "unit": "count",
+          "bound": "atLeast",
+          "of": "suppliers, contractors or service providers among whom the practice selects",
+          "quote": "ثلاثة على الأقل"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-64.1",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-64.3",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "Expressed as the purpose of the practice (للاختيار), read as a requirement of how it is conducted. No actor named; the Committee, which conducts practices (Law Art. 9) and invites participants (Reg Art. 64 ¶1), is taken. The condition says who counts toward the three. Reg Art. 64 ¶2 requires at least three companies to be invited; the Law speaks of selecting from among three, which could be read as at least three bids. Consultants, named in law-5.1 and law-8.1, are not named here."
+    }
+  ]
+}

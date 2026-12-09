@@ -1,0 +1,32 @@
+{
+  "file": "law-036.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-36.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُحدد اللائحة قواعد وضوابط وإجراءات تصنيف … وتقييم أداء: delegation to the Regulation, duty of the Council of Ministers (issuer, lawiss-3.1): right. The criteria read as content, not conditions: right."
+    },
+    {
+      "id": "law-36.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويصدر بتحديد رسوم إصدار شهادة التصنيف أو الإعفاء منها قرار من الوزير بناءً على اقتراح الإدارة: duty of the Minister, proposal then decision: right."
+    },
+    {
+      "id": "law-36.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وللإدارة أن تُعلن نتائج تصنيف وتقييم: power of the Department, refers reg-107 for the website: right."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

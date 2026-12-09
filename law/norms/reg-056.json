@@ -1,0 +1,76 @@
+{
+  "article": "reg-56",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-56.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "Contracting by two-stage tender is made by decision of the Head, on a reasoned recommendation of the Committee.",
+      "quote": "يكون التعاقد بطريق المناقصة على مرحلتين، بقرار من الرئيس، بناء على توصية مسببة من اللجنة",
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "reasoned": true, "quote": "بناء على توصية مسببة من اللجنة"},
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "note": "The article sets no grounds; Law Art. 4 confines the two-stage tender to cases where the Government Body cannot prepare detailed technical specifications, and Law Art. 2 ¶1 already requires the Head's decision on a reasoned Committee recommendation for any method other than the public tender. This paragraph restates that requirement; no reference to either is made, so no edge."
+    },
+    {
+      "id": "reg-56.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In the first stage, the Committee announces a request for initial bids without prices, containing technical proposals for the items, works or services to be contracted, proposals on the terms of contract and supply, and information on the bidders' competence and qualifications.",
+      "quote": "وتتولى اللجنة في المرحلة الأولى، الإعلان عن طلب تقديم عطاءات أولية غير مقترنة بتحديد أسعار",
+      "note": "The contents of the initial bids (technical proposals, contract and supply terms, bidders' qualifications) describe what is requested, not conditions; they are in the statement. The Arabic has a typo, تتضن for تتضمن. Consistent with Reg Art. 11 ¶1.2 (the Committee announces two-stage tenders)."
+    },
+    {
+      "id": "reg-56.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The first-stage announcement must include the criteria for evaluating the initial bids.",
+      "quote": "ويجب أن يتضمن الإعلان معايير تقييم العطاءات الأولية المقدمة",
+      "edges": [
+        {"kind": "refers", "target": "reg-56.2", "quote": "الإعلان"}
+      ],
+      "note": "The grammatical subject is the announcement; the Committee, which issues it (reg-56.2), is taken as actor."
+    },
+    {
+      "id": "reg-56.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "In the first stage, the tender documents are issued free of charge.",
+      "quote": "وتُسلم وثائق المناقصة بدون مقابل مالي في المرحلة الأولى",
+      "note": "Passive (تُسلم); no one is named. The Competent Department, which handles the tender documents and refunds their price (Reg Art. 51), is taken as actor; it could also be the Committee, which announces the stage. Silent on whether the second-stage documents (Reg Art. 58 ¶1) carry a price."
+    },
+    {
+      "id": "reg-56.5",
+      "at": "¶3",
+      "kind": "permission",
+      "actor": "bidder",
+      "statement": "Whoever has received the first-stage tender documents may ask questions or request information about their subject, within the period fixed in the tender documents.",
+      "quote": "ويجوز لمن تسلمها طلب أي استفسارات أو بيانات عن موضوعها",
+      "periods": [
+        {"bound": "unstated", "quote": "وذلك خلال الفترة المُحددة في وثائق المناقصة"}
+      ],
+      "note": "The holder is 'whoever received them' (لمن تسلمها), a prospective bidder, taken as bidder. The period is fixed by the tender documents, not by the text: no figure, no unit, and no start named."
+    },
+    {
+      "id": "reg-56.6",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must notify the Committee and all bidders of the answers to those questions as soon as the answers are complete.",
+      "quote": "ويجب على الإدارة المختصة أن تخطر اللجنة وجميع المناقصين بأجوبة الاستفسارات المُشار إليها",
+      "periods": [
+        {"bound": "unstated", "from": "completion of the answers", "quote": "فور الانتهاء منها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-56.5", "quote": "الاستفسارات المُشار إليها"}
+      ],
+      "note": "The text does not say who answers the questions, nor by when. 'All bidders' is read as everyone who received the documents, not only those who asked."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "file": "reg-099.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-99.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Fixes the fields in which a contractor may be classified (one or more, logic any); scope is acceptable; the fields are the domain rather than true conditions, but the list-as-conditions device is the guide's convention: right."
+    },
+    {
+      "id": "reg-99.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Department to create new specialisations by decision; تُستحدث correctly glossed 'created' against the English 'updated': right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-99 mixes 'fields' (مجالات, ¶1) and 'specialisations' (تخصصات, ¶1.5), and reg-96 ¶1 uses 'specialisations and categories' (تخصصات وفئات); the relation between field, specialisation and category is not defined."
+  ]
+}

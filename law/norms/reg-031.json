@@ -1,0 +1,65 @@
+{
+  "article": "reg-31",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-31.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Submitting a bid counts as the bidder's acknowledgement that it has read all the tender conditions, the project's drawings and specifications and the bills of quantities, and that it knows the nature and location of the site and all matters relating to performing, completing and delivering the contract under the contract, the conditions and the technical specifications.",
+      "quote": "يُعتبر تقديم العطاء إقراراً من مقدمه، بأنه اطلع على كافة شروط المناقصة ومخططات المشروع ومواصفاته وجداول الكميات، وأنه على علم بطبيعة الموقع ومكانه، وجميع الأمور التي تتعلق بتنفيذ العقد وإتمامه وتسليمه",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "طبقاً لأحكام العقد والشروط والمواصفات الفنية"}
+      ],
+      "note": "A deeming provision (يُعتبر): it fixes what submitting a bid means, so kind definition. Its effect is to bar the bidder from later pleading ignorance of these matters; the text states no consequence itself. The article is captioned 'Enquiries', though ¶1 is about this acknowledgement."
+    },
+    {
+      "id": "reg-31.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Any enquiry about the tender must be submitted to the Competent Department within the period fixed in the tender for receiving enquiries, and before the deadline for submitting bids.",
+      "quote": "ويجب تقديم أي استفسار يتعلق بالمناقصة إلى الإدارة المختصة",
+      "periods": [
+        {"bound": "unstated", "quote": "خلال المدة المحددة في المناقصة لاستلام الاستفسارات"},
+        {"bound": "unstated", "quote": "وقبل نهاية الموعد المحدد لتقديم العطاءات"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-25.9", "quote": "المدة المحددة في المناقصة لاستلام الاستفسارات"},
+        {"kind": "refers", "target": "reg-25.8", "quote": "الموعد المحدد لتقديم العطاءات"}
+      ],
+      "note": "Passive (يجب تقديم): the enquirer is not named. Taken as the bidder; strictly anyone who has obtained the tender documents may enquire, as the notification duty (reg-31.4) implies. Both limits are dates fixed elsewhere (the enquiry period of the announcement, reg-25.9; the bid deadline, reg-25.8), so no figure: bound 'unstated', no start."
+    },
+    {
+      "id": "reg-31.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must reply to the enquiries before the deadline for submitting bids.",
+      "quote": "وعلى الإدارة المختصة الرد على تلك الاستفسارات",
+      "periods": [
+        {"bound": "unstated", "quote": "قبل نهاية هذا الموعد"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-31.2", "quote": "تلك الاستفسارات"}
+      ],
+      "note": "«وعلى» + verbal noun is a duty form. 'This date' is the bid deadline. No lead time is set: a reply on the eve of the deadline complies, and the text does not provide for extending the deadline when a reply changes the tender."
+    },
+    {
+      "id": "reg-31.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must notify the reply to everyone else who has received the tender documents.",
+      "quote": "وإخطار باقي من استلم وثائق المناقصة بذلك الرد",
+      "periods": [
+        {"bound": "unstated", "quote": "قبل نهاية هذا الموعد"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-31.3", "quote": "بذلك الرد"}
+      ],
+      "note": "Split from reg-31.3: one «وعلى», two acts. The deadline «قبل نهاية هذا الموعد» stands between the two acts; read as governing the notification too. The text does not say whether the enquirer's identity is to be withheld."
+    }
+  ]
+}

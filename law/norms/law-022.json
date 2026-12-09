@@ -1,0 +1,100 @@
+{
+  "article": "law-22",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-22.1",
+      "at": "¶1.1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "If the contractor breaches any of its contractual obligations and does not remedy the effect within the period the Government Body sets, the Government Body may, after warning it at its national address or by any other means that gives notice, and as the public interest requires, rescind the contract, by decision of the Head on the Committee's recommendation.",
+      "quote": "فسخ العقد",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "إذا أخل المتعاقد بأي من التزاماته التعاقدية"
+        },
+        {
+          "at": "¶1",
+          "quote": "ولم يتدارك أثر ذلك خلال المدة التي تحددها له الجهة الحكومية"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "govBody",
+          "at": "¶1",
+          "quote": "بعد إنذاره على عنوانه الوطني أو بأي وسيلة أخرى تفيد العلم"
+        },
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "at": "¶2",
+          "quote": "بناءً على توصية اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "at": "¶2",
+          "quote": "يكون الفسخ أو التنفيذ على الحساب بقرار من الرئيس"
+        }
+      ],
+      "periods": [
+        {
+          "at": "¶1",
+          "bound": "unstated",
+          "quote": "خلال المدة التي تحددها له الجهة الحكومية"
+        }
+      ],
+      "note": "¶1 gives the Government Body a right to take ONE of two measures (أحد الإجراءين), split here into law-22.1 and law-22.2; 'as the public interest requires' (وفقاً لما تقتضيه المصلحة العامة) guides the choice between them and is read as a manner, not a condition. ¶2 ('in all cases') makes either measure a decision of the Head on the Committee's recommendation, so the Government Body acts through the Head. The cure period has no figure and no stated start (presumably the warning). The order of warning and cure period is not fixed by the text: the warning may set the period or follow its lapse. 'National address' comes from the 2024 amendment (Law 17/2024). The English 'with receipt of acknowledgement' is narrower than تفيد العلم (gives knowledge)."
+    },
+    {
+      "id": "law-22.2",
+      "at": "¶1.2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "If the contractor breaches any of its contractual obligations and does not remedy the effect within the period the Government Body sets, the Government Body may instead, after warning it and as the public interest requires, have the contract performed at the contractor's expense on the same contracted terms and specifications, by decision of the Head on the Committee's recommendation.",
+      "quote": "التنفيذ على حساب المتعاقد بذات الشروط والمواصفات المتعاقد عليها",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "at": "¶1",
+          "quote": "إذا أخل المتعاقد بأي من التزاماته التعاقدية"
+        },
+        {
+          "at": "¶1",
+          "quote": "ولم يتدارك أثر ذلك خلال المدة التي تحددها له الجهة الحكومية"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "govBody",
+          "at": "¶1",
+          "quote": "بعد إنذاره على عنوانه الوطني أو بأي وسيلة أخرى تفيد العلم"
+        },
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "at": "¶2",
+          "quote": "بناءً على توصية اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "at": "¶2",
+          "quote": "يكون الفسخ أو التنفيذ على الحساب بقرار من الرئيس"
+        }
+      ],
+      "periods": [
+        {
+          "at": "¶1",
+          "bound": "unstated",
+          "quote": "خلال المدة التي تحددها له الجهة الحكومية"
+        }
+      ],
+      "note": "Alternative to law-22.1 (أحد الإجراءين); same conditions, warning and ¶2 decision route. 'Same terms and specifications' binds the substitute performance; the text does not say who performs it or how the excess cost is charged (Art. 24 ¶1 lets the body deduct its losses, law-24.2)."
+    }
+  ]
+}

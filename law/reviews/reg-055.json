@@ -1,0 +1,60 @@
+{
+  "file": "reg-055.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-55.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تقوم as a duty; Department proposal step; subjectTo edge to law-31 by article key is right because the text names Law Art. 31 as a whole. Right."
+    },
+    {
+      "id": "reg-55.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Second act under the same command, correctly split; same step and edges plus refers to reg-55.1. Right."
+    },
+    {
+      "id": "reg-55.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Power of one Government Body to act for others in a collective purchase contract; Department proposal then Head approval of each body, in the right order; source/purpose correctly kept out of conditions. Edges wrong: the functional refers edge targets the article key law-31, but the text does not cite Art. 31 here and Law Art. 31 is encoded; the specific norm applied is law-31.2 (bodies may act for one another with each Head's approval). Fix: target law-31.2."
+    },
+    {
+      "id": "reg-55.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز … إبرام; Ministry as actor is an inference, noted; Department proposal then Minister approval. Right."
+    },
+    {
+      "id": "reg-55.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "يكون للإدارة as a power; funds-availability condition; coordination step; refers to reg-55.3 and reg-55.4 right. Edges wrong on the functional exception: 'دون العرض على اللجنة' displaces the Committee's competence to conduct direct agreements, a specific encoded norm, and the note's reason for an article key (Art. 11 'not encoded') is wrong. Fix: exception target reg-11.2 (not reg-11)."
+    },
+    {
+      "id": "reg-55.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُحدد as a duty of the Department after Minister approval. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶3 names no party who concludes the Minister-approved collective purchase contract, and unlike ¶2 requires no approval from the Heads of the bodies served.",
+    "Collective purchase (¶2–¶4) covers items and services only; works are not included. ¶4 direct purchases bypass the Committee with no value ceiling.",
+    "'The concerned Government Body' in ¶1 is not identified."
+  ]
+}

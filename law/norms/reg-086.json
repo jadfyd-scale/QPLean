@@ -1,0 +1,115 @@
+{
+  "article": "reg-86",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-86.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "After the Head's approval, the Competent Department provides the Inspection and Valuation Committee with the list of items to be sold or leased, or real property to be leased.",
+      "quote": "تتولى الإدارة المختصة، بعد موافقة الرئيس، تزويد لجنة المعاينة والتثمين بقائمة الأصناف المراد بيعها أو تأجيرها، أو العقارات المراد تأجيرها",
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "head",
+          "quote": "بعد موافقة الرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-26.5",
+          "quote": "لجنة المعاينة والتثمين"
+        }
+      ],
+      "note": "تتولى (undertakes) read as a duty. Items may be sold or leased; real property only leased, as in Law Art. 26 ¶1. The Head's approval mirrors Law Art. 26 ¶1 (بعد موافقة الرئيس). Second reading: edge retargeted from law-26 to law-26.5 (the Inspection and Valuation Committee formed in the Ministry)."
+    },
+    {
+      "id": "reg-86.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "After the basic value has been fixed and before the sale or lease auction is announced, the Competent Department must notify the Committee to follow one of two methods: public auction (¶2.1) or sealed-envelope auction (¶2.2).",
+      "quote": "تقوم الإدارة المختصة قبل الإعلان عن مزايدات البيع أو التأجير بإخطار اللجنة باتباع إحدى الطريقتين التاليتين",
+      "conditions": [
+        {
+          "quote": "وبعد تحديد القيمة الأساسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-87.5",
+          "quote": "القيمة الأساسية"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-86.3",
+          "quote": "إحدى الطريقتين التاليتين"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-86.4",
+          "quote": "إحدى الطريقتين التاليتين"
+        }
+      ],
+      "note": "اللجنة is the Tenders and Auctions Committee (Reg Art. 1). The Competent Department chooses the method, on the Inspection and Valuation Committee's recommendation (reg-87.3, reg-87.7). 'Before the announcement' is the timing, with no figure. The basic value is sent sealed to the Committee Chair (reg-87.6), so the Competent Department may know only that it has been fixed. Practice and direct agreement (Law Art. 26 ¶2) are not mentioned."
+    },
+    {
+      "id": "reg-86.3",
+      "at": "¶2.1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In a public auction, the announcement must state the items to be sold or leased or the real property to be leased, the time and place fixed for the auction, and the method and conditions of delivery.",
+      "quote": "ويوضح في الإعلان عن المزايدة العلنية الأصناف المراد بيعها أو تأجيرها أو العقارات المزمع تأجيرها، والزمان والمكان المحددين لإجراء المزايدة وكيفية التسليم وشروطه",
+      "conditions": [
+        {
+          "quote": "المزايدة العلنية",
+          "occurrence": 1
+        }
+      ],
+      "note": "Passive: the Committee (Tenders and Auctions Committee) is taken as the announcing body. Under ¶2 the Competent Department only notifies it of the method before the announcement, and public tenders are announced by the Committee (reg-24.1). Second reading: actor changed from competentDept."
+    },
+    {
+      "id": "reg-86.4",
+      "at": "¶2.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A sealed-envelope auction is announced in the same way as a public tender.",
+      "quote": "ويُعلن عنها بذات طريقة الإعلان عن المناقصة العامة",
+      "conditions": [
+        {
+          "quote": "المزايدة بالمظاريف المغلقة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-24.1",
+          "quote": "بذات طريقة الإعلان عن المناقصة العامة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-24.2",
+          "quote": "بذات طريقة الإعلان عن المناقصة العامة"
+        }
+      ],
+      "note": "Passive: the Committee (Tenders and Auctions Committee) is taken as the announcing body. Under ¶2 the Competent Department only notifies it of the method before the announcement, and public tenders are announced by the Committee (reg-24.1). Second reading: actor changed from competentDept. Edges point at reg-24.1 (announcement by the Committee) and reg-24.2 (the Department's announcement controls). Not reg-25.1: طريقة (manner) is the method of announcing, and the contents are set by reg-86.5 itself."
+    },
+    {
+      "id": "reg-86.5",
+      "at": "¶2.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The sealed-envelope auction announcement must state the items to be sold or leased or the real property to be leased.",
+      "quote": "ويوضح في الإعلان الأصناف المراد بيعها أو تأجيرها أو العقارات المزمع تأجيرها",
+      "conditions": [
+        {
+          "quote": "المزايدة بالمظاريف المغلقة"
+        }
+      ],
+      "note": "Passive: the Committee (Tenders and Auctions Committee) is taken as the announcing body. Under ¶2 the Competent Department only notifies it of the method before the announcement, and public tenders are announced by the Committee (reg-24.1). Second reading: actor changed from competentDept. Unlike ¶2.1, the text does not require time, place or delivery terms in this announcement; they may come through the public-tender announcement rules (reg-86.4)."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "file": "law-018.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-18.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Power of the Head on Committee recommendation, public interest as condition, increase or decrease on same terms and prices: kind, statement and conditions right. Edges wrong: 'وفقًا للضوابط وفي الحدود التي تبينها اللائحة' points at the Regulation's controls and limits as a set, but the edge targets only reg-81.1. The note itself names reg-81.2 (Minister approval above QAR 50m) and the other controls, and Reg Art. 82 (public interest + Committee-accepted justifications; no works before the approving decision) is also a control on this very power. Fix: target reg-81.1, reg-81.2, reg-81.3, reg-81.4, reg-81.5, reg-82.1, reg-82.2 (or, if the reference is read as whole articles, the keys reg-81 and reg-82)."
+    },
+    {
+      "id": "law-18.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Negative liability (no claim to compensation for an adjustment), actor Government Body, refers to law-18.1: right; consistent with reg-82.3. The note correctly flags that the bar is tied to adjustments within the Regulation's controls."
+    },
+    {
+      "id": "law-18.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal كما يجوز تعديل نطاق الأعمال أو الخدمات: power, Head inferred from ¶1 and stated in the note; acceptable. Edge to the article key reg-82 is acceptable as 'the controls the Regulation sets' (no specific norm named), but note that reg-82 deals with quantities/volume despite its title 'تعديل نطاق الاعمال', so no Regulation norm actually controls scope changes (see drafting)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 18 ¶2 delegates scope-of-works changes to 'controls the Regulation sets', but no Regulation provision regulates scope as distinct from quantities/volume: Reg Art. 82 is titled 'تعديل نطاق الاعمال' yet its text speaks only of كميات أو حجم العقود. Gap.",
+    "Art. 18 ¶2 is silent on whether the no-compensation rule of ¶1 and the Committee recommendation apply to scope changes."
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "article": "law-16",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-16.1",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "After the envelopes are opened, the Committee may not negotiate with bidders on amending their bids, except in the cases in ¶1.1 to ¶1.4.",
+      "quote": "لا يجوز للجنة أن تفاوض مقدمي العطاءات بشأن تعديل عطاءاتهم",
+      "conditions": [
+        {"quote": "بعد فض المظاريف"}
+      ],
+      "note": "The exceptions (إلا في الحالات الآتية) are encoded as powers law-16.2, 16.3, 16.5 and 16.8, each with an exception edge to this norm, and the follow-on powers 16.4, 16.6 and 16.9. The English of ¶1 also carries the last sentence of ¶1.3 (law-16.7), misplaced."
+    },
+    {
+      "id": "law-16.2",
+      "at": "¶1.1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the bids' validity period has expired because of exceptional circumstances, the Committee may negotiate with bidders to extend that period.",
+      "quote": "وذلك من أجل مد هذه المدة",
+      "conditions": [
+        {"quote": "إذا انتهت مدة سريان العطاءات بسبب ظروف استثنائية"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"},
+        {"kind": "refers", "target": "law-11.1", "quote": "مدة سريان العطاءات"}
+      ],
+      "note": "The purpose (to extend the period) limits what may be negotiated; it is the operative words, not a condition. The text says the period has ended (انتهت), not that it is about to end. Reg-26.3 separately lets the Committee ask bidders to extend validity before it ends."
+    },
+    {
+      "id": "law-16.3",
+      "at": "¶1.2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the best bid carries reservations, the Committee may negotiate with its bidder to have the reservations waived.",
+      "quote": "وذلك لتنازل صاحبه عن تحفظاته",
+      "conditions": [
+        {"quote": "إذا كان العطاء الأفضل مقترناً بتحفظات"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"}
+      ]
+    },
+    {
+      "id": "law-16.4",
+      "at": "¶1.2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the best bidder refuses to waive its reservations, the Committee may negotiate with the next bidder in order of preference.",
+      "quote": "جاز للجنة التفاوض مع صاحب العطاء الذي يليه في ترتيب الأفضلية",
+      "conditions": [
+        {"quote": "فإذا رفض"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-16.3", "quote": "فإذا رفض"},
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"}
+      ],
+      "note": "The text does not say whether the next bidder's bid must itself carry reservations for the negotiation to be on waiving them; it is read as a negotiation on the same subject."
+    },
+    {
+      "id": "law-16.5",
+      "at": "¶1.3",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the best bid's price exceeds the estimated value, the Committee may negotiate with its bidder to lower the total or unit price to the estimated value or to the limit the Committee accepts.",
+      "quote": "وذلك للنزول بسعره، الإجمالي أو الإفرادي، إلى القيمة التقديرية أو الحد الذي تقبله اللجنة",
+      "conditions": [
+        {"quote": "إذا كان العطاء الأفضل يزيد سعره على القيمة التقديرية"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"}
+      ],
+      "note": "The English says 'the Committee may reduce its … price'; the Arabic is a negotiation to lower it. The same circumstance is a ground for cancellation under law-17.2 (¶2.2); the text does not order the two."
+    },
+    {
+      "id": "law-16.6",
+      "at": "¶1.3",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the best bidder refuses to lower its price, the Committee may negotiate with the next bidder in order of preference.",
+      "quote": "جاز للجنة التفاوض مع صاحب العطاء الذي يليه في ترتيب الأفضلية",
+      "conditions": [
+        {"quote": "فإذا رفض"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-16.5", "quote": "فإذا رفض"},
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"}
+      ]
+    },
+    {
+      "id": "law-16.7",
+      "at": "¶1.3",
+      "kind": "gate",
+      "actor": "committee",
+      "statement": "If the limit the Committee accepts is above the estimated value, accepting it requires that financial allocations be available to cover the difference.",
+      "quote": "فيشترط لذلك توفر الاعتماد المالي لتغطية فرق الزيادة",
+      "conditions": [
+        {"quote": "فإذا كان الحد الذي قبلته اللجنة أعلى من القيمة التقديرية"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-16.5", "quote": "لذلك"},
+        {"kind": "refers", "target": "law-16.6", "quote": "لذلك"}
+      ],
+      "note": "A condition on whether the negotiated price above the estimate may be accepted (law-16.5, law-16.6). It echoes law-10.1 (tendering within financial allocations). The English places this sentence in ¶1 and omits it from ¶1.3."
+    },
+    {
+      "id": "law-16.8",
+      "at": "¶1.4",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the best bid's price is within the estimated value and market prices fell before the tender was decided, the Committee may negotiate with its bidder to lower the price to the limit the Committee accepts.",
+      "quote": "وذلك للنزول بسعره إلى الحد الذي تقبله اللجنة",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "إذا كان سعر العطاء الأفضل في حدود القيمة التقديرية"},
+        {"quote": "وانخفضت أسعار السوق قبل البت في المناقصة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"}
+      ]
+    },
+    {
+      "id": "law-16.9",
+      "at": "¶1.4",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If, in the case of ¶1.4, the best bidder refuses to lower its price, negotiation may be held with the next bidder in order of preference.",
+      "quote": "جاز التفاوض مع صاحب العطاء الذي يليه في ترتيب الأفضلية",
+      "conditions": [
+        {"quote": "فإذا رفض"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-16.8", "quote": "فإذا رفض"},
+        {"kind": "exception", "target": "law-16.1", "at": "¶1", "quote": "إلا في الحالات الآتية"}
+      ],
+      "note": "Impersonal (جاز التفاوض), unlike ¶1.2 and ¶1.3 (جاز للجنة); the Committee is taken as actor from ¶1."
+    },
+    {
+      "id": "law-16.10",
+      "at": "¶1.4",
+      "kind": "power",
+      "actor": "head",
+      "statement": "If, in the case of ¶1.4, the best bidder refuses to lower its price, the tender may instead be cancelled.",
+      "quote": "أو إلغاء المناقصة",
+      "conditions": [
+        {"quote": "فإذا رفض"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-16.8", "quote": "فإذا رفض"}
+      ],
+      "note": "Impersonal; the modal (جاز) is shared with law-16.9. Cancellation is given to the Head by law-17 (law-17.1, law-17.2), so the Head is taken as actor; the text names no one and sets no step. A ground of cancellation outside the list of law-17.2: the best bid is within the estimated value. ¶1.2 and ¶1.3 give no cancellation alternative."
+    }
+  ]
+}

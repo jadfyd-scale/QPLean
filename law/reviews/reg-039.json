@@ -1,0 +1,108 @@
+{
+  "file": "reg-039.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-39.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to open on the fixed day and hour in one session; subjectTo reg-38.3 for the electronic-bids clause: right."
+    },
+    {
+      "id": "reg-39.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Duty to take the listed actions in order: kind, statement, conditions right. Edges wrong: مع مراعاة طبيعة العطاءات المقدمة إلكترونياً heads the whole of ¶1 and governs the ordered list as much as the opening (the list is where the paper steps — marking envelopes, sealed place, circling erasures — need adjusting). Add {kind: subjectTo, target: reg-38.3, quote: مع مراعاة طبيعة العطاءات المقدمة إلكترونياً} to reg-39.2 as well."
+    },
+    {
+      "id": "reg-39.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Verify intactness then record condition: right."
+    },
+    {
+      "id": "reg-39.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Count and record in minutes: right."
+    },
+    {
+      "id": "reg-39.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Two-envelope check conditional on the two-envelope system, recorded in minutes: right."
+    },
+    {
+      "id": "reg-39.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Sequential opening of technical or financial envelopes; بحسب الأحوال pointing to reg-40.1: right."
+    },
+    {
+      "id": "reg-39.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive marking of the fraction number, Committee as actor: right. (Unlike its siblings it lacks the refers edge to reg-39.2; cosmetic.)"
+    },
+    {
+      "id": "reg-39.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Keep financial envelopes closed, signed, in a sealed place: right."
+    },
+    {
+      "id": "reg-39.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Signatures of the meeting's chair and members present on the bids, contents transcribed (تفريغها) into the minutes: right."
+    },
+    {
+      "id": "reg-39.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Circle each deletion/erasure/correction, one member signs: right."
+    },
+    {
+      "id": "reg-39.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Signatures of the meeting's chair and the Committee members on the minutes: right; present-vs-all difference with ¶1.6 rightly noted."
+    },
+    {
+      "id": "reg-39.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee passes the tender bonds to the Competent Department until return; refers to reg-20.1/20.2: right (reg-40.4 could be added)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 'in one session' conflicts with reg-40 ¶1, where technical envelopes are opened and studied before financial ones.",
+    "¶1.6 'members present' sign the bids, ¶1.8 'Committee members' sign the minutes: literally includes absent members.",
+    "¶1.5 is not limited to the two-envelope system; ¶1.3 says nothing of the consequence of a missing envelope."
+  ]
+}

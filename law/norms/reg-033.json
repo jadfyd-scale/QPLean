@@ -1,0 +1,178 @@
+{
+  "article": "reg-33",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-33.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Without prejudice to the agreements binding on the State, the tender conditions and draft contracts for non-Qatari companies executing works or providing services inside the State (consultancy services excepted) must contain a clause obliging those companies to rely on the local market for at least 30% of the total contract value, without prejudice to the conditions and specifications contracted on.",
+      "quote": "مع عدم الإخلال بالاتفاقيات التي تلتزم بها الدولة، يجب أن تتضمن شروط المناقصات ومشروعات العقود المزمع إبرامها مع الشركات غير القطرية لتنفيذ أعمال أو تقديم خدمات داخل الدولة، عدا الخدمات الاستشارية، النص على إلزام تلك الشركات بالاعتماد على الأسوق المحلية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "مع الشركات غير القطرية"
+        },
+        {
+          "quote": "لتنفيذ أعمال أو تقديم خدمات داخل الدولة"
+        },
+        {
+          "quote": "عدا الخدمات الاستشارية"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 30,
+          "unit": "percent",
+          "bound": "atLeast",
+          "of": "the total value of the contract",
+          "quote": "بنسبة لا تقل عن (30%) ثلاثين في المائة من القيمة الإجمالية للعقد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "withoutPrejudice",
+          "target": "words",
+          "quote": "مع عدم الإخلال بالاتفاقيات التي تلتزم بها الدولة"
+        },
+        {
+          "kind": "withoutPrejudice",
+          "target": "words",
+          "quote": "وذلك دون الإخلال بالشروط والمواصفات التي تم التعاقد على أساسها"
+        }
+      ],
+      "note": "The grammatical subject is the tender conditions and draft contracts; the Competent Department, which sets the tender conditions (cf. reg-18.2, reg-21.1), is taken as actor. The quote starts at the without-prejudice clause because its تلتزم (the State is bound) is a modal the checker must see in a norm quote; the clause is the edge, not the command. The non-Qatari company's own obligation is contractual (the clause), not imposed directly by this paragraph; reg-34 ¶3 makes failure a contractual breach. The State's agreements and the contracted specifications are not provisions of this instrument, so both edges target 'words'. The Arabic has the typo الأسوق for الأسواق."
+    },
+    {
+      "id": "reg-33.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The local-market percentage counts raw materials, locally manufactured materials, transport, security, guarding and catering services, and any other services provided by local companies to perform the contract with the non-Qatari company.",
+      "quote": "وتشمل النسبة المشار إليها كلاً من المواد الخام والمواد المصنعة محلياً وخدمات النقل وخدمات الأمن والحراسة والتموين وأي خدمات أخرى يتم تقديمها من قبل شركات محلية لتنفيذ العقد المبرم مع الشركة غير القطرية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "النسبة المشار إليها"
+        }
+      ],
+      "note": "The Arabic does not say whether raw materials must be sourced locally (only manufactured materials carry محلياً), nor what makes a company 'local' (Qatari-owned or merely registered in Qatar)."
+    },
+    {
+      "id": "reg-33.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "Before being paid its dues, a non-Qatari contractor must submit the contracts or invoices for the items, services or works performed by local companies in connection with its contract.",
+      "quote": "وتلتزم الشركات غير القطرية، قبل صرف مستحقاتها، بتقديم العقود أو الفواتير المتعلقة بالأصناف أو الخدمات أو مقاولات الأعمال التي تم تنفيذها من قبل شركات محلية، بخصوص العقد المبرم مع الشركة غير القطرية",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "قبل صرف مستحقاتها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "التي تم تنفيذها من قبل شركات محلية"
+        }
+      ],
+      "note": "Actor: the non-Qatari company once it has contracted (the contractor). 'Before payment of its dues' fixes the time of submission, not a figure, so the period is 'unstated' with no start. The text does not say that payment is withheld if the documents are not submitted, nor whether this applies to each instalment or only the final payment. The refers edge is functional (no reference word): the documents evidence the local-market share required by reg-33.1."
+    },
+    {
+      "id": "reg-33.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "contractor",
+      "statement": "In relying on the local market, priority is given to small and medium-sized and environmentally friendly enterprises.",
+      "quote": "وتكون الأولوية في الاعتماد على الأسواق المحلية للمشروعات الصغيرة والمتوسطة والصديقة للبيئة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "الاعتماد على الأسواق المحلية"
+        }
+      ],
+      "note": "A nominal sentence with no addressee; the non-Qatari contractor, who chooses its local suppliers, is taken as actor. No measure of the priority is given, and 'environmentally friendly' enterprises are not defined. SMEs are treated in reg-108bis, but this paragraph does not refer to it."
+    },
+    {
+      "id": "reg-33.5",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "primeMinister",
+      "statement": "On a reasoned recommendation of the Minister, the Prime Minister may approve adjusting the local-market percentage, because of the nature and specificity of the items, works or services required, or for the public interest.",
+      "quote": "ويجوز، بموافقة رئيس مجلس الوزراء، بناءً على توصية مسببة من الوزير، تعديل النسبة المشار إليها",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "نظراً لطبيعة وخصوصية الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة"
+        },
+        {
+          "quote": "أو لأغراض المصلحة العامة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "minister",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من الوزير"
+        },
+        {
+          "kind": "approval",
+          "by": "primeMinister",
+          "quote": "بموافقة رئيس مجلس الوزراء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "تعديل النسبة المشار إليها"
+        }
+      ],
+      "note": "Read the two grounds as applying to both the adjustment and the exemption (reg-33.6). The text does not say whether the adjustment is general or per contract, nor whether it may go up as well as down. The English 'privacy' renders خصوصية, which here means specificity."
+    },
+    {
+      "id": "reg-33.6",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "primeMinister",
+      "statement": "On a reasoned recommendation of the Minister, the Prime Minister may approve exempting any contract from the local-market percentage, wholly or in part, because of the nature and specificity of the items, works or services required, or for the public interest.",
+      "quote": "أو استثناء أي عقد من الالتزام بها أو بجزء منها",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "نظراً لطبيعة وخصوصية الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة"
+        },
+        {
+          "quote": "أو لأغراض المصلحة العامة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "minister",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من الوزير"
+        },
+        {
+          "kind": "approval",
+          "by": "primeMinister",
+          "quote": "بموافقة رئيس مجلس الوزراء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-33.1",
+          "quote": "استثناء أي عقد من الالتزام بها أو بجزء منها"
+        }
+      ],
+      "note": "Shares the modal يجوز and the steps of reg-33.5 (same sentence, a second object). Here استثناء is the object of the power, not the override phrase استثناءً من, but the effect is an exception to reg-33.1."
+    }
+  ]
+}

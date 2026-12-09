@@ -1,0 +1,26 @@
+{
+  "article": "regiss-3",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "regiss-3.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "competent authorities"},
+      "statement": "All competent authorities, each within its remit, must implement this Decision.",
+      "quote": "على جميع الجهات المختصة، كل فيما يخصه، تنفيذ هذا القرار"
+    },
+    {
+      "id": "regiss-3.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Decision takes effect on the day after its publication in the Official Gazette.",
+      "quote": "ويُعمل به من اليوم التالي لتاريخ نشره في الجريدة الرسمية",
+      "periods": [
+        {"n": 1, "unit": "days", "bound": "exactly", "from": "the date of publication in the Official Gazette", "quote": "من اليوم التالي لتاريخ نشره في الجريدة الرسمية"}
+      ],
+      "note": "Commencement recorded as one calendar day after publication."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "article": "reg-108bis1",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-108bis1.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "In tenders worth less than QAR 5,000,000, the Government Body may limit participation to micro, small or medium-sized companies, or to all of them, that are classified with the Ministry.",
+      "quote": "يجوز للجهة الحكومية أن تُقصر الاشتراك فيها على الشركات متناهية الصغر أو الصغيرة أو المتوسطة أو جميعهم، المصنفين بالوزارة",
+      "conditions": [
+        {
+          "quote": "في المناقصات التي تقل قيمتها عن خمسة ملايين ريال"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 5000000,
+          "unit": "qar",
+          "bound": "lessThan",
+          "of": "the value of the tender",
+          "quote": "تقل قيمتها عن خمسة ملايين ريال"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-108bis.4",
+          "quote": "الشركات متناهية الصغر أو الصغيرة أو المتوسطة"
+        },
+        {
+          "kind": "exception",
+          "target": "law-3.2",
+          "quote": "أن تُقصر الاشتراك فيها"
+        }
+      ],
+      "note": "Only companies classified with the Ministry qualify; unlike reg-108bis.1 there is no nationality requirement. No approval or recommendation is required: the Government Body decides alone. The SME definition of reg-108bis.4 is stated for 'this article' and is applied here by reading; this article sets none. Functional exception (no استثناء word) to the equality, equal-opportunity and free-competition principles of the public tender (Law Art. 3 ¶2, law-3.2). Whether the QAR 5,000,000 threshold falls within the Minister's power to amend 'the amounts in this article' (reg-108bis.5) is not stated: that power is in the previous article. المصنفين is masculine plural, agreeing with the sense rather than with الشركات."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "article": "lawiss-5",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "lawiss-5.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "competent authorities"},
+      "statement": "All competent authorities, each within its remit, must implement the issuing Law.",
+      "quote": "على جميع الجهات المختصة، كل فيما يخصه، تنفيذ هذا القانون",
+      "note": "Duty by على + verbal noun. الجهات المختصة here means the State's competent authorities generally, not the Competent Department (الإدارة المختصة) of Law Art. 1. The English 'shall apply' glosses تنفيذ (implement)."
+    },
+    {
+      "id": "lawiss-5.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The issuing Law comes into force six months after the date of its publication in the Official Gazette.",
+      "quote": "ويُعمل به بعد ستة أشهر من تاريخ نشره في الجريدة الرسمية",
+      "periods": [
+        {"n": 6, "unit": "months", "bound": "exactly", "from": "the date of publication of the issuing Law in the Official Gazette", "quote": "بعد ستة أشهر من تاريخ نشره في الجريدة الرسمية"}
+      ],
+      "note": "به refers to هذا القانون, the issuing Law; the attached Law applies through lawiss-1.1, so the same date governs it. The English adds 'Corresponding to: 18/11/2015 (AD)', which is the signature date line, not part of the Arabic provision."
+    }
+  ]
+}

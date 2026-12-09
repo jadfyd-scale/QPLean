@@ -1,0 +1,46 @@
+{
+  "article": "law-8",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-8.1",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "head",
+      "statement": "The Head may choose direct agreement under law-2.2, with a single supplier, contractor, consultant or service provider for specified items, works or services, only in emergency or urgent cases that cannot bear tender or practice procedures, or because of the nature and particularity of the items, works or services required, under the Regulation's controls and procedures.",
+      "quote": "يكون التعاقد بطريق الاتفاق المباشر مع مورد أو مقاول أو استشاري أو مقدم خدمة لشراء أصناف أو تنفيذ أعمال أو تقديم خدمات محددة",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "في الحالات الطارئة أو العاجلة، التي لا تحتمل اتباع إجراءات المناقصة أو الممارسة"
+        },
+        {
+          "quote": "أو نظراً لطبيعة وخصوصية الأصناف أو الأعمال أو الخدمات المطلوبة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-2.2",
+          "quote": "يكون التعاقد بطريق الاتفاق المباشر"
+        },
+        {
+          "kind": "refers",
+          "target": "law-1.def12",
+          "quote": "الحالات الطارئة أو العاجلة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-1.def13",
+          "quote": "الحالات الطارئة أو العاجلة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-66.1",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "Gate on law-2.2 for direct agreement (see law-4.1). Two alternative cases: an emergency or urgent case (both defined in Law Art. 1) that cannot bear a tender or a practice; or the nature and particularity of what is required. Reg Art. 66 ¶1 lists eight cases; ¶1.1 and ¶1.2 drop the 'cannot bear tender or practice' qualifier, and ¶1.6 and ¶1.8 fit the 'nature and particularity' limb only loosely."
+    }
+  ]
+}

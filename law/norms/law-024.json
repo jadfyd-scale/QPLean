@@ -1,0 +1,256 @@
+{
+  "article": "law-24",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-24.1",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "In every case of rescission of the contract or its performance at the contractor's expense, the performance bond belongs to the Government Body.",
+      "quote": "يكون التأمين النهائي من حق الجهة الحكومية",
+      "conditions": [
+        {
+          "quote": "في جميع حالات فسخ العقد أو تنفيذه على حساب المتعاقد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-22.1",
+          "quote": "فسخ العقد"
+        },
+        {
+          "kind": "refers",
+          "target": "law-23.1",
+          "quote": "فسخ العقد"
+        },
+        {
+          "kind": "refers",
+          "target": "law-22.2",
+          "quote": "تنفيذه على حساب المتعاقد"
+        }
+      ],
+      "note": "Forfeiture of the whole performance bond, by the Law, with no decision required. 'All cases of rescission' (فسخ) covers Art. 22 ¶1.1 and Art. 23's deemed rescission. Art. 25 uses a different word, إنهاء (termination), so forfeiture does not reach death, bankruptcy, dissolution or public-interest termination; the English blurs this ('revoking' here, 'terminate' in Art. 25)."
+    },
+    {
+      "id": "law-24.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "In those cases the Government Body may also deduct the fines due to it, and any loss it suffered, from any amounts due or falling due to the contractor from it or from any other Government Body, without any further procedure.",
+      "quote": "كما يكون لها أن تخصم ما تستحقه من غرامات أو أي خسارة لحقت بها، من أية مبالغ مستحقة أو تستحق للمتعاقد لديها، أو لدى أي جهة حكومية أخرى",
+      "conditions": [
+        {
+          "quote": "في جميع حالات فسخ العقد أو تنفيذه على حساب المتعاقد"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-21.3",
+          "quote": "ما تستحقه من غرامات"
+        },
+        {
+          "kind": "refers",
+          "target": "law-21.7",
+          "quote": "أي خسارة لحقت بها"
+        }
+      ],
+      "note": "Set-off reaches amounts held by any other Government Body, and needs no court or other procedure (دون حاجة إلى اتخاذ أي إجراء آخر). كما ('also') ties it to the rescission and execution cases of the opening words. The text does not say how another body is to be asked to withhold, nor whether the forfeited bond is credited against the loss.",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the fines and losses deducted",
+          "quote": "ما تستحقه من غرامات أو أي خسارة لحقت بها"
+        }
+      ]
+    },
+    {
+      "id": "law-24.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "primeMinister",
+      "statement": "With the Prime Minister's approval, on a reasoned recommendation of the Minister and after seeking the Committee's opinion, the contractor may be relieved of all or some of the sanctions that follow rescission or execution at its expense, except where the contract is deemed rescinded under Art. 23.",
+      "quote": "ويجوز، بموافقة رئيس مجلس الوزراء، بناءً على توصية مسببة من الوزير، وبعد استطلاع رأي اللجنة، في غير الحالات التي يعتبر العقد فيها مفسوخاً وفقاً لحكم المادة (23) من هذا القانون، استثناء المتعاقد من كل أو بعض الجزاءات المترتبة على حالات الفسخ أو التنفيذ على الحساب",
+      "conditions": [
+        {
+          "quote": "في غير الحالات التي يعتبر العقد فيها مفسوخاً وفقاً لحكم المادة (23) من هذا القانون"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "consultation",
+          "by": "committee",
+          "quote": "وبعد استطلاع رأي اللجنة"
+        },
+        {
+          "kind": "recommendation",
+          "by": "minister",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من الوزير"
+        },
+        {
+          "kind": "approval",
+          "by": "primeMinister",
+          "quote": "بموافقة رئيس مجلس الوزراء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-24.1",
+          "quote": "استثناء المتعاقد من كل أو بعض الجزاءات"
+        },
+        {
+          "kind": "exception",
+          "target": "law-24.2",
+          "quote": "استثناء المتعاقد من كل أو بعض الجزاءات"
+        },
+        {
+          "kind": "refers",
+          "target": "law-23.1",
+          "quote": "وفقاً لحكم المادة (23) من هذا القانون"
+        }
+      ],
+      "note": "رئيس مجلس الوزراء is the Prime Minister (English: 'chairman of the Council of Ministers'). Impersonal (يجوز ... استثناء); the Prime Minister, whose approval is final, is taken as actor. 'Sanctions' (الجزاءات) is not defined: read as the bond forfeiture and set-off of ¶1, and possibly the suspensions of ¶3 and ¶4. Step order inferred (the text does not say whether the Committee is consulted before or after the Minister recommends). The word استثناء here is followed by المتعاقد, not من, so it is not the exception formula; the edges are functional."
+    },
+    {
+      "id": "law-24.4",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By decision of the Head, on the Committee's recommendation and after taking the Department's opinion, dealings with the contractor may be suspended for a fixed period or permanently.",
+      "quote": "ويجوز بقرار من الرئيس، بناءً على توصية اللجنة، بعد أخذ رأي الإدارة، وقف التعامل مع المتعاقد لمدة محددة أو بصفة دائمة",
+      "steps": [
+        {
+          "kind": "consultation",
+          "by": "department",
+          "quote": "بعد أخذ رأي الإدارة"
+        },
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناءً على توصية اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "بقرار من الرئيس"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "لمدة محددة"
+        }
+      ],
+      "note": "No grounds are stated: placed after ¶1 and ¶2, it is likely meant for rescission and execution cases, but the text does not limit it. No maximum for the fixed period. The suspension is by the Head, so it binds his Government Body only; ¶4 extends it to all bodies. الإدارة is the Ministry's procurement department. Step order inferred."
+    },
+    {
+      "id": "law-24.5",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "A decision suspending dealings with the contractor must be notified to the Department.",
+      "quote": "مع إخطار الإدارة بالقرار الصادر في هذا الشأن",
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "head",
+          "quote": "مع إخطار الإدارة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-24.4",
+          "quote": "بالقرار الصادر في هذا الشأن"
+        }
+      ],
+      "note": "Passive; the Head, who issues the decision, is taken as the one who must notify. No period for the notice."
+    },
+    {
+      "id": "law-24.6",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "minister",
+      "statement": "With the Minister's approval, on the Department's proposal, dealings with a bidder or contractor may be suspended in all Government Bodies, for a fixed period or permanently, if dealings with it were suspended in more than one Government Body for withdrawal under Art. 11, or in any Government Body in a case under Arts. 22 or 23.",
+      "quote": "ويجوز بموافقة الوزير، بناءً على اقتراح الإدارة، إيقاف التعامل مع صاحب العطاء أو المتعاقد في كافة الجهات الحكومية لمدة محددة أو بصفة دائمة",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "at": "¶4.1",
+          "quote": "إذا أوقف التعامل معه في أكثر من جهة حكومية بسبب انسحابه وفقاً لأحكام المادة (11) من هذا القانون"
+        },
+        {
+          "at": "¶4.2",
+          "quote": "إذا أوقف التعامل معه في أي جهة حكومية، وفقاً لأي من الحالات المنصوص عليها في المادتين (22)، (23) من هذا القانون"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناءً على اقتراح الإدارة"
+        },
+        {
+          "kind": "approval",
+          "by": "minister",
+          "quote": "بموافقة الوزير"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "لمدة محددة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-12.4",
+          "at": "¶4.1",
+          "quote": "إذا أوقف التعامل معه في أكثر من جهة حكومية"
+        },
+        {
+          "kind": "refers",
+          "target": "law-11.3",
+          "at": "¶4.1",
+          "quote": "وفقاً لأحكام المادة (11) من هذا القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-11.4",
+          "at": "¶4.1",
+          "quote": "وفقاً لأحكام المادة (11) من هذا القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-24.4",
+          "at": "¶4.2",
+          "quote": "إذا أوقف التعامل معه في أي جهة حكومية"
+        },
+        {
+          "kind": "refers",
+          "target": "law-22.1",
+          "at": "¶4.2",
+          "quote": "المنصوص عليها في المادتين (22)، (23) من هذا القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-22.2",
+          "at": "¶4.2",
+          "quote": "المنصوص عليها في المادتين (22)، (23) من هذا القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-23.1",
+          "at": "¶4.2",
+          "quote": "المنصوص عليها في المادتين (22)، (23) من هذا القانون"
+        }
+      ],
+      "note": "Reaches bidders (صاحب العطاء), not only contractors, through ¶4.1. ¶4.1's underlying suspension is the one Law Art. 12 ¶1.3 imposes on a withdrawing bidder (law-12.4); withdrawal under Art. 11 is either of its deemed withdrawals (law-11.3, law-11.4). Arts. 22 and 23 provide rescission and execution, not suspension: ¶4.2 is read as a suspension under ¶3 (law-24.4) in a case of Art. 22 or 23. The word differs: ¶3 وقف, ¶4 إيقاف; read as the same measure. Second reading corrected an earlier note that said the Law states no suspension for withdrawal."
+    }
+  ]
+}

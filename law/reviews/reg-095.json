@@ -1,0 +1,51 @@
+{
+  "file": "reg-095.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-95.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the winner to take delivery of all items sold within the period in the auction documents; period unstated: right."
+    },
+    {
+      "id": "reg-95.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Storage charge of 1% of the value of items not taken per day of delay, capped at 15 (calendar) days, on delay without acceptable excuse: right. Penalty rather than liability is defensible (flat rate triggered by breach). 'from' inferred from the delay, acceptable."
+    },
+    {
+      "id": "reg-95.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Mandatory resale by auction at the winner's expense after the 15 days: right; kind penalty, actor winner acceptable for a passive يتم."
+    },
+    {
+      "id": "reg-95.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Liability for the price shortfall, the storage charges and administrative charges of 10% of the new sale price; reading بواقع as attaching to the administrative charges only is the natural reading: right."
+    },
+    {
+      "id": "reg-95.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No refund of any surplus on resale, as a penalty: right (it could be framed as a prohibition on refunding, but penalty is the better fit)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-95 ¶2 charges the defaulting winner the 'shortfall in price' on resale, which presupposes the price is unpaid; but under reg-92 ¶3 items are delivered only after full payment, so a winner who fails to collect has normally already paid. The article does not say what happens to the price already paid (refund of the resale proceeds less charges, or forfeiture) — and 'no surplus is returned' then reads as confiscation of a paid-for good.",
+    "The 15-day cap does double duty: it caps the 1% daily charge and starts the resale. The text does not say who conducts the resale or whether the basic-value floor applies to it; law-29 ¶2.3 (cancel and re-tender) covers non-payment and non-signature but not failure to collect."
+  ]
+}

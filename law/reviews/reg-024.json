@@ -1,0 +1,27 @@
+{
+  "file": "reg-024.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-24.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى اللجنة read as the Committee's duty to announce, on the Unified Website and (و, cumulatively) by any other means; subjectTo the Law and Regulation as a whole correctly targets 'words'; refers to the Department's controls (reg-24.2). Right."
+    },
+    {
+      "id": "reg-24.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The Department's competence to set the announcement controls is implied by وفقاً للضوابط التي تحددها الإدارة; no obligation or form is stated, so power is a defensible kind. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Reg Art. 24 gives the announcement to the Committee; Reg Art. 107 ¶1 obliges the government bodies (تلتزم الجهات الحكومية) to announce tenders on the Unified Website. The text does not reconcile the two.",
+    "«مع مراعاة لشروط» is a typo for «للشروط» (or «مع مراعاة الشروط»)."
+  ]
+}

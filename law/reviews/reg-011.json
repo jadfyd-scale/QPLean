@@ -1,0 +1,85 @@
+{
+  "file": "reg-011.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-11.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Stem of the competence list (تختص اللجنة بما يلي) as a power of the Committee: right. Carries no content of its own; harmless."
+    },
+    {
+      "id": "reg-11.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence to conduct the five procedures: power, right. General reference to the Law and Regulation correctly targets 'words'."
+    },
+    {
+      "id": "reg-11.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Correctly follows the Arabic (three procedures: limited tenders, two-stage tenders, practices) over the English 'limited tenders in two phases'."
+    },
+    {
+      "id": "reg-11.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Receipt, opening, study, evaluation, and recommendation of award to the best bid; recommendation step right; 'as the case may be' kept in the statement. Right."
+    },
+    {
+      "id": "reg-11.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Study, evaluation and التوجيه (directions) on amendment requests for supply, works and services contracts: right. The tension with reg-81 (recommend only) is properly a drafting point."
+    },
+    {
+      "id": "reg-11.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Recommendation to the Head on violations, read as a competence (power): right."
+    },
+    {
+      "id": "reg-11.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Opinion (إبداء الرأي, not a recommendation) on settlement requests submitted by the Competent Department; ما لم clause as an unless edge to 'words' (a compensation claim is not a provision): right."
+    },
+    {
+      "id": "reg-11.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تُقدم read as a duty of the Competent Department; prior agreement with the contractor to end the contract as condition (and consent step, redundant but not wrong): right."
+    },
+    {
+      "id": "reg-11.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The signed document setting out final financial and contractual rights and obligations as a required form of submission: right. The إنهاء / بعد تنفيذ tension is correctly flagged."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1.2: the English 'limited tenders in two phases' merges two procedures; the Arabic lists limited tenders, two-stage tenders and practices separately.",
+    "¶1.4: the Committee 'gives directions' (التوجيه) on contract amendments, whereas Reg Art. 81 has it only recommend to the Head; the two should be aligned.",
+    "¶1.6: no body is named for settlement requests that include a compensation claim by the contractor.",
+    "¶2: the agreement is 'to end' (إنهاء) the contract but the document records rights and obligations 'after performance' (بعد تنفيذ); unclear whether early termination settlements are covered."
+  ]
+}

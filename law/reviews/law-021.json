@@ -1,0 +1,69 @@
+{
+  "file": "law-021.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-21.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to perform by the contract's date; period unstated: right."
+    },
+    {
+      "id": "law-21.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body to grant an extension on delay, for public-interest reasons; delay and public interest as conditions, period unstated: right. (Reg Art. 80 adds a Committee recommendation the Law does not require; see drafting.)"
+    },
+    {
+      "id": "law-21.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Penalty on the contractor, conditional on the extension (على أن): kind, statement, conditions right. Comment: now that the schema allows it, add amounts [{\"bound\": \"unstated\", \"quote\": \"غرامة عن مدة التأخير\"}] (rate left to the Regulation). Edges wrong: 'وفقاً للضوابط والأسس والنسب التي تحددها اللائحة' points at all of Reg Art. 80's controls, bases and rates, but the edge targets only reg-80.3. reg-80.4 (per-item rate for unlinked parts) and reg-80.5 (imposed without warning or proof of damage) are also bases of this fine, and the note itself names reg-80.4. Fix: refers to reg-80.3, reg-80.4 and reg-80.5."
+    },
+    {
+      "id": "law-21.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Indicative يُعفى ... بقرار من الرئيس read as a duty of the Head (extent whole or part left to him), contrasted with ¶3's وللرئيس: a defensible and, on the Arabic, better reading than power. Condition (proven cause beyond control), Committee consultation then Head decision, functional exception to law-21.3: right."
+    },
+    {
+      "id": "law-21.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head, reasoned Committee recommendation, Competent Department opinion, condition no damage, full exemption only, functional exception to law-21.3: right. Step order inferred and stated."
+    },
+    {
+      "id": "law-21.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Saving: the fine does not prejudice the right to full compensation; refers to law-21.3 and withoutPrejudice to law-21.7: right."
+    },
+    {
+      "id": "law-21.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Liability of the contractor for full compensation for delay damage: right. Comment: now that the schema allows it, add amounts [{\"bound\": \"unstated\", \"quote\": \"بكامل التعويض المستحق\"}]; كامل confirms no cap."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 21 ¶3 (exemption where the delay caused no damage) sits uneasily with Reg Art. 80 ¶2 (reg-80.5: the fine is imposed without proof of damage): the Regulation makes damage irrelevant to imposing the fine while the Law makes its absence a ground to lift it.",
+    "Art. 21 ¶1 ties the fine to the grant of an extension (على أن); the Law states no fine for delay where no extension is given (the contract then goes to Art. 22).",
+    "Reg Art. 80 ¶1 (reg-80.2) requires a Committee recommendation for the extension; Law Art. 21 ¶1 does not.",
+    "Art. 21 ¶2 does not say who must prove the cause beyond the contractor's control, nor to whom; ¶2 (partial or whole, after Committee opinion) and ¶3 (whole, reasoned recommendation + Competent Department) overlap where a delay is both beyond control and harmless."
+  ]
+}

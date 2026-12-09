@@ -13,3 +13,5 @@ import QPLean.Semantics.BondGap
 import QPLean.Semantics.Bonds
 import QPLean.Semantics.Fines
 import QPLean.Semantics.Variations
+-- Eval: the answer key for the auditor's lean_oracle eval set.
+import QPLean.Eval.Cases

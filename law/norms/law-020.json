@@ -1,0 +1,63 @@
+{
+  "article": "law-20",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-20.1",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "contractor",
+      "statement": "The contractor may not assign the contract, or the amounts due to it, in whole or in part, to another party, except after the Head's approval.",
+      "quote": "لا يجوز للمتعاقد التنازل عن العقد أو عن المبالغ المستحقة له، كلها أو بعضها، إلى الغير",
+      "steps": [
+        {"kind": "approval", "by": "head", "quote": "إلا بعد موافقة الرئيس"}
+      ],
+      "note": "The Head's prior approval lifts the prohibition (إلا بعد, 'except after'): approval must precede the assignment. كلها أو بعضها is read as qualifying both the contract and the amounts."
+    },
+    {
+      "id": "law-20.2",
+      "at": "¶2",
+      "kind": "liability",
+      "actor": "contractor",
+      "statement": "Where the contract is assigned, the contractor remains jointly liable with the assignee for performing the contract.",
+      "quote": "يبقى المتعاقد مسؤولاً بطريق التضامن مع المتنازل إليه عن تنفيذ العقد",
+      "conditions": [
+        {"quote": "وفي حالة التنازل عن العقد"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-20.1", "quote": "التنازل عن العقد"}
+      ],
+      "note": "Joint (solidary) liability, بطريق التضامن. The text does not say whether the assignee becomes 'the contractor' for Arts. 21 to 25 (fines, rescission, suspension)."
+    },
+    {
+      "id": "law-20.3",
+      "at": "¶2",
+      "kind": "saving",
+      "actor": "govBody",
+      "statement": "Accepting the contractor's assignment of the amounts due to it does not prejudice any rights the Government Body holds against the contractor.",
+      "quote": "كما لا يخل قبول تنازله عن المبالغ المستحقة له بما يكون للجهة الحكومية قبله من حقوق",
+      "edges": [
+        {"kind": "refers", "target": "law-20.1", "quote": "قبول تنازله عن المبالغ المستحقة له"},
+        {"kind": "withoutPrejudice", "target": "words", "quote": "بما يكون للجهة الحكومية قبله من حقوق"}
+      ],
+      "note": "The saved rights are not named; they would include set-off of fines and losses against amounts due (law-24.2), so an assignee of receivables takes them subject to the Government Body's claims. 'لا يخل' is a saving without the مع عدم الإخلال formula; the edge targets 'words' (the Government Body's rights). The English 'his waiver of his due amounts' renders تنازل as waiver; the Arabic means assignment, as in ¶1."
+    },
+    {
+      "id": "law-20.4",
+      "at": "¶3",
+      "kind": "permission",
+      "actor": {"other": "contractor's heirs"},
+      "statement": "On the contractor's death, its heirs may continue performing the contract, provided they have adequate technical and financial guarantees, unless the deceased's person was a consideration in concluding the contract.",
+      "quote": "فيجوز لورثته الاستمرار في تنفيذ العقد",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "أما في حالة وفاة المتعاقد"},
+        {"quote": "شريطة توافر الضمانات الفنية والمالية الكافية لدى الورثة"}
+      ],
+      "edges": [
+        {"kind": "unless", "target": "law-25.1", "quote": "ما لم تكن شخصية المورث محل اعتبار في إبرام العقد"}
+      ],
+      "note": "Where the deceased's person was a consideration, the heirs have no right to continue and the Government Body may end the contract under Art. 25 ¶1.1 (law-25.1); the edge points there. The text does not say who judges whether the heirs' guarantees are adequate, nor what follows if they are not (Art. 25 ¶1.1 covers only death where the person was a consideration). Applies to a natural-person contractor."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "file": "reg-044.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-44.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Non-binding status read as the Committee's power to depart: defensible. 'The three preceding articles' (41–43) correctly resolved to the two recommending bodies, with refers edges to reg-41.3 and reg-43.2. Right."
+    },
+    {
+      "id": "reg-44.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Unanimity of members present for a contrary decision, as a gate with a vote object: right."
+    },
+    {
+      "id": "reg-44.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وجب عرض الأمر على الرئيس: duty; two triggers joined by أو (logic any); 7 working days atMost from presentation of the recommendations. Committee as actor inferred and noted. Right."
+    },
+    {
+      "id": "reg-44.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head decides, and the decision is final; power is acceptable (the text gives no separate 'must decide'). Note on finality vs. grievance is apt. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The 7-working-day trigger applies even when the Committee intends to follow the recommendation, so a slow but agreeing Committee also loses the matter to the Head; whether that is intended is unclear.",
+    "No period for the Head's decision, and 'final' is not squared with the grievance route under the Law."
+  ]
+}

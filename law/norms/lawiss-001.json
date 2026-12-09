@@ -1,0 +1,15 @@
+{
+  "article": "lawiss-1",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "lawiss-1.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The provisions of the Law on the Regulation of Tenders and Auctions, attached to this issuing Law, apply.",
+      "quote": "يُعمل بأحكام قانون تنظيم المناقصات والمزايدات، المرفق بهذا القانون",
+      "note": "The date from which the attached Law applies is fixed by Art. 5 of the issuing Law (lawiss-5.2): six months after publication in the Official Gazette. To whom it applies is fixed by Art. 2 (lawiss-2.1)."
+    }
+  ]
+}

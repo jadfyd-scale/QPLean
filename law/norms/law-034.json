@@ -1,0 +1,34 @@
+{
+  "article": "law-34",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-34.1",
+      "at": "¶1",
+      "kind": "permission",
+      "actor": {"other": "contract parties"},
+      "statement": "Where a dispute arises between the parties out of the contract, they may agree to settle it by arbitration, with the Minister's approval on the Head's submission.",
+      "quote": "يجوز لطرفي العقد، في حالة حدوث خلاف بينهما ناشئ عن العقد، الاتفاق على تسويته عن طريق التحكيم",
+      "conditions": [
+        {"quote": "في حالة حدوث خلاف بينهما ناشئ عن العقد"}
+      ],
+      "steps": [
+        {"kind": "proposal", "by": "head", "quote": "بناءً على عرض الرئيس"},
+        {"kind": "approval", "by": "minister", "quote": "بموافقة الوزير"}
+      ],
+      "note": "The actor is both parties jointly (the Government Body and the contractor), so neither 'permission' nor 'power' fits exactly; 'permission' is chosen because the act is an agreement with a private party. The text speaks of a dispute that has arisen: an arbitration clause agreed in advance at signature is not addressed. عرض (submission) is recorded as a proposal."
+    },
+    {
+      "id": "law-34.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "contract parties"},
+      "statement": "Each party must continue to perform its obligations under the contract.",
+      "quote": "مع التزام كل طرف بالاستمرار في تنفيذ التزاماته الناشئة عن العقد",
+      "edges": [
+        {"kind": "refers", "target": "law-34.1", "quote": "مع التزام كل طرف"}
+      ],
+      "note": "Read as binding during the dispute and the arbitration. Whether it is a condition of the Minister's approval or a duty imposed by law is not said."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "article": "reg-85",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-85.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "In contracting (works) contracts, the Competent Department may retain, as security for performance, a percentage of up to 10% of the total contract value, announced in the tender conditions.",
+      "quote": "للإدارة المختصة في عقود المقاولات، حجز نسبة لا تجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في عقود المقاولات"},
+        {"quote": "يتم الإعلان عنها ضمن شروط المناقصة"}
+      ],
+      "amounts": [
+        {"value": 10, "unit": "percent", "bound": "atMost", "of": "the total value of the contract", "quote": "لا تجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد"}
+      ],
+      "note": "Announcement in the tender conditions is read as a condition: a percentage not announced cannot be retained. 'As security for its performance' (ضماناً لتنفيذه) is the purpose. The text does not say how retention relates to the performance bond of Art. 21 (at least 10%, reg-21.1), so both may apply to the same contract."
+    },
+    {
+      "id": "reg-85.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Retention is made by deducting, from each payment request, an amount equal to the percentage fixed for retention.",
+      "quote": "وذلك من خلال خصم مبلغ يعادل ذات النسبة المقرر حجزها من كل طلب دفع",
+      "edges": [
+        {"kind": "refers", "target": "reg-85.1", "quote": "ذات النسبة المقرر حجزها"}
+      ]
+    },
+    {
+      "id": "reg-85.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The retained amount must be held by the Government Body.",
+      "quote": "على أن يتم الاحتفاظ بهذا المبلغ لدى الجهة الحكومية",
+      "note": "Passive: the Government Body, which holds the amount, is taken as the actor."
+    },
+    {
+      "id": "reg-85.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "After the required works are completed, the Competent Department must return half of the retained amount, without any request from the contractor, within 7 working days from the date the preliminary completion certificate is issued.",
+      "quote": "وتلتزم الإدارة المختصة برد نصف قيمة المبلغ المحجوز",
+      "conditions": [
+        {"quote": "بعد الانتهاء من إنجاز الأعمال المطلوب القيام بها"}
+      ],
+      "periods": [
+        {"n": 7, "unit": "workingDays", "bound": "within", "from": "the date of issue of the preliminary completion certificate", "quote": "خلال سبعة أيام عمل من تاريخ إصدار شهادة الإنجاز المبدئية"}
+      ],
+      "amounts": [
+        {"value": 50, "unit": "percent", "bound": "exactly", "of": "the retained amount", "quote": "نصف قيمة المبلغ المحجوز"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-85.1", "quote": "المبلغ المحجوز"}
+      ],
+      "note": "'Without a request from the contractor' (دون طلب من المتعاقد) is the manner: the return is automatic. The English calls the certificate the 'primary accomplishment certificate'."
+    },
+    {
+      "id": "reg-85.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The other half of the retained amount is kept until the maintenance or warranty period under the contract conditions ends.",
+      "quote": "ويحتفظ بالنصف الآخر إلى حين انتهاء فترة الصيانة أو الضمان",
+      "periods": [
+        {"bound": "unstated", "quote": "إلى حين انتهاء فترة الصيانة أو الضمان"}
+      ],
+      "amounts": [
+        {"value": 50, "unit": "percent", "bound": "exactly", "of": "the retained amount", "quote": "بالنصف الآخر"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "طبقاً لشروط العقد"}
+      ],
+      "note": "Passive: the Competent Department, subject of the sentence before, is taken as the actor. The period's length comes from the contract conditions; the text names no start. Unlike the first half (7 working days), the text sets no time for returning the second half once the period ends, and does not say expressly that it is returned."
+    },
+    {
+      "id": "reg-85.6",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "On the contractor's request, the Competent Department may return up to 50% of the kept half before the maintenance or warranty period ends, provided the contractor lodges an unconditional bank guarantee letter of the same value from a local or approved bank in the State.",
+      "quote": "وللإدارة المختصة، بناءً على طلب المتعاقد، رد ما لا يجاوز (50%) خمسين في المائة من قيمة النصف المحتفظ به قبل انتهاء فترة الصيانة أو الضمان",
+      "conditions": [
+        {"quote": "بشرط تقديمه خطاب ضمان بنكي بذات القيمة غير مشروط من أحد البنوك المحلية أو المعتمدة في الدولة"}
+      ],
+      "steps": [
+        {"kind": "request", "by": "contractor", "quote": "بناءً على طلب المتعاقد"}
+      ],
+      "amounts": [
+        {"value": 50, "unit": "percent", "bound": "atMost", "of": "the kept half of the retained amount", "quote": "ما لا يجاوز (50%) خمسين في المائة من قيمة النصف المحتفظ به"},
+        {"value": 100, "unit": "percent", "bound": "exactly", "of": "the amount returned early (value of the bank guarantee)", "quote": "بذات القيمة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-85.5", "quote": "قبل انتهاء فترة الصيانة أو الضمان"}
+      ],
+      "note": "The exception edge is functional (no استثناء word): it allows early release of part of the half that reg-85.5 keeps until the period ends. At most 25% of the total retained amount can be released this way."
+    }
+  ]
+}

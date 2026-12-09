@@ -1,0 +1,152 @@
+{
+  "article": "reg-107",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-107.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "A website called the Unified Website for State Procurement is to be established.",
+      "quote": "يُنشأ موقع إلكتروني يُسمى (الموقع الإلكتروني الموحد لمشتريات الدولة)",
+      "note": "Passive (يُنشأ); no one is named. The Department, which runs the site (same paragraph), is taken as actor. It could also be read as the text itself establishing the site (a definition)."
+    },
+    {
+      "id": "reg-107.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "Through the website, the Department develops the government procurement system and builds its database.",
+      "quote": "تتولى الإدارة من خلاله تطوير نظام المشتريات الحكومية وجمع قاعدة بيانات له",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.1",
+          "quote": "من خلاله"
+        }
+      ]
+    },
+    {
+      "id": "reg-107.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Government Bodies subject to the Law must announce on the website their tenders, the results of opening the envelopes, and the awards.",
+      "quote": "وتلتزم الجهات الحكومية الخاضعة لأحكام القانون بالإعلان عليه عن المناقصات ونتائج فتح المظاريف وترسيتها",
+      "conditions": [
+        {
+          "quote": "الخاضعة لأحكام القانون"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.1",
+          "quote": "بالإعلان عليه"
+        }
+      ],
+      "note": "No period is set here; Law Art. 35 (as amended in 2024) requires final decisions, including awards, to be announced on the same site within two working days of approval. ترسيتها is the award of the tenders; the English 'awarding envelopes' misreads it."
+    },
+    {
+      "id": "reg-107.4",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Government Bodies subject to the Law must provide any data the Department considers necessary to make available on the website.",
+      "quote": "وتوفير أية بيانات ترى الإدارة ضرورة إتاحتها على الموقع",
+      "conditions": [
+        {
+          "quote": "الخاضعة لأحكام القانون"
+        }
+      ],
+      "note": "Governed by the same verb as reg-107.3 (وتلتزم … وتوفير). The Department decides what data is needed; no form or period is stated."
+    },
+    {
+      "id": "reg-107.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department must keep a list on the website of contractors against whom any Government Body has decided to stop dealing, for any reason provided in the Law or the Regulation or on the basis of performance evaluation reports.",
+      "quote": "وتتولى الإدارة إعداد قائمة في الموقع المُشار إليه، تشمل المتعاقدين الذين صدر بحقهم قرار بإيقاف التعامل معهم من قبل أي جهة حكومية",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "لأي من الأسباب المنصوص عليها في القانون أو اللائحة"
+        },
+        {
+          "quote": "أو بناء على تقارير تقييم الأداء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.1",
+          "quote": "في الموقع المُشار إليه"
+        },
+        {
+          "kind": "refers",
+          "target": "law-12.4",
+          "quote": "الأسباب المنصوص عليها في القانون أو اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-24.4",
+          "quote": "الأسباب المنصوص عليها في القانون أو اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-24.6",
+          "quote": "الأسباب المنصوص عليها في القانون أو اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-98.1",
+          "quote": "تقارير تقييم الأداء"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-107.6",
+          "quote": "وفقاً للضوابط التي تضعها الإدارة لذلك"
+        }
+      ],
+      "note": "The Law's grounds for stopping dealings are Law Art. 12 ¶1.3 (law-12.4, withdrawn bidder) and Art. 24 ¶3–4 (law-24.4, law-24.6, contractor); the Regulation's are not enumerated here. Performance evaluation reports come from the scheme of Reg Art. 98 ¶1 (reg-98.1; the report itself is named in reg-98.3). The list covers contractors (المتعاقدين) only, though Law Art. 12 also suspends bidders. The conditions are the alternative grounds for a suspension that puts a contractor on the list. The controls for the list are reg-107.6."
+    },
+    {
+      "id": "reg-107.6",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the controls governing the suspended-contractors list.",
+      "quote": "وفقاً للضوابط التي تضعها الإدارة لذلك",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.5",
+          "quote": "لذلك"
+        }
+      ],
+      "note": "The controls are an internal instrument, not in the corpus. Kind: duty, by the project-wide convention for «الضوابط التي تحددها/تضعها الإدارة»: the Department must set the controls; only their content is left to it (as reg-13.32, reg-53.4)."
+    },
+    {
+      "id": "reg-107.7",
+      "at": "¶3",
+      "kind": "penalty",
+      "actor": "govBody",
+      "statement": "Where the bodies did not follow the tendering procedures and the announcement of decisions on the Unified Website for State Procurement, the Department may stop their tenders.",
+      "quote": "ويجوز للإدارة إيقاف المناقصات التي لم تلتزم فيها الجهات بإجراءات الطرح وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة",
+      "conditions": [
+        {
+          "quote": "التي لم تلتزم فيها الجهات بإجراءات الطرح وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.3",
+          "quote": "وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة"
+        }
+      ],
+      "note": "A sanction on the Government Body for breach of its site duties (reg-107.3), so a penalty with the Government Body as the party penalised; the Department is the one who may impose it (a discretion, يجوز). Read as one condition: a failure to follow the tendering procedures and the announcement of decisions on the site; whether a breach of either alone suffices is open (the و joins the objects of one failure). The English ('and announce the decisions') reads as if the Department announces; in the Arabic, announcing is what the bodies failed to do. No procedure, hearing or period is stated, nor whether a stopped tender may resume once the breach is cured; the text says الجهات rather than الجهات الحكومية."
+    }
+  ]
+}

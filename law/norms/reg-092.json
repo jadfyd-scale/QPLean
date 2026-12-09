@@ -1,0 +1,146 @@
+{
+  "article": "reg-92",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-92.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The winner of a sealed-envelope auction must pay the full value of the items, or the instalment of rent then due, within seven working days of being notified of the award.",
+      "quote": "يجب على من ترسو عليه المزايدة بالمظاريف المغلقة، أن يقوم بسداد قيمة الأصناف كاملة أو القسط المستحق من القيمة الإيجارية",
+      "conditions": [
+        {
+          "quote": "بالمظاريف المغلقة"
+        }
+      ],
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "notification to the winner of the award of the auction",
+          "quote": "خلال سبعة أيام عمل من إخطاره برسو المزايدة عليه"
+        }
+      ],
+      "note": "Actor: the auction winner (من ترسو عليه المزايدة), the closest closed-list actor being 'bidder'. The duty is stated only for sealed-envelope auctions; the deadline for a public (open) auction is in reg-88 ¶2. Implements Law Art. 27 (law-27), which leaves the procedure to the Regulation; the text cites no article."
+    },
+    {
+      "id": "reg-92.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Rent is payable in periodic instalments, each six months in advance.",
+      "quote": "ويكون سداد القيمة الإيجارية على دفعات دورية كل ستة أشهر مقدماً",
+      "periods": [
+        {
+          "n": 6,
+          "unit": "months",
+          "bound": "exactly",
+          "quote": "كل ستة أشهر"
+        }
+      ],
+      "note": "Fixes the payment schedule for leases. The text names no start for the six-month cycle; the first instalment is the one due within seven working days under reg-92.1."
+    },
+    {
+      "id": "reg-92.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "If the auction winner is late in paying without an acceptable excuse, the Head may, on the Committee's recommendation, cancel the award.",
+      "quote": "جاز للرئيس، بناءً على توصية اللجنة، إلغاء الترسية",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر عن السداد دون عذر مقبول"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناءً على توصية اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-92.1",
+          "quote": "تأخر عن السداد"
+        }
+      ],
+      "note": "Discretionary (جاز), so encoded as the Head's power rather than as a penalty on the winner. Restates Law Art. 27."
+    },
+    {
+      "id": "reg-92.4",
+      "at": "¶2",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "In the same case, the Head may, on the Committee's recommendation, forfeit the defaulting winner's tender bond or performance bond, as the case may be.",
+      "quote": "ومصادرة التأمين المؤقت أو النهائي بحسب الأحوال",
+      "conditions": [
+        {
+          "quote": "فإذا تأخر عن السداد دون عذر مقبول"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناءً على توصية اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-92.1",
+          "quote": "تأخر عن السداد"
+        }
+      ],
+      "note": "Split from reg-92.3: a second act under the same جاز. Forfeiture is a sanction for breach, so kind penalty with the defaulting winner as actor (as law-27.3); the Head decides it on the Committee's recommendation. The text joins it to cancellation (و); it does not say whether the bond may be forfeited without cancelling the award. Which bond depends on whether a performance bond has been lodged (required for leases, reg-88 ¶3)."
+    },
+    {
+      "id": "reg-92.5",
+      "at": "¶2",
+      "kind": "saving",
+      "actor": "govBody",
+      "statement": "Cancelling the award and forfeiting the bond leave unaffected the Government Body's right to claim any further compensation from the defaulting winner.",
+      "quote": "وذلك دون الإخلال بحق الجهة الحكومية بمطالبته بأي تعويضات أخرى",
+      "edges": [
+        {
+          "kind": "withoutPrejudice",
+          "target": "words",
+          "quote": "دون الإخلال بحق الجهة الحكومية بمطالبته بأي تعويضات أخرى"
+        }
+      ],
+      "note": "The Regulation says دون الإخلال where Law Art. 27 says مع عدم الإخلال; same meaning. The right saved is a general claim, not a provision, so the target is 'words'."
+    },
+    {
+      "id": "reg-92.6",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department, in coordination with the Requesting Department, delivers the sold items, or the leased real property or items, to the winning bidder, after making sure that their total value or the rent instalment due has been paid.",
+      "quote": "وتتولى الإدارة المختصة، بالتنسيق مع الإدارة الطالبة، تسليم الأصناف المباعة أو العقارات أو الأصناف المؤجرة، إلى المزايد الذي رست عليه المزايدة",
+      "conditions": [
+        {
+          "quote": "بعد التأكد من سداد قيمتها الإجمالية أو القسط المستحق من القيمة الإيجارية"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "coordination",
+          "by": "requestingDept",
+          "quote": "بالتنسيق مع الإدارة الطالبة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-92.1",
+          "quote": "سداد قيمتها الإجمالية أو القسط المستحق من القيمة الإيجارية"
+        }
+      ],
+      "note": "Present-tense command (تتولى). No period is set for delivery. ¶3 covers any winner, while ¶1's payment duty speaks only of sealed-envelope auctions."
+    }
+  ]
+}

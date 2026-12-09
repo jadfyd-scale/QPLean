@@ -1,0 +1,111 @@
+{
+  "file": "reg-068.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-68.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competent Department's power to contract by practice or direct agreement without the Committee, below the PM ceiling; condition and exception edges right. The text names whole articles (أحكام المادتين (63) و(66)), so the article key reg-63 is permitted; targeting reg-66.1 rather than reg-66 is acceptable since reg-66.2–66.4 all hang on reg-66.1, though for consistency both edges could use the same form (reg-63/reg-66 or reg-63.1/reg-66.1). Amount bound 'unstated' (no figure; ceiling direction in the statement) and unit qar assumed: acceptable per the guide."
+    },
+    {
+      "id": "reg-68.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "PM fixes the ceiling per body on the Minister's proposal; implied by the relative clause and read as a duty: right. Steps in order (proposal, decision)."
+    },
+    {
+      "id": "reg-68.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Working group of at least three members (count, atLeast): right. 'According to the controls set by the Department' as manner with a refers edge to reg-68.4: right."
+    },
+    {
+      "id": "reg-68.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department (الإدارة, the Ministry's) sets the controls; implied duty: right."
+    },
+    {
+      "id": "reg-68.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence to approve the working group's recommendations (director of the Competent Department or the Head's designee): power acceptable; steps right; the 'financial powers' scope ambiguity is noted."
+    },
+    {
+      "id": "reg-68.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head's power to designate the approver according to the body's financial powers; 'words' edge right since the financial powers are not a provision."
+    },
+    {
+      "id": "reg-68.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز on means of payment, actor the Government Body as an authority, hence power: right. Condition and refers edge for في هذه الحالة right."
+    },
+    {
+      "id": "reg-68.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on splitting a single transaction to stay within the ¶1 amount: right; the بحيث clause correctly read as part of the prohibited act. Unit qar assumed for المبلغ (a sum; no currency named); acceptable. Refers to reg-68.2 (where the ceiling is fixed) is right; reg-68.1 would also do."
+    },
+    {
+      "id": "reg-68.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Quarterly report (3 months, recurring) to the Department of all contracts under the Article, per its forms: right; 'from' rightly omitted and noted."
+    },
+    {
+      "id": "reg-68.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department prepares the forms; implied duty: right."
+    },
+    {
+      "id": "reg-68.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تحدد بقرار من الوزير (present-tense passive) as the Minister's duty, per body, capped at 5% (atMost) of the ¶1 ceiling, refers to reg-68.2: right."
+    },
+    {
+      "id": "reg-68.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Exemption with exception edges to the operative norms of ¶1 and ¶2 (reg-68.1, reg-68.3, reg-68.5); reading of what is relieved is reasoned and stated. Right. reg-68.6 (Head's designee) falls with reg-68.5 and needs no separate edge."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 lets the Competent Department contract by practice or direct agreement on value alone, with no Committee and no Head's decision. That goes beyond Law Art. 8 (direct agreement only in emergency/urgent cases or by the nature of the subject), Law Art. 6 (practice only in urgent cases that cannot bear a tender, among at least three suppliers), Law Art. 2 ¶1 (the alternative methods by the Head's decision on the Committee's reasoned recommendation) and Law Art. 9 ¶1 (the Committee is competent for practices and direct agreements). The only Law route resembling it is Law Art. 2 ¶4 (PM exemption, on the Minister's proposal), but that exempts a particular work, service or item, not a value class per body. Strong candidate for a Law basis or a rewording.",
+    "¶1 practice without the Committee: whether Law Art. 6's three-supplier minimum still applies is not said.",
+    "¶4 'expenses that do not require the submission of bids': no Law basis, and the term المصروفات is not defined; it is unclear what is relieved, since ¶1 direct agreement already needs no bids.",
+    "¶3 no-splitting rule refers to 'the amount referred to' (the ¶1 ceiling); splitting to fall under the ¶4 Minister's value is not expressly barred, and whether ¶3's quarterly report covers ¶4 expenses is not said (¶4 excepts only ¶1 and ¶2).",
+    "¶2 'or whoever the Head designates according to the financial powers': the text does not say when the director rather than the designee approves.",
+    "English 'after complying with the forms' (¶3) renders وفقاً للنماذج, 'according to the forms'; English 'As an exemption of' (¶4) renders استثناءً من, an exception."
+  ]
+}

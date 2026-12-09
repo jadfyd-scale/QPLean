@@ -1,0 +1,36 @@
+{
+  "file": "reg-064.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-64.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Committee's duty to invite the largest number of those working in the activity, by any means ensuring arrival; means as manner: right."
+    },
+    {
+      "id": "reg-64.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Present-tense duty that the invitation carry all data required in a public-tender announcement: kind and statement right. Edge target wrong: reg-25 is encoded; target reg-25.1 (the announcement-contents chapeau), not the article key."
+    },
+    {
+      "id": "reg-64.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "At least three invitees, in all cases; count, atLeast 3; Committee as actor: right. The note's comparison with law-6.2 is correct."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "law-6 requires selection 'from among at least three' who can supply; the Regulation requires only three invitees, so a practice receiving fewer than three bids is not addressed.",
+    "'Three companies' (شركات) is narrower than law-6's suppliers, contractors and service providers (who may be individuals).",
+    "No sealed-envelope requirement and no bid period for the practice, unlike reg-62 for the limited tender."
+  ]
+}

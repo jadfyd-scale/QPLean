@@ -1,0 +1,18 @@
+{
+  "file": "law-015.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-15.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Not a Council of Ministers duty, unlike 9.7/10.3/13.3, and rightly so: the subject of يكون … وفقاً is the acts (opening, evaluation, decision), and التي تحددها اللائحة is a relative clause, so the norm binds whoever performs them to the Regulation; the delegation is implied and the lawiss-3.1 edge carries it. Committee as actor is defensible (law-9.2, reg-11.4) and the split with the Competent Department and the Head is noted. Edges to the article keys reg-39 and reg-47 are acceptable as whole-article regimes. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Encoding consistency: Art. 15's implied delegation is carried by an edge, while Arts. 9 ¶4, 10 ¶3 and 13 ¶1 carry express delegations as separate Council of Ministers duties. Both are right for their wording; record the difference so the Lean layer does not miss Art. 15 when listing delegations."
+  ]
+}

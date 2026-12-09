@@ -1,0 +1,26 @@
+{
+  "file": "reg-004.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-4.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يُراعى أن تكون المواصفات … عامة: the three prohibited particularities (country of origin, a particular brand, specifications that fit only special or distinctive models) are all kept. Competent Department as actor is a stated inference; the refers edge to reg-3.2 is functional and harmless. Right."
+    },
+    {
+      "id": "reg-4.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "لا يسري حكم الفقرة السابقة على …: scope (what a provision does not apply to) is the guide's kind for this wording; the class of needs as the condition and a functional exception edge to reg-4.1 are right. The note correctly flags whether 'linked to devices and equipment used within the Government Body' qualifies only البرامج or all three."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-4 ¶2: خدمات الصيانة وقطع الغيار أو البرامج المرتبطة بأجهزة ومعدات mixes و and أو; it is unclear whether المرتبطة بأجهزة ومعدات تستخدم داخل الجهة الحكومية qualifies maintenance and spare parts as well as software. If it qualifies only software, the exemption would cover any maintenance or spare-parts need, not only for installed equipment."
+  ]
+}

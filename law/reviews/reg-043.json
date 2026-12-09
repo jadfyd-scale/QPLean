@@ -1,0 +1,26 @@
+{
+  "file": "reg-043.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-43.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز للجنة: power; condition = not satisfied with the Competent Department's recommendation; composition (experts/technicians/consultants, from the Government Body or others) kept; refers to reg-41.3. Right."
+    },
+    {
+      "id": "reg-43.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose clause read as the working group's task (study and recommend to the Committee); actor 'other' acceptable. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No period for the working group's study (contrast the 20/10 working-day caps of Art. 41), no size, and no rule on engaging outsiders (أو من غيرهم) or on their conflicts of interest."
+  ]
+}

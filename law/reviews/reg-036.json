@@ -1,0 +1,18 @@
+{
+  "file": "reg-036.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-36.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Permission for a private party (consortium); two or more companies (count atLeast 2) and certified consortium document as conditions (all): right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Silent on joint liability of consortium members, lead member, and whether a member may also bid alone or in another consortium."
+  ]
+}

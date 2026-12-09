@@ -1,0 +1,46 @@
+{
+  "file": "reg-066.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-66.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head's power on a reasoned Committee recommendation, conditions_logic any over all eight cases; every case ¶1.1–¶1.8 is quoted, case 8 with its three elements (construction/building/infrastructure or related consultancy contract; necessity of works or services outside the current contract; performance by the same contractor essential to the safety of the executed works). The statement compresses case 8 slightly ('must perform to keep the works safe' for 'essential to ensure safety') but is faithful. Minister approval for case 8 is carried in reg-66.2. No edges stated in the text: right. Note correctly records that ¶1.1/¶1.2 drop Law Art. 8's 'cannot bear tender or practice' qualifier."
+    },
+    {
+      "id": "reg-66.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "بشرط موافقة الوزير في هذه الحالة, confined to case 8: right. Reading it as the Minister's power (rather than a gate on reg-66.1 or a step on it) is defensible; the condition and the refers edge to reg-66.1 tie it to case 8."
+    },
+    {
+      "id": "reg-66.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Committee to recommend unanimously (إجماع، of members present) in urgent cases only; emergency cases excluded as the Arabic says: right. English 'consensus' correctly read as unanimity."
+    },
+    {
+      "id": "reg-66.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Gate: no direct agreement on urgency where the Government Body caused it. Narrow reading (urgent case only, ¶1.2) follows the words الحالة العاجلة; the في جميع الأحوال ambiguity is flagged in the note. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Law Art. 8 allows direct agreement only (a) in emergency or urgent cases 'that cannot bear tender or practice procedures', or (b) because of the nature and particularity of what is required. ¶1.1 and ¶1.2 drop limb (a)'s qualifier; the Law still governs, so the Regulation should restate it.",
+    "Several cases fit limb (b) only loosely: ¶1.4 (on trial) turns on the purpose of the purchase, not the nature of the item; ¶1.6 (advertising, subscriptions, books) and ¶1.7 (works or services of 'technical, cultural, training or creative nature', or marketing services) are subject-matter classes, and 'technical nature' could cover almost any works or services; ¶1.8 is a same-contractor continuity case. These are the cases most exposed to a challenge of exceeding Law Art. 8.",
+    "¶1.8 overlaps reg-81 (variations, 20% cap, Minister above QAR 50m): new works by the same contractor outside the contract could be placed by direct agreement instead of a variation, avoiding reg-81's caps; the Regulation does not say how the two routes relate.",
+    "¶3 'in all cases' attaches to a condition that names only the urgent case: either it should also reach emergencies (¶1.1), or 'in all cases' is surplus. Emergencies also escape the ¶2 unanimity rule.",
+    "Emergency/urgent are defined in Law Art. 1; nothing in reg-66 says how the Committee establishes them (reg-67 ¶1.1 asks only for reasons and justifications)."
+  ]
+}

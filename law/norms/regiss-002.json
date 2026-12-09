@@ -1,0 +1,18 @@
+{
+  "article": "regiss-2",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "regiss-2.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "Council of Ministers Decision No. 22 of 2016 is repealed.",
+      "quote": "يُلغى قرار مجلس الوزراء رقم (22) لسنة 2016 المشار إليه",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "قرار مجلس الوزراء رقم (22) لسنة 2016 المشار إليه"}
+      ],
+      "note": "The repealed decision is named in the preamble (the earlier Executive Regulation). No general repeal of contrary provisions and no transitional rule for procedures under way."
+    }
+  ]
+}

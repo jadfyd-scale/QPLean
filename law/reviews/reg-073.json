@@ -1,0 +1,27 @@
+{
+  "file": "reg-073.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-73.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Duty of the contractor to supply on the fixed date(s) to the Body's stores or any other place it designates: kind, statement, conditions right. Edges wrong: مع مراعاة حكم المادة السابقة names the whole of Art. 72, so per the guide the target is the article key. Replace the five selective subjectTo edges (reg-72.1/.2/.3/.4/.6) with one subjectTo edge to 'reg-72' (or to all seven of its norms). Choosing which norms of Art. 72 'bite' is the encoder's inference, not the text, and leaves reg-72.5 and reg-72.7 out."
+    },
+    {
+      "id": "reg-73.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "شاملة كافة الرسوم الجمركية … وغيرها as liability of the contractor for delivery costs: split from reg-73.1 is right, kind and statement right. Edges wrong for the same reason as reg-73.1: one subjectTo edge to 'reg-72' (the whole previous article), not a selection of reg-72.2/.3/.4/.6; reg-72.7 (no extra amounts beyond the contract value) is as much part of 'the provision of the previous article' as the delivery terms."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 73 requires delivery to the Body's stores inclusive of all costs (in effect DDP) while Art. 72 allows FOB, C&F, CIF and any Incoterm; the two are reconciled only by the opening مع مراعاة, which leaves Art. 73 as a default whose scope is unclear.",
+    "English 'to the ones of any other Authority' adds 'stores' and reads جهة as a public authority; the Arabic أي جهة أخرى تحددها له is any other place or entity."
+  ]
+}

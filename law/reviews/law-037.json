@@ -1,0 +1,59 @@
+{
+  "file": "law-037.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-37.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُنشأ بالوزارة لجنة أو أكثر تسمى «لجنة فض المنازعات»: constitutive provision encoded as definition, instrument: acceptable."
+    },
+    {
+      "id": "law-37.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُشكل برئاسة قاض بدرجة رئيس بالمحكمة الابتدائية يختاره المجلس الأعلى للقضاء، وعضوية اثنين من ذوي الخبرة يرشحهما الوزير: composition as definition; SJC selection and Minister's nomination as steps (parallel, noted); count 2 exactly. Right."
+    },
+    {
+      "id": "law-37.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويصدر بتسمية رئيس وأعضاء اللجنة وتحديد مكافآتهم قرار من مجلس الوزراء: duty of the Council, refers law-37.2: right."
+    },
+    {
+      "id": "law-37.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويحدد القرار إجراءات نظر الطلبات … والرسوم الواجب تحصيلها: duty on the content of the Council's decision, refers law-37.3: right. The fee amount with bound unstated is right; unit 'qar' is assumed by the encoder (the text states none) and is noted."
+    },
+    {
+      "id": "law-37.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويكون للجنة أمانة سر من موظفي الإدارة: definition, right."
+    },
+    {
+      "id": "law-37.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يصدر بندبهم وتحديد اختصاصاتهم ومكافآتهم قرار من الوزير: duty of the Minister, refers law-37.5: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 37 ¶1 allows 'one or more' committees but does not say who decides how many or how cases are allotted.",
+    "The English joins ¶1 and ¶2."
+  ]
+}

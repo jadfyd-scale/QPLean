@@ -1,0 +1,77 @@
+{
+  "file": "reg-047.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-47.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تجتمع read as a duty; 'sufficient time' has no figure (unstated). The refers edge to reg-26.1 (90-day validity) is functional; acceptable. Right."
+    },
+    {
+      "id": "reg-47.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to recommend award to the best bid. Right."
+    },
+    {
+      "id": "reg-47.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Default lowest-total-price rule as a definition; both bid conditions (all); unifying the bases correctly treated as manner, not condition. The refers edge to reg-49.1 is not stated by the text (no reference words) but is functional and harmless. Right."
+    },
+    {
+      "id": "reg-47.4",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Kind, unanimity of members present, reasoned recommendation, the two cases (any) and the functional exception to reg-47.3 are right. But the statement says 'directly to a higher-priced bid', and the note reads مباشرة as 'without first exhausting the lower bids, not necessarily the next-higher one'. In العطاء الأعلى في السعر مباشرة, مباشرة follows and qualifies الأعلى في السعر: 'the bid immediately higher in price', i.e. the next one up (the same construction as الوظيفة الأدنى مباشرة, 'the post immediately below', in Law Art. 32). Had it qualified the act, it would read توصي مباشرة. Fix: 'may recommend awarding the tender to the bid next higher in price (immediately above the lowest bid(s))', and keep the alternative reading in the note."
+    },
+    {
+      "id": "reg-47.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز للجنة الترسية على صاحبه: power; condition best bid above the estimated value. The award/recommend wording difference is rightly noted. Right."
+    },
+    {
+      "id": "reg-47.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "'In all cases' duty to confirm financial allocations before recommending award; time correctly not a condition. Right."
+    },
+    {
+      "id": "reg-47.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Local-value award rule as a definition with exception edge on واستثناءً مما تقدم targeting reg-47.3 (the rule displaced); local-value tender as condition plus the two bid conditions (all); typo لجميع لشروط noted. Right."
+    },
+    {
+      "id": "reg-47.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "الإدارة correctly read as the Ministry's procurement department (Reg Art. 1 def. 4); duty after Minister approval; English 'bids' for المناقصات mistranslation noted. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 مباشرة: 'the next higher bid' vs 'a higher bid directly' is open; with 'أقل العطاءات' (plural) in ¶2.1, it is unclear whether the Committee may skip several low bids and, if so, which higher bid it lands on.",
+    "¶3 lets the Committee award above the estimated value with no ceiling and no reference to the negotiation route of Law Art. 16 (law-16.5, law-16.7); how the two fit together is not said.",
+    "¶3 says the Committee 'may award' (الترسية), where ¶1, ¶2 and Art. 46 have it only recommend.",
+    "¶5: no formula for the 'financial result' after local value, and silent on whether ¶2 and ¶3 still apply to local-value tenders."
+  ]
+}

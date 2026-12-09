@@ -1,0 +1,51 @@
+{
+  "article": "law-36",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-36.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Regulation must set the rules, controls and procedures for classifying contractors, suppliers and service providers into categories and specialisations by their financial and technical capacity, experience, competence and track record, and for evaluating their performance.",
+      "quote": "تُحدد اللائحة قواعد وضوابط وإجراءات تصنيف المقاولين والموردين ومقدمي الخدمات في فئات وتخصصات مختلفة",
+      "note": "A delegation to the Regulation; the Council of Ministers, which issues it (Law issuance Art. 3), is taken as actor. The criteria (بحسب مقدرتهم…) say what classification turns on, not when the duty applies. Implemented by Reg Arts. 96-106."
+    },
+    {
+      "id": "law-36.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "minister",
+      "statement": "The Minister fixes, by decision on the Department's proposal, the fee for issuing a classification certificate, or the exemption from it.",
+      "quote": "ويصدر بتحديد رسوم إصدار شهادة التصنيف أو الإعفاء منها، قرار من الوزير",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناءً على اقتراح الإدارة"
+        },
+        {
+          "kind": "decision",
+          "by": "minister",
+          "quote": "قرار من الوزير"
+        }
+      ],
+      "note": "Read as a duty to issue the decision, its content (a fee, or an exemption) left to the Minister. No figure in the text. Reg Art. 108 bis ¶3 (reg-108bis.3) halves the fee for micro and small companies."
+    },
+    {
+      "id": "law-36.3",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "department",
+      "statement": "The Department may publish the results of the classification and performance evaluation of contractors, suppliers and service providers on the Unified State Procurement Website.",
+      "quote": "وللإدارة أن تُعلن نتائج تصنيف وتقييم المقاولين والموردين ومقدمي الخدمات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-107.1",
+          "quote": "على الموقع الإلكتروني الموحد لمشتريات الدولة"
+        }
+      ]
+    }
+  ]
+}

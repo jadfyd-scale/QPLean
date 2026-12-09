@@ -1,0 +1,216 @@
+{
+  "article": "reg-102",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-102.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department must decide on each classification application submitted to it within 15 working days from the date the applicant completes all the requirements of the Regulation.",
+      "quote": "تتولى الإدارة البت في طلبات التصنيف التي تقدم إليها",
+      "periods": [
+        {
+          "n": 15,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the applicant completes all the requirements of the Regulation",
+          "quote": "خلال خمسة عشر يوم عمل من تاريخ إتمام مقدم الطلب لكافة المتطلبات المنصوص عليها في هذه اللائحة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "quote": "المتطلبات المنصوص عليها في هذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-101.1",
+          "quote": "المتطلبات المنصوص عليها في هذه اللائحة"
+        }
+      ],
+      "note": "'All the requirements of this Regulation' is read as the documents of Reg Art. 100 (and any added under ¶1.6) and the electronic filing of Reg Art. 101 ¶1. ¶1 names only classification applications (طلبات التصنيف), not reclassification ones; whether the period applies to reclassification is not stated. No consequence is set for missing the period."
+    },
+    {
+      "id": "reg-102.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department must hand the classification certificate to the applicant within 7 working days from its issuance.",
+      "quote": "وتسلم الإدارة شهادة التصنيف لمقدم الطلب",
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the certificate is issued",
+          "quote": "خلال سبعة أيام عمل من تاريخ صدورها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-105.1",
+          "quote": "شهادة التصنيف"
+        }
+      ]
+    },
+    {
+      "id": "reg-102.3",
+      "at": "¶2",
+      "kind": "permission",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "The applicant may lodge a grievance against the classification decision with the Minister within 7 working days from receiving the certificate.",
+      "quote": "وله أن يتظلم من قرار التصنيف إلى الوزير",
+      "periods": [
+        {
+          "n": 7,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the applicant receives the certificate",
+          "quote": "خلال سبعة أيام عمل من تاريخ استلامه الشهادة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-102.1",
+          "quote": "قرار التصنيف"
+        }
+      ],
+      "note": "The period runs from receipt of the certificate, so a refusal, which yields no certificate, has no stated start for a grievance; whether a refusal can be grieved under this paragraph is not addressed."
+    },
+    {
+      "id": "reg-102.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "minister",
+      "statement": "The Minister must decide on the grievance within 15 days from its submission.",
+      "quote": "ويبت الوزير في التظلم",
+      "periods": [
+        {
+          "n": 15,
+          "unit": "days",
+          "bound": "within",
+          "from": "the date the grievance is submitted",
+          "quote": "خلال خمسة عشر يوماً من تاريخ تقديمه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-102.3",
+          "quote": "في التظلم"
+        }
+      ],
+      "note": "Fifteen days (يوماً), not working days, though every other period of the article is in working days."
+    },
+    {
+      "id": "reg-102.5",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "If the 15-day period expires without a response, the grievance is deemed impliedly rejected.",
+      "quote": "ويُعتبر انقضاء المدة المشار إليها دون رد رفضاً ضمنياً للتظلم",
+      "periods": [
+        {
+          "n": 15,
+          "unit": "days",
+          "bound": "exactly",
+          "from": "the date the grievance is submitted",
+          "quote": "خلال خمسة عشر يوماً من تاريخ تقديمه"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-102.4",
+          "quote": "المدة المشار إليها"
+        }
+      ]
+    },
+    {
+      "id": "reg-102.6",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The decision on the grievance is final.",
+      "quote": "ويكون قرار البت في التظلم نهائياً",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-102.4",
+          "quote": "قرار البت في التظلم"
+        }
+      ],
+      "note": "'Final' is read as closing the administrative route; it does not say whether judicial review is barred. Whether an implied rejection (reg-102.5) is also a 'decision' that is final is not stated."
+    },
+    {
+      "id": "reg-102.7",
+      "at": "¶4",
+      "kind": "permission",
+      "actor": {
+        "other": "classified company"
+      },
+      "statement": "A classified company may ask the Department to reconsider its classification decision.",
+      "quote": "وللمصنف أن يطلب من الإدارة إعادة النظر في قرار تصنيفه",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-102.1",
+          "quote": "قرار تصنيفه"
+        }
+      ],
+      "note": "No time limit on the request and no period for the Department to answer. Its relation to the grievance (¶2–3) is not stated: a request remains open after a grievance has been finally decided."
+    },
+    {
+      "id": "reg-102.8",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": {
+        "other": "classified company"
+      },
+      "statement": "If the reconsideration request is made less than six months after the classification decision was issued, the classified company must pay twice the prescribed fee for issuing a classification certificate.",
+      "quote": "يلتزم المصنف بدفع ضعف قيمة الرسم المقرر لإصدار شهادة التصنيف",
+      "conditions": [
+        {
+          "quote": "وفي حال كان تقديم ذلك الطلب قبل مرور ستة أشهر على صدور قرار التصنيف"
+        }
+      ],
+      "periods": [
+        {
+          "n": 6,
+          "unit": "months",
+          "bound": "lessThan",
+          "from": "the issuance of the classification decision",
+          "quote": "قبل مرور ستة أشهر على صدور قرار التصنيف"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 200,
+          "unit": "percent",
+          "bound": "exactly",
+          "of": "the prescribed fee for issuing a classification certificate",
+          "quote": "ضعف قيمة الرسم المقرر لإصدار شهادة التصنيف"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-102.7",
+          "quote": "ذلك الطلب"
+        },
+        {
+          "kind": "refers",
+          "target": "law-36.2",
+          "quote": "الرسم المقرر لإصدار شهادة التصنيف"
+        }
+      ],
+      "note": "The fee itself is fixed by Minister's decision under Law Art. 36 ¶2 (law-36.2). The text is silent on what a request made after six months costs. For micro and small companies, which pay half the fee (reg-108bis.3), it is not stated whether 'twice the fee' is twice the full or the halved fee."
+    }
+  ]
+}

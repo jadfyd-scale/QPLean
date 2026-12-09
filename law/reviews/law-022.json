@@ -1,0 +1,28 @@
+{
+  "file": "law-022.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-22.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body to rescind on uncured breach after warning, through a Head decision on Committee recommendation (¶2): right. Reading وفقاً لما تقتضيه المصلحة العامة as guiding the choice between the two measures, not a condition, is defensible. Unstated cure period right. The note correctly flags the English 'receipt of acknowledgement' as narrower than تفيد العلم."
+    },
+    {
+      "id": "law-22.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Alternative power to execute at the contractor's expense on the same terms and specifications, same conditions and route: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 22 ¶1: English 'with receipt of acknowledgement' is narrower than the Arabic بأي وسيلة أخرى تفيد العلم (any means that gives knowledge).",
+    "Art. 22 ¶1: the cure period has no minimum and no stated start; the order of the warning and the cure period is not fixed.",
+    "Art. 22 ¶1.2: no rule on who performs the substitute work or how the excess cost is charged beyond the general set-off in Art. 24 ¶1."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "article": "reg-74",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-74.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The quantities and weights in the bills of quantities are approximate and may rise or fall according to the nature of the works.",
+      "quote": "تكون المقادير والأوزان الواردة بجداول الكميات تقريبية قابلة للزيادة أو النقصان تبعاً لطبيعة الأعمال"
+    },
+    {
+      "id": "reg-74.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Payments are made on the basis of the works actually performed, whether more or less than those in the estimate or drawings, and whether the difference comes from an error in the initial estimate or from later changes made under the contract.",
+      "quote": "على أن تسدد الدفعات على أساس الأعمال المنفذة فعلاً، سواءً كانت تلك الأعمال أقل أو أكثر من الواردة بالمقايسة أو الرسومات",
+      "edges": [
+        {"kind": "refers", "target": "reg-74.1", "quote": "على أن تسدد الدفعات"},
+        {"kind": "refers", "target": "words", "quote": "طبقاً لأحكام العقد"}
+      ],
+      "note": "Passive (تسدد الدفعات); the Government Body, which pays (reg-79), is taken as actor. The سواء clauses widen the rule (it holds whatever the cause of the difference); they are not conditions. The text does not cross-refer to the variation limits of Reg Art. 81 (reg-81), though 'changes made later under the contract' are variations; it does not say whether a difference from an estimating error counts towards the 20% band."
+    },
+    {
+      "id": "reg-74.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "In lump-sum contracts, where the price is fixed for the contract as a whole, for each element or for each output, payments are made according to the contract.",
+      "quote": "تسدد الدفعات وفقاً لأحكام العقد",
+      "conditions": [
+        {"quote": "وفي العقود المقطوعية التي يكون التعاقد فيها مع المقاول على سعر محدد للعقد ككل أو على سعر محدد لكل عنصر فيه أو لكل مخرج من مخرجات التنفيذ"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-74.2", "quote": "وفي العقود المقطوعية"},
+        {"kind": "refers", "target": "words", "quote": "وفقاً لأحكام العقد"}
+      ],
+      "note": "The exception edge is functional: in lump-sum contracts the re-measurement rule of reg-74.2 gives way to the contract terms. العقود المقطوعية is lump-sum contracts; the English says 'package contracts'. The Arabic uses المقاول (the works contractor) here rather than المتعاقد."
+    }
+  ]
+}

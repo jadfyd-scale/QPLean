@@ -1,0 +1,550 @@
+{
+  "article": "reg-13",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-13.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee holds its meetings whenever the need arises, on an invitation from its chair or vice-chair.",
+      "quote": "تعقد اللجنة اجتماعاتها",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "بناء على دعوة من رئيسها أو نائبه"
+        },
+        {
+          "quote": "كلما دعت الحاجة"
+        }
+      ],
+      "note": "Present-tense command, read as a duty. No fixed frequency of meetings is set. The text does not say who judges that the need has arisen; the chair or vice-chair, who issues the invitation, is the natural reading."
+    },
+    {
+      "id": "reg-13.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committeeChair",
+      "statement": "The invitation to a Committee meeting must state the place and time of the meeting.",
+      "quote": "ويُحدد في الدعوة مكان ووقت انعقادها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.1",
+          "quote": "في الدعوة"
+        }
+      ],
+      "note": "Passive (يُحدد); the chair or vice-chair, who issues the invitation (reg-13.1), is taken as actor. No minimum notice to members is set; the one-working-day notice in ¶2 is to the Department and the State Audit Bureau only."
+    },
+    {
+      "id": "reg-13.3",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "committee",
+      "statement": "A Committee meeting is valid only if a majority of its members and both observer members attend.",
+      "quote": "ويشترط لصحة اجتماعات اللجنة حضور أغلبية أعضائها والعضوين المراقبين",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "حضور أغلبية أعضائها"
+        },
+        {
+          "quote": "والعضوين المراقبين"
+        }
+      ],
+      "votes": [
+        {
+          "what": "quorum",
+          "rule": "majority",
+          "of": "members",
+          "quote": "حضور أغلبية أعضائها"
+        }
+      ],
+      "note": "Restates and extends Law Art. 9 ¶3 (law-9), which makes validity depend on the attendance of the two observers; the Regulation adds the majority of members. The text does not refer to law-9. Whether the observers count towards 'أغلبية أعضائها' is not stated; read as the voting members (5 to 7 under Law Art. 9 ¶1), with the two observers required in addition."
+    },
+    {
+      "id": "reg-13.4",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "If both the Committee chair and the vice-chair are absent, the member of highest grade chairs the Committee.",
+      "quote": "تكون رئاسة اللجنة للأعلى درجة",
+      "conditions": [
+        {
+          "quote": "وفي حال غياب رئيس اللجنة ونائبه"
+        }
+      ],
+      "note": "الأعلى درجة: the member of highest (civil-service) grade. The English says 'members with the highest degree'. The text says الأعلى درجة without 'among the members present', but only a present member can preside."
+    },
+    {
+      "id": "reg-13.5",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "If both the chair and the vice-chair are absent and the highest grade is shared, the eldest member chairs the Committee.",
+      "quote": "تكون الرئاسة لأكبر الأعضاء سناً",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "وفي حال غياب رئيس اللجنة ونائبه"
+        },
+        {
+          "quote": "وفي حالة تساوي الدرجة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-13.4",
+          "quote": "وفي حالة تساوي الدرجة"
+        }
+      ],
+      "note": "Functional exception (no استثناء word): the tie-break displaces reg-13.4 when the highest grade is held by more than one member. 'أكبر الأعضاء سناً' is read as the eldest among those of equal highest grade; the text could also be read as the eldest member overall."
+    },
+    {
+      "id": "reg-13.6",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "head",
+      "statement": "No Committee member may be an administrative subordinate of the person chairing the meeting.",
+      "quote": "ولا يجوز أن يكون أحد الأعضاء مرؤوساً إدارياً لرئيس الاجتماع",
+      "note": "The text names no addressee. The Head, who names the members (Law Art. 9 ¶5), is taken as the one bound to compose the Committee so that this does not occur. Because the meeting chair can change (reg-13.4, reg-13.5), the rule bites at each meeting; the text does not say what follows if the substitute chair by grade is a member's superior (whether the meeting is invalid or the next member presides)."
+    },
+    {
+      "id": "reg-13.7",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": {
+        "other": "Competent Department employee"
+      },
+      "statement": "No employee of the Competent Department may chair a meeting of the Committee.",
+      "quote": "كما لا يجوز أن يرأس اجتماعات اللجنة أحد موظفي الإدارة المختصة",
+      "note": "Applies also to a substitute chair under reg-13.4 and reg-13.5: a Competent Department employee of highest grade is passed over. The text does not bar such an employee from membership."
+    },
+    {
+      "id": "reg-13.8",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Department and the State Audit Bureau must each be notified of a Committee meeting at least one working day before it, so that a representative of each can attend.",
+      "quote": "ويجب إخطار الإدارة وديوان المحاسبة لحضور ممثل عن كل منهما اجتماع اللجنة",
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "committee",
+          "quote": "إخطار الإدارة وديوان المحاسبة"
+        }
+      ],
+      "periods": [
+        {
+          "n": 1,
+          "unit": "workingDays",
+          "bound": "atLeast",
+          "from": "the meeting (counted back)",
+          "quote": "قبل انعقاده بيوم عمل على الأقل"
+        }
+      ],
+      "note": "Impersonal (يجب إخطار); the Committee (through its chair or secretariat) is taken as actor. These are the two observer members' bodies (Law Art. 9 ¶3); their attendance is a condition of validity (reg-13.3)."
+    },
+    {
+      "id": "reg-13.9",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The notification to the Department and the State Audit Bureau must include the agenda and its attachments.",
+      "quote": "على أن يتضمن الإخطار جدول الأعمال وما يتعلق به من مرفقات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.8",
+          "quote": "الإخطار"
+        }
+      ]
+    },
+    {
+      "id": "reg-13.10",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The notification may be made by electronic means.",
+      "quote": "ويمكن في هذه الحالة استخدام الوسائل الإلكترونية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.8",
+          "quote": "في هذه الحالة"
+        }
+      ],
+      "note": "يمكن (it is possible) is not one of the checker's modal words but grants a discretion; read as a power of the notifying party."
+    },
+    {
+      "id": "reg-13.11",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department fixes the appropriate method of notifying it.",
+      "quote": "وتُحدد الإدارة وديوان المحاسبة الطريقة المناسبة لإخطار كل منهما",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.8",
+          "quote": "لإخطار كل منهما"
+        }
+      ],
+      "note": "One sentence with two addressees; split into reg-13.11 (the Department) and reg-13.12 (the State Audit Bureau). The text does not say whether the method fixed binds the Committee in place of, or alongside, reg-13.10."
+    },
+    {
+      "id": "reg-13.12",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": {
+        "other": "State Audit Bureau"
+      },
+      "statement": "The State Audit Bureau fixes the appropriate method of notifying it.",
+      "quote": "وتُحدد الإدارة وديوان المحاسبة الطريقة المناسبة لإخطار كل منهما",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.8",
+          "quote": "لإخطار كل منهما"
+        }
+      ]
+    },
+    {
+      "id": "reg-13.13",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In emergencies, the notice period may be shortened, provided notification is still made a suitable time before the meeting.",
+      "quote": "ويجوز في الحالات الطارئة تقصير مدة الإخطار",
+      "conditions": [
+        {
+          "quote": "في الحالات الطارئة"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "from": "the meeting (counted back)",
+          "quote": "بحيث تكون قبل انعقاد اللجنة بوقت مناسب"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-13.8",
+          "quote": "تقصير مدة الإخطار"
+        }
+      ],
+      "note": "Impersonal (يجوز تقصير); the notifying Committee is taken as actor. The text does not define an emergency or say who decides one exists. 'A suitable time' has no figure. Functional exception to the one-working-day minimum of reg-13.8 (no استثناء word)."
+    },
+    {
+      "id": "reg-13.14",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {
+        "other": "observer member"
+      },
+      "statement": "An observer member may inspect the documents of the items on the Committee's agenda before the meeting.",
+      "quote": "وللعضو المراقب الحق في الاطلاع على مستندات الموضوعات المدرجة على جدول أعمال اللجنة قبل اجتماعها",
+      "note": "The observer acts for a public body (the Department or the State Audit Bureau), so his rights are read as powers, not a private party's permissions."
+    },
+    {
+      "id": "reg-13.15",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {
+        "other": "observer member"
+      },
+      "statement": "An observer member may put any question or enquiry to the Committee about the items before it.",
+      "quote": "وله توجيه أي سؤال أو استفسار للجنة حول الموضوعات"
+    },
+    {
+      "id": "reg-13.16",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {
+        "other": "observer member"
+      },
+      "statement": "An observer member may express his opinion, observations and reservations orally during the meeting.",
+      "quote": "وإبداء رأيه وملاحظاته وتحفظاته شفوياً أثناء الاجتماع"
+    },
+    {
+      "id": "reg-13.17",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {
+        "other": "observer member"
+      },
+      "statement": "An observer member may have his opinion, observations and reservations recorded in the minutes of the Committee's proceedings and in the decisions it issues.",
+      "quote": "وإثبات ذلك في محضر أعمال اللجنة وما يصدر عنها من قرارات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.16",
+          "quote": "وإثبات ذلك"
+        }
+      ],
+      "note": "The text says 'decisions' (قرارات), although the Committee mostly issues recommendations (توصيات). Reg Art. 14 ¶1 requires the minutes to record members' reservations; it is not clear that 'members' there includes observers, so this right is what secures the observer's reservations."
+    },
+    {
+      "id": "reg-13.18",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {
+        "other": "observer member"
+      },
+      "statement": "An observer member may sign the minutes and the decisions of the Committee.",
+      "quote": "والتوقيع عليها",
+      "note": "Framed here as a right; Reg Art. 14 ¶1 (reg-14.3) makes the observers' signature of the minutes part of a duty. The two are consistent only if the right is read as one the observer cannot be denied."
+    },
+    {
+      "id": "reg-13.19",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {
+        "other": "observer member"
+      },
+      "statement": "An observer member may obtain a copy of the minutes and decisions, and of the minutes of bid opening and of determination (البت).",
+      "quote": "والحصول على نسخة منها ومن محاضر فتح المظاريف والبت"
+    },
+    {
+      "id": "reg-13.20",
+      "at": "¶4",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may form one or more sub-committees from among its members, to open bid envelopes or to study any matter put before it, following the procedures of this Regulation.",
+      "quote": "وللجنة أن تشكل من بين أعضائها لجنة فرعية أو أكثر، على أن يحضر اجتماعاتها العضوان المراقبان، لفض مظاريف العطاءات أو لدراسة أي من المسائل المعروضة عليها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً للإجراءات المنصوص عليها في هذه اللائحة"
+        }
+      ],
+      "note": "The two purposes (لفض مظاريف العطاءات، لدراسة أي من المسائل المعروضة عليها) say what a sub-committee is formed for; they are kept in the statement and the quote, not as conditions (second reading). The quote runs through the observers' proviso, which is encoded separately as reg-13.21. Members only: the text does not allow outsiders on a sub-committee."
+    },
+    {
+      "id": "reg-13.21",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Both observer members must attend the meetings of a sub-committee.",
+      "quote": "على أن يحضر اجتماعاتها العضوان المراقبان",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.20",
+          "quote": "اجتماعاتها"
+        }
+      ],
+      "note": "A proviso (على أن) on the power in reg-13.20. Unlike reg-13.3, the text does not say the sub-committee's meeting is invalid without them, nor set a quorum of its members. The Committee, which forms the sub-committee, is taken as actor; the observers' own duty to attend is not stated."
+    },
+    {
+      "id": "reg-13.22",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": {
+        "other": "sub-committee"
+      },
+      "statement": "A sub-committee must submit its recommendations to the Committee, which takes the decision.",
+      "quote": "على أن ترفع ما انتهت إليه من توصيات إلى اللجنة لاتخاذ القرار",
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": {
+            "other": "sub-committee"
+          },
+          "quote": "ترفع ما انتهت إليه من توصيات إلى اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "committee",
+          "quote": "لاتخاذ القرار"
+        }
+      ]
+    },
+    {
+      "id": "reg-13.23",
+      "at": "¶4",
+      "kind": "power",
+      "actor": {
+        "other": "sub-committee"
+      },
+      "statement": "Where a sub-committee is charged with opening bid envelopes, it may refer the bids, once opened, directly to the Competent Department.",
+      "quote": "ويجوز في الحالات التي تُكلف فيها اللجنة الفرعية بفض مظاريف العطاءات أن تُحيل العطاءات بعد فضها إلى الإدارة المختصة مباشرة",
+      "conditions": [
+        {
+          "quote": "في الحالات التي تُكلف فيها اللجنة الفرعية بفض مظاريف العطاءات"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-13.22",
+          "quote": "أن تُحيل العطاءات بعد فضها إلى الإدارة المختصة مباشرة"
+        }
+      ],
+      "note": "The subject of تُحيل is feminine and follows اللجنة الفرعية, so the sub-committee is taken as actor; it could also be read as the Committee. Functional exception (no استثناء word): the bids bypass the Committee on their way to the Competent Department for study. Exclusion still needs the Committee (reg-13.24)."
+    },
+    {
+      "id": "reg-13.24",
+      "at": "¶4",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "In all cases, no bid may be excluded except at a meeting of the Committee held with the majority required for its meetings to be valid.",
+      "quote": "وفي جميع الأحوال لا يجوز استبعاد أي عطاء إلا بانعقاد اللجنة",
+      "votes": [
+        {
+          "what": "quorum",
+          "rule": "majority",
+          "of": "members",
+          "quote": "وفق الأغلبية المطلوبة لصحة اجتماعاتها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.3",
+          "quote": "وفق الأغلبية المطلوبة لصحة اجتماعاتها"
+        }
+      ],
+      "note": "So neither a sub-committee nor the Competent Department may exclude a bid. 'The majority required for validity' refers to the quorum of reg-13.3; the text mentions only the majority, not the observers, though reg-13.3 requires them too for any valid meeting. The decision to exclude is then taken by the decision rule of reg-13.27."
+    },
+    {
+      "id": "reg-13.25",
+      "at": "¶5",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may invite to its meetings anyone it sees fit to consult, from the Government Body's employees or others with expertise in the subject of the contract.",
+      "quote": "وتدعو اللجنة لحضور اجتماعاتها من ترى الاستعانة بهم من موظفي الجهة الحكومية أو من غيرهم من ذوي الخبرة في موضوع التعاقد",
+      "note": "Present tense, but 'whom it sees fit' (من ترى) leaves the choice to the Committee, so a power. The English runs this paragraph into ¶4."
+    },
+    {
+      "id": "reg-13.26",
+      "at": "¶5",
+      "kind": "prohibition",
+      "actor": {
+        "other": "invited expert"
+      },
+      "statement": "Persons invited to Committee meetings under ¶5 have no right to vote.",
+      "quote": "دون أن يكون لهم حق التصويت",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.25",
+          "quote": "لهم"
+        }
+      ],
+      "note": "No لا يجوز; the text denies the right to vote. The text does not say whether invitees count towards the quorum (reg-13.3); read as not, since they are not members. The confidentiality duty of Reg Art. 16 reaches 'those working with' the Committee; whether it binds invited outsiders is unclear."
+    },
+    {
+      "id": "reg-13.27",
+      "at": "¶6",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee issues its recommendations by a majority of the votes of the members present; on a tie, the side of the person chairing the meeting prevails.",
+      "quote": "وتصدر اللجنة توصياتها",
+      "votes": [
+        {
+          "what": "decision",
+          "rule": "majority",
+          "of": "present",
+          "chair_casts": true,
+          "quote": "بأغلبية أصوات الأعضاء الحاضرين، وفي حالة تساوي الأصوات يرجح الجانب الذي منه رئيس الاجتماع"
+        }
+      ],
+      "note": "The Arabic gives the tie to رئيس الاجتماع, whoever chairs the meeting (the chair, the vice-chair, or the substitute under reg-13.4 and reg-13.5). The English says 'the Head shall have the casting vote'; الرئيس (the Head) is the defined term for the Minister or head of the Government Body, who approves recommendations and may not sit on the Committee (Reg Art. 15 ¶3). Following the Arabic. Whether observers count among 'the members present' is not stated; read as not, since they observe. The rule governs all the Committee's recommendations (e.g. reg-11.4, reg-11.6) and its exclusions (reg-13.24); the text names no provision, so no edge (refers edge to reg-11.4 dropped after second reading)."
+    },
+    {
+      "id": "reg-13.28",
+      "at": "¶7",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If needed, the Committee may issue a recommendation by circulation instead of at a meeting; a recommendation by circulation must be unanimous and may be made by any electronic or written means of communication, under controls set by the Department.",
+      "quote": "ويجوز للجنة أن تصدر توصيتها بالتمرير",
+      "conditions": [
+        {
+          "quote": "إذا اقتضت الحاجة لذلك"
+        }
+      ],
+      "votes": [
+        {
+          "what": "decision",
+          "rule": "unanimity",
+          "of": "members",
+          "quote": "ويكون إصدار التوصيات بالتمرير بالإجماع"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-13.27",
+          "quote": "ويكون إصدار التوصيات بالتمرير بالإجماع"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-13.32",
+          "quote": "وفقاً للضوابط التي تضعها الإدارة"
+        }
+      ],
+      "note": "بالإجماع is read as unanimity of all members, since there are no 'members present' in a circulation. Functional exception to the majority rule of reg-13.27. The English 'issue its recommendation to pass the recommendation' garbles بالتمرير (by circulation). The means (any electronic or written means) is a manner, kept in the statement, not a condition. The text does not say whether bids may be excluded by circulation, given reg-13.24 requires a meeting."
+    },
+    {
+      "id": "reg-13.29",
+      "at": "¶7",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A recommendation by circulation must be passed to both observer members before it is issued.",
+      "quote": "على أن تمرر التوصية على العضوين المراقبين قبل إصدارها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.28",
+          "quote": "التوصية"
+        }
+      ],
+      "note": "The observers see it before issue but, being non-voting, are not part of the unanimity. No period is set for their review."
+    },
+    {
+      "id": "reg-13.30",
+      "at": "¶7",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A matter decided by circulation must be placed on the next meeting for the members to sign.",
+      "quote": "وأن يدرج الموضوع في الاجتماع اللاحق للتوقيع عليه من قبل الأعضاء",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.28",
+          "quote": "الموضوع"
+        }
+      ],
+      "note": "The text does not say whether the recommendation takes effect (or may go to the Head) before this signature."
+    },
+    {
+      "id": "reg-13.31",
+      "at": "¶7",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "A matter circulated for a recommendation must include all the papers and documents relating to it.",
+      "quote": "ويجب في هذه الحالة أن يشتمل الموضوع على جميع المستندات والوثائق المتعلقة به",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-13.28",
+          "quote": "في هذه الحالة"
+        }
+      ]
+    },
+    {
+      "id": "reg-13.32",
+      "at": "¶7",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the controls for issuing recommendations by circulation.",
+      "quote": "وفقاً للضوابط التي تضعها الإدارة",
+      "note": "Implied by the relative clause (التي تضعها الإدارة); no deadline is set for the controls."
+    }
+  ]
+}

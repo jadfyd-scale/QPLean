@@ -1,0 +1,20 @@
+{
+  "file": "law-019.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-19.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power (Head's approval, Competent Department's request), guarantee features as all-conditions (same value and currency or equivalent, unconditional, valid to actual due date), unstated validity period: right. Edge to the article key reg-83 acceptable, since the text refers to 'controls and procedures the Regulation sets' generally rather than a specific norm; reg-83.1 to reg-83.6 together are those controls."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Guarantee validity: the Law says until 'the actual due date of those amounts' (تاريخ الاستحقاق الفعلي); Reg Art. 83 (reg-83.2) says until the advance is fully repaid. Different end points.",
+    "Recipient: the Law pays the advance to the contractor; Reg Art. 83 speaks of bidders (للمناقصين).",
+    "The Law requires a guarantee of the same value as the advance and sets no cap; the 20% cap and the Minister's power to exceed it exist only in the Regulation."
+  ]
+}

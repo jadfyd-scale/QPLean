@@ -1,0 +1,78 @@
+{
+  "article": "reg-5",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-5.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where tendering is based on the submission of samples, the tender conditions must state the samples' weight, measurement or size.",
+      "quote": "يجب النص على وزنها أو مقاسها أو حجمها",
+      "conditions": [
+        {"quote": "في الحالات التي يتم فيها الطرح على أساس تقديم عينات"}
+      ],
+      "note": "Impersonal (يجب النص); the Competent Department, which prepares the tender documents (Reg Art. 8 ¶2), is taken as actor."
+    },
+    {
+      "id": "reg-5.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Where tendering is based on samples, for items that must be supplied in containers, the tender conditions must state the type, capacity and specifications of those containers.",
+      "quote": "يجب بيان نوع هذه العبوات وسعتها ومواصفاتها",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "في الحالات التي يتم فيها الطرح على أساس تقديم عينات"},
+        {"quote": "وفي الأصناف التي يلزم توريدها داخل عبوات"}
+      ],
+      "note": "Impersonal; actor as in reg-5.1. The samples condition opening the sentence is read as governing this clause too; the clause could also be read as applying to all items supplied in containers, samples or not."
+    },
+    {
+      "id": "reg-5.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The bidder must submit the samples to the body named in the tender conditions, by the dates fixed for that, against a receipt.",
+      "quote": "ويجب على مُقدم العطاء أن يُقدم العينات إلى الجهة التي حددتها شروط المناقصة في المواعيد المقررة لذلك مقابل إيصال استلام",
+      "conditions": [
+        {"quote": "في الحالات التي يتم فيها الطرح على أساس تقديم عينات"}
+      ],
+      "periods": [
+        {"bound": "unstated", "quote": "في المواعيد المقررة لذلك"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "الجهة التي حددتها شروط المناقصة"}
+      ],
+      "note": "The dates are those fixed in the tender conditions; the article gives no figure and no start, so the period is unstated with no 'from'. The receipt (مقابل إيصال استلام) is the manner of submission, kept in the statement."
+    },
+    {
+      "id": "reg-5.4",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "A bid not accompanied by the required samples is not accepted.",
+      "quote": "ولا يقبل العطاء غير المصحوب بتلك العينات",
+      "edges": [
+        {"kind": "refers", "target": "reg-5.3", "quote": "بتلك العينات"}
+      ],
+      "note": "Non-acceptance of the bid is the consequence of breaching reg-5.3. The text does not say whether samples submitted late (after the dates in reg-5.3) count as 'not accompanied'."
+    },
+    {
+      "id": "reg-5.5",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The Competent Department may, in coordination with the Requesting Department and after the Committee's approval, inspect the samples at the showrooms of the bidders in the tender, in cases that call for it.",
+      "quote": "وللإدارة المختصة، بالتنسيق مع الإدارة الطالبة، بعد موافقة اللجنة، معاينة العينات بمعارض مُقدمي العطاءات المتقدمة للمناقصة",
+      "conditions": [
+        {"quote": "في الأحوال التي تستدعي ذلك"}
+      ],
+      "steps": [
+        {"kind": "coordination", "by": "requestingDept", "quote": "بالتنسيق مع الإدارة الطالبة"},
+        {"kind": "approval", "by": "committee", "quote": "بعد موافقة اللجنة"}
+      ],
+      "note": "Amended by CoM Decision 11/2022. معاينة is inspection (English 'view'). The Arabic speaks of the showrooms of 'the bidders of the bids submitted to the tender' (مقدمي العطاءات المتقدمة للمناقصة)."
+    }
+  ]
+}

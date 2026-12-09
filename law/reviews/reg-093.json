@@ -1,0 +1,34 @@
+{
+  "file": "reg-093.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-93.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Definition: quantities and weights offered are 'subject to shortfall and excess', for weight-valued items whose weight cannot be fixed in advance (two conditions, all): right."
+    },
+    {
+      "id": "reg-93.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Definition: final quantities sold are what actual delivery yields; العبرة correctly glossed as 'what counts': right."
+    },
+    {
+      "id": "reg-93.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty (passive تُسدد) on the buyer to pay by quantities actually delivered at the award prices; edges to reg-93.2 and 'words': right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-93 says the value is 'estimated' (تقدر) by weight; reg-88 ¶4, on the performance bond for the same contracts, says the value is 'paid' (تسدد) by weight and speaks of the 'whole quantity' not being fixable in advance. Same class of contract described in two wordings."
+  ]
+}

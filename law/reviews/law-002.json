@@ -1,0 +1,60 @@
+{
+  "file": "law-002.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-2.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يكون التعاقد … عن طريق المناقصة العامة: the general rule, duty on the Government Body (inferred and noted). Right."
+    },
+    {
+      "id": "law-2.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Head's power, on a reasoned Committee recommendation, to choose one of five methods as an exception to public tender: kind, steps (reasoned recommendation, then decision) and exception edge right. Treating ¶1.1–¶1.5 as the menu (refers edges to the gates of Arts 4–8) rather than as conditions is right."
+    },
+    {
+      "id": "law-2.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ولا يجوز بعد الإعلان … والتقدم بالعطاءات تحويلها إلى ممارسة أو اتفاق مباشر: prohibition; both events as conditions (all) follow the plain و; Head as actor inferred and noted; functional exception to law-2.2 right. The note correctly says conversion to two-stage or limited tender is not barred."
+    },
+    {
+      "id": "law-2.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Public-tender rules apply to the other methods save where a special provision governs: scope; فيما لم يرد بشأنه نص خاص as an unless edge to 'words' is right (it names no provision)."
+    },
+    {
+      "id": "law-2.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وفي جميع الأحوال يتم التعاقد وفقاً للضوابط والإجراءات المنصوص عليها في هذا القانون واللائحة: duty, Government Body, refers 'words' (the two instruments as wholes). Right."
+    },
+    {
+      "id": "law-2.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Case-by-case exemption of a work, service or supply from the Law, with the Prime Minister's approval on the Minister's proposal: power (an authority must decide); actor primeMinister defensible (his approval is the decisive act); steps in order; functional exception to lawiss-2.1 right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 bars converting an announced tender only into practice or direct agreement, and only once bids have been submitted; conversion into limited or two-stage tender, or any conversion between announcement and the first bid, is left open.",
+    "Reg Art. 63 ¶1 allows practice for items already tendered that drew no bids or only unacceptable prices; Law Art. 2 ¶2 implies the tender must first be cancelled, which the Regulation does not say.",
+    "¶4 gives the Prime Minister an exemption power with no criteria and no reporting; compare the Council-of-Ministers route in issuance Art. 2 ¶1.4."
+  ]
+}

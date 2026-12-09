@@ -1,0 +1,260 @@
+{
+  "article": "law-9",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-9.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "A Tenders and Auctions Committee must be established in each Government Body.",
+      "quote": "تُنشأ بالجهة الحكومية لجنة",
+      "note": "Passive (تُنشأ); the Government Body, in which the Committee is set up, is taken as actor. The members are named by the Head (law-9.8)."
+    },
+    {
+      "id": "law-9.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee is competent to conduct tenders, auctions, practices, competitions and direct agreements.",
+      "quote": "تختص بإجراء المناقصات والمزايدات والممارسات والمسابقات والاتفاق المباشر",
+      "note": "Its other competencies are left to the Regulation (law-9.7; reg-11)."
+    },
+    {
+      "id": "law-9.3",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The Committee is composed of at least five and at most seven members, drawn from the Government Body's employees, including the Committee's chair and deputy chair.",
+      "quote": "تشكل من عدد من الأعضاء، من موظفي الجهة الحكومية، لا يقل عن خمسة ولا يزيد على سبعة، من بينهم رئيس اللجنة ونائبه",
+      "amounts": [
+        {
+          "value": 5,
+          "unit": "count",
+          "bound": "atLeast",
+          "of": "the members of the Committee",
+          "quote": "لا يقل عن خمسة"
+        },
+        {
+          "value": 7,
+          "unit": "count",
+          "bound": "atMost",
+          "of": "the members of the Committee",
+          "quote": "ولا يزيد على سبعة"
+        }
+      ],
+      "note": "A composition fixed by the text, so a definition. 'From the Government Body's employees' (من موظفي الجهة الحكومية) is part of the composition, qualified by the outside member of law-9.4."
+    },
+    {
+      "id": "law-9.4",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "A member from outside the Government Body may be added to the Committee.",
+      "quote": "ويجوز أن يُضم إلى تشكيل اللجنة عضو من خارج الجهة الحكومية",
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-9.3",
+          "quote": "عضو من خارج الجهة الحكومية"
+        }
+      ],
+      "note": "Impersonal (يجوز أن يُضم); no one is named. The Head, who names the members (law-9.8), is taken as actor. The Arabic says one member (عضو), singular. The text does not say whether the outside member counts within the five-to-seven of law-9.3. The exception edge is functional (no استثناء word): it relaxes the 'employees of the Government Body' composition."
+    },
+    {
+      "id": "law-9.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "primeMinister",
+      "statement": "With the Prime Minister's approval, on the Head's proposal and a reasoned recommendation of the Minister, more than one Committee may be established in a Government Body.",
+      "quote": "ويجوز، بموافقة رئيس مجلس الوزراء، بناءً على اقتراح الرئيس، وتوصية مسببة من الوزير، إنشاء أكثر من لجنة بالجهة الحكومية",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "head",
+          "quote": "بناءً على اقتراح الرئيس"
+        },
+        {
+          "kind": "recommendation",
+          "by": "minister",
+          "reasoned": true,
+          "quote": "وتوصية مسببة من الوزير"
+        },
+        {
+          "kind": "approval",
+          "by": "primeMinister",
+          "quote": "بموافقة رئيس مجلس الوزراء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-9.1",
+          "quote": "إنشاء أكثر من لجنة بالجهة الحكومية"
+        }
+      ],
+      "note": "رئيس مجلس الوزراء is the Prime Minister (the English says 'chairman of the Council of Ministers'). The exception edge is functional: law-9.1 sets up one Committee per Government Body."
+    },
+    {
+      "id": "law-9.6",
+      "at": "¶3",
+      "kind": "gate",
+      "actor": "committee",
+      "statement": "A Committee meeting is valid only if a representative of the State Audit Bureau and a representative of the Department each attend, in the capacity of observer members.",
+      "quote": "ويُشترط لصحة اجتماعات اللجنة حضور ممثل عن كل من ديوان المحاسبة والإدارة، بصفة عضو مراقب",
+      "conditions": [
+        {
+          "quote": "حضور ممثل عن كل من ديوان المحاسبة والإدارة"
+        }
+      ],
+      "note": "Both representatives are required (كل من … و…). 'As an observer member' (بصفة عضو مراقب) is the capacity in which they sit, not a condition; it is in the statement. The article does not say whether observers count towards any quorum or vote; the Regulation's quorum rule (reg-13) governs the members. No duty is placed on the Bureau or the Department to send a representative."
+    },
+    {
+      "id": "law-9.7",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Regulation must set the Committee's other competencies, its working rules, the procedures followed before it, the mechanism for approving its recommendations, and the rules on membership.",
+      "quote": "وتُحدد اللائحة الاختصاصات الأخرى للجنة، ونظام عملها والإجراءات التي تُتبع أمامها، وآلية اعتماد توصياتها، وضوابط العضوية فيها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "lawiss-3.1",
+          "quote": "وتُحدد اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-11.1",
+          "quote": "الاختصاصات الأخرى للجنة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-13.1",
+          "quote": "ونظام عملها والإجراءات التي تُتبع أمامها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-14.1",
+          "quote": "ونظام عملها والإجراءات التي تُتبع أمامها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-16.1",
+          "quote": "ونظام عملها والإجراءات التي تُتبع أمامها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-17.1",
+          "quote": "وآلية اعتماد توصياتها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-12.1",
+          "quote": "وضوابط العضوية فيها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-15.1",
+          "quote": "وضوابط العضوية فيها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-15.5",
+          "quote": "وضوابط العضوية فيها"
+        }
+      ],
+      "note": "A delegation to the Regulation. The schema has no kind for delegation; it is read as a duty of the Council of Ministers, which issues the Regulation (lawiss-3.1, the text-stated target). Map of the delegated matters, by chapeau or first norm: other competencies reg-11.1; working rules and procedures reg-13.1 (meetings), reg-14.1 (minutes), reg-16.1 (confidentiality); approval of recommendations reg-17.1; membership rules reg-12.1 (term), reg-15.1 (conflict of interest), reg-15.5 (no one both sits and approves). These reg-* refers edges are implementation links, not stated by the text, which names only 'the Regulation'."
+    },
+    {
+      "id": "law-9.8",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "The members of the Committee are named by decision of the Head.",
+      "quote": "ويصدر بتسمية أعضاء اللجنة، قرار من الرئيس",
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "قرار من الرئيس"
+        }
+      ],
+      "note": "Present-tense allocation (يصدر … قرار من الرئيس), read as a duty: the Committee must exist (law-9.1), so the naming must be done, and only the Head does it. The English places this sentence in ¶6."
+    },
+    {
+      "id": "law-9.9",
+      "at": "¶6",
+      "kind": "duty",
+      "actor": "minister",
+      "statement": "The remuneration of the Committee members and of the secretariat, and the rules for its entitlement and payment, are set by decision of the Minister.",
+      "quote": "ويصدر بتحديد مكافآت أعضاء اللجنة وأمانة السر، وضوابط استحقاقها وصرفها، قرار من الوزير",
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "minister",
+          "quote": "قرار من الوزير"
+        }
+      ],
+      "note": "Read as a duty, as law-9.8. No amount is set by the Law. The secretariat (أمانة السر) is not set up by this article; it appears here for the first time."
+    },
+    {
+      "id": "law-9.10",
+      "at": "¶6",
+      "kind": "power",
+      "actor": "primeMinister",
+      "statement": "By decision of the Prime Minister, on the Minister's proposal, one or more Committees may be established, each competent to conduct tenders, auctions, practices, competitions and direct agreements for more than one Government Body.",
+      "quote": "ويجوز بقرار من رئيس مجلس الوزراء، بناءً على اقتراح الوزير، إنشاء لجنة أو أكثر تختص كل منها بإجراء المناقصات والمزايدات والممارسات والمسابقات والاتفاق المباشر لأكثر من جهة حكومية",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "minister",
+          "quote": "بناءً على اقتراح الوزير"
+        },
+        {
+          "kind": "decision",
+          "by": "primeMinister",
+          "quote": "بقرار من رئيس مجلس الوزراء"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "law-9.1",
+          "quote": "لأكثر من جهة حكومية"
+        }
+      ],
+      "note": "Functional exception to law-9.1 (a Committee per Government Body): a shared Committee serves several bodies. Unlike law-9.5, no proposal of the Head and no reasoned recommendation is required. The provision sits in the paragraph on remuneration, probably an artefact of amendment."
+    },
+    {
+      "id": "law-9.11",
+      "at": "¶6",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "A shared Committee is composed of employees of the Government Bodies it serves, under the same composition rules as this article sets.",
+      "quote": "وتُشكل اللجنة في هذه الحالة من عدد من الأعضاء من موظفي هذه الجهات، بذات الضوابط المنصوص عليها في هذه المادة",
+      "conditions": [
+        {
+          "quote": "في هذه الحالة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-9.10",
+          "quote": "في هذه الحالة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-9.3",
+          "quote": "بذات الضوابط المنصوص عليها في هذه المادة"
+        },
+        {
+          "kind": "refers",
+          "target": "law-9.4",
+          "quote": "بذات الضوابط المنصوص عليها في هذه المادة"
+        }
+      ],
+      "note": "'The same controls stipulated in this article' is read as the composition rules (law-9.3, five to seven members with chair and deputy; law-9.4, outside member). The observer gate (law-9.6) applies to any Committee's meetings in any case. The text does not say which Head names a shared Committee's members (law-9.8)."
+    }
+  ]
+}

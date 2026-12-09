@@ -1,0 +1,117 @@
+{
+  "article": "reg-82",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-82.1",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "head",
+      "statement": "The quantities or volume of the contracts covered by Art. 81 may not be adjusted unless the public interest requires it and on justifications that the Committee accepts.",
+      "quote": "لا يجوز تعديل كميات أو حجم العقود المنصوص عليها في المادة السابقة",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "إلا إذا اقتضت المصلحة العامة ذلك"
+        },
+        {
+          "quote": "وبمُبررات تقبلها اللجنة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "committee",
+          "quote": "تقبلها اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-81",
+          "quote": "العقود المنصوص عليها في المادة السابقة"
+        }
+      ],
+      "note": "Impersonal prohibition: it binds whoever adjusts under Art. 81, the Head (reg-81.1, 81.3, 81.4, 81.8) and, for decreases above 20%, the Government Body (reg-81.5); the Head is recorded as the principal actor. It adds a cumulative gate to the Art. 81 powers: public interest and justifications the Committee accepts. The Committee's acceptance of the justifications is recorded as an approval step. It largely repeats reg-81.1's own public-interest condition; for change orders below the reg-81.11 thresholds (no referral to the Committee) it is unclear how the Committee accepts the justifications. Second reading: the edge now targets the whole of Art. 81, since the text names it (المادة السابقة); it covers every adjustment there (reg-81.1, 81.3, 81.4, 81.5, 81.8)."
+    },
+    {
+      "id": "reg-82.2",
+      "at": "¶2",
+      "kind": "prohibition",
+      "actor": "contractor",
+      "statement": "Adjustment works may not start until a copy of the decision of the Head or of the Minister, as the case may be, approving the adjustment has been obtained.",
+      "quote": "ولا يجوز البدء في تنفيذ أعمال التعديل",
+      "conditions": [
+        {
+          "quote": "إلا بعد الحصول على نسخة من قرار الرئيس أو الوزير، بحسب الأحوال، بالموافقة على التعديل"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "قرار الرئيس"
+        },
+        {
+          "kind": "decision",
+          "by": "minister",
+          "quote": "أو الوزير"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-81.1",
+          "quote": "بحسب الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.2",
+          "quote": "بحسب الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.4",
+          "quote": "بحسب الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.3",
+          "quote": "بحسب الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-81.8",
+          "quote": "بحسب الأحوال"
+        }
+      ],
+      "note": "Passive, no addressee: the contractor, who executes the works, is taken as the actor; the prohibition also binds the Government Body not to order the works (see reg-82.3). The two decision steps are alternatives: the Head's decision, or the Minister's where Art. 81 requires it (above QAR 50m, reg-81.2; urgent increases above 20%, reg-81.4). Art. 81 speaks of the Minister's approval (موافقة), not a decision (قرار). The text names no decision for decreases above 20% made by the Government Body (reg-81.5) or for change orders below the reg-81.11 thresholds. Second reading: reg-81.3 and reg-81.8 added (other Head approvals of an adjustment)."
+    },
+    {
+      "id": "reg-82.3",
+      "at": "¶2",
+      "kind": "liability",
+      "actor": "contractor",
+      "statement": "A contractor who carries out adjustment works before the approval has been obtained has no right to claim any compensation, even if he did so on orders to execute given in breach of these provisions.",
+      "quote": "ولا يحق للمتعاقد المطالبة بأي تعويض",
+      "conditions": [
+        {
+          "quote": "إذا قام بالتنفيذ قبل الحصول على الموافقة المُشار إليها"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-82.2",
+          "quote": "الموافقة المُشار إليها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-82.2",
+          "quote": "ولو كان تنفيذه بناء على أوامر بالتنفيذ بالمخالفة لهذه الأحكام"
+        }
+      ],
+      "note": "Recorded as liability: the contractor bears the cost of unapproved works. It could also be read as a penalty for breaching reg-82.2 (loss of the right to compensation). 'Even if on orders to execute in breach of these provisions' extends the rule to works ordered by the Government Body; the text sets no consequence for whoever gave such orders."
+    }
+  ]
+}

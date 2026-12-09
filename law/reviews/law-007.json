@@ -1,0 +1,43 @@
+{
+  "file": "law-007.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-7.1",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "KIND gate right. The subject-matter clause (بغرض إجراء دراسات … لمشروع معين) is rightly a condition here, since it defines when the method is open. Edges right. STATEMENT: The statement restates the literal يكون التعاقد بطريق … في الحالات, which reads as a mandatory rule (contract by competition whenever the case holds) — the duty reading the encoder rejects. It does not name the Head, does not say what is gated (law-2.2) and omits the exclusivity ('only') that makes it a gate. Fix: 'The Head may choose competition under law-2.2 only for studies, designs, plans, models or other technical works needed for a particular project, under the Regulation's controls and procedures.' (compare law-26.3, 'Items may be sold only in one of these cases')."
+    },
+    {
+      "id": "law-7.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "عن طريق الإعلان: competition by public announcement, duty on the Committee (from Reg Art. 65 ¶2). Right."
+    },
+    {
+      "id": "law-7.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على أن يسبق الإعلان عنها تحديد أغراض ونطاق ومواصفات المشروع: duty to fix purposes, scope and specifications before announcing; Government Body inferred and noted; refers law-7.2 right."
+    },
+    {
+      "id": "law-7.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Disapplication of the Law's tender- and performance-bond provisions to competitions: scope (لا تسري) right; statement right. EDGES: the exception targets the article key law-13, but law-13 is encoded and the relieved norms are specific: law-13.1 (tender bond with every bid) and law-13.2 (performance bond from the awarded bidder). Fix: two exception edges, target law-13.1 and law-13.2 (law-12.2/law-12.3, the bond forfeitures, fall away with them and may be added as refers)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The official English moves ¶2 to the end of ¶1 and leaves ¶2 empty.",
+    "¶2 disapplies only the bond provisions 'in this Law'; the Regulation's bond provisions (Reg Arts 18–23) are not named and fall away only by implication."
+  ]
+}

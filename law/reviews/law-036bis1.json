@@ -1,0 +1,26 @@
+{
+  "file": "law-036bis1.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-36bis1.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تكون مشاركة الشركات والكيانات المؤسسة والمسجلة لدى هيئة المناطق الحرة ومركز قطر للمال … وفقاً للشروط والضوابط: scope (which rules govern these entities' participation) is acceptable; refers 'words' for an external Council of Ministers decision right."
+    },
+    {
+      "id": "law-36bis1.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "التي يصدر بها قرار من مجلس الوزراء، بناءً على اقتراح الوزير: duty of the Council of Ministers, steps in order: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 36 bis (1): whether Free Zone / QFC entities may take part before the Council decision issues is not said."
+  ]
+}

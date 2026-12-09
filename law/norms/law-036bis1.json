@@ -1,0 +1,31 @@
+{
+  "article": "law-36bis1",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-36bis1.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "Companies and entities established and registered with the Free Zones Authority, the Qatar Financial Centre or any other body legally licensed to register them take part in tenders, auctions, practices, competitions and direct agreements on the terms and controls set by a Council of Ministers decision.",
+      "quote": "تكون مشاركة الشركات والكيانات المؤسسة والمسجلة لدى هيئة المناطق الحرة ومركز قطر للمال، أو لدى غيرهما من الجهات التي يُرخص لها قانوناً بذلك، في المناقصات والمزايدات والممارسات والمسابقات والاتفاق المباشر",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "وفقاً للشروط والضوابط التي يصدر بها قرار من مجلس الوزراء"}
+      ],
+      "note": "The target is a Council of Ministers decision, an external instrument. The article presupposes that such entities may take part; whether they may before the decision issues is not said."
+    },
+    {
+      "id": "law-36bis1.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "councilOfMinisters",
+      "statement": "The Council of Ministers issues, on the Minister's proposal, the decision setting those terms and controls.",
+      "quote": "التي يصدر بها قرار من مجلس الوزراء، بناءً على اقتراح الوزير",
+      "steps": [
+        {"kind": "proposal", "by": "minister", "quote": "بناءً على اقتراح الوزير"},
+        {"kind": "decision", "by": "councilOfMinisters", "quote": "قرار من مجلس الوزراء"}
+      ],
+      "note": "Present-tense 'يصدر' read as a duty; no time is set."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "file": "reg-007.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-7.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Where the technical nature requires points evaluation, the tender conditions must contain the elements and bases, details and bases for points, the points and the minimum technical acceptance per element, after Committee approval. Content complete, condition and approval step right; Competent Department as actor is a stated inference."
+    },
+    {
+      "id": "reg-7.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.1 under وأهم هذه العناصر ما يلي: an illustrative, not mandatory, list, so encoding each item as a definition of a principal element (not a duty, unlike Reg Art. 8 ¶3's يجب أن تشتمل) is right. Refers edge to reg-7.1 at ¶1 right."
+    },
+    {
+      "id": "reg-7.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.2 staff permanently employed by the bidder (بشكل دائم kept). Right."
+    },
+    {
+      "id": "reg-7.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.3 successfully completed projects and the value of the largest project. Right."
+    },
+    {
+      "id": "reg-7.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.4 licences to practise specialised technical work. Right."
+    },
+    {
+      "id": "reg-7.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.5 financial capacity through an audited balance sheet (ميزانية مدققة, correctly glossed over the English 'budget'). Right."
+    },
+    {
+      "id": "reg-7.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.6 equipment, machinery and devices available and necessary for the work (both qualities kept). Right."
+    },
+    {
+      "id": "reg-7.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.7 any data or information the Government Body deems necessary: the open item gives the Government Body a discretion, so power is right; still subject to the Committee approval in reg-7.1."
+    },
+    {
+      "id": "reg-7.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى الإدارة المختصة، بالتنسيق مع الإدارة الطالبة، وضع نقاط لكل عنصر: duty with coordination step; the measure (nature and importance of the subject) correctly kept as manner, not a condition. Right."
+    },
+    {
+      "id": "reg-7.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Award to the lowest-priced bid meeting the technical minimum. Kind and statement right. Actor Committee is acceptable as the body that applies the award rule, but the note's 'the Committee, which decides on award' should read 'recommends award' (the Law has the Committee's award recommendation approved by the Head: «بعد اعتماد توصيتها بالترسية»). Not a field error."
+    },
+    {
+      "id": "reg-7.11",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجوز أن يكون التقييم بالنقاط على أساس … النقاط المشتركة: power to use a joint technical-financial score. Actor Competent Department (through the tender conditions under reg-7.1, Committee-approved) is a stated inference; who chooses is genuinely unstated. Right."
+    },
+    {
+      "id": "reg-7.12",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Under the joint method, award to the highest joint score provided the price is within the estimated value or the limit the Committee accepts. Conditions (في هذه الحالة; بشرط …) right; functional exception to reg-7.10 and refers to reg-7.11 and reg-10.1 right. Same note on 'decides' as reg-7.10."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-7 ¶3/¶4: the text does not say who chooses between the threshold-then-lowest-price method and the joint-score method, nor how technical and financial points are weighted in the joint method.",
+    "reg-7 ¶3 sets no price ceiling against the estimated value, while ¶4 does; and ¶4 does not say what follows if the top joint-score bid exceeds the limit (next bid, negotiation, or cancellation). 'Or the limit the Committee accepts' has no cap.",
+    "reg-7 ¶4: the English 'the bidder who gets the highest points … shall be awarded' renders العطاء الحاصل على أعلى النقاط (the bid); harmless but inconsistent with ¶3's 'the bid'."
+  ]
+}

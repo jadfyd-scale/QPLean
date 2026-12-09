@@ -1,0 +1,40 @@
+{
+  "article": "law-25",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-25.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may terminate the contract on the contractor's death where its person was a consideration in the contract, on the contractor's bankruptcy or insolvency, or on the dissolution of the contracting company or establishment under the law.",
+      "quote": "للجهة الحكومية الحق في إنهاء العقد في أي من الحالات التالية",
+      "conditions_logic": "any",
+      "conditions": [
+        {"at": "¶1.1", "quote": "وفاة المتعاقد حال كون شخصيته محل اعتبار في العقد"},
+        {"at": "¶1.2", "quote": "إفلاس أو إعسار المتعاقد"},
+        {"at": "¶1.3", "quote": "انقضاء الشركة أو المؤسسة المتعاقدة وفقاً لأحكام القانون"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "at": "¶1.3", "quote": "وفقاً لأحكام القانون"}
+      ],
+      "note": "Split from law-25.2: the cases in ¶1.1 to ¶1.3 carry no procedure, while ¶1.4 requires a reasoned Head decision on the Committee's recommendation. Who decides in ¶1.1 to ¶1.3 is not stated. ¶1.1 is the counterpart of Art. 20 ¶3 (law-20.4). 'The law' in ¶1.3 is the law governing the entity (e.g. commercial companies), not this Law: edge to 'words'. Termination (إنهاء) is not rescission (فسخ), so Art. 24 ¶1's forfeiture does not apply."
+    },
+    {
+      "id": "law-25.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The Government Body may terminate the contract if the public interest so requires, by a reasoned decision of the Head on the Committee's recommendation.",
+      "quote": "للجهة الحكومية الحق في إنهاء العقد",
+      "conditions": [
+        {"at": "¶1.4", "quote": "إذا اقتضت المصلحة العامة ذلك"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "at": "¶1.4", "quote": "بناءً على توصية اللجنة"},
+        {"kind": "decision", "by": "head", "reasoned": true, "at": "¶1.4", "quote": "وبموجب قرار مسبب من الرئيس"}
+      ],
+      "note": "Termination for convenience: no breach is needed. The Law is silent on compensation to the contractor, on return of the performance bond and on payment for work done in this case. The decision is reasoned (مسبب); the Committee's recommendation need not be."
+    }
+  ]
+}

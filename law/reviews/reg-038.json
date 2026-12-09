@@ -1,0 +1,42 @@
+{
+  "file": "reg-038.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-38.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive يُخصص; Government Body as actor: right."
+    },
+    {
+      "id": "reg-38.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The confidentiality / no-single-employee standard split as its own duty: acceptable; the refers edge to reg-38.1 is functional and harmless."
+    },
+    {
+      "id": "reg-38.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز read as the Government Body's power to use electronic receipt and opening: acceptable (opening itself is the Committee's act under reg-39). withoutPrejudice to reg-38.2 is the nearest stated bid-confidentiality norm (target 'words' would also do, since سرية العطاءات is the general principle); refers to reg-38.4; functional exception to reg-38.1: right."
+    },
+    {
+      "id": "reg-38.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The Department's competence to set the e-controls, from a relative clause, as a power: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 does not adjust the envelope mechanics of reg-37 ¶1–¶2 or the paper steps of reg-39 ¶1.4–¶1.7 for electronic bids; reg-39 ¶1 only says 'taking into account' their nature."
+  ]
+}

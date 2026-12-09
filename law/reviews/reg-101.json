@@ -1,0 +1,50 @@
+{
+  "file": "reg-101.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-101.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive تُقدم read as the applicant's duty to file electronically on the Unified Website, with the Art. 100 contents; refers reg-100.1 right (المادة السابقة: the documents duty). The refers edge to reg-107.1 is not a reference the text states; it only identifies the site by name. Harmless, but could be dropped."
+    },
+    {
+      "id": "reg-101.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty (تتولى) to examine and verify completeness; refers reg-100.1 for المشار إليها right."
+    },
+    {
+      "id": "reg-101.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's power to visit headquarters and sites in cases that require it; في سبيل ذلك as refers to reg-101.2 right; condition right."
+    },
+    {
+      "id": "reg-101.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal ويكون تصنيف read as the Department's duty to classify by the Minister's criteria; noted. Right."
+    },
+    {
+      "id": "reg-101.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minister's competence to issue the criteria by decision on the Department's proposal; proposal then decision steps right. Power acceptable (competence assignment)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 names the site الموقع الموحد لمشتريات الدولة, without الإلكتروني (Reg Art. 107 ¶1)."
+  ]
+}

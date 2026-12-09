@@ -1,0 +1,60 @@
+{
+  "file": "reg-083.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-83.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power exercised with the Head's approval on the Competent Department's request; 20% atMost of total contract value; unconditional bank guarantee equal to the payment as condition: right. Payee للمناقصين (bidders) vs contractor correctly flagged in the note."
+    },
+    {
+      "id": "reg-83.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على أن proviso read as the contractor's duty to keep the guarantee valid until full recovery: right; unstated period right."
+    },
+    {
+      "id": "reg-83.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Method of recovery (deduction from dues or against works completed) fixed by the text: definition right."
+    },
+    {
+      "id": "reg-83.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Minister's approval on the Head's request to exceed the 20% cap; functional exception and refers to reg-83.1 right; no ceiling noted."
+    },
+    {
+      "id": "reg-83.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Present-tense تحدد as a duty of the Government Body; 'according to nature and importance' correctly treated as manner. Right."
+    },
+    {
+      "id": "reg-83.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "فيراعى ألا … إلا بعد read as a prohibition on early payment; the condition (commencement dependent on several events including payment of the advance) right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 pays advances to 'bidders' (للمناقصين); an advance is paid to the contractor under a concluded contract.",
+    "¶3 has the Government Body fix the rate in the tender conditions, while ¶1 makes each payment depend on the Head's approval on the Competent Department's request; the text does not reconcile the two, nor say whether ¶3 binds when the Head has not approved.",
+    "¶2 sets no upper limit once the 20% is exceeded and does not say the ¶1 guarantee still applies; the guarantee is not reduced as the advance is recovered."
+  ]
+}

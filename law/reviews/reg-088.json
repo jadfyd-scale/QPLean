@@ -1,0 +1,52 @@
+{
+  "file": "reg-088.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-88.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Every auction bidder must pay a tender bond: kind and statement right. Edges wrong: الأحكام والإجراءات الخاصة بالتأمين المؤقت imports the whole tender-bond regime (form, validity, return), but the edge points only at reg-18.1. Fix: add refers to reg-19.1, reg-19.2, reg-20.1 and reg-20.2 (and reg-18.3, exclusion for no bond)."
+    },
+    {
+      "id": "reg-88.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Awarded bidder (whole or part) in a public auction pays the advance in cash; conditions all right. Minor: the amount's unit 'qar' is not stated by the text (the advance may be a percentage); per the guide, leave unit out."
+    },
+    {
+      "id": "reg-88.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Rest of the sale value within at most 2 working days from award: right. The award condition is carried by the statement and the refers edge to reg-88.2."
+    },
+    {
+      "id": "reg-88.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Lease-auction bidder pays a performance bond of at least 10% of total value: right. Edges wrong for the same reason as reg-88.1: وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة imports the performance-bond regime, not only the 10% rate. Fix: add refers to reg-21.2, reg-21.5 and reg-22.1 (form, retention, period for lodging)."
+    },
+    {
+      "id": "reg-88.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Base of the performance bond for weight-priced sales with indeterminate quantity, two cumulative conditions: definition right; rate unstated correctly."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 speaks of قيمة البيع (sale value): it does not say how the price is paid in public lease auctions or in sealed-envelope auctions.",
+    "¶4 presupposes a performance bond in sale contracts, which ¶3 requires only in lease auctions, and gives no rate or who fixes it.",
+    "¶2 sets no time for the cash advance, and no consequence for non-payment beyond Law Art. 29 (forfeiture of the bond is not stated)."
+  ]
+}

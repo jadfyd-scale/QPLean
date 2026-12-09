@@ -1,0 +1,28 @@
+{
+  "file": "reg-061.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-61.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Kind duty and the statement (all six items, ميزانية مدققة as audited balance sheet) are right. Conditions wrong: the six items are the required contents of the documents, the object of the duty, not conditions on whether it applies (the guide's 'manner not mistaken for a condition'; reg-60.7 in the neighbouring file and reg-25 treat such lists as contents). Fix as reg-25 does: keep reg-61.1 as the chapeau with no conditions, and encode each of ¶1.1–¶1.5 as its own duty (reg-61.2–reg-61.6, 'the qualification documents must contain X'), with ¶1.6 as the Government Body's power (now reg-61.2). On the actor: وثائق التأهيل are both obtained from the Government Body and prepared and submitted by the companies (reg-60 ¶1.2), so the applicant is a reasonable reading but not certain; say so in the note."
+    },
+    {
+      "id": "reg-61.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Open item ¶1.6 as the Government Body's power to require further data: kind, statement right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Ambiguous whether وثائق التأهيل here means the forms the Government Body issues (which must call for these data) or the file the applicant submits (which must contain them); reg-60 ¶1.2 uses the term for both.",
+    "No period is fixed for the experience, the projects or the audited financial statements (e.g. last three years).",
+    "English 'audited budget' mistranslates ميزانية مدققة (audited balance sheet)."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "reg-009.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-9.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Documents of tenders, auctions and contracts drawn up in Arabic or English: duty, Government Body as stated actor. Right."
+    },
+    {
+      "id": "reg-9.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجب تقديم ملخص مترجم لها باللغة العربية, 'in this case' read as the English option: condition and refers edge to reg-9.1 right."
+    },
+    {
+      "id": "reg-9.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويكون تقديم العطاءات باللغة العربية: bidder duty. Right."
+    },
+    {
+      "id": "reg-9.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "واستثناءً من ذلك، يجوز بموافقة اللجنة … قبول المستندات المحررة بلغة أخرى: power of the Committee, exception edge to reg-9.3, public interest and the accompanying Arabic summary as conditions (all). The note correctly flags المستندات (documents) versus العطاءات (bids). Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-9 ¶2: the exception allows accepting 'documents' (المستندات) in another language, not 'bids' (العطاءات), so it is unclear whether a whole bid may be in another language or only its supporting documents.",
+    "reg-9 ¶1/¶2: tender documents may be in English, yet bids must be in Arabic unless the Committee approves otherwise; an English-language tender thus needs a Committee approval for English bids, which may not be intended.",
+    "reg-9 ¶1: where documents are in English with an Arabic summary, the text does not say which prevails on conflict, nor to whom the summary is provided."
+  ]
+}

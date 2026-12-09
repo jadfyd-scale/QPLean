@@ -1,0 +1,72 @@
+{
+  "article": "law-19",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-19.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "With the Head's approval, on the Competent Department's request, advance payments on account may be paid to the contractor, against a certified bank guarantee letter of the same value and currency (or their equivalent), unconditional and valid until the actual due date of those amounts, under the controls and procedures the Regulation sets.",
+      "quote": "يجوز بموافقة الرئيس، بناءً على طلب الإدارة المختصة، صرف دفعات مقدمة تحت الحساب للمتعاقد مع الجهة الحكومية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "مقابل خطاب ضمان بنكي معتمد بذات القيمة والعملة أو ما يعادلهما"
+        },
+        {
+          "quote": "وغير مقيد بأي شرط"
+        },
+        {
+          "quote": "وساري المفعول حتى تاريخ الاستحقاق الفعلي لتلك المبالغ"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "request",
+          "by": "competentDept",
+          "quote": "بناءً على طلب الإدارة المختصة"
+        },
+        {
+          "kind": "approval",
+          "by": "head",
+          "quote": "بموافقة الرئيس"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "حتى تاريخ الاستحقاق الفعلي لتلك المبالغ"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-83.1",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-83.2",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-83.4",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-83.5",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-83.6",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "The guarantee's validity runs to 'the actual due date of those amounts' (تاريخ الاستحقاق الفعلي), i.e. when the advanced sums would fall due under the contract; no start is stated. The Law sets no cap; Reg Art. 83 sets 20% of the contract value, lets the Minister exceed it, and pays the advance 'to bidders' (للمناقصين) where the Law says the contractor. Reg Art. 83 also keeps the guarantee valid until the advance is fully repaid, a different end point. The English renders معتمد as 'certified'. The edge reaches the Reg Art. 83 controls and procedures: reg-83.1 (cap and guarantee), reg-83.2 (guarantee validity), reg-83.4 (exceeding the cap), reg-83.5 (rate in the tender conditions), reg-83.6 (timing)."
+    }
+  ]
+}

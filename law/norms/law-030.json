@@ -1,0 +1,19 @@
+{
+  "article": "law-30",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-30.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "Where neither this chapter nor the Regulation has a special provision, all the provisions governing public tenders apply to auctions.",
+      "quote": "تسري على المزايدة جميع الأحكام المنظمة للمناقصة العامة",
+      "edges": [
+        {"kind": "unless", "target": "words", "quote": "فيما لم يرد بشأنه نص خاص في هذا الفصل أو اللائحة"},
+        {"kind": "refers", "target": "words", "quote": "جميع الأحكام المنظمة للمناقصة العامة"}
+      ],
+      "note": "The special provisions that displace the tender rules are Law Arts. 26-29 and the Regulation's auction articles (Reg Arts. 86-95); the edge targets 'words' because it names a class, not one provision. No ما لم word: the 'unless' edge is functional. The English says the tender provisions apply 'to the public tenders'; the Arabic says to the auction (على المزايدة)."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "lawiss-005.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "lawiss-5.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على جميع الجهات المختصة … تنفيذ هذا القانون: duty by على + verbal noun, actor the competent authorities generally (not الإدارة المختصة). Right."
+    },
+    {
+      "id": "lawiss-5.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Entry into force six months after publication in the Official Gazette: definition per the issuance-article rule; period 6 months, exactly, from publication. Right; the English date line is correctly identified as not part of the Arabic provision."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

@@ -1,0 +1,42 @@
+{
+  "article": "law-15",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-15.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Opening the envelopes, evaluating the bids technically and financially, and deciding on them must follow the rules and procedures the Regulation sets.",
+      "quote": "يكون فض المظاريف، وتقييم العطاءات المقدمة من الناحيتين الفنية والمالية، والبت فيها، وفقاً للضوابط والإجراءات التي تحددها اللائحة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.1",
+          "quote": "فض المظاريف"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-42.1",
+          "quote": "وتقييم العطاءات المقدمة من الناحيتين الفنية والمالية"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-29.3",
+          "quote": "والبت فيها"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-47.2",
+          "quote": "والبت فيها"
+        },
+        {
+          "kind": "refers",
+          "target": "lawiss-3.1",
+          "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "Present-tense command (يكون … وفقاً), which binds whoever opens, evaluates and decides to the Regulation; the delegation is implied and the lawiss-3.1 edge carries it. No one is named; the Committee, competent to conduct tenders (law-9.2) and to open and evaluate bids (reg-11.4), is taken as actor, though under the Regulation the Competent Department studies the bids (reg-41, reg-42) and the Head approves the Committee's recommendation (reg-17.1). The reg edges are implementation links, not stated by the text: opening reg-39.1, evaluation reg-42.1, deciding the tender reg-29.3 (decision within sixty days) and reg-47.2 (recommend award to the best bid)."
+    }
+  ]
+}

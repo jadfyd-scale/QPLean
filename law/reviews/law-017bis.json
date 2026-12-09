@@ -1,0 +1,53 @@
+{
+  "file": "law-017bis.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-17bis.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Right to grieve as a permission of every bidder, 5 working days from the day after announcement on the Unified Website: kind, statement, period right. Edges wrong on target only: law-37 is encoded and the Disputes Settlement Committee is established by a specific norm, so the target should be law-37.1, not the article key."
+    },
+    {
+      "id": "law-17bis.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Disputes Settlement Committee, 5 working days from receipt by its secretariat; اللجنة read as the DSC despite law-1 def 6, noted: right."
+    },
+    {
+      "id": "law-17bis.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Kind, actor and statement right. Conditions wrong: the two release events (period expired without grievance; DSC decision upholding the award) are recorded as conditions of the prohibition, which reads 'completion is prohibited if the period has expired without grievance or the DSC has upheld': the opposite of the text. The note admits the schema cannot express it. Fix: either recast as kind gate ('award procedures may be completed only if …', the guide's form for لا … إلا) with these conditions, logic any; or keep the prohibition without conditions and add a power of the Competent Department to complete the award procedures with these two conditions (any) and an exception edge to law-17bis.3, as law-16 does for إلا في الحالات الآتية."
+    },
+    {
+      "id": "law-17bis.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on the awarded bidder starting works before the contract is concluded, 'in all cases': right."
+    },
+    {
+      "id": "law-17bis.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No compensation for early performance even at the Government Body's request, as liability (the bidder bears the loss); 'even if' correctly not a condition; refers to 17bis.4: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 17bis ¶2 uses اللجنة, the defined term for the Tenders and Auctions Committee (law-1 def 6), for the Disputes Settlement Committee.",
+    "Art. 17bis ¶1 runs from the day after announcement, ¶2 from the date of receipt: different start rules in one article.",
+    "Art. 17bis: no consequence if the DSC does not decide within five working days, and nothing on a decision annulling the award; completion then stays barred indefinitely under ¶3.",
+    "Art. 17bis ¶4: no rule on the official who requests early performance."
+  ]
+}

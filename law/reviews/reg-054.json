@@ -1,0 +1,60 @@
+{
+  "file": "reg-054.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-54.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty on required contents ¶1.1–¶1.6 recorded as conditions per the guide's list convention, logic all; Government Body as actor for a contract-subject sentence, noted; refers edge to reg-54.2 at ¶1.6 right."
+    },
+    {
+      "id": "reg-54.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وفقاً لما تحدده الإدارة read as the Department's duty to specify bond payment/return, as in reg-81.11. Right."
+    },
+    {
+      "id": "reg-54.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of Government Bodies, Committee approval step, 'better value for the same item' as condition; دون الإخلال correctly a withoutPrejudice edge, target 'words' right since it names the Regulation generally and the contract's terms. Right."
+    },
+    {
+      "id": "reg-54.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Requesting Department in coordination with the Competent Department; computation method kept in the statement, not a condition. Right."
+    },
+    {
+      "id": "reg-54.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Reads خُمس قيمة الحد الأقصى as the base (20% of the maximum value) to which the ordinary bond rates apply; that is the better reading of 'يتم حساب … من', and the alternative is noted. Functional exceptions to the bases in reg-18.2 (5% of estimated value) and reg-21.1 (10% of contract value) are correct norm-level targets. Right."
+    },
+    {
+      "id": "reg-54.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power (impersonal يجوز), Committee as actor, condition on framework contracts for state- or source-priced items/services, criterion in the statement. Exception edge to the article key reg-47 is acceptable because the text names 'حكم المادة (47)' as a whole, though the note's reason ('not encoded in this batch') is wrong: reg-47 is encoded and the norm actually displaced is reg-47.3 (best bid = lowest total price); a target of reg-47.3 would be more precise."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 permits buying outside the framework contract 'without prejudice to the framework contract's terms', which conflicts with any minimum-quantity (¶1.4) or exclusivity term; 'better value' is undefined.",
+    "¶3 fixes the estimated value on prices over the contract period but computes both bonds on one fifth of the maximum value; the quantity basis of the estimated value is not stated, and the 'one fifth' could be misread as the bond amount itself.",
+    "¶1.4 'minimum and maximum, as the case may be' leaves open when a maximum may be omitted, though ¶3 needs it for the bonds."
+  ]
+}

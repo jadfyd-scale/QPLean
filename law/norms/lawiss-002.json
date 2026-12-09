@@ -1,0 +1,101 @@
+{
+  "article": "lawiss-2",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "lawiss-2.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The attached Law applies to the ministries, the other government bodies, and the public authorities and institutions.",
+      "quote": "تسري أحكام القانون المرفق على الوزارات والأجهزة الحكومية الأخرى والهيئات والمؤسسات العامة",
+      "note": "The English 'take effect on' glosses تسري على (applies to). The class matches the definition of Government Body in Law Art. 1 (law-1)."
+    },
+    {
+      "id": "lawiss-2.2",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "Excluded from the attached Law, to the extent the relevant legislative instrument provides: the Armed Forces, the Police, the other military bodies and the National Cyber Security Agency, as to contracts of a secret character that an Amiri Decision specifies and whose tender and contract conditions it regulates.",
+      "quote": "ويُستثنى من نطاق تطبيق أحكامه",
+      "conditions_logic": "all",
+      "conditions": [
+        {"at": "¶1.1", "quote": "القوات المسلحة والشرطة والجهات العسكرية الأخرى، والوكالة الوطنية للأمن السيبراني"},
+        {"at": "¶1.1", "quote": "بالنسبة للتعاقدات ذات الصفة السرية"}
+      ],
+      "steps": [
+        {"at": "¶1.1", "kind": "decision", "by": {"other": "the Amir"}, "quote": "التي يصدر بتحديدها وتنظيم شروط مناقصاتها وتعاقداتها قرار أميري"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "lawiss-2.1", "quote": "ويُستثنى من نطاق تطبيق أحكامه"},
+        {"kind": "refers", "target": "words", "quote": "وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة"}
+      ],
+      "note": "The exclusion is limited twice: by subject (secret contracts only; these bodies' other contracts stay under the Law) and by extent (في حدود ما تنص عليه الأداة التشريعية ذات الصلة, which governs every item of the list). The Amiri Decision both identifies the secret contracts and regulates their tender conditions. The exception edge is functional: يُستثنى is a verb, not the استثناءً من override phrase. The National Cyber Security Agency was added by Law 17/2024."
+    },
+    {
+      "id": "lawiss-2.3",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "QatarEnergy is excluded from the attached Law, to the extent the relevant legislative instrument provides.",
+      "quote": "ويُستثنى من نطاق تطبيق أحكامه",
+      "conditions": [
+        {"at": "¶1.2", "quote": "قطر للطاقة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "lawiss-2.1", "quote": "ويُستثنى من نطاق تطبيق أحكامه"},
+        {"kind": "refers", "target": "words", "quote": "وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة"}
+      ],
+      "note": "Functional exception (see lawiss-2.2). The relevant legislative instrument is not named; it is presumably QatarEnergy's own establishing instrument."
+    },
+    {
+      "id": "lawiss-2.4",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The Qatar Investment Authority is excluded from the attached Law, to the extent the relevant legislative instrument provides.",
+      "quote": "ويُستثنى من نطاق تطبيق أحكامه",
+      "conditions": [
+        {"at": "¶1.3", "quote": "جهاز قطر للاستثمار"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "lawiss-2.1", "quote": "ويُستثنى من نطاق تطبيق أحكامه"},
+        {"kind": "refers", "target": "words", "quote": "وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة"}
+      ],
+      "note": "Functional exception (see lawiss-2.2)."
+    },
+    {
+      "id": "lawiss-2.5",
+      "at": "¶1.4",
+      "kind": "power",
+      "actor": "councilOfMinisters",
+      "statement": "The Council of Ministers may, on the proposal of the Minister of Finance, exclude entities from the attached Law by a decision that also issues each such entity's own tenders and auctions regulation; the exclusion then holds to the extent the relevant legislative instrument provides.",
+      "quote": "الجهات التي يصدر باستثنائها، وبلائحة المناقصات والمزايدات الخاصة بها، قرار من مجلس الوزراء",
+      "steps": [
+        {"kind": "proposal", "by": "minister", "quote": "بناءً على اقتراح وزير المالية"},
+        {"kind": "decision", "by": "councilOfMinisters", "quote": "قرار من مجلس الوزراء"}
+      ],
+      "edges": [
+        {"at": "¶1", "kind": "exception", "target": "lawiss-2.1", "quote": "ويُستثنى من نطاق تطبيق أحكامه"},
+        {"at": "¶1", "kind": "refers", "target": "words", "quote": "وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة"}
+      ],
+      "note": "The text lists the class of entities excluded by such a decision; since an authority must decide, it is encoded as the Council's power (ENCODING.md, power or exemption). One decision carries both the exclusion and the entity's own regulation (وبلائحة … الخاصة بها), so an exclusion without a replacement regulation is not contemplated. The English 'that their exclusion … are issued' is ungrammatical but carries the same sense."
+    },
+    {
+      "id": "lawiss-2.6",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "councilOfMinisters",
+      "statement": "The Council of Ministers may, by decision on the proposal of the Minister of Finance, apply the attached Law to entities whose budgets the State finances wholly or partly.",
+      "quote": "ويجوز بقرار من مجلس الوزراء، بناءً على اقتراح وزير المالية، تطبيق أحكام القانون المرفق",
+      "conditions": [
+        {"quote": "على الجهات التي تمول موازنتها كلياً أو جزئياً من الدولة"}
+      ],
+      "steps": [
+        {"kind": "proposal", "by": "minister", "quote": "بناءً على اقتراح وزير المالية"},
+        {"kind": "decision", "by": "councilOfMinisters", "quote": "بقرار من مجلس الوزراء"}
+      ],
+      "note": "Extends the scope of lawiss-2.1; it is not an exception to it, so no edge. The text does not say whether the decision may apply the Law in part, nor how it interacts with an entity excluded under ¶1.4."
+    }
+  ]
+}

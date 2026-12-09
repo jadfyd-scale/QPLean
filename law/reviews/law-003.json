@@ -1,0 +1,32 @@
+{
+  "file": "law-003.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-3.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "المناقصة العامة هي …: definition; the purpose (بهدف الوصول إلى …) correctly kept in the definition, not made a condition. Right."
+    },
+    {
+      "id": "law-3.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تخضع المناقصة العامة لمبادئ …: read as a duty to conduct public tenders in conformity with the seven principles; actor Government Body inferred and noted. Defensible; refers to law-1 (not encoded) for value for money right."
+    },
+    {
+      "id": "law-3.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Announcement per the Regulation's controls: duty, Committee (from Reg Art. 24 ¶1). Right. The refers target reg-24 is the principal implementing article; the text names only اللائحة, and Reg Art. 25 also governs the announcement, so 'words' or reg-24.1 plus reg-25 would be more exact (not a lawyer's correction)."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

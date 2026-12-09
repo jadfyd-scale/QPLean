@@ -1,0 +1,147 @@
+{
+  "article": "law-12",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-12.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By decision of the Head, on the Committee's recommendation, one or more of the sanctions in ¶1.1 to ¶1.3 may be imposed on a withdrawing bidder, after the bidder has been heard before the Committee or has failed to appear before it despite being notified.",
+      "quote": "يجوز بقرار من الرئيس، بناءً على توصية اللجنة، توقيع جزاء أو أكثر من الجزاءات التالية، على صاحب العطاء المنسحب",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "على صاحب العطاء المنسحب"},
+        {"quote": "بعد سماع أقواله أمام اللجنة أو عدم حضوره للمثول أمامها على الرغم من إخطاره"}
+      ],
+      "steps": [
+        {"kind": "notification", "by": "committee", "quote": "إخطاره"},
+        {"kind": "recommendation", "by": "committee", "quote": "بناءً على توصية اللجنة"},
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-11.3", "quote": "صاحب العطاء المنسحب"},
+        {"kind": "refers", "target": "law-11.4", "quote": "صاحب العطاء المنسحب"},
+        {"kind": "notwithstanding", "target": "words", "quote": "على الرغم من إخطاره"}
+      ],
+      "note": "The second condition is itself a disjunction: the bidder was heard, or was notified and did not appear. The schema's conditions_logic cannot nest 'any' inside 'all', so it is one condition. Who notifies the bidder is not stated; the Committee, before which the bidder is to appear, is taken. على الرغم من here means 'despite having been notified', not an override of another provision; the notwithstanding edge to 'words' only accounts for the marker. The sanctions are listed as penalties law-12.2 to law-12.4."
+    },
+    {
+      "id": "law-12.2",
+      "at": "¶1.1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "Sanction available under law-12.1: forfeiture of the withdrawing bidder's tender bond.",
+      "quote": "مصادرة التأمين المؤقت",
+      "edges": [
+        {"kind": "refers", "target": "law-12.1", "at": "¶1", "quote": "الجزاءات التالية"},
+        {"kind": "refers", "target": "law-13.1", "quote": "التأمين المؤقت"}
+      ]
+    },
+    {
+      "id": "law-12.3",
+      "at": "¶1.2",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "Sanction available under law-12.1: forfeiture of the withdrawing bidder's performance bond.",
+      "quote": "مصادرة التأمين النهائي",
+      "edges": [
+        {"kind": "refers", "target": "law-12.1", "at": "¶1", "quote": "الجزاءات التالية"},
+        {"kind": "refers", "target": "law-13.2", "quote": "التأمين النهائي"}
+      ],
+      "note": "A bidder deemed withdrawn under law-11.4 for not lodging the performance bond has none to forfeit; this sanction can bite only where the bond was lodged and the contract not signed."
+    },
+    {
+      "id": "law-12.4",
+      "at": "¶1.3",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "Sanction available under law-12.1: suspension of dealings with the bidder for a set period or permanently, after seeking the Department's opinion, and with the Department notified of the decision.",
+      "quote": "إيقاف التعامل مع صاحب العطاء لمدة معينة أو بصفة دائمة",
+      "steps": [
+        {"kind": "consultation", "by": "department", "quote": "بعد أخذ رأي الإدارة"},
+        {"kind": "notification", "by": "head", "quote": "مع إخطارها بالقرار الصادر في هذا الشأن"}
+      ],
+      "periods": [
+        {"bound": "unstated", "quote": "لمدة معينة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-12.1", "at": "¶1", "quote": "الجزاءات التالية"}
+      ],
+      "note": "No figure for the suspension period and no maximum; the alternative is permanent suspension. The text does not say who notifies the Department; the Head, whose decision it is, is taken. It does not say whether the suspension binds only the Government Body or all Government Bodies."
+    },
+    {
+      "id": "law-12.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "If the awarded bidder withdraws, the Head may, by decision on the Committee's recommendation, cancel the tender and put it out again.",
+      "quote": "ويجوز بقرار من الرئيس، بناءً على توصية اللجنة، في حالة انسحاب صاحب العطاء الذي تمت الترسية عليه، إلغاء المناقصة وإعادة طرحها من جديد",
+      "conditions": [
+        {"quote": "في حالة انسحاب صاحب العطاء الذي تمت الترسية عليه"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "quote": "بناءً على توصية اللجنة"},
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-11.3", "quote": "انسحاب صاحب العطاء الذي تمت الترسية عليه"},
+        {"kind": "refers", "target": "law-11.4", "quote": "انسحاب صاحب العطاء الذي تمت الترسية عليه"}
+      ],
+      "note": "An awarded bidder may be deemed withdrawn under either law-11.3 (recall during validity) or law-11.4 (refusing the bond and signature). An alternative to law-12.6."
+    },
+    {
+      "id": "law-12.6",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "head",
+      "statement": "If the awarded bidder withdraws, the Head may instead, by decision on the Committee's recommendation, award the tender to the next bidder in order of preference.",
+      "quote": "أو ترسيتها على صاحب العطاء التالي له في ترتيب الأفضلية",
+      "conditions": [
+        {"quote": "في حالة انسحاب صاحب العطاء الذي تمت الترسية عليه"}
+      ],
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "quote": "بناءً على توصية اللجنة"},
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-11.3", "quote": "انسحاب صاحب العطاء الذي تمت الترسية عليه"},
+        {"kind": "refers", "target": "law-11.4", "quote": "انسحاب صاحب العطاء الذي تمت الترسية عليه"}
+      ],
+      "note": "The modal (ويجوز) is shared with law-12.5, whose quote carries it. The text does not say whether the next bidder's bid must still be valid or must be at the same price."
+    },
+    {
+      "id": "law-12.7",
+      "at": "¶3",
+      "kind": "permission",
+      "actor": "bidder",
+      "statement": "The person concerned may file a grievance with the Head against the decisions in ¶1 and ¶2, under the rules and procedures the Regulation sets.",
+      "quote": "ولصاحب الشأن التظلم من القرارات المشار إليها إلى الرئيس",
+      "edges": [
+        {"kind": "refers", "target": "law-12.1", "quote": "القرارات المشار إليها"},
+        {"kind": "refers", "target": "law-12.5", "quote": "القرارات المشار إليها"},
+        {"kind": "refers", "target": "law-12.6", "quote": "القرارات المشار إليها"},
+        {"kind": "refers", "target": "reg-52.1", "quote": "وفقاً للضوابط والإجراءات التي تحددها اللائحة"}
+      ],
+      "note": "صاحب الشأن (the person concerned) is wider than the sanctioned bidder; 'bidder' is the nearest listed actor. The grievance goes to the Head, who made the decision. Reg Art. 52 ¶1 (reg-52.1) implements it only for a withdrawing bidder on whom a sanction was imposed, not for decisions under ¶2 (cancellation, award to the next bidder)."
+    },
+    {
+      "id": "law-12.8",
+      "at": "¶4",
+      "kind": "saving",
+      "actor": "govBody",
+      "statement": "In all cases, taking any of the measures above does not prejudice the Government Body's right to recover from the withdrawing bidder any rights it has against it, or to claim compensation where warranted.",
+      "quote": "وفي جميع الأحوال، لا يخل اتخاذ أي من الإجراءات السابقة بحق الجهة الحكومية في الرجوع على صاحب العطاء المنسحب",
+      "conditions": [
+        {"quote": "إن كان له مقتض"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-12.1", "quote": "أي من الإجراءات السابقة"},
+        {"kind": "refers", "target": "law-12.5", "quote": "أي من الإجراءات السابقة"},
+        {"kind": "refers", "target": "law-12.6", "quote": "أي من الإجراءات السابقة"},
+        {"kind": "withoutPrejudice", "target": "words", "quote": "بأي حقوق لها عليه أو مطالبته بالتعويض"}
+      ],
+      "note": "The condition 'if warranted' (إن كان له مقتض) qualifies the compensation claim. The preserved rights arise outside this Law (general civil law), so the withoutPrejudice edge targets 'words'."
+    }
+  ]
+}

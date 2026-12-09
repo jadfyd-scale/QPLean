@@ -1,0 +1,24 @@
+{
+  "file": "regiss-003.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "regiss-3.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على جميع الجهات المختصة، كل فيما يخصه، تنفيذ هذا القرار: duty, right."
+    },
+    {
+      "id": "regiss-3.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويُعمل به من اليوم التالي لتاريخ نشره في الجريدة الرسمية: commencement as definition, 1 calendar day exactly from publication: right."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

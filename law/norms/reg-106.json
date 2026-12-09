@@ -1,0 +1,18 @@
+{
+  "article": "reg-106",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-106.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The rules, controls and procedures of this Part apply to the classification of suppliers and service providers in their various categories and specialisations, as suits the nature of supply and of service provision.",
+      "quote": "تسري على تصنيف الموردين ومقدمي الخدمات في فئات وتخصصات مختلفة، القواعد والضوابط والإجراءات المنصوص عليها في هذا الباب، وذلك بما يتناسب مع طبيعة التوريد وتقديم الخدمات",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "القواعد والضوابط والإجراءات المنصوص عليها في هذا الباب"}
+      ],
+      "note": "The target is a whole Part (the classification provisions, Reg Arts. 96–105 or so; Part boundaries are not in the extracted text), so 'words'. Those articles speak of the contractor (المقاول) throughout, and Reg Art. 99's fields are construction fields. 'As suits the nature of supply' leaves the adaptation unstated and names no one to make it."
+    }
+  ]
+}

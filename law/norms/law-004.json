@@ -1,0 +1,32 @@
+{
+  "article": "law-4",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-4.1",
+      "at": "¶1",
+      "kind": "gate",
+      "actor": "head",
+      "statement": "The Head may choose two-stage tender under law-2.2 only where the Government Body cannot prepare detailed technical specifications for the items, construction works or services; the method aims at the solutions that best meet the Government Body's needs and follows the Regulation's controls and procedures.",
+      "quote": "يكون التعاقد بطريق المناقصة على مرحلتين",
+      "conditions": [
+        {
+          "quote": "في الحالات التي يتعذر فيها على الجهة الحكومية القيام بإعداد مواصفات فنية مفصلة للأصناف أو مقاولات الأعمال أو الخدمات"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-2.2",
+          "quote": "يكون التعاقد بطريق المناقصة على مرحلتين"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-56.1",
+          "quote": "وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة"
+        }
+      ],
+      "note": "Read with law-2.2: the Head may choose two-stage tender (law-2 ¶1.1), and this article fixes the case in which that choice is open, so it is a gate on law-2.2 for this method rather than a free-standing duty (the literal يكون التعاقد could be read as a duty to use two-stage tender whenever the case holds). The purpose (من أجل الحصول على أكثر الحلول تلبية لاحتياجات الجهة الحكومية) is the reason for the method, not a further condition. The Regulation's procedure is Reg Arts. 56 to 58. The Regulation's edge points at reg-56.1, where the Regulation restates the Head's decision on a reasoned Committee recommendation; the procedure itself runs through reg-56.2 to reg-58.3, which no single norm covers."
+    }
+  ]
+}

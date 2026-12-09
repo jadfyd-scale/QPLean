@@ -1,0 +1,43 @@
+{
+  "file": "reg-041.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-41.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive تُحال read as a duty; Committee as referring actor is an inference, stated. 'As the case may be' rightly kept. Right."
+    },
+    {
+      "id": "reg-41.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Purpose clause لتتولى دراستها read as the Department's duty to study, coordination with the Requesting Department as a step. The refers edge to reg-41.1 is functional and harmless. Right."
+    },
+    {
+      "id": "reg-41.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to submit the recommendation to the Committee within the period it fixes; unstated bound with a refers edge to the caps in reg-41.4; no start event, correctly left out. Right."
+    },
+    {
+      "id": "reg-41.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Subject of تُحددها is the Committee (the period it fixes for the Department): right. Duty rather than power is right (a period must exist; only its length is left). Caps 20 and 10 working days, atMost, units kept as workingDays. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "No start event for the 20/10 working-day periods (presumably the referral) and no consequence if the Competent Department overruns them.",
+    "The referring actor is unnamed (passive تُحال)."
+  ]
+}

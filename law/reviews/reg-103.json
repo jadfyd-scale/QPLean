@@ -1,0 +1,42 @@
+{
+  "file": "reg-103.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-103.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's power, at any time, to ask for updated data: right."
+    },
+    {
+      "id": "reg-103.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Department's duty to notify, setting a period; unstated period right."
+    },
+    {
+      "id": "reg-103.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The classified company's implicit duty to submit within the set period, confirmed by ¶3's التزاماته: right."
+    },
+    {
+      "id": "reg-103.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Expiry of the certificate on breach, by operation of the text: penalty right; condition right; refers reg-103.3 right; functional exception to the two-year validity reg-105.3 acceptable and noted."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶3: automatic expiry with no hearing, warning or cure period; no route back other than a fresh application is stated."
+  ]
+}

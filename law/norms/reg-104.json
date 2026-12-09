@@ -1,0 +1,49 @@
+{
+  "article": "reg-104",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-104.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "classified company"},
+      "statement": "A classified company that performs any legal act changing its legal status in a way that affects the category or fields in which it is classified must notify the Department of the change within 15 days of the act.",
+      "quote": "يجب على المصنف عند القيام بأي تصرف قانوني يترتب عليه تعديل في مركزه القانوني بما يخل بالفئة أو المجالات التي تم تصنيفه فيها، أن يخطر الإدارة بهذا التعديل",
+      "conditions": [
+        {"quote": "عند القيام بأي تصرف قانوني يترتب عليه تعديل في مركزه القانوني بما يخل بالفئة أو المجالات التي تم تصنيفه فيها"}
+      ],
+      "periods": [
+        {"n": 15, "unit": "days", "bound": "within", "from": "the date the legal act is carried out", "quote": "خلال خمسة عشر يوماً من تاريخ إجراء هذا التصرف"}
+      ],
+      "note": "Calendar days (يوماً), where Reg Art. 102 counts working days. 'Fields' (المجالات, as in Reg Art. 99) where Reg Art. 105 ¶1 speaks of 'specialisations' (التخصصات). The English attaches the first sentence of ¶2 to ¶1."
+    },
+    {
+      "id": "reg-104.2",
+      "at": "¶2",
+      "kind": "penalty",
+      "actor": {"other": "classified company"},
+      "statement": "If the classified company fails to notify the change, its classification certificate ceases to be valid.",
+      "quote": "انتهاء صلاحية شهادة التصنيف الممنوحة له",
+      "conditions": [
+        {"quote": "ويترتب على إخلال المصنف بالتزاماته المشار إليها"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-104.1", "quote": "بالتزاماته المشار إليها"},
+        {"kind": "exception", "target": "reg-105.3", "quote": "انتهاء صلاحية شهادة التصنيف الممنوحة له"}
+      ],
+      "note": "By operation of the text, with no decision or hearing. Functional exception (no استثناء word) to the two-year validity of reg-105.3."
+    },
+    {
+      "id": "reg-104.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "In every case, whether or not the change was notified, the Department must reclassify the company according to its new legal status.",
+      "quote": "وفي جميع الأحوال، تتولى الإدارة إعادة التصنيف وفقاً للمركز القانوني الجديد للمصنف",
+      "edges": [
+        {"kind": "refers", "target": "reg-104.1", "quote": "للمركز القانوني الجديد للمصنف"}
+      ],
+      "note": "'In all cases' read as covering both a notified and an unnotified change. No period is set. Where the certificate has already expired under reg-104.2, it is unclear whether reclassification revives it, issues a new certificate (with a fee, Reg Art. 105 ¶1), or requires a fresh application."
+    }
+  ]
+}

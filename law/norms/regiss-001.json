@@ -1,0 +1,18 @@
+{
+  "article": "regiss-1",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "regiss-1.1",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": "instrument",
+      "statement": "The Executive Regulation of the Law on Regulating Tenders and Auctions, attached to this Decision, applies.",
+      "quote": "يُعمل بأحكام اللائحة التنفيذية لقانون تنظيم المناقصات والمزايدات المشار إليه، المرفقة بهذا القرار",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "لقانون تنظيم المناقصات والمزايدات المشار إليه"}
+      ],
+      "note": "'Referred to' points to the Decision's preamble (Law No. 24 of 2015), an instrument, not a provision."
+    }
+  ]
+}

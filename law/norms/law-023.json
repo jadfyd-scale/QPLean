@@ -1,0 +1,23 @@
+{
+  "article": "law-23",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-23.1",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "The contract is deemed rescinded if it is proven that the contractor used fraud or manipulation in performing or obtaining the contract, or that it set about, itself or through others, directly or indirectly, bribing a State employee or colluding with one to harm the contracting Government Body; without prejudice to any other liability the law prescribes.",
+      "quote": "يُعتبر العقد مفسوخاً في أي من الحالتين التاليتين",
+      "conditions_logic": "any",
+      "conditions": [
+        {"at": "¶1.1", "quote": "إذا ثبت أن المتعاقد استعمل الغش أو التلاعب في تنفيذ العقد أو في الحصول عليه"},
+        {"at": "¶1.2", "quote": "إذا ثبت أن المتعاقد شرع بنفسه أو بواسطة غيره بطريق مباشر أو غير مباشر في رشوة أحد موظفي الدولة أو التواطؤ معه إضراراً بالجهة الحكومية المتعاقد معها"}
+      ],
+      "edges": [
+        {"kind": "withoutPrejudice", "target": "words", "quote": "مع عدم الإخلال بأي من أوجه المسؤولية المقررة قانوناً"}
+      ],
+      "note": "Deemed rescission (يُعتبر مفسوخاً) operates by the Law: no warning, cure period, Committee recommendation or Head decision, unlike Art. 22. Encoded as a penalty on the contractor. The text does not say who must establish the fraud or bribery (ثبت), nor how (a court, or the Government Body). شرع ('set about') reaches an attempt, not only a completed bribe. إضراراً بالجهة الحكومية ('to harm the Government Body') is read as qualifying collusion; it may also qualify bribery. The saved liability (civil, criminal) is outside the Law: edge to 'words'. Art. 24 ¶2 bars relief from the sanctions in these cases (law-24.3)."
+    }
+  ]
+}

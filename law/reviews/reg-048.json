@@ -1,0 +1,27 @@
+{
+  "file": "reg-048.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-48.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power; tie between ≥2 bids and purchase-of-items tender as conditions (all); withoutPrejudice to 'words' for specifications and delivery dates (not provisions). Right."
+    },
+    {
+      "id": "reg-48.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز with the Committee inferred and noted; purchase/hire of items and services; 'by lowest prices'; the single limit مع مراعاة عدم الإخلال recorded as two edges to 'words' to cover both markers: redundant, not wrong. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 ('in all cases', any purchase/hire/services tender, by lowest prices) swallows ¶1 (equal-price split, purchase of items only); ¶1 has no remaining work beyond ties.",
+    "¶1 gives no rule for how quantities are split among tied bids, and does not require the tied bids to be the lowest."
+  ]
+}

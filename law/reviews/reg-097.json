@@ -1,0 +1,59 @@
+{
+  "file": "reg-097.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-97.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تختص → power of the Department over contractor classification; items as separate competences (not conditions) with refers edges: right."
+    },
+    {
+      "id": "reg-97.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence to prepare the classification system for all specialisations: right."
+    },
+    {
+      "id": "reg-97.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty (يتعين) that the system include the six listed elements: right."
+    },
+    {
+      "id": "reg-97.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence to study and evaluate applicants' data: right."
+    },
+    {
+      "id": "reg-97.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence to study requests for upgrade or added specialisations; the note on the missing downgrade is apt: right."
+    },
+    {
+      "id": "reg-97.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Competence to carry out studies for new specialisations: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-97 ¶1.1's required contents of the classification system omit contractor performance, although reg-98 ¶1.3 aims to link performance to the classification system.",
+    "reg-97 ¶1.3 provides only for upgrades (إلى فئات أعلى); no provision covers downgrading or withdrawing a classification."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "file": "reg-034.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-34.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the competent Government Bodies on the content of payment requests: right."
+    },
+    {
+      "id": "reg-34.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى read as a duty of the Ministry; limited to requests paid through it: right. The object of the monitoring (the local-market share) is left to context, as noted."
+    },
+    {
+      "id": "reg-34.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of directly-paying Government Bodies to verify the prescribed percentage; refers to reg-33.1 (as adjusted under reg-33.5/33.6, per note): right."
+    },
+    {
+      "id": "reg-34.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deeming clause (يُعتبر … إخلالاً بالتزاماتها التعاقدية). Penalty is acceptable since it attaches the legal consequence of non-compliance; the alternative (definition) is flagged in the note. Actor contractor right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶3 names no sanction and does not say whether it applies where the percentage has been adjusted or the contract exempted under reg-33 ¶3; 'النسبة المشار إليها' should be read as the percentage as it stands for that contract.",
+    "¶2 does not say what the Ministry monitors or what it does on a shortfall."
+  ]
+}

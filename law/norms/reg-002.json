@@ -1,0 +1,65 @@
+{
+  "article": "reg-2",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-2.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "The Requesting Department submits its needs to the Competent Department by purchase requests supported by a study of how important the requested needs are.",
+      "quote": "تقدم الإدارة الطالبة احتياجاتها، للإدارة المختصة، بموجب طلبات شراء مؤيدة بدراسة عن مدى أهمية الاحتياجات المطلوبة",
+      "note": "Present-tense command (تقدم) read as a duty. The supporting study is the form the request must take (a manner), so it is in the statement, not a condition."
+    },
+    {
+      "id": "reg-2.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "The needs requested must be actual, necessary and required for the conduct of work.",
+      "quote": "ويجب أن تكون تلك الاحتياجات فعلية وضرورية ولازمة لسير العمل",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-2.1",
+          "quote": "تلك الاحتياجات"
+        }
+      ],
+      "note": "Impersonal (the needs must be); the Requesting Department, which submits them, is taken as the one bound. The Competent Department's role in checking this is not stated."
+    },
+    {
+      "id": "reg-2.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "requestingDept",
+      "statement": "The needs requested must either fall within the total needs approved when the State's general budget was prepared, or arise from new reasons and justifications that have made contracting for them necessary.",
+      "quote": "وأن تندرج ضمن الاحتياجات الكلية المعتمدة عند إعداد الموازنة العامة للدولة، أو تكون قد استجدت أسباب ومبررات اقتضت التعاقد عليها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "الاحتياجات الكلية المعتمدة عند إعداد الموازنة العامة للدولة"
+        }
+      ],
+      "note": "Second object of the same ويجب as reg-2.2, split off because it is a separate requirement with two alternative limbs (أو): within the approved budget needs, or justified by new reasons. The text does not say who judges that new reasons have arisen, nor whether they must be documented in the study of reg-2.1."
+    },
+    {
+      "id": "reg-2.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "Before tendering, the Competent Department must provide the Committee with evidence that the necessary financial appropriation is available.",
+      "quote": "ويتعين على الإدارة المختصة موافاة اللجنة قبل الطرح بما يؤكد توافر الاعتماد المالي اللازم",
+      "note": "'Before tendering' (قبل الطرح) fixes when the duty falls; no period is given. The article does not say what follows if the appropriation is not available."
+    },
+    {
+      "id": "reg-2.5",
+      "at": "¶3",
+      "kind": "prohibition",
+      "actor": "govBody",
+      "statement": "In all cases, contracting must not be undertaken with the aim of exhausting the financial appropriations allocated to the Government Body.",
+      "quote": "وفي جميع الأحوال، يجب ألا يكون التعاقد بقصد استنفاد الاعتمادات المالية المقررة للجهة الحكومية",
+      "note": "A negative command (يجب ألا, 'must not'), so a prohibition. The Government Body, whose appropriations are meant, is taken as the one bound. 'In all cases' (وفي جميع الأحوال) extends it to every contracting method. The test turns on intent (بقصد), which the text gives no way to establish."
+    }
+  ]
+}

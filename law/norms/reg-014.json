@@ -1,0 +1,91 @@
+{
+  "article": "reg-14",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-14.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Minutes must be drawn up for every meeting of the Committee.",
+      "quote": "يجب أن يُحرر لكل اجتماع من اجتماعات اللجنة محضر",
+      "note": "Passive (يُحرر); no drafter is named. The Committee is taken as actor; in practice its secretary, who signs the minutes and keeps them (¶2)."
+    },
+    {
+      "id": "reg-14.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The minutes must record the Committee's proceedings, recommendations and decisions, and the members' reservations, if any.",
+      "quote": "تدون فيه أعمال اللجنة وتوصياتها وقراراتها وتحفظات الأعضاء إن وجدت",
+      "edges": [
+        {"kind": "refers", "target": "reg-14.1", "quote": "فيه"}
+      ],
+      "note": "'إن وجدت' (if any) qualifies the reservations only, so it is not a condition of the norm. Whether 'الأعضاء' includes the observers is not stated; their right to have reservations recorded is in reg-13.17."
+    },
+    {
+      "id": "reg-14.3",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The minutes must be signed by the person chairing the meeting, the members present including both observer members, and the secretary.",
+      "quote": "ويوقع عليه كل من رئيس الاجتماع والأعضاء الحاضرين بمن فيهم العضوين المراقبين، وأمين السر",
+      "edges": [
+        {"kind": "refers", "target": "reg-14.1", "quote": "عليه"}
+      ],
+      "note": "Several signatories: each of them (the meeting chair, the members present, the two observers, the secretary) must sign. Encoded as one duty with the Committee as actor. Here 'الأعضاء الحاضرين بمن فيهم العضوين المراقبين' counts the observers among the members present, which bears on how reg-13.3 and reg-13.27 are read; the text does not resolve it. The observer's signature is also a right under reg-13.18. The text does not say what follows if a member refuses to sign."
+    },
+    {
+      "id": "reg-14.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committeeSecretary",
+      "statement": "The minutes are kept by the Committee's secretariat, in order of their numbers and the dates of their sessions.",
+      "quote": "وتُحفظ المحاضر لدى أمانة سر اللجنة، بحسب تسلسل أرقامها وتواريخ الجلسات الخاصة بها",
+      "note": "Passive (تُحفظ); the secretariat (أمانة سر), where the minutes are kept, is taken as actor. The English says 'secretary'; the Arabic says 'secretariat'. No retention period is set."
+    },
+    {
+      "id": "reg-14.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committeeChair",
+      "statement": "All correspondence, letters, publications and instructions of the Committee must be signed by its chair or vice-chair.",
+      "quote": "ويجب أن تكون جميع المراسلات والمكاتبات والمنشورات والتعليمات الخاصة باللجنة موقعة من رئيسها أو نائبه"
+    },
+    {
+      "id": "reg-14.6",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may decide that administrative correspondence be signed by its secretary.",
+      "quote": "ويجوز بقرار من اللجنة أن تكون المراسلات الإدارية موقعة من أمين سر اللجنة",
+      "steps": [
+        {"kind": "decision", "by": "committee", "quote": "بقرار من اللجنة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-14.5", "quote": "أن تكون المراسلات الإدارية موقعة من أمين سر اللجنة"}
+      ],
+      "note": "Functional exception (no استثناء word) to reg-14.5. 'Administrative correspondence' is not defined."
+    },
+    {
+      "id": "reg-14.7",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may use electronic means to hold its meetings and conduct its business, including drawing up its minutes, giving its recommendations and issuing its letters.",
+      "quote": "وللجنة استخدام الوسائل الإلكترونية في عقد اجتماعاتها وإجراء معاملاتها، بما في ذلك تحرير محاضر اجتماعاتها وإبداء توصياتها وإصدار مكاتباتها"
+    },
+    {
+      "id": "reg-14.8",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "When the Committee uses electronic means, it must do so in a way that allows the members' signatures, and the signatures on all its minutes and correspondence, to be verified.",
+      "quote": "على نحو يمكن معه التأكد من صحة توقيع الأعضاء وعلى كافة المحاضر والمراسلات الخاصة باللجنة",
+      "edges": [
+        {"kind": "refers", "target": "reg-14.7", "quote": "على نحو"}
+      ],
+      "note": "A manner attached to the power in reg-14.7, encoded as its own duty rather than as a condition. The Arabic 'صحة توقيع الأعضاء وعلى كافة المحاضر' is awkward (a stray و before على); read as 'the validity of the members' signatures on all the minutes and correspondence'. Electronic meetings bear on the attendance needed for the quorum (reg-13.3), which the text does not address."
+    }
+  ]
+}

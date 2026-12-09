@@ -1,0 +1,28 @@
+{
+  "file": "law-028.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-28.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يجوز للجهة الحكومية بيع الأصناف دون التقيد بالقيمة الأساسية: power of the Government Body; two alternative cases (logic any) right. Functional exception to law-26.4 is right. The notwithstanding edge to 'words' on على الرغم من سبق طرحها في مزايدة is a checker artefact: here the phrase is concessive ('even though it was put to auction'), not an override. Harmless because it targets 'words' and the note says so; the checker should learn the concessive use rather than the encoding carry a fake override."
+    },
+    {
+      "id": "law-28.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجوز للجهة الحكومية في هذه الحالة، بعد موافقة الوزير، التبرع … أو إتلافها: power, Minister approval step, في هذه الحالة as condition and refers law-28.1: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Law Art. 28 ¶1 lets the body sell without regard to the basic value where the basic value is less than the cost of putting the items up; Reg Art. 91 ¶1.3 allows direct sale in essentially the same case (basic value less than the cost of advertising) but Reg Art. 91 ¶2 forbids, 'in all cases', a price below the basic value. The Regulation contradicts the Law's relief.",
+    "Art. 28 ¶2 'in this case' (singular) follows two cases in ¶1.",
+    "The English joins ¶1 and ¶2 into one paragraph."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "file": "law-006.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-6.1",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "KIND gate right. Condition (urgent case that cannot bear a tender) right, a double requirement as the note says; refers law-1 (not encoded) for الحالات العاجلة and reg-63 right. STATEMENT: The statement restates the literal يكون التعاقد بطريق … في الحالات, which reads as a mandatory rule (contract by practice whenever the case holds) — the duty reading the encoder rejects. It does not name the Head, does not say what is gated (law-2.2) and omits the exclusivity ('only') that makes it a gate. Fix: 'The Head may choose practice under law-2.2 only in urgent cases that cannot bear the tender procedure, under the Regulation's controls and procedures.' (compare law-26.3, 'Items may be sold only in one of these cases')."
+    },
+    {
+      "id": "law-6.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "للاختيار من بين ثلاثة على الأقل …: the method's manner, read as a duty on the Committee to select from among at least three qualifying providers; amount 3 count atLeast; the qualifying clause as condition is acceptable. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 6 names suppliers, contractors and service providers but not consultants, whom Arts 5 and 8 name; consultancy is a 'service' under Law Art. 1, so probably covered, but the drafting is uneven.",
+    "The Law requires selection from among at least three; Reg Art. 64 ¶2 requires only that at least three be invited. Whether a practice with fewer than three responses may proceed is unresolved.",
+    "Urgent cases open both practice (Art. 6) and direct agreement (Art. 8). The Law orders them only through Art. 8's 'cannot bear tender or practice'; Reg Art. 66 ¶1.2 lists urgent cases for direct agreement without that qualifier."
+  ]
+}

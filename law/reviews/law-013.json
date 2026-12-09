@@ -1,0 +1,43 @@
+{
+  "file": "law-013.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-13.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Passive يجب أن يُقدم, bidder inferred: right."
+    },
+    {
+      "id": "law-13.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the awarded bidder to lodge a performance bond: right."
+    },
+    {
+      "id": "law-13.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Delegation «وتُحدد اللائحة…» as a duty of the Council of Ministers: right. اللائحة is the Executive Regulation (law-1 def 14), which the Council of Ministers issues on the Minister of Finance's proposal (lawiss-3.1; regiss-2 repeals a Council of Ministers decision, confirming the instrument). The present tense is mandatory and only the content is left to the Council, so duty, not power (the guide's test); not a definition, since the Law fixes nothing itself. The refers edge to lawiss-3.1 is the text-stated target. The reg-* edges are not stated by the text (it names only 'the Regulation'); they are an implementation map, acceptable only if complete and noted as such. Here the map is complete for each named matter (dates reg-19.2/22.1; value reg-18.2/21.1; manner reg-19.1/21.2; return reg-20.1/23.1; exemptions reg-18.4/21.6/108bis.1). Edges right."
+    },
+    {
+      "id": "law-13.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Government Body to retain an unstated percentage of some contracts; refers to the article key reg-85, acceptable since 'the controls the Regulation sets' is the whole retention regime (same standard as the law-18 review accepting reg-82). Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-108bis.1 exempts national micro companies directly; it rests on the delegation of 'cases of exemption' in Art. 13 ¶1 (so it is within the Regulation's remit) but bypasses the Head's decision and QDB undertaking that Art. 14 requires for small and medium enterprises: a micro company is better treated than an SME.",
+    "Art. 13 ¶2 gives retention to the Government Body for 'some contracts'; Reg Art. 85 limits it to works contracts, up to 10%, exercised by the Competent Department."
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "article": "reg-32",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-32.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Prices are submitted in Qatari currency, unless the tender documents provide otherwise.",
+      "quote": "تُقدم الأسعار بالعملة القطرية",
+      "edges": [
+        {
+          "kind": "unless",
+          "target": "words",
+          "quote": "ما لم تنص وثائق المناقصة على غير ذلك"
+        }
+      ],
+      "note": "Present-tense command, read as a duty. The 'unless' target is a clause of the tender documents, not a provision. ¶2.1 (reg-32.5) separately lets a non-Qatari company price in foreign currency, whatever the documents say."
+    },
+    {
+      "id": "reg-32.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The bid must contain fixed total prices.",
+      "quote": "ويجب أن يشتمل العطاء على أسعار إجمالية ثابتة",
+      "note": "Repeats reg-30 ¶1, which adds the sanction (non-acceptance, reg-30.3), the exception for framework contracts and the per-item case. This paragraph states neither the exception nor the sanction."
+    },
+    {
+      "id": "reg-32.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The bidder must enter its prices in the bill of quantities (price list), observing the rules in ¶2.1 to ¶2.4.",
+      "quote": "وعلى مقدم العطاء أن يضع أسعاره في جدول الكميات (قائمة الأسعار)",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.4",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.5",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.6",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.7",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.8",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.9",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.10",
+          "quote": "مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-32.11",
+          "quote": "مع مراعاة ما يلي"
+        }
+      ],
+      "note": "«وعلى» + أن is a duty form. «مع مراعاة ما يلي» here introduces the list of rules the pricing must observe rather than a rule of priority; the subjectTo edges point at the norms of the list (¶2.1 to ¶2.4), each encoded separately."
+    },
+    {
+      "id": "reg-32.4",
+      "at": "¶2.1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Prices and their components must be written in figures and in words, indelibly.",
+      "quote": "أن تُكتب الأسعار ومفرداتها بالأرقام والحروف، بطريقة غير قابلة للمحو",
+      "note": "'Indelibly' is the manner of writing, not a condition. مفرداتها (their components, unit prices) is rendered 'units thereof' in the English."
+    },
+    {
+      "id": "reg-32.5",
+      "at": "¶2.1",
+      "kind": "permission",
+      "actor": "bidder",
+      "statement": "A non-Qatari company submitting a bid may write its prices in a foreign currency.",
+      "quote": "ويجوز في حالة تقديم العطاء من شركة غير قطرية أن تُكتب الأسعار بالعملة الأجنبية",
+      "conditions": [
+        {
+          "quote": "في حالة تقديم العطاء من شركة غير قطرية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-32.1",
+          "quote": "أن تُكتب الأسعار بالعملة الأجنبية"
+        }
+      ],
+      "note": "Functional exception to the Qatari-currency rule of ¶1 (no استثناء word). The text does not say whether the permission holds when the tender documents require Qatari currency; ¶1's 'unless' clause points only the other way. 'Non-Qatari company' is not defined."
+    },
+    {
+      "id": "reg-32.6",
+      "at": "¶2.1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Prices written in a foreign currency are converted into the local currency at the rates announced by Qatar Central Bank at the time the envelopes are opened.",
+      "quote": "على أن يتم معادلتها بالعملة المحلية",
+      "conditions": [
+        {
+          "quote": "في حالة تقديم العطاء من شركة غير قطرية"
+        },
+        {
+          "quote": "أن تُكتب الأسعار بالعملة الأجنبية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-32.5",
+          "quote": "معادلتها"
+        },
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً للأسعار المعلنة من مصرف قطر المركزي وقت فض المظاريف"
+        }
+      ],
+      "note": "Passive (يتم معادلتها): the text names no one. Read as the Committee's duty when it opens and compares bids; the English 'provided that they are rated' could also be read as a duty on the bidder to state the equivalent, or as a condition of the permission in reg-32.5. The rate date is the opening of envelopes, not the submission date. The rates are Qatar Central Bank's published rates, an external source. Second reading: the conversion attaches to prices written in a foreign currency, not to every bid from a non-Qatari company; the condition «أن تُكتب الأسعار بالعملة الأجنبية» was added (logic all).",
+      "conditions_logic": "all"
+    },
+    {
+      "id": "reg-32.7",
+      "at": "¶2.2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Every correction to the prices must be rewritten and signed by the bidder.",
+      "quote": "أن كل تصحيح في الأسعار يجب إعادة كتابته وتوقيعه من مقدم العطاء",
+      "note": "The text does not state the consequence of an unsigned correction."
+    },
+    {
+      "id": "reg-32.8",
+      "at": "¶2.3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The prices the bidder enters in the price list cover all expenses and obligations of any kind, and the completion of all works, their delivery to the Government Body and their warranty under the contract conditions.",
+      "quote": "أن الأسعار التي يحددها مقدم العطاء بجدول الأسعار، تشمل جميع المصروفات والالتزامات أيا ً كان نوعها، كما تشمل القيام بإتمام جميع الأعمال، وتسليمها للجهة الحكومية وضمانها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "طبقاً لشروط العقد"
+        }
+      ],
+      "note": "Fixes what a quoted price means, so kind definition; its effect is that the bidder bears any cost not priced (a liability reading is possible). The Arabic has a stray space in «أيا ً»."
+    },
+    {
+      "id": "reg-32.9",
+      "at": "¶2.3",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "No claim by the bidder that its bid contains an error is entertained once the bid has been delivered to the Committee.",
+      "quote": "ولا يلتفت إلى أي ادعاء من صاحب العطاء بحصول أي خطأ في عطائه",
+      "conditions": [
+        {
+          "quote": "بعد تسليمه للجنة"
+        }
+      ],
+      "note": "Passive (لا يلتفت): read as a bar on the Committee, which receives the bids. Stands beside reg-49, under which the Committee itself corrects arithmetic errors (the lower total prevails; over 5% the bid is excluded unless the Committee unanimously accepts it): the bar is on the bidder's claims, not on the Committee's own audit."
+    },
+    {
+      "id": "reg-32.10",
+      "at": "¶2.4",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "If the tender documents so provide, the bidder must submit a price list for spare parts.",
+      "quote": "يلتزم المناقص بتقديم كشف بأسعار قطع الغيار",
+      "conditions": [
+        {
+          "quote": "إذا نصت وثائق المناقصة على ذلك"
+        }
+      ]
+    },
+    {
+      "id": "reg-32.11",
+      "at": "¶2.4",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Spare parts prices so submitted must remain fixed for the period fixed in the tender documents.",
+      "quote": "على أن تكون أسعارها ثابتة",
+      "conditions": [
+        {
+          "quote": "إذا نصت وثائق المناقصة على ذلك"
+        }
+      ],
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "خلال المدة المحددة في وثائق المناقصة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-32.10",
+          "quote": "أسعارها"
+        }
+      ],
+      "note": "Split from reg-32.10: a further command in a proviso (على أن). The period is left to the tender documents; no figure and no start. The spare parts list of the technical bid (reg-28.6) is required unconditionally, the price list only where the documents say so."
+    }
+  ]
+}

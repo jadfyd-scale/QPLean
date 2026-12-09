@@ -1,0 +1,34 @@
+{
+  "file": "reg-058.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-58.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Competent Department, in coordination with the Requesting Department, to prepare final documents including technical specifications. Right."
+    },
+    {
+      "id": "reg-58.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty of the Committee to issue the second-stage invitation (consistent with reg-11.3). Right."
+    },
+    {
+      "id": "reg-58.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تقتصر read as a limit on the Committee's invitation to accepted initial bidders, to submit final technical and financial bids; refers edges to reg-58.2 and reg-57.3 right. Duty is acceptable: it carries both 'invite the accepted bidders' and 'only them'."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The article does not say whether the final specifications must build on the first-stage proposals, or whether the first-stage evaluation criteria may change; nor whether technical and financial bids are in separate envelopes."
+  ]
+}

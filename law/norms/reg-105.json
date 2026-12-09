@@ -1,0 +1,76 @@
+{
+  "article": "reg-105",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-105.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "Once the prescribed fee has been paid, the Department must issue the classification certificate, by ordinary or electronic means.",
+      "quote": "تُصدر الإدارة بعد استيفاء الرسم المقرر، شهادة التصنيف، سواءً بالطرق العادية أو الإلكترونية",
+      "conditions": [
+        {
+          "quote": "بعد استيفاء الرسم المقرر"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the prescribed classification fee",
+          "quote": "الرسم المقرر"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-36.2",
+          "quote": "الرسم المقرر"
+        }
+      ],
+      "note": "The fee is fixed by Minister's decision under Law Art. 36 ¶2 (law-36.2), not here; micro and small companies pay half (reg-108bis.3). 'By ordinary or electronic means' is the manner of issue, not a condition. Payment is a precondition of issue, so the decision (Reg Art. 102 ¶1) comes before payment and the certificate after it."
+    },
+    {
+      "id": "reg-105.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The certificate must state the classified company's name, the certificate's serial number, and the specialisations and categories in which it is classified.",
+      "quote": "يبين فيها اسم المصنف، ورقم تسلسل الشهادة، والتخصصات والفئات التي تم تصنيفه فيها"
+    },
+    {
+      "id": "reg-105.3",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "A classification certificate is valid for two years from its date of issue.",
+      "quote": "وتكون مدة صلاحية الشهادة سنتين من تاريخ صدورها",
+      "periods": [
+        {
+          "n": 2,
+          "unit": "years",
+          "bound": "exactly",
+          "from": "the date the certificate is issued",
+          "quote": "سنتين من تاريخ صدورها"
+        }
+      ],
+      "note": "Runs from issue, not from delivery (Reg Art. 102 ¶2 allows 7 working days for delivery). Validity ends earlier under reg-103.4 and reg-104.2. Renewal is not addressed. The English merges ¶2 into ¶1."
+    },
+    {
+      "id": "reg-105.4",
+      "at": "¶3",
+      "kind": "penalty",
+      "actor": {
+        "other": "classified company"
+      },
+      "statement": "A classification made on the basis of incorrect information or documents about the classified company's financial, technical or administrative position is cancelled.",
+      "quote": "ويُلغى التصنيف",
+      "conditions": [
+        {
+          "quote": "إذا كان قد تم بناءً على معلومات أو مستندات غير صحيحة عن الأوضاع المالية أو الفنية أو الإدارية للمصنف"
+        }
+      ],
+      "note": "Passive (يُلغى); no one is named to cancel, and the text reads as mandatory once the condition holds (presumably the Department declares it). No requirement of fault or knowledge, and no hearing. Cancellation (إلغاء) of the classification differs from the expiry of the certificate in Arts. 103–104. The English 'if it is submitted' mistranslates تم ('was made')."
+    }
+  ]
+}

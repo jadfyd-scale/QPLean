@@ -1,0 +1,27 @@
+{
+  "file": "reg-045.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-45.1",
+      "kind": "right",
+      "statement": "wrong",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "The actor is wrong. The note's premise ('the Committee, which issues these decisions') does not hold: award and cancellation decisions are approved by the Head or the Committee 'as the case may be', and Law Art. 35 (law-35.1) expressly makes the Government Body (الجهة الحكومية) the one that must announce exactly these decisions on the same website. Fix: actor govBody, with the note citing law-35.1 (two working days from approval; the Law also lists exclusion decisions). Edges are right: the Regulation's text itself states no reference."
+    },
+    {
+      "id": "reg-45.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وتتولى اللجنة إخطار: Committee named; duty to notify excluded bidders of the reasons at the addresses in their bids. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Reg Art. 45 (actor unnamed, no period, no exclusion decisions) lags Law Art. 35 as amended by Law 17/2024 (Government Body, within two working days of approval, includes exclusion decisions); the Regulation should be aligned.",
+    "No period for the Committee's notice of exclusion reasons to bidders."
+  ]
+}

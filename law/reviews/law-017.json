@@ -1,0 +1,27 @@
+{
+  "file": "law-017.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-17.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تُلغى as a mandatory cancellation by Head decision, grounds any, 'before decision' in the quote: right."
+    },
+    {
+      "id": "law-17.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Reasoned Head decision on Committee recommendation, four alternative grounds (¶2.1 split in two), count amounts; reasons attached to the decision, not the recommendation: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 17 ¶2.3 'أكثرها' (most bids) is not quantified.",
+    "Art. 17 ¶1 cancellation needs no Committee recommendation and no reasons, though 'public interest' is an evaluative ground."
+  ]
+}

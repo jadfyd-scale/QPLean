@@ -1,0 +1,59 @@
+{
+  "file": "lawiss-002.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "lawiss-2.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تسري … على الوزارات والأجهزة الحكومية الأخرى والهيئات والمؤسسات العامة: scope, right. The note correctly flags 'take effect on' as a gloss of تسري على."
+    },
+    {
+      "id": "lawiss-2.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Exclusion of the Armed Forces, Police, other military bodies and NCSA, limited to secret contracts identified and regulated by Amiri Decision, and to the extent of the relevant legislative instrument. Conditions (bodies AND secret contracts, all) right; the Amiri Decision as a step is acceptable (it is equally a condition: only contracts so specified). Functional exception edge to lawiss-2.1 and refers 'words' for the extent clause right."
+    },
+    {
+      "id": "lawiss-2.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "QatarEnergy exclusion, with the extent limit carried over from ¶1 (which governs every item): right."
+    },
+    {
+      "id": "lawiss-2.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "QIA exclusion: right."
+    },
+    {
+      "id": "lawiss-2.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "¶1.4 lists a class excluded only when the Council of Ministers so decides, on the Minister of Finance's proposal, in the same instrument as the entity's own regulation: power of the Council per the power/exemption rule. Steps (proposal by minister = Minister of Finance per Law Art. 1, decision by Council) and the functional exception to lawiss-2.1 right."
+    },
+    {
+      "id": "lawiss-2.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "ويجوز بقرار من مجلس الوزراء … تطبيق أحكام القانون المرفق على الجهات التي تمول موازنتها … من الدولة: power, steps and the class condition right. No edge needed: it extends lawiss-2.1, it does not except from it."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶2 (extension to State-funded entities) and ¶1.2–¶1.4 (exclusions) can both reach the same entity (QIA and many ¶1.4 entities are State-funded); the article does not say which prevails, e.g. whether a ¶2 decision can bring back an entity excluded under ¶1.4.",
+    "Two routes out of the Law with different authorities and reach: entity-level exclusion by Council of Ministers decision (¶1.4) versus case-level exemption by Prime Minister approval (Law Art. 2 ¶4). Neither sets criteria."
+  ]
+}

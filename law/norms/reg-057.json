@@ -1,0 +1,48 @@
+{
+  "article": "reg-57",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-57.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department, in coordination with the Requesting Department, must study the initial bids received and evaluate them against the announced criteria and bases.",
+      "quote": "تتولى الإدارة المختصة، بالتنسيق مع الإدارة الطالبة، تقييم العطاءات الأولية التي تم استلامها وفقاً للمعايير والأسس المُعلن عنها، بعد دراستها",
+      "steps": [
+        {"kind": "coordination", "by": "requestingDept", "quote": "بالتنسيق مع الإدارة الطالبة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-56.3", "quote": "وفقاً للمعايير والأسس المُعلن عنها"}
+      ],
+      "note": "The evaluation here is the Competent Department's, though Reg Art. 11 ¶1.3 gives the Committee the study and evaluation of bids. The text says 'criteria and bases' while reg-56.3 requires only criteria in the announcement."
+    },
+    {
+      "id": "reg-57.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "With the Committee's approval, the Competent Department may ask bidders for additional information or clarifications on their initial bids.",
+      "quote": "وطلب أية معلومات إضافية أو إيضاحات من مُقدمي العطاءات بعد موافقة اللجنة",
+      "steps": [
+        {"kind": "approval", "by": "committee", "quote": "بعد موافقة اللجنة"}
+      ],
+      "note": "Grammatically governed by تتولى (like the evaluation), but 'any' (أية) information leaves whether to ask to the Department, so read as a power. 'After the Committee's approval' is read as attaching to the request only; the English places it at the end of the evaluation clause and could be read as attaching to both."
+    },
+    {
+      "id": "reg-57.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "Initial bids that do not meet the announced criteria are excluded.",
+      "quote": "على أن يتم استبعاد العطاءات الأولية",
+      "conditions": [
+        {"quote": "غير المتفقة مع المعايير المذكورة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-56.3", "quote": "المعايير المذكورة"}
+      ],
+      "note": "Mandatory (على أن يتم), as in reg-18.3. Passive; the bidder whose initial bid is excluded is the actor, per the guide for penalties. The text does not say who decides the exclusion (the Competent Department evaluating, or the Committee)."
+    }
+  ]
+}

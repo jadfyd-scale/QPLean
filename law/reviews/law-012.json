@@ -1,0 +1,76 @@
+{
+  "file": "law-012.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-12.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head on Committee recommendation, after hearing or non-appearance despite notice; steps notification → recommendation → decision; nested disjunction kept as one condition and explained. The notwithstanding edge to 'words' for على الرغم من إخطاره is not a real override; it is a checker artefact and is honestly labelled. Right."
+    },
+    {
+      "id": "law-12.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Forfeiture of tender bond as penalty on the bidder, refers to 12.1 and 13.1: right."
+    },
+    {
+      "id": "law-12.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Forfeiture of performance bond, refers to 12.1 and 13.2; the note that it bites only where the bond was lodged but the contract not signed is correct. Right."
+    },
+    {
+      "id": "law-12.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Suspension for a set period or permanently, after the Department's opinion, with notice to it; Head as notifier inferred and noted; open period unstated. Right."
+    },
+    {
+      "id": "law-12.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Cancel and re-tender on withdrawal of the awarded bidder, Committee recommendation, Head decision: right."
+    },
+    {
+      "id": "law-12.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Alternative: award to the next bidder; shared modal noted: right."
+    },
+    {
+      "id": "law-12.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "صاحب الشأن's grievance to the Head, permission; refers to 12.1, 12.5, 12.6 and reg-52.1; the gap that reg-52.1 implements only sanctions is correctly flagged. Right."
+    },
+    {
+      "id": "law-12.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Saving of the Government Body's rights of recourse and compensation; إن كان له مقتض qualifies the compensation claim (the norm puts it as a condition on the whole saving, slightly wide but noted); withoutPrejudice to 'words' for rights arising outside the Law. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 12 ¶3 opens a grievance against all the decisions in ¶1 and ¶2, but Reg Art. 52 ¶1 implements it only for a sanctioned withdrawing bidder; no Regulation procedure for grievances against cancellation or award to the next bidder.",
+    "Art. 12 ¶1.3: no maximum for the suspension and no statement whether it binds only the sanctioning Government Body or all Government Bodies.",
+    "Checker: على الرغم من إخطاره ('despite being notified') is not an override, yet the checker forces a notwithstanding edge; allow the phrase to be accounted for inside a condition quote."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "reg-090.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-90.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Award to the highest compliant price not below the basic value: duty, condition and refers reg-87.5 right."
+    },
+    {
+      "id": "reg-90.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Deeming rule (participation = acknowledgement of full inspection نافية للجهالة): definition right; the note on the English 'due diligence' is good."
+    },
+    {
+      "id": "reg-90.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to split among several bidders by highest prices if the public interest requires: right; functional exception to reg-90.1 fine."
+    },
+    {
+      "id": "reg-90.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power to re-offer after reducing the basic value, as agreed with the Inspection and Valuation Committee, on cancellation under Law Art. 29: right; refers law-29 right since the text names the article; functional exception to reg-87.5 fine."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "The English moves ¶2's first sentence (splitting the auction) to the end of ¶1.",
+    "'With due diligence' weakens معاينة نافية للجهالة (an inspection excluding any claim of ignorance).",
+    "'Any of the reasons in Law Art. 29' includes ¶1 (auction no longer needed at all), where re-offering at a reduced value makes no sense; and ¶2 sets no floor on the reduction or whether split parts must each reach their share of the basic value."
+  ]
+}

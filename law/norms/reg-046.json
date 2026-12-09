@@ -1,0 +1,21 @@
+{
+  "article": "reg-46",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-46.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Once its award recommendation is approved, the Committee must announce the prices submitted by the awarded bidder on the unified State procurement website.",
+      "quote": "تتولى اللجنة، بعد اعتماد توصيتها بالترسية، إعلان الأسعار المقدمة من المناقص الذي تمت الترسية عليه، على الموقع الإلكتروني الموحد لمشتريات الدولة",
+      "conditions": [
+        {"quote": "بعد اعتماد توصيتها بالترسية"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-47.2", "quote": "توصيتها بالترسية"}
+      ],
+      "note": "The text does not name who approves (اعتماد) the award recommendation, so no approval step is recorded. No period for the announcement is set. Only the awarded bidder's prices are announced, not the other bidders'."
+    }
+  ]
+}

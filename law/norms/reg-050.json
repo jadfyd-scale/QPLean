@@ -1,0 +1,105 @@
+{
+  "article": "reg-50",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-50.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "In tenders for the purchase of items, a bidder who leaves the price of an item in the bills of quantities blank is deemed to have declined to bid for that item.",
+      "quote": "اعتُبر ذلك امتناعاً منه عن الدخول في المناقصة بالنسبة لهذا الصنف",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "في مناقصات شراء الأصناف"
+        },
+        {
+          "quote": "إذا سكت مقدم العطاء"
+        },
+        {
+          "quote": "عن تحديد سعر صنف من الأصناف الواردة بجداول الكميات"
+        }
+      ],
+      "note": "A deeming rule (اعتُبر): the text fixes the legal meaning of the silence, with no one deciding, so a definition with actor instrument. The bid stands for the other items; the article does not say whether a partial bid can still be compared with complete bids, nor whether this applies where the conditions forbid bids on part of the items."
+    },
+    {
+      "id": "reg-50.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In works contracts, if a bidder leaves the price of an item of the works blank, the Committee may exclude the bid, unless the item is marked 'included'.",
+      "quote": "فللجنة استبعاد العطاء",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "في مقاولات الأعمال"
+        },
+        {
+          "quote": "وإذا سكت مقدم العطاء"
+        },
+        {
+          "quote": "عن تحديد سعر لأحد البنود في أعمال المقاولة"
+        }
+      ],
+      "note": "فللجنة: a discretion, not a duty to exclude, unlike items tenders (¶1), where the silence is deemed a refusal of that item only. Here the whole bid is at stake. The 'included' carve-out is encoded as reg-50.3, which is an exception to this norm."
+    },
+    {
+      "id": "reg-50.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In works contracts, where a bidder leaves the price of an item of the works blank but the item has the word 'included' written against it, the Committee may, instead of excluding the bid, ask for the breakdown of that item's unit price.",
+      "quote": "فللجنة أن تطلب تفاصيل قيمة السعر الإفرادي لهذا البند",
+      "conditions": [
+        {
+          "quote": "في مقاولات الأعمال"
+        },
+        {
+          "quote": "وإذا سكت مقدم العطاء"
+        },
+        {
+          "quote": "عن تحديد سعر لأحد البنود في أعمال المقاولة"
+        },
+        {
+          "quote": "إلا إذا كان هذا البند قد كتب أمامه كلمة «متضمناً»"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-50.2",
+          "quote": "إلا إذا كان هذا البند قد كتب أمامه كلمة «متضمناً»"
+        }
+      ],
+      "note": "إلا إذا is not a listed override phrase; the exception edge records that an item marked 'included' takes the bid out of reg-50.2's exclusion power. The text does not say what follows if the bidder does not give the breakdown, nor whether 'included' means the price is folded into another item.",
+      "conditions_logic": "all"
+    },
+    {
+      "id": "reg-50.4",
+      "at": "¶3",
+      "kind": "prohibition",
+      "actor": "committee",
+      "statement": "In all cases (items and works tenders alike), the total price may not be increased above the total stated in the bid form.",
+      "quote": "وفي جميع الأحوال، لا يجوز تعديل السعر الإجمالي بالزيادة عما ورد في نموذج العطاء",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-50.1",
+          "quote": "وفي جميع الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-50.2",
+          "quote": "وفي جميع الأحوال"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-50.3",
+          "quote": "وفي جميع الأحوال"
+        }
+      ],
+      "note": "Impersonal (لا يجوز تعديل). It binds whoever could change the total: chiefly the Committee when it evaluates the bid or receives the unit-price breakdown (reg-50.3), and equally the bidder giving that breakdown. The Committee is taken as actor. Only increases are barred; a decrease is not addressed here (cf. Reg Art. 49 ¶2, which takes the lower total on an arithmetic mismatch). Overlaps Reg Art. 49 ¶1 (no change to the total price after submission). 'In all cases' spans ¶1 and ¶2, so the refers edges point at reg-50.1, reg-50.2 and reg-50.3 (fix cycle 1)."
+    }
+  ]
+}

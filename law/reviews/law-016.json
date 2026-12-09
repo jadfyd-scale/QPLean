@@ -1,0 +1,94 @@
+{
+  "file": "law-016.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-16.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on negotiation after opening, exceptions carried by exception edges on the excepted powers: right. Misplaced English sentence correctly noted."
+    },
+    {
+      "id": "law-16.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Negotiation to extend validity after it has expired for exceptional circumstances; purpose kept in the operative words, not a condition: right."
+    },
+    {
+      "id": "law-16.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Negotiation for waiver of reservations by the best bidder: right."
+    },
+    {
+      "id": "law-16.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "On refusal, negotiation with the next bidder; exception edge to 16.1 and refers to 16.3: right."
+    },
+    {
+      "id": "law-16.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Negotiation to lower the total or unit price to the estimate or a Committee-accepted limit; the English 'reduce' vs Arabic negotiation noted: right."
+    },
+    {
+      "id": "law-16.6",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Next-bidder fallback in ¶1.3: right."
+    },
+    {
+      "id": "law-16.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Funding requirement where the accepted limit exceeds the estimate, as a gate on 16.5/16.6: right."
+    },
+    {
+      "id": "law-16.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Market-fall case, both conditions (all): right."
+    },
+    {
+      "id": "law-16.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal جاز التفاوض, Committee inferred and noted: right."
+    },
+    {
+      "id": "law-16.10",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Cancellation alternative, Head inferred from Art. 17 and noted; no exception edge to 16.1 since it is not a negotiation: right. Whether a Committee recommendation is needed is open (see drafting)."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 16 English gloss: ¶1 carries the last sentence of ¶1.3, which is missing from the ¶1.3 gloss; ¶1.3 gloss says the Committee 'may reduce' the price where the Arabic is a negotiation to lower it.",
+    "Art. 16 ¶1.4 lets the tender be cancelled with no actor, no Committee recommendation and no reasons, a ground outside Art. 17's lists.",
+    "Art. 16 ¶1.2/¶1.3: silent on what happens if the next bidder also refuses (further down the ranking, or cancellation).",
+    "Art. 16 ¶1.1 allows negotiation after validity has already expired, reviving expired bids; Reg Art. 26 ¶3 allows a request to extend before expiry, by at most 10 working days.",
+    "Three routes for a best bid above the estimate: negotiate (16 ¶1.3), cancel and re-tender (17 ¶2.2), or award at that price (reg-47.5); no order between them."
+  ]
+}

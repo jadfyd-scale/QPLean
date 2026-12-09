@@ -1,0 +1,43 @@
+{
+  "file": "law-011.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-11.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Validity for the period in the announcement as a definition, unstated period, refers to 'words' (the announcement): right. The interplay with reg-26.1 (ninety days) is correctly noted."
+    },
+    {
+      "id": "law-11.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Prohibition on recall during validity, refers to 11.1: right."
+    },
+    {
+      "id": "law-11.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "وإلا اعتبر منسحباً as the consequence of breaching 11.2: penalty is the right kind (a deeming that exposes the bidder to Art. 12 sanctions). 'Becomes subject to the sanctions' is accurate since those are discretionary. Right."
+    },
+    {
+      "id": "law-11.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Awarded bidder deemed withdrawn on refusing bond and signature within the period the Government Body sets; unstated period; refers to 13.2. Right. The و ambiguity is fairly flagged; the better reading is that failing either suffices, since both are required acts."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 11 ¶1 leaves validity to the announcement while Reg Art. 26 ¶1 fixes ninety days from the end of the submission period; consistent only if the announcement always states ninety days.",
+    "Art. 11 ¶2 gives the period to the Government Body; Reg Art. 22 fixes 15 working days (bond) and up to 20 working days (signature) and gives the fixing to the Competent Department."
+  ]
+}

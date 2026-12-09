@@ -1,0 +1,74 @@
+{
+  "article": "reg-63",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-63.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "The Head may decide, on a reasoned recommendation of the Committee, to contract by practice to buy items, carry out works or obtain services required in urgent cases, or items, works or services that were put out to tender and drew no bids or only bids at unacceptable prices, where an urgent need does not allow them to be retendered.",
+      "quote": "يكون التعاقد بطريق الممارسة، بقرار من الرئيس، بناءً على توصية مسببة من اللجنة",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "المطلوبة في الحالات العاجلة"
+        },
+        {
+          "quote": "التي تم طرحها في مناقصات ولم تقدم عنها عطاءات، أو التي قدمت عنها عطاءات بأسعار غير مقبولة، وكانت هناك حاجة عاجلة إليها لا تسمح بإعادة طرحها في مناقصة أخرى"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "reasoned": true,
+          "quote": "بناءً على توصية مسببة من اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "بقرار من الرئيس"
+        }
+      ],
+      "note": "Two alternative cases (logic any). In the second, the urgent need that rules out retendering is read as attaching to both failed-tender limbs (no bids; unacceptable prices); the Arabic can also be read as attaching it to the unacceptable-prices limb only. Law Art. 6 (law-6), not cited, allows practice only 'in urgent cases that do not bear a tender' (الحالات العاجلة التي لا تحتمل إجراء المناقصة); the first case here drops 'that do not bear a tender', so read literally it is wider than the Law. 'Unacceptable prices' is not defined."
+    },
+    {
+      "id": "reg-63.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "In a practice, the necessary approvals and licences from the competent State bodies under Reg Art. 8 may be completed during the tendering and before the award, rather than before tendering.",
+      "quote": "ويجوز أثناء الطرح عن طريق الممارسة، وقبل الترسية، استكمال الموافقات والتراخيص اللازمة من الجهات المختصة بالدولة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-8",
+          "quote": "طبقاً لنص المادة (8) من هذه اللائحة"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-8",
+          "quote": "أثناء الطرح عن طريق الممارسة، وقبل الترسية، استكمال الموافقات"
+        }
+      ],
+      "note": "Impersonal (يجوز ... استكمال); the Competent Department, which must obtain the approvals before tendering under Reg Art. 8 ¶1 and submits them under the next sentence, is taken as actor. The exception edge is functional (no استثناء word): it relaxes the timing of Reg Art. 8 ¶1 (before tendering) for practice. The same text cites Art. 8 as the rule to follow ('طبقاً لنص المادة (8)'), read as taking from it which approvals are needed. The English 'may be completed by the competent authorities' misreads من الجهات المختصة: the approvals are obtained from those bodies, not completed by them."
+    },
+    {
+      "id": "reg-63.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must submit all those approvals to the Committee when it presents its financial study.",
+      "quote": "وتقدم الإدارة المختصة كافة تلك الموافقات إلى اللجنة عند تقديم دراستها المالية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-63.2",
+          "quote": "كافة تلك الموافقات"
+        }
+      ],
+      "note": "The time is a moment, not a period: when (عند) the Competent Department presents its financial study, so no period is recorded. 'Its financial study' is not defined in the practice articles; it is presumably the Competent Department's financial study of the bids. 'Approvals' only: the licences of reg-63.2 are not repeated."
+    }
+  ]
+}

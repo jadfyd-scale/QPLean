@@ -1,0 +1,48 @@
+{
+  "article": "reg-16",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-16.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "All the Committee's work and deliberations are confidential.",
+      "quote": "جميع أعمال اللجنة ومداولاتها سرية"
+    },
+    {
+      "id": "reg-16.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {"other": "Committee staff"},
+      "statement": "Everyone working with the Committee must keep its work and deliberations confidential.",
+      "quote": "وعلى جميع العاملين بها المحافظة على تلك السرية",
+      "edges": [
+        {"kind": "refers", "target": "reg-16.1", "quote": "تلك السرية"}
+      ],
+      "note": "'العاملين بها' (those working in it) is read to include the members, the observers and the secretariat. The text sets no time limit on the duty and no penalty for breach."
+    },
+    {
+      "id": "reg-16.3",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": {"other": "Committee staff"},
+      "statement": "Everyone working with the Committee must not disclose any of its work.",
+      "quote": "وعدم الإفصاح عن أي عمل من أعمالها",
+      "note": "Governed by على (a duty word) but negative in content, so encoded as a prohibition. The text makes no exception for disclosures required by law (for example to the State Audit Bureau, or of award results that are published)."
+    },
+    {
+      "id": "reg-16.4",
+      "at": "¶1",
+      "kind": "scope",
+      "actor": {"other": "participating employee"},
+      "statement": "The duty of confidentiality also binds any employee who took part in the tenders or saw any of their procedures by virtue of his job.",
+      "quote": "ويشمل الالتزام بالمحافظة على السرية أي موظف يكون قد شارك في المناقصات أو اطلع على أي إجراء من إجراءاتها بحكم وظيفته",
+      "edges": [
+        {"kind": "refers", "target": "reg-16.2", "quote": "الالتزام بالمحافظة على السرية"},
+        {"kind": "refers", "target": "reg-16.3", "quote": "الالتزام بالمحافظة على السرية"}
+      ],
+      "note": "Only tenders (المناقصات) are named, not auctions, practices, competitions or direct agreements. 'موظف' (employee) leaves out outside experts invited under Reg Art. 13 ¶5 (reg-13.25) who are not employees."
+    }
+  ]
+}

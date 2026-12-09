@@ -18,13 +18,16 @@ from pathlib import Path
 
 from common import LAW, art_label, lstr, slot_label, tokens
 
-KINDS = {"duty", "prohibition", "permission", "power", "definition", "scope", "exemption", "penalty", "gate", "saving"}
+KINDS = {"duty", "prohibition", "permission", "power", "definition", "scope", "exemption", "penalty", "gate", "saving", "liability"}
 ACTORS = {"head", "committee", "committeeChair", "committeeSecretary", "minister", "ministry", "department", "govBody",
           "competentDept", "requestingDept", "councilOfMinisters", "primeMinister", "bidder", "contractor", "instrument"}
 STEPS = {"proposal", "request", "recommendation", "coordination", "consultation", "approval", "decision", "consent", "notification"}
-UNITS = {"workingDays", "days", "weeks", "months", "years", "hours"}
-BOUNDS = {"within", "atLeast", "atMost", "exactly", "lessThan", "moreThan"}
-AMOUNT_UNITS = {"qar", "percent", "count"}
+UNITS = {"workingDays", "days", "weeks", "months", "years", "hours", "unstated"}
+BOUNDS = {"within", "atLeast", "atMost", "exactly", "lessThan", "moreThan", "unstated"}
+VOTE_WHAT = {"quorum", "decision"}
+VOTE_RULES = {"majority", "absoluteMajority", "twoThirds", "unanimity"}
+VOTE_BASES = {"present", "members"}
+AMOUNT_UNITS = {"qar", "percent", "count", "unstated"}
 EDGES = {"exception", "subjectTo", "withoutPrejudice", "notwithstanding", "unless", "refers"}
 
 
@@ -138,7 +141,7 @@ def load_files(R: Resolver):
                            span=R.span(key, at, n["quote"], n.get("occurrence", 1)),
                            conditions=[R.span(key, c.get("at", at), c["quote"], c.get("occurrence", 1)) for c in n.get("conditions", [])],
                            logic=n.get("conditions_logic", "all"),
-                           steps=[], periods=[], amounts=[], edges=[], origin=doc.get("encoder", "encoded"),
+                           steps=[], periods=[], amounts=[], edges=[], votes=[], origin=doc.get("encoder", "encoded"),
                            note=n.get("note", ""))
                 lean_actor(n["actor"])
                 for s in n.get("steps", []):
@@ -148,15 +151,22 @@ def load_files(R: Resolver):
                     rec["steps"].append(dict(kind=s["kind"], by=s["by"], reasoned=bool(s.get("reasoned", False)),
                                              span=R.span(key, s.get("at", at), s["quote"], s.get("occurrence", 1))))
                 for p in n.get("periods", []):
-                    if p["unit"] not in UNITS or p["bound"] not in BOUNDS:
-                        raise EncodingError(f"bad period {p}")
-                    rec["periods"].append(dict(n=int(p["n"]), unit=p["unit"], bound=p["bound"], frm=p.get("from", ""),
+                    unit, bound = p.get("unit", "unstated"), p["bound"]
+                    if unit not in UNITS or bound not in BOUNDS or ((bound == "unstated") != ("n" not in p)):
+                        raise EncodingError(f"bad period {p} (a period with no figure has bound 'unstated' and no 'n')")
+                    rec["periods"].append(dict(n=int(p.get("n", 0)), unit=unit, bound=bound, frm=p.get("from", ""),
                                                span=R.span(key, p.get("at", at), p["quote"], p.get("occurrence", 1))))
                 for m in n.get("amounts", []):
-                    if m["unit"] not in AMOUNT_UNITS or m["bound"] not in BOUNDS:
-                        raise EncodingError(f"bad amount {m}")
-                    rec["amounts"].append(dict(value=int(m["value"]), unit=m["unit"], bound=m["bound"], of=m.get("of", ""),
+                    m = {"unit": "unstated", **m}
+                    if m["unit"] not in AMOUNT_UNITS or m["bound"] not in BOUNDS or ((m["bound"] == "unstated") != ("value" not in m)):
+                        raise EncodingError(f"bad amount {m} (an amount with no figure has bound 'unstated' and no 'value')")
+                    rec["amounts"].append(dict(value=int(m.get("value", 0)), unit=m["unit"], bound=m["bound"], of=m.get("of", ""),
                                                span=R.span(key, m.get("at", at), m["quote"], m.get("occurrence", 1))))
+                for v in n.get("votes", []):
+                    if v["what"] not in VOTE_WHAT or v["rule"] not in VOTE_RULES or v["of"] not in VOTE_BASES:
+                        raise EncodingError(f"bad vote {v}")
+                    rec["votes"].append(dict(what=v["what"], rule=v["rule"], of=v["of"], chair=bool(v.get("chair_casts", False)),
+                                             span=R.span(key, v.get("at", at), v["quote"], v.get("occurrence", 1))))
                 for e in n.get("edges", []):
                     if e["kind"] not in EDGES:
                         raise EncodingError(f"unknown edge kind {e['kind']!r}")
@@ -194,6 +204,7 @@ def write(arts, provs, toks, gen: Path):
         periods = ", ".join(f"{{ n := {p['n']}, unit := .{p['unit']}, bound := .{p['bound']}, from_ := {lstr(p['frm'])}, span := {lean_span(p['span'])} }} {q(p['span'])}" for p in n["periods"])
         amounts = ", ".join(f"{{ value := {m['value']}, unit := .{m['unit']}, bound := .{m['bound']}, of_ := {lstr(m['of'])}, span := {lean_span(m['span'])} }} {q(m['span'])}" for m in n["amounts"])
         edges = ", ".join(f"{{ kind := .{e['kind']}, target := {target(e['target'])}, span := {lean_span(e['span'])} }} {q(e['span'])}" for e in n["edges"])
+        votes = ", ".join(f"{{ what := .{v['what']}, rule := .{v['rule']}, of_ := .{v['of']}, chairCasts := {'true' if v['chair'] else 'false'}, span := {lean_span(v['span'])} }} {q(v['span'])}" for v in n.get("votes", []))
         conds = ", ".join(f"{lean_span(c)} {q(c)}" for c in n["conditions"])
         name = ident(n["id"])
         names.append(name)
@@ -208,7 +219,7 @@ def write(arts, provs, toks, gen: Path):
             f"    steps := [{steps}],\n"
             f"    periods := [{periods}],\n"
             f"    amounts := [{amounts}],\n"
-            f"    edges := [{edges}] }}\n")
+            f"    edges := [{edges}]" + (f",\n    votes := [{votes}]" if votes else "") + " }\n")
     out.append(f"/-- The {len(norms)} norms. -/")
     out.append("def norms : List Norm := [" + ", ".join(names) + "]\n")
     # rank certificate for the precedence relation

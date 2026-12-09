@@ -1,0 +1,73 @@
+{
+  "article": "reg-34",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-34.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Payment requests issued by the competent Government Bodies must contain a dedicated item stating the share of the local market actually achieved by the non-Qatari companies they have contracted with.",
+      "quote": "يجب أن تتضمن طلبات الدفع الصادرة عن الجهات الحكومية المختصة بنداً خاصاً يبين نسبة ما تحقق من اعتماد الشركات غير القطرية المتعاقد معها على الأسوق المحلية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "اعتماد الشركات غير القطرية المتعاقد معها على الأسوق المحلية"
+        }
+      ],
+      "note": "The refers edge is functional (no reference word). Typo الأسوق for الأسواق, as in reg-33 ¶1."
+    },
+    {
+      "id": "reg-34.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "ministry",
+      "statement": "The Ministry monitors the disbursement of payment requests paid through it.",
+      "quote": "وتتولى الوزارة مراقبة صرف الطلبات",
+      "conditions": [
+        {
+          "quote": "التي تدفع عن طريقها"
+        }
+      ],
+      "note": "The text does not say what the Ministry checks when monitoring; in context it is the local-market share stated under reg-34.1, which the next clause makes explicit only for the Government Bodies."
+    },
+    {
+      "id": "reg-34.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Government Bodies that pay companies' dues directly must verify that the non-Qatari companies meet the prescribed local-market percentage.",
+      "quote": "وعلى الجهات الحكومية التي تقوم بدفع مستحقات الشركات عن طريقها مباشرة، التحقق من التزام الشركات غير القطرية بالاعتماد على الأسواق المحلية وفقاً للنسبة المقررة",
+      "conditions": [
+        {
+          "quote": "التي تقوم بدفع مستحقات الشركات عن طريقها مباشرة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "وفقاً للنسبة المقررة"
+        }
+      ],
+      "note": "'The prescribed percentage' is reg-33.1's 30%, or the figure as adjusted or exempted under reg-33.5/33.6."
+    },
+    {
+      "id": "reg-34.4",
+      "at": "¶3",
+      "kind": "penalty",
+      "actor": "contractor",
+      "statement": "A non-Qatari company's failure to achieve the local-market percentage is deemed a breach of its contractual obligations.",
+      "quote": "ويُعتبر عدم التزام أي شركة غير قطرية بتحقيق النسبة المشار إليها، إخلالاً بالتزاماتها التعاقدية",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-33.1",
+          "quote": "النسبة المشار إليها"
+        }
+      ],
+      "note": "A deeming provision: it names no sanction of its own, but exposes the company to the contract's remedies for breach. Read as a penalty (the consequence of non-compliance); it could also be read as a definition of breach."
+    }
+  ]
+}

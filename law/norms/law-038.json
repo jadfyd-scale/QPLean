@@ -1,0 +1,83 @@
+{
+  "article": "law-38",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-38.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": {"other": "Disputes Settlement Committee"},
+      "statement": "The Disputes Settlement Committee is competent to decide, urgently and by reasoned decision, all administrative disputes that arise before the contract is concluded from the application of this Law and the Regulation.",
+      "quote": "تختص لجنة فض المنازعات بالفصل بقرار مسبب، على وجه الاستعجال، في جميع المنازعات الإدارية",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "السابقة على إبرام العقد"},
+        {"quote": "الناشئة عن تطبيق أحكام هذا القانون واللائحة"}
+      ],
+      "steps": [
+        {"kind": "decision", "by": {"other": "Disputes Settlement Committee"}, "reasoned": true, "quote": "بقرار مسبب"}
+      ],
+      "periods": [
+        {"bound": "unstated", "quote": "على وجه الاستعجال"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "law-37.1", "quote": "لجنة فض المنازعات"}
+      ],
+      "note": "'Urgently' sets no time limit and no start. Post-contract disputes fall outside (cf. Law Art. 34, arbitration). The Regulation's grievance route (Reg Art. 52, to the Head) predates this article (2024) and is not reconciled with it."
+    },
+    {
+      "id": "law-38.2",
+      "at": "¶1",
+      "kind": "power",
+      "actor": {"other": "Disputes Settlement Committee"},
+      "statement": "The Committee may suspend the tender procedure until the grievance is decided.",
+      "quote": "وللجنة إيقاف إجراءات المناقصة لحين البت في التظلم",
+      "edges": [
+        {"kind": "refers", "target": "law-38.1", "quote": "التظلم"}
+      ],
+      "note": "The text says 'grievance' (التظلم) where the competence is over 'disputes' (المنازعات), and 'tender' where the competence covers all pre-contract procedures (auctions, practices, direct agreements). Read as the dispute before the Committee."
+    },
+    {
+      "id": "law-38.3",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Decisions of the Disputes Settlement Committee are enforceable.",
+      "quote": "وتكون القرارات الصادرة من لجنة فض المنازعات واجبة النفاذ",
+      "note": "Fixes the legal effect of the decisions; read as binding on the parties, the Government Body included, from issue. 'واجبة' is not the modal يجب."
+    },
+    {
+      "id": "law-38.4",
+      "at": "¶3",
+      "kind": "permission",
+      "actor": {"other": "party concerned"},
+      "statement": "Parties concerned may challenge the Committee's decision before the competent administrative chamber of the Court of Appeal.",
+      "quote": "ولذوي الشأن الطعن في القرار الصادر من اللجنة المشار إليها أمام الدائرة الإدارية المختصة بمحكمة الاستئناف",
+      "edges": [
+        {"kind": "refers", "target": "law-38.1", "quote": "القرار الصادر من اللجنة المشار إليها"}
+      ],
+      "note": "No time limit for the challenge is set. 'Parties concerned' may include the Government Body."
+    },
+    {
+      "id": "law-38.5",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "A challenge does not suspend enforcement of the decision unless the competent chamber decides otherwise.",
+      "quote": "ولا يترتب على الطعن وقف تنفيذ القرار",
+      "edges": [
+        {"kind": "refers", "target": "law-38.3", "quote": "وقف تنفيذ القرار"},
+        {"kind": "unless", "target": "law-38.6", "quote": "ما لم تقرر الدائرة المختصة غير ذلك"}
+      ]
+    },
+    {
+      "id": "law-38.6",
+      "at": "¶3",
+      "kind": "power",
+      "actor": {"other": "Court of Appeal administrative chamber"},
+      "statement": "The competent chamber of the Court of Appeal may order that enforcement of the Committee's decision be suspended pending the challenge.",
+      "quote": "ما لم تقرر الدائرة المختصة غير ذلك",
+      "note": "Implied power, stated only as the 'unless' of law-38.5; its grounds are not given."
+    }
+  ]
+}

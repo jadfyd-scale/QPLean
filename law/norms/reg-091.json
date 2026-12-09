@@ -1,0 +1,71 @@
+{
+  "article": "reg-91",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-91.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By a reasoned decision, on the Committee's recommendation, the Head may have a sale or lease (of items or real property) made by practice (negotiation) or direct agreement instead of auction, in any of these cases: urgent or emergency cases that cannot bear the auction procedure; no offer was made at the auction; or the items cannot be put to a competitive auction because of their low value, quick perishability, high storage cost, or a basic value below the cost of announcing them.",
+      "quote": "يجوز، بقرار مسبب من الرئيس، بناءً على توصية اللجنة، البيع أو التأجير بطريق الممارسة أو الاتفاق المباشر",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "at": "¶1.1",
+          "quote": "الحالات العاجلة أو الطارئة التي لا تحتمل اتباع إجراءات المزايدة"
+        },
+        {
+          "at": "¶1.2",
+          "quote": "إذا لم يتقدم أي عرض للمزايدة"
+        },
+        {
+          "at": "¶1.3",
+          "quote": "إذا تعذر طرح الأصناف في مزايدة تنافسية سواءً لضآلة قيمتها أو سرعة تلفها أو ارتفاع قيمة تخزينها أو كانت قيمتها الأساسية أقل من تكلفة الإعلان عنها"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "quote": "بناءً على توصية اللجنة"
+        },
+        {
+          "kind": "decision",
+          "by": "head",
+          "reasoned": true,
+          "quote": "بقرار مسبب من الرئيس"
+        }
+      ],
+      "note": "This article sets the controls that Law Art. 26 ¶2 delegates to the Regulation (law-26: practice or direct agreement by a reasoned decision of the Head on the Committee's recommendation, as an exception to the auction rule of law-26 ¶1); the text names no article, so no edge is drawn. The ¶1.3 reasons are alternatives (سواءً … أو). The Committee's recommendation is not required to be reasoned; the Head's decision is. ¶1 names no object, so ¶1.1 and ¶1.2 cover leases of real property too; only ¶1.3 is limited to items (الأصناف)."
+    },
+    {
+      "id": "reg-91.2",
+      "at": "¶2",
+      "kind": "prohibition",
+      "actor": "head",
+      "statement": "In all cases, the sale or rental price must not be less than the basic value estimated by the Inspection and Valuation Committee provided for in Law Art. 26.",
+      "quote": "وفي جميع الأحوال، يجب ألا تقل قيمة البيع أو التأجير عن القيمة الأساسية",
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the sale or rental price, which may not fall below the basic value estimated by the Inspection and Valuation Committee",
+          "quote": "القيمة الأساسية التي قدرتها لجنة المعاينة والتثمين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-26.5",
+          "quote": "المنصوص عليها في المادة (26) من القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-91.1",
+          "quote": "وفي جميع الأحوال"
+        }
+      ],
+      "note": "Must-not (يجب ألا), so kind prohibition. Passive (يجب ألا تقل قيمة): the Head, who decides the sale or lease under reg-91.1, is taken as the actor. The floor has no figure: it is the basic value set by the Inspection and Valuation Committee (law-26 ¶4); the schema cannot record an 'at least' bound without a number, so the amount is 'unstated' (no unit) and the floor is in 'of'. The citation of Art. (26) locates the Inspection and Valuation Committee, so the edge points at law-26.5 (the Committee fixes the basic value). 'In all cases' is read as covering the three cases of ¶1. It conflicts with Law Art. 28 ¶1, which lets the Government Body sell without regard to the basic value when the items could not be sold despite an auction or when the basic value is below the cost of tendering: the same situations as ¶1.2 and ¶1.3 here."
+    }
+  ]
+}

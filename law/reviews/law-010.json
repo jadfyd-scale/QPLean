@@ -1,0 +1,35 @@
+{
+  "file": "law-010.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "law-10.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "wrong",
+      "edges": "right",
+      "comment": "Kind duty, actor Government Body, statement: right. Conditions wrong: the three limits (within actual needs, within allocations, on precise specifications) are the content of the duty, the manner in which tendering must be done, not conditions on when it applies. As conditions the norm reads 'if within needs and allocations and on specifications, tendering must be', which inverts it. Fix: no conditions; quote the whole of ¶1 as the operative words (or split into three duties as reg-3.1/3.2 do), or recast as a prohibition 'tendering may not exceed actual needs or allocations or proceed without precise specifications'."
+    },
+    {
+      "id": "law-10.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Impersonal يجوز إبرام, Government Body inferred; proviso on no increase in later-year obligations as condition; ambiguity of 'exceeding the fiscal year' and of الدورية correctly flagged. Kind power for the contracting authority: right."
+    },
+    {
+      "id": "law-10.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "wrong",
+      "comment": "Delegation «وتُحدد اللائحة…» as a duty of the Council of Ministers: right. اللائحة is the Executive Regulation (law-1 def 14), which the Council of Ministers issues on the Minister of Finance's proposal (lawiss-3.1; regiss-2 repeals a Council of Ministers decision, confirming the instrument). The present tense is mandatory and only the content is left to the Council, so duty, not power (the guide's test); not a definition, since the Law fixes nothing itself. The refers edge to lawiss-3.1 is the text-stated target. The reg-* edges are not stated by the text (it names only 'the Regulation'); they are an implementation map, acceptable only if complete and noted as such. Edges wrong as a map: only tendering (reg-24.1) and estimated value (reg-10) are linked; the delegated matters 'preparation of its documents' and 'submission of bids … by ordinary or electronic means' have no edge although the note itself names reg-27 to reg-38. Fix: add the submission articles (reg-27…reg-38, at least reg-27, reg-29, reg-37), the tender-documents provisions (reg-4…reg-9, reg-25), or drop all reg-* edges and keep only lawiss-3.1."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Art. 10 ¶1 binds tendering to the financial allocations; Reg Art. 3 ¶1 restates ¶1 without the allocations (noted by the encoder).",
+    "Art. 10 ¶2 'لمدة تجاوز السنة المالية' may mean running past the current fiscal year rather than a duration over twelve months; Arabic ambiguity whether الدورية qualifies supplies too, the English attaching it to services only."
+  ]
+}

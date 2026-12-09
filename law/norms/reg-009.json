@@ -1,0 +1,58 @@
+{
+  "article": "reg-9",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-9.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The documents of tenders, auctions and contracts are drawn up in Arabic or in English.",
+      "quote": "يكون تحرير مستندات المناقصات والمزايدات والعقود باللغة العربية أو باللغة الإنجليزية",
+      "note": "Present-tense command (يكون تحرير) read as a duty on whoever drafts the documents; the Government Body (through its Competent Department, which prepares tender documents under Reg Art. 8 ¶2) is taken as actor."
+    },
+    {
+      "id": "reg-9.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Where those documents are drawn up in English, a translated summary of them in Arabic must be provided.",
+      "quote": "يجب تقديم ملخص مترجم لها باللغة العربية",
+      "conditions": [
+        {"quote": "وفي هذه الحالة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-9.1", "quote": "وفي هذه الحالة"}
+      ],
+      "note": "Impersonal (يجب تقديم); actor as in reg-9.1. 'In this case' is read as the English option. The text does not say to whom the summary is provided, nor which text prevails if the English and the Arabic summary differ."
+    },
+    {
+      "id": "reg-9.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "Bids are submitted in Arabic.",
+      "quote": "ويكون تقديم العطاءات باللغة العربية"
+    },
+    {
+      "id": "reg-9.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "As an exception, with the Committee's approval and as the public interest requires, documents written in another language may be accepted, provided they come with a summary translated into Arabic.",
+      "quote": "يجوز بموافقة اللجنة، وفقاً لمقتضيات المصلحة العامة، قبول المستندات المحررة بلغة أخرى",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "وفقاً لمقتضيات المصلحة العامة"},
+        {"quote": "على أن تكون مصحوبة بملخص مترجم إلى اللغة العربية"}
+      ],
+      "steps": [
+        {"kind": "approval", "by": "committee", "quote": "بموافقة اللجنة"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-9.3", "quote": "واستثناءً من ذلك"}
+      ],
+      "note": "Impersonal (يجوز … قبول); the Committee, whose approval is the operative act, is taken as actor. The exception speaks of accepting 'documents' (المستندات) in another language, not 'bids' (العطاءات), so it is unclear whether the bid itself, or only its supporting documents, may be in another language. Read with ¶1, a tender whose documents are in English still requires bids in Arabic unless the Committee approves."
+    }
+  ]
+}

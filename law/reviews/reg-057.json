@@ -1,0 +1,35 @@
+{
+  "file": "reg-057.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-57.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "تتولى as a duty of the Competent Department in coordination with the Requesting Department; evaluation against announced criteria; refers edge to reg-56.3 right."
+    },
+    {
+      "id": "reg-57.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Request for further information read as a power ('أية') of the Competent Department after Committee approval; the attachment of 'بعد موافقة اللجنة' to the request is the better reading and is noted. Right."
+    },
+    {
+      "id": "reg-57.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على أن يتم استبعاد as a mandatory exclusion, kind penalty and actor bidder per the guide; condition (inconsistent with the criteria) and refers edge to reg-56.3 right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "Here the Competent Department evaluates initial bids, whereas reg-11 ¶1.3 (reg-11.4) gives the Committee the study and evaluation of bids; who decides the exclusion is not stated.",
+    "The article speaks of 'criteria and bases' announced, while reg-56 ¶2 requires only criteria in the announcement."
+  ]
+}

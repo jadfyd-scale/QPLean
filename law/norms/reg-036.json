@@ -1,0 +1,35 @@
+{
+  "article": "reg-36",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-36.1",
+      "at": "¶1",
+      "kind": "permission",
+      "actor": {
+        "other": "consortium"
+      },
+      "statement": "A consortium of two or more companies may bid in a tender, under a consortium document certified by the competent authorities.",
+      "quote": "يجوز التقدم للمناقصة من قبل تحالف",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "مكون من شركتين أو أكثر"
+        },
+        {
+          "quote": "بموجب وثيقة تحالف موثقة من الجهات المختصة"
+        }
+      ],
+      "amounts": [
+        {
+          "value": 2,
+          "unit": "count",
+          "bound": "atLeast",
+          "of": "the member companies of the consortium",
+          "quote": "شركتين أو أكثر"
+        }
+      ],
+      "note": "The consortium then stands as the bidder. The article says nothing on joint liability of members, a lead member, whether a member may also bid alone or in another consortium, or which 'competent authorities' certify the document."
+    }
+  ]
+}

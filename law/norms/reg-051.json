@@ -1,0 +1,50 @@
+{
+  "article": "reg-51",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-51.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "If the tender is cancelled before the date set for opening bids, the Competent Department must refund the price of the tender documents and their attachments to everyone who bought them.",
+      "quote": "تعين على الإدارة المختصة رد ثمن المستندات وملحقاتها لمن اشتراها",
+      "conditions": [
+        {"quote": "إذا تم إلغاء المناقصة قبل الموعد المحدد لفض العطاءات"}
+      ],
+      "note": "No period for the refund is set. The duty runs whatever the ground of cancellation, since reg-51.3 (no refund for non-conforming bids or high prices) can only arise after bids are opened."
+    },
+    {
+      "id": "reg-51.2",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "competentDept",
+      "statement": "If the tender is cancelled after the date set for opening bids, the price of the documents may be refunded only to those who submitted a bid.",
+      "quote": "فلا يجوز الرد إلا لمن تقدم للمناقصة",
+      "conditions": [
+        {"quote": "أما إذا كان الإلغاء بعد الموعد المذكور"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-51.1", "quote": "بعد الموعد المذكور"}
+      ],
+      "note": "The Arabic is a prohibition with a carve-out (no refund except to bidders); it does not expressly command a refund to bidders. The English ('such price shall be refunded only to those who applied') reads as a duty to refund bidders. Following the Arabic, encoded as a prohibition on refunding non-bidders; whether bidders are entitled to a refund is left open. Actor taken from the preceding sentence (the Competent Department refunds)."
+    },
+    {
+      "id": "reg-51.3",
+      "at": "¶2",
+      "kind": "prohibition",
+      "actor": "competentDept",
+      "statement": "The price of the documents may not be refunded, even to bidders, if the tender is cancelled because the bids do not conform to the specifications or conditions, or because prices are high.",
+      "quote": "كما لا يجوز رد ثمن المستندات",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "في حالة إلغاء المناقصة بسبب عدم مطابقة العطاءات للمواصفات أو الشروط"},
+        {"quote": "أو لارتفاع الأسعار"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-51.2", "quote": "كما لا يجوز رد ثمن المستندات في حالة إلغاء المناقصة بسبب عدم مطابقة العطاءات"}
+      ],
+      "note": "Functional exception (no استثناء word): both grounds presuppose opened bids, so this narrows reg-51.2's carve-out for bidders. 'High prices' is not qualified (e.g. above the estimated value); the grounds of cancellation themselves are in the Law, not cited here."
+    }
+  ]
+}

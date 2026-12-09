@@ -1,0 +1,37 @@
+{
+  "article": "law-36bis2",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-36bis2.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "councilOfMinisters",
+      "statement": "Micro, small and medium-sized enterprises and environmentally friendly projects may be granted advantages, exemptions and facilities, as the Regulation specifies.",
+      "quote": "يجوز منح الشركات الصغيرة والمتوسطة والمتناهية الصغر والمشروعات الصديقة للبيئة، مزايا وإعفاءات وتسهيلات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-108bis.1",
+          "quote": "وفقاً لما تحدده اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-108bis.2",
+          "quote": "وفقاً لما تحدده اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-108bis.3",
+          "quote": "وفقاً لما تحدده اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-108bis1.1",
+          "quote": "وفقاً لما تحدده اللائحة"
+        }
+      ],
+      "note": "Impersonal (يجوز منح); the grant is made 'as the Regulation specifies', so the Council of Ministers, which issues the Regulation, is taken as actor. The Regulation (2022) provides for SMEs only (Reg Arts. 108 bis and 108 bis (1)); nothing in it addresses environmentally friendly projects, which this article (2024) adds."
+    }
+  ]
+}

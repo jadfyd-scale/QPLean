@@ -1,0 +1,226 @@
+{
+  "article": "reg-39",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-39.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Taking account of the nature of bids submitted electronically, the Committee opens the envelopes on the day and at the hour fixed for it, in a single session.",
+      "quote": "تقوم اللجنة بفضِّ المظاريف في اليوم والساعة المُحددين لذلك في جلسة واحدة",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "في اليوم والساعة المُحددين لذلك"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-38.3",
+          "quote": "مع مراعاة طبيعة العطاءات المقدمة إلكترونياً"
+        }
+      ],
+      "note": "The day and hour are fixed elsewhere (the announcement), not by the text, and who fixes them is not said. 'In a single session' sits uneasily with reg-40 ¶1, under which technical envelopes are opened and studied before financial envelopes are opened."
+    },
+    {
+      "id": "reg-39.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "At the opening, the Committee must take the actions listed in ¶1.1–¶1.9, in the order listed.",
+      "quote": "وعلى اللجنة اتخاذ الإجراءات التالية وفقاً لترتيبها",
+      "note": "Each listed action is encoded as its own duty (reg-39.3 to reg-39.12); this norm carries the ordering. The e-bid proviso heads all of ¶1, so it governs the ordered list as well as the opening (reg-39.1).",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-38.3",
+          "quote": "مع مراعاة طبيعة العطاءات المقدمة إلكترونياً"
+        }
+      ]
+    },
+    {
+      "id": "reg-39.3",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee verifies that the bids are intact and records the condition in which they arrived.",
+      "quote": "إثبات الحالة التي وردت عليها العطاءات بعد التحقق من سلامتها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "إثبات الحالة"
+        }
+      ]
+    },
+    {
+      "id": "reg-39.4",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee counts the bids and records their number in the opening minutes.",
+      "quote": "القيام بحصر العطاءات وإثبات عددها في محضر فض المظاريف",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "القيام بحصر العطاءات"
+        }
+      ]
+    },
+    {
+      "id": "reg-39.5",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Where the tender uses the two-envelope system, the Committee verifies that each bid comes in two separate envelopes, one technical and one financial, and records this in the opening minutes.",
+      "quote": "التحقق من وجود مظروفين منفصلين مُقدمين عن كل عطاء، في حالة طرح المناقصة بنظام المظروفين، أحدهما للعطاء الفني والآخر للعطاء المالي، وإثبات ذلك في محضر فض المظاريف",
+      "conditions": [
+        {
+          "quote": "في حالة طرح المناقصة بنظام المظروفين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "التحقق من وجود مظروفين منفصلين"
+        }
+      ],
+      "note": "The text does not say what follows if a bid does not come in two envelopes."
+    },
+    {
+      "id": "reg-39.6",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee opens the technical or the financial envelopes, as the case may be, one after another.",
+      "quote": "فض المظاريف الفنية أو المالية، بحسب الأحوال، بالتتابع",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "فض المظاريف الفنية أو المالية"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-40.1",
+          "quote": "بحسب الأحوال"
+        }
+      ],
+      "note": "'As the case may be' is read as pointing to reg-40, which fixes which envelopes are opened when."
+    },
+    {
+      "id": "reg-39.7",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Each opened envelope is marked with the bid's number, written as a fraction whose numerator is the bid's number and whose denominator is the number of bids received.",
+      "quote": "ويُثبت على كل مظررف يتم فضه رقم العطاء بعد ترقيمه على هيئة كسر اعتيادي بسطه رقم العطاء ومقامه عدد العطاءات الواردة",
+      "note": "Passive (يُثبت); the Committee, which opens the envelopes, is taken as actor. The Arabic has the typo مظررف for مظروف.",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "ويُثبت على كل مظررف"
+        }
+      ]
+    },
+    {
+      "id": "reg-39.8",
+      "at": "¶1.5",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee keeps the financial envelopes closed, after signing them, in a securely locked place.",
+      "quote": "الاحتفاظ بالمظاريف المالية مُغلقة بعد التوقيع عليها داخل مكان محكم الغلق",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "الاحتفاظ بالمظاريف المالية"
+        }
+      ],
+      "note": "Not stated to be limited to the two-envelope system or to the session where technical envelopes are opened, though it only makes sense there; who signs the envelopes is not said."
+    },
+    {
+      "id": "reg-39.9",
+      "at": "¶1.6",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The person chairing the meeting and the members present sign the technical or financial bids, and their contents are transcribed into the opening minutes.",
+      "quote": "توقيع كل من رئيس الاجتماع والأعضاء الحاضرين على العطاءات الفنية أو المالية وتفريغها في محاضر الفض",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "توقيع كل من رئيس الاجتماع"
+        }
+      ],
+      "note": "رئيس الاجتماع (whoever chairs the meeting) need not be the Committee Chair, so the actor is the Committee as a whole."
+    },
+    {
+      "id": "reg-39.10",
+      "at": "¶1.7",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Every deletion, erasure or correction in the bid's data is circled, and one member of the Committee signs these marks.",
+      "quote": "التأشير بدائرة حول كل شطب أو كشط أو تصحيح في البيانات الواردة بالعطاء، والتوقيع من أحد أعضاء اللجنة على هذه التأشيرات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "التأشير بدائرة"
+        }
+      ]
+    },
+    {
+      "id": "reg-39.11",
+      "at": "¶1.8",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The person chairing the meeting and the Committee's members sign the opening minutes.",
+      "quote": "التوقيع من رئيس الاجتماع وأعضاء اللجنة على محاضر فض المظاريف",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "التوقيع من رئيس الاجتماع"
+        }
+      ],
+      "note": "¶1.6 has 'the members present' sign the bids; ¶1.8 has 'the Committee's members' sign the minutes, which read literally includes absent members."
+    },
+    {
+      "id": "reg-39.12",
+      "at": "¶1.9",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The tender bonds are kept with the Competent Department until they are returned under the procedures of this Regulation.",
+      "quote": "حفظ التأمينات المؤقتة لدى الإدارة المختصة لحين ردها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-39.2",
+          "quote": "حفظ التأمينات المؤقتة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-20.1",
+          "quote": "وفقاً للإجراءات المُقررة في هذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-20.2",
+          "quote": "وفقاً للإجراءات المُقررة في هذه اللائحة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-40.4",
+          "quote": "وفقاً للإجراءات المُقررة في هذه اللائحة"
+        }
+      ],
+      "note": "The Committee, to which the tender bond is lodged (Reg Art. 19 ¶1), passes it to the Competent Department for safekeeping. 'The procedures prescribed in this Regulation' is read as the return rules of Reg Art. 20 (and reg-40.4)."
+    }
+  ]
+}

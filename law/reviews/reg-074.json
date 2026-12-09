@@ -1,0 +1,36 @@
+{
+  "file": "reg-074.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-74.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Quantities and weights in the bills of quantities are approximate and may rise or fall: definition, instrument. Right."
+    },
+    {
+      "id": "reg-74.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "على أن تسدد الدفعات على أساس الأعمال المنفذة فعلاً: duty, govBody (passive, noted); the سواء limbs rightly treated as widening, not conditions, and carried in the statement. Edges (refers reg-74.1, refers 'words' for طبقاً لأحكام العقد) harmless. Right."
+    },
+    {
+      "id": "reg-74.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Lump-sum contracts (price fixed for the whole, per element or per output): payments under the contract; condition right; functional exception to reg-74.2 right; refers 'words'. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "English 'package contracts' for العقود المقطوعية (lump-sum contracts).",
+    "Remeasurement on actual quantities is not tied to the variation caps of reg-81 (20%, QAR 50m Minister approval), nor to reg-72.7's 'no amount beyond the total contract value'; whether an estimating-error overrun counts towards the 20% band is not said.",
+    "A contract priced 'per element' or 'per output' is called lump-sum yet is in substance a unit-rate contract, to which the remeasurement rule would naturally apply."
+  ]
+}

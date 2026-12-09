@@ -1,0 +1,98 @@
+{
+  "article": "reg-101",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-101.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": {
+        "other": "classification applicant"
+      },
+      "statement": "Applications for classification or reclassification must be submitted electronically on the Unified Website for State Procurement, with the data and documents required by Reg Art. 100.",
+      "quote": "تُقدم طلبات التصنيف أو إعادة التصنيف إلكترونياً بالموقع الموحد لمشتريات الدولة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "quote": "مشتملة على البيانات والمستندات المنصوص عليها في المادة السابقة"
+        }
+      ],
+      "note": "Passive (تُقدم); the applicant is taken as actor. Electronic submission is the only route stated. The site is called الموقع الموحد لمشتريات الدولة here, without الإلكتروني, unlike its name in Reg Art. 107 ¶1 and Law Art. 35; read as the same site. Second reading: the earlier refers edge to reg-107.1 was dropped; the text names the site but does not refer to the article that creates it."
+    },
+    {
+      "id": "reg-101.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department must examine each classification or reclassification application and verify that the applicant has provided all the required data and documents.",
+      "quote": "وتتولى الإدارة فحص طلب التصنيف وإعادة التصنيف والتأكد من استيفاء مقدم الطلب كافة البيانات والمستندات المشار إليها",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-100.1",
+          "quote": "البيانات والمستندات المشار إليها"
+        }
+      ],
+      "note": "No period is set for the examination itself; the 15-working-day period of Reg Art. 102 ¶1 runs only once the file is complete."
+    },
+    {
+      "id": "reg-101.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "department",
+      "statement": "For that examination, the Department may visit companies' headquarters and work sites where the case requires it.",
+      "quote": "ولها في سبيل ذلك، الانتقال إلى مقار الشركات ومواقع العمل",
+      "conditions": [
+        {
+          "quote": "في الأحوال التي تستدعي ذلك"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-101.2",
+          "quote": "في سبيل ذلك"
+        }
+      ],
+      "note": "The text does not say who judges that a case calls for a visit; read as the Department. No duty on the applicant to admit the visit is stated."
+    },
+    {
+      "id": "reg-101.4",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The applicant is classified according to the criteria, percentages and determinants issued by decision of the Minister.",
+      "quote": "ويكون تصنيف مقدم الطلب وفقاً للمعايير والنسب والمحددات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-101.5",
+          "quote": "وفقاً للمعايير والنسب والمحددات"
+        }
+      ],
+      "note": "Impersonal (ويكون تصنيف); the Department, which classifies (Reg Art. 102 ¶1), is taken as actor. Reg Art. 97 ¶1.1 gives the Department the preparation of the classification system (evaluation elements, points, conditions); this paragraph puts the criteria in a Minister's decision. Read together: the Department prepares, the Minister issues."
+    },
+    {
+      "id": "reg-101.5",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "minister",
+      "statement": "The Minister issues, by decision on the Department's proposal, the criteria, percentages and determinants for classification.",
+      "quote": "التي يصدر بها قرار من الوزير، بناءً على اقتراح الإدارة",
+      "steps": [
+        {
+          "kind": "proposal",
+          "by": "department",
+          "quote": "بناءً على اقتراح الإدارة"
+        },
+        {
+          "kind": "decision",
+          "by": "minister",
+          "quote": "قرار من الوزير"
+        }
+      ],
+      "note": "The text assigns competence rather than commanding; classification cannot run without the decision, so it is a power the scheme presupposes will be used. The decision is an external instrument not in the corpus."
+    }
+  ]
+}

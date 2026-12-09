@@ -1,0 +1,87 @@
+{
+  "article": "reg-49",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-49.1",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "The total price stated in the bid form is the one that counts; other figures, and any error the bidder makes in calculating its bid's total price, are disregarded.",
+      "quote": "يُعتد بالسعر الإجمالي المبين في نموذج العطاء، ولا يُلتفت إلى الأرقام الأخرى، أو أي خطأ يقع من المناقص أثناء حساب السعر الإجمالي لعطائه",
+      "note": "Read with ¶2 (reg-49.3), which makes the lower of the form total and the correct total count after an arithmetic audit: ¶1 disregards the bidder's calculation errors, ¶2 corrects them. The two are hard to reconcile; ¶2 is read as an exception to ¶1."
+    },
+    {
+      "id": "reg-49.2",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "bidder",
+      "statement": "After submitting its bid, the bidder is not allowed to make any change to the total price.",
+      "quote": "ولا يسمح له بإجراء أي تعديل في هذا السعر بعد تقديم عطائه",
+      "edges": [
+        {"kind": "refers", "target": "reg-49.1", "quote": "هذا السعر"}
+      ],
+      "note": "Passive (لا يسمح له), with no lexical modal; read as a prohibition on the bidder."
+    },
+    {
+      "id": "reg-49.3",
+      "at": "¶2",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "If, after examination of the bid and an arithmetic check of the price items, the total price in the bid form does not match the correct total price, the lower of the two totals counts.",
+      "quote": "يكون الاعتداد في هذه الحالة بالسعر الإجمالي الأقل",
+      "conditions": [
+        {"quote": "وإذا تبين بعد فحص العطاء والتدقيق الحسابي لمفردات السعر، عدم تطابق السعر الإجمالي الوارد بنموذج العطاء، مع السعر الإجمالي الصحيح"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-49.1", "quote": "يكون الاعتداد في هذه الحالة بالسعر الإجمالي الأقل"}
+      ],
+      "note": "The exception edge is functional: no استثناء word. The lower total counts whichever way the error runs, so a bidder cannot gain from its own arithmetic error."
+    },
+    {
+      "id": "reg-49.4",
+      "at": "¶2",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "If the arithmetic error exceeds 5% of the total price stated in the bid form, the bid must be excluded, unless the Committee accepts it under reg-49.5.",
+      "quote": "وجب استبعاد العطاء",
+      "conditions": [
+        {"quote": "فإذا تجاوز الخطأ الحسابي (5%) خمسة في المائة من قيمة السعر الإجمالي الوارد بنموذج العطاء"}
+      ],
+      "amounts": [
+        {"value": 5, "unit": "percent", "bound": "moreThan", "of": "the total price stated in the bid form", "quote": "تجاوز الخطأ الحسابي (5%) خمسة في المائة من قيمة السعر الإجمالي الوارد بنموذج العطاء"}
+      ],
+      "note": "The base of the 5% is the form total, not the correct total. The text does not say whether the error is measured in absolute terms (over- or under-statement)."
+    },
+    {
+      "id": "reg-49.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee may, by unanimity of the members present and with the bidder's consent, accept a bid whose arithmetic error exceeds 5%.",
+      "quote": "إلا إذا رأت اللجنة بإجماع آراء أعضائها الحاضرين قبوله",
+      "steps": [
+        {"kind": "consent", "by": "bidder", "quote": "على أن يكون ذلك بموافقة مقدم العطاء"}
+      ],
+      "votes": [
+        {"what": "decision", "rule": "unanimity", "of": "present", "quote": "بإجماع آراء أعضائها الحاضرين"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "reg-49.4", "quote": "إلا إذا رأت اللجنة"}
+      ],
+      "note": "'Unless' here is إلا إذا, not ما لم; recorded as an exception to the exclusion. The text does not say at which price the bid is accepted (presumably the lower total of reg-49.3) or what the bidder consents to. Its members present (أعضائها الحاضرين), not all members."
+    },
+    {
+      "id": "reg-49.6",
+      "at": "¶3",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "Where the total price written in words differs from the total price written in figures, the total in words prevails.",
+      "quote": "وتكون العبرة بالسعر الإجمالي المكتوب بالحروف",
+      "conditions": [
+        {"quote": "عند حدوث اختلاف بينه وبين السعر الإجمالي المكتوب بالأرقام"}
+      ],
+      "note": "The text does not say how ¶3 relates to ¶2 (reg-49.3): if the total in words is the higher, ¶3 picks words, while ¶2's lower-total rule is about the form total against the correct total. Read as ¶3 fixing which form total counts before ¶2's comparison."
+    }
+  ]
+}

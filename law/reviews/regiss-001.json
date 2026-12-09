@@ -1,0 +1,16 @@
+{
+  "file": "regiss-001.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "regiss-1.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "يُعمل بأحكام اللائحة التنفيذية … المرفقة بهذا القرار: scope per the guide for issuance articles; refers 'words' for the Law named in the preamble: right."
+    }
+  ],
+  "missing": [],
+  "drafting": []
+}

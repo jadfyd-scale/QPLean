@@ -1,0 +1,26 @@
+{
+  "article": "law-14",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "law-14.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By decision of the Head, on an undertaking from Qatar Development Bank, small and medium-sized enterprises may be exempted, wholly or partly, from lodging the tender bond, the performance bond and the advance-payment guarantee.",
+      "quote": "يجوز بقرار من الرئيس، بناءً على تعهد من بنك قطر للتنمية، إعفاء الشركات الصغيرةوالمتوسطة، كلياً أو جزئياً، من تقديم التأمين المؤقت والنهائي وضمان الدفعة المقدمة",
+      "conditions": [
+        {"quote": "بناءً على تعهد من بنك قطر للتنمية"}
+      ],
+      "steps": [
+        {"kind": "decision", "by": "head", "quote": "بقرار من الرئيس"}
+      ],
+      "edges": [
+        {"kind": "exception", "target": "law-13.1", "quote": "من تقديم التأمين المؤقت والنهائي"},
+        {"kind": "exception", "target": "law-13.2", "quote": "من تقديم التأمين المؤقت والنهائي"},
+        {"kind": "exception", "target": "reg-83.1", "quote": "وضمان الدفعة المقدمة"}
+      ],
+      "note": "Qatar Development Bank's undertaking (تعهد) is a prerequisite act by a third party; the step kinds have no 'undertaking', so it is recorded as a condition. The Arabic runs الصغيرةوالمتوسطة together with no space (a typesetting slip). Micro companies are not named; reg-108bis.1 exempts national micro companies directly, without a Head's decision or a QDB undertaking. No value limit is set. The exception edges are functional (no استثناء word); the advance-payment guarantee is a condition of advance payments under reg-83.1."
+    }
+  ]
+}

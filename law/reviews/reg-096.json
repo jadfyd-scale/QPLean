@@ -1,0 +1,85 @@
+{
+  "file": "reg-096.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-96.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty (على … أن) of the bodies subject to the Law to deal with classified contractors, suppliers and service providers; في سبيل الحصول purpose correctly not a condition; subjectTo ¶1.1/¶1.2 for مع مراعاة ما يلي: right."
+    },
+    {
+      "id": "reg-96.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty: the tender announcement states the specialisation and category per type of contract, according to the Department's financial limits; actor the announcing body: right."
+    },
+    {
+      "id": "reg-96.3",
+      "kind": "wrong",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Statement right. Kind wrong under the guide's duty/power test: the Department must fix the financial limits for reg-96.2 to be performable at all; only their content is left to it (like the Competent Department fixing the bond value). Fix: kind duty. Corpus is split on this phrase (reg-13.32, reg-53.4, reg-68.4 duty; reg-24.2, reg-38.4, reg-107.6 power); this should be decided once."
+    },
+    {
+      "id": "reg-96.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the announcing body to allow a higher category to bid in the lower one, only between consecutive categories (condition on على أن): right; functional exception to reg-96.2 fine."
+    },
+    {
+      "id": "reg-96.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the bodies to deal with unclassified foreign companies, conditions all (certificate or equivalent from the state of incorporation, attested by the Qatari embassy there, under the Department's controls): right; functional exception to reg-96.1 and refers to reg-96.6 fine."
+    },
+    {
+      "id": "reg-96.6",
+      "kind": "wrong",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Statement right. Kind: same phrase للضوابط التي تضعها الإدارة is encoded duty in reg-13.32; the controls are the Department's task, not an option, and ¶2 operates 'according to' them. Fix: kind duty (and settle the corpus-wide convention, see reg-96.3)."
+    },
+    {
+      "id": "reg-96.7",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Exemption of natural persons directly by the text (يُستثنى), exception to reg-96.1: right; the Arabic/English difference is correctly noted."
+    },
+    {
+      "id": "reg-96.8",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Power of the Head, by (unreasoned) decision, to exempt non-Qatari companies from classification in direct agreement/practice or supply tenders (any): right."
+    },
+    {
+      "id": "reg-96.9",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Proviso على أن: the Committee is notified of the decision; Head as notifier inferred; not a validity condition: right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "reg-96 ¶3: Arabic ويُستثنى من شرط التصنيف الأشخاص الطبيعيون exempts natural persons directly; the English 'may be exempted' makes it discretionary.",
+    "reg-96 ¶2 speaks of 'foreign companies' (الشركات الأجنبية) and ¶3 of 'non-Qatari companies' (الشركات غير القطرية); unclear whether the classes are the same, and whether a Head exemption under ¶3 also removes the certificate route of ¶2.",
+    "reg-96 ¶1 requires suppliers and service providers to be classified, but reg-97 and reg-99 build a classification system only for contractors (المقاولين).",
+    "reg-96 ¶1.1/¶1.2 regulate only the tender announcement (الإعلان عن المناقصة); they say nothing for practice or direct agreement, where the classification duty of ¶1 still applies."
+  ]
+}

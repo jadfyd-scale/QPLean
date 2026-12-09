@@ -1,0 +1,53 @@
+{
+  "file": "reg-015.json",
+  "reviewer": "claude, independent second reading",
+  "norms": [
+    {
+      "id": "reg-15.1",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No direct or indirect interest of chair, vice-chair or any member in matters before the Committee: prohibition, right."
+    },
+    {
+      "id": "reg-15.2",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No being partner, agent, board member or employee of a bidder in tenders or auctions, natural or legal person; the 'natural or legal' clause rightly read as widening, not a condition. Right."
+    },
+    {
+      "id": "reg-15.3",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to disclose, conditioned on any ¶1 situation; refers edges to reg-15.1 and reg-15.2 (the preceding paragraph's two norms) right."
+    },
+    {
+      "id": "reg-15.4",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "Duty to withdraw from those matters under the same يجب and condition: right."
+    },
+    {
+      "id": "reg-15.5",
+      "kind": "right",
+      "statement": "right",
+      "conditions": "right",
+      "edges": "right",
+      "comment": "No combining chair/membership with approval of the recommendations; Head as bound party (the approver, reg-17.1) with delegates noted. Right."
+    }
+  ],
+  "missing": [],
+  "drafting": [
+    "¶1 names only bidders in tenders and auctions (المناقصين أو المزايدين), not in practices, competitions or direct agreements, which the Committee also conducts.",
+    "¶1 vs ¶2: ¶1 forbids having the interest, ¶2 treats it as curable by disclosure and recusal; the relation should be stated (prohibition on acting while interested).",
+    "¶2: no recipient, timing or form of disclosure, and no consequence for non-disclosure or for proceedings already taken; observers and the secretary are not named.",
+    "¶2 uses الرئيس for the Committee chair, though الرئيس is the defined term for the Head."
+  ]
+}

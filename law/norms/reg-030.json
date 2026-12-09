@@ -1,0 +1,74 @@
+{
+  "article": "reg-30",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-30.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "The bidder must comply with the conditions set out in the tender documents.",
+      "quote": "يجب على مقدم العطاء الالتزام بالشروط المبينة في وثائق المناقصة"
+    },
+    {
+      "id": "reg-30.2",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "bidder",
+      "statement": "The bidder may not make any amendment of any kind to the tender documents.",
+      "quote": "ولا يجوز له إجراء أي تعديل في وثائق المناقصة أياً كان نوعه",
+      "note": "Reservations stated under ¶2 (reg-30.5) are not amendments to the documents; the text does not say how the two are told apart."
+    },
+    {
+      "id": "reg-30.3",
+      "at": "¶1",
+      "kind": "penalty",
+      "actor": "bidder",
+      "statement": "Except for framework contracts, a bid is not accepted unless it contains fixed total prices, for the bid or, in divisible tenders, for the items, valid throughout the bid validity period fixed in the tender announcement.",
+      "quote": "لا تقبل العطاءات",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "وفيما عدا العقود الإطارية"},
+        {"quote": "إذا لم تشتمل على أسعار إجمالية ثابتة سارية المفعول، للعطاء أو للبنود في المناقصات القابلة للتجزئة، خلال مدة سريان العطاء المحددة بالإعلان عن المناقصة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-32.2", "quote": "أسعار إجمالية ثابتة"},
+        {"kind": "refers", "target": "reg-25.12", "quote": "مدة سريان العطاء المحددة بالإعلان عن المناقصة"}
+      ],
+      "note": "Non-acceptance is the consequence of a bid without fixed total prices, so kind penalty, actor the bidder penalised. The first condition is negative: the tender is not for a framework contract (فيما عدا has no marker word; it is a carve-out, recorded as a condition). 'For the bid or for the items in divisible tenders' says what the prices must cover; it is part of the breach condition. The validity period is the one stated in the announcement (reg-25.12), by default 90 days (reg-26.1)."
+    },
+    {
+      "id": "reg-30.4",
+      "at": "¶1",
+      "kind": "prohibition",
+      "actor": "bidder",
+      "statement": "The bidder may not withdraw its bid during the bid validity period fixed in the announcement.",
+      "quote": "ولا يجوز لمقدم العطاء الرجوع فيه خلال تلك المدة",
+      "edges": [
+        {"kind": "refers", "target": "reg-25.12", "quote": "خلال تلك المدة"}
+      ],
+      "note": "«تلك المدة» refers back to the bid validity period fixed in the announcement, named earlier in the sentence. The same prohibition is in Law Art. 11 ¶1, which adds the consequence (the bidder is deemed withdrawn); this article states no consequence. The Regulation's text does not cite Law Art. 11."
+    },
+    {
+      "id": "reg-30.5",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "bidder",
+      "statement": "A bidder with any reservations or conditions must state them clearly in the bid, marking them with the word 'reservation'.",
+      "quote": "وجب عليه بيانها في العطاء بشكل واضح، على أن يُدون عليها كلمة «تحفظ»",
+      "conditions": [
+        {"quote": "وإذا كان لمقدم العطاء أية تحفظات أو اشتراطات"}
+      ],
+      "note": "'Clearly' and the marking «تحفظ» are the manner of the duty, not conditions. The text does not say what becomes of a reservation not so marked, nor whether a reserved bid can be excluded; nor how a reservation squares with the duty to comply with the conditions (reg-30.1)."
+    },
+    {
+      "id": "reg-30.6",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "Reservations and conditions stated in a bid are taken into account in its evaluation.",
+      "quote": "ليتم وضعها في الحسبان عند التقييم",
+      "note": "Read from a purpose clause (ليتم): whoever evaluates must take the stated reservations into account. Passive; the Committee is taken as actor, as the body that decides on bids; technical evaluation may be done by others under later articles. The text gives no method (for example, pricing a reservation)."
+    }
+  ]
+}

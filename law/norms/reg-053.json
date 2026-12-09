@@ -1,0 +1,59 @@
+{
+  "article": "reg-53",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-53.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "Where items, works or services are purchased repeatedly, or their quantity or volume cannot be fixed in advance, the Government Body may, after seeking the Department's opinion, contract for them through framework contracts.",
+      "quote": "يجوز للجهة الحكومية، بعد استطلاع رأي الإدارة، التعاقد عليها من خلال العقود الإطارية",
+      "conditions_logic": "any",
+      "conditions": [
+        {"quote": "في حالات الشراء المتكرر للأصناف أو مقاولات الأعمال أو الخدمات"},
+        {"quote": "أو في حالة عدم إمكانية تحديد كمية أو حجم الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة مسبقاً"}
+      ],
+      "steps": [
+        {"kind": "consultation", "by": "department", "quote": "بعد استطلاع رأي الإدارة"}
+      ],
+      "note": "The Department's opinion is sought (استطلاع رأي), not its approval; it does not bind the Government Body."
+    },
+    {
+      "id": "reg-53.2",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Framework contracts must be concluded through a tender, a practice or a direct agreement, under the controls the Department sets.",
+      "quote": "وتُبرم العقود الإطارية من خلال مناقصة أو ممارسة أو اتفاق مباشر",
+      "edges": [
+        {"kind": "refers", "target": "reg-53.4", "quote": "وذلك وفقاً للضوابط التي تحددها الإدارة"}
+      ],
+      "note": "Present-tense command (تُبرم), passive; the Government Body, which contracts under ¶1, is taken as actor. The text does not say whether a practice or direct agreement still needs its own grounds under the Law (Law Art. 2) or is available for framework contracts as such. Auctions, limited tenders and two-stage tenders are not listed."
+    },
+    {
+      "id": "reg-53.3",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "A framework contract must fix the prices of the items, works or services for a specified period of time, under the controls the Department sets.",
+      "quote": "وتتضمن تحديداً لأسعار الأصناف أو مقاولات الأعمال أو الخدمات خلال مدة زمنية معينة",
+      "periods": [
+        {"bound": "unstated", "quote": "خلال مدة زمنية معينة"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-53.4", "quote": "وذلك وفقاً للضوابط التي تحددها الإدارة"}
+      ],
+      "note": "The price period is set by the contract, not by the text: no figure, no unit, no start. Cf. Reg Art. 30, which exempts framework contracts from the fixed total price requirement."
+    },
+    {
+      "id": "reg-53.4",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department sets the controls for concluding framework contracts and fixing their prices.",
+      "quote": "للضوابط التي تحددها الإدارة",
+      "note": "Implied by the reference 'in accordance with the controls specified by the Department' (relative clause, present tense), read as a duty as in reg-81.11. No Minister's approval is required here, unlike the Department's controls in Reg Arts. 55 ¶5 and 81 ¶6."
+    }
+  ]
+}

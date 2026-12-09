@@ -1,0 +1,245 @@
+{
+  "article": "reg-60",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-60.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "Companies are qualified for a limited tender only by the procedures in ¶1.1 to ¶1.4.",
+      "quote": "يكون تأهيل الشركات للتقدم للمناقصة المحدودة، وفقاً للإجراءات التالية",
+      "note": "Chapeau. Actor taken from Reg Art. 59 ¶2 (reg-59.2), which puts the qualification on the Government Body. The procedures are the items of this paragraph (reg-60.2 to reg-60.13); no edge, as for an internal chapeau (cf. reg-25.1)."
+    },
+    {
+      "id": "reg-60.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "A Competent Department that wishes to qualify companies for a tender must submit a request to the Committee.",
+      "quote": "تتقدم الإدارة المختصة إلى اللجنة برغبتها في تأهيل شركات للمناقصة",
+      "steps": [
+        {
+          "kind": "request",
+          "by": "competentDept",
+          "quote": "تتقدم الإدارة المختصة إلى اللجنة برغبتها"
+        }
+      ],
+      "note": "Present-tense command; the qualification starts with the Competent Department's request."
+    },
+    {
+      "id": "reg-60.3",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The request must state the conditions, rules and bases on which the qualification will be carried out.",
+      "quote": "على أن تبين في طلبها الشروط والقواعد والأسس التي تتم بناءً عليها عملية التأهيل",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.2",
+          "quote": "في طلبها"
+        }
+      ]
+    },
+    {
+      "id": "reg-60.4",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "If the Committee approves the request's conditions, rules and bases, the qualification is announced.",
+      "quote": "يتم الإعلان عن التأهيل",
+      "conditions": [
+        {
+          "quote": "فإذا تم إقرارها من قبل اللجنة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "committee",
+          "quote": "إقرارها من قبل اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.3",
+          "quote": "إقرارها"
+        }
+      ],
+      "note": "Passive (يتم الإعلان); the Committee is taken as actor because ¶1.2 gives it the announcement (reg-60.6). The Committee's approval is not required to be reasoned, and nothing says what follows a refusal. إقرارها (feminine) refers to the conditions, rules and bases of reg-60.3; the English 'if adopted' leaves the object open."
+    },
+    {
+      "id": "reg-60.5",
+      "at": "¶1.1",
+      "kind": "power",
+      "actor": "competentDept",
+      "statement": "The qualification documents may be delivered free of charge.",
+      "quote": "ويجوز تسليم وثائق التأهيل دون مقابل مالي",
+      "note": "Impersonal (يجوز تسليم); no one is named. The Competent Department, which runs the qualification and answers enquiries on it (reg-60.9), is taken as actor; by analogy with Reg Art. 8 ¶3, where the Committee waives the price of tender documents on the Competent Department's recommendation, the Committee is a possible reading. No price for qualification documents is fixed anywhere in Arts. 59 to 62."
+    },
+    {
+      "id": "reg-60.6",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee announces on the unified State procurement website that it wishes to qualify companies specialised in the works, items or services required.",
+      "quote": "تتولى اللجنة الإعلان على الموقع الإلكتروني المُوحد لمشتريات الدولة، عن الرغبة في تأهيل الشركات المتخصصة في مقاولات الأعمال أو الأصناف أو الخدمات المطلوبة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.4",
+          "quote": "الإعلان"
+        }
+      ],
+      "note": "Says who makes the announcement of reg-60.4 and where. English 'integrated website' renders المُوحد (unified)."
+    },
+    {
+      "id": "reg-60.7",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must include a detailed description of the tender's subject, the address where the qualification documents can be obtained, the deadline for submitting them and the body to which they are delivered.",
+      "quote": "ويجب أن يتضمن الإعلان وصفاً تفصيلياً لموضوع المناقصة والعنوان الذي يمكن الحصول منه على وثائق التأهيل، وآخر موعد لتقديم تلك الوثائق والجهة التي تُسلم إليها",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "وآخر موعد لتقديم تلك الوثائق"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.6",
+          "quote": "الإعلان"
+        }
+      ],
+      "note": "The deadline is to be fixed in the announcement; the text gives no figure. The listed contents are what the announcement must hold (a manner), not conditions."
+    },
+    {
+      "id": "reg-60.8",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The announcement must allow the companies a suitable period to prepare their qualification documents.",
+      "quote": "مع ضرورة تحديد فترة زمنية مناسبة لإعداد وثائق التأهيل من قبل الشركات",
+      "periods": [
+        {
+          "bound": "unstated",
+          "quote": "فترة زمنية مناسبة"
+        }
+      ],
+      "note": "ضرورة (necessity) is a command without a listed modal. No minimum period is given ('suitable' is left to the Committee), and no start point; it presumably runs from the announcement, but the text does not say."
+    },
+    {
+      "id": "reg-60.9",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must answer every enquiry about the qualification within three working days of the date the enquiry is submitted.",
+      "quote": "وتتولى الإدارة المختصة، الرد على كافة الاستفسارات المتعلقة بالتأهيل",
+      "periods": [
+        {
+          "n": 3,
+          "unit": "workingDays",
+          "bound": "within",
+          "from": "the date the enquiry is submitted",
+          "quote": "خلال ثلاثة أيام عمل من تاريخ تقديم الاستفسار"
+        }
+      ],
+      "note": "No deadline is set for companies to submit enquiries, so an enquiry made close to the submission deadline may be answered after it."
+    },
+    {
+      "id": "reg-60.10",
+      "at": "¶1.2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must notify the Committee of its answers to the enquiries.",
+      "quote": "على أن يتم إخطار اللجنة بذلك",
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "competentDept",
+          "quote": "إخطار اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.9",
+          "quote": "بذلك"
+        }
+      ],
+      "note": "Passive (يتم إخطار); the Competent Department, which gives the answers, is taken as actor. No time is set for the notification. Whether the answers must also go to the other companies is not said."
+    },
+    {
+      "id": "reg-60.11",
+      "at": "¶1.3",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "If the evaluation is by points, the criteria, bases, point weights and minimum pass percentage on which the applicants are finally qualified must be specified.",
+      "quote": "فيجب أن يُراعى تحديد المعايير والأسس ومعامل النقاط ونسبة الحد الأدنى للقبول التي يتم بموجبها التأهيل النهائي للشركات المتقدمة بوثائق التأهيل",
+      "conditions": [
+        {
+          "quote": "إذا كان التقييم على أساس النقاط"
+        }
+      ],
+      "amounts": [
+        {
+          "unit": "percent",
+          "bound": "unstated",
+          "of": "the minimum score for final qualification",
+          "quote": "ونسبة الحد الأدنى للقبول"
+        }
+      ],
+      "note": "Passive (يجب أن يُراعى); the Competent Department, which states the conditions, rules and bases of qualification in its request (reg-60.3), is taken as actor. The text does not say where they are specified (request, announcement or documents) or when; nor whether a non-points evaluation is allowed, and what governs it. No minimum percentage is fixed."
+    },
+    {
+      "id": "reg-60.12",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department must present the final list of qualified companies to the Committee, stating the reasons and justifications for not qualifying any company.",
+      "quote": "تتولى الإدارة المختصة عرض القائمة النهائية للشركات المؤهلة على اللجنة، مع بيان أسباب ومبررات عدم قبول تأهيل بعض الشركات، إن وجدت",
+      "note": "The reasons are a manner of the submission (required only where some companies were not qualified, إن وجدت), not a condition. No approval of the list by the Committee is stated, and no grievance route for a refused company."
+    },
+    {
+      "id": "reg-60.13",
+      "at": "¶1.4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee then takes the steps needed to invite the qualified companies.",
+      "quote": "لتتولى اللجنة اتخاذ الإجراءات اللازمة لتوجيه الدعوة للشركات المؤهلة",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.12",
+          "quote": "للشركات المؤهلة"
+        }
+      ],
+      "note": "The invitation itself is governed by Reg Art. 62 (reg-62), which the text does not cite, so no edge to it."
+    },
+    {
+      "id": "reg-60.14",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In addition to the website announcement, the qualification may be announced by any other means, under the controls the Department sets.",
+      "quote": "ويجوز بالإضافة إلى الإعلان على الموقع الإلكتروني، أن يتم الإعلان بأي وسيلة أخرى",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-60.6",
+          "quote": "بالإضافة إلى الإعلان على الموقع الإلكتروني"
+        },
+        {
+          "kind": "refers",
+          "target": "words",
+          "quote": "وفقاً للضوابط التي تحددها الإدارة"
+        }
+      ],
+      "note": "Impersonal; the Committee, which announces under ¶1.2, is taken as actor. The other means supplement the website and cannot replace it. The Department's controls are not a provision ('words'); setting them is implied, not commanded."
+    }
+  ]
+}

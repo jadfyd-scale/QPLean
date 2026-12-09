@@ -1,0 +1,188 @@
+{
+  "article": "reg-96",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-96.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "To obtain the works, services or supplies they need, the bodies subject to the Law and this Regulation must deal with contractors, suppliers and service providers classified in specialisations and categories according to their financial capacity, technical expertise, competence and track record, subject to ¶1.1 and ¶1.2.",
+      "quote": "على الجهات الخاضعة لأحكام القانون وهذه اللائحة، في سبيل الحصول على ما تحتاج إليه من أعمال المقاولات أو الخدمات أو التوريد، أن تتعامل مع المقاولين والموردين ومقدمي الخدمات المصنفين في تخصصات وفئات مختلفة",
+      "edges": [
+        {
+          "kind": "subjectTo",
+          "target": "reg-96.2",
+          "quote": "وذلك مع مراعاة ما يلي"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "reg-96.4",
+          "quote": "وذلك مع مراعاة ما يلي"
+        }
+      ],
+      "note": "Duty form على … أن. 'According to their financial capacity …' is how classification is graded, not a condition. Suppliers and service providers must be classified too, but Arts. 97 and 99 provide a classification system only for contractors."
+    },
+    {
+      "id": "reg-96.2",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "govBody",
+      "statement": "The tender announcement must state the specialisation and category set for each type of works, supply or services contract, according to the financial limits the Department fixes.",
+      "quote": "أن يتضمن الإعلان عن المناقصة تحديد التخصص والفئة المقررة لكل نوع من أنواع مقاولات الأعمال أو التوريد أو الخدمات",
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-96.3",
+          "quote": "وفقاً للحدود المالية التي تقررها الإدارة"
+        }
+      ],
+      "note": "Item under مع مراعاة; the body issuing the announcement is taken as the actor."
+    },
+    {
+      "id": "reg-96.3",
+      "at": "¶1.1",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department must fix the financial limits by which the category required for each type of contract is set.",
+      "quote": "للحدود المالية التي تقررها الإدارة",
+      "note": "The Department must fix the limits for reg-96.2 to be performable; only their content is left to it, so kind duty (project-wide convention for «التي تقررها/تضعها الإدارة»). Presupposed by the text rather than conferred in a separate sentence."
+    },
+    {
+      "id": "reg-96.4",
+      "at": "¶1.2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "The tender announcement may allow companies of a higher category to take part in tenders of the lower category, but only between two consecutive categories.",
+      "quote": "يجوز أن يتضمن الإعلان عن المناقصة النص على جواز تقدم شركات من فئة أعلى للاشتراك في مناقصات الفئة الأدنى",
+      "conditions": [
+        {
+          "quote": "على أن يتم ذلك بين فئتين متتاليتين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-96.2",
+          "quote": "تقدم شركات من فئة أعلى للاشتراك في مناقصات الفئة الأدنى"
+        }
+      ],
+      "note": "The exception edge is functional: it lets a company outside the category stated under reg-96.2 bid, one category up only."
+    },
+    {
+      "id": "reg-96.5",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "govBody",
+      "statement": "Those bodies may deal with foreign companies not classified in Qatar, provided the company submits a classification certificate or its equivalent issued by its state of incorporation and attested by the Qatari embassy in that state, and according to the controls the Department sets.",
+      "quote": "ويجوز لتلك الجهات أن تتعامل مع الشركات الأجنبية غير المصنفة في الدولة",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "بشرط تقديم شهادة تصنيف أو ما يعادلها صادرة من الدولة التي تأسست فيها الشركة"
+        },
+        {
+          "quote": "ومصدقة من سفارة دولة قطر بدولة التأسيس"
+        },
+        {
+          "quote": "ووفقاً للضوابط التي تضعها الإدارة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-96.1",
+          "quote": "أن تتعامل مع الشركات الأجنبية غير المصنفة في الدولة"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-96.6",
+          "quote": "ووفقاً للضوابط التي تضعها الإدارة"
+        }
+      ],
+      "note": "The exception edge is functional: dealing with companies not classified in Qatar departs from reg-96.1."
+    },
+    {
+      "id": "reg-96.6",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department must set the controls for dealing with foreign companies not classified in Qatar.",
+      "quote": "للضوابط التي تضعها الإدارة",
+      "note": "The controls are the Department's task, not an option, and ¶2 operates according to them; only their content is left to it, so kind duty (project-wide convention). Presupposed by the text (التي تضعها الإدارة)."
+    },
+    {
+      "id": "reg-96.7",
+      "at": "¶3",
+      "kind": "exemption",
+      "actor": {
+        "other": "natural person"
+      },
+      "statement": "Natural persons are exempt from the classification requirement.",
+      "quote": "ويُستثنى من شرط التصنيف الأشخاص الطبيعيون",
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-96.1",
+          "quote": "ويُستثنى من شرط التصنيف"
+        }
+      ],
+      "note": "The Arabic exempts natural persons directly (يُستثنى); the English says they 'may be exempted', which would make it a power."
+    },
+    {
+      "id": "reg-96.8",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "head",
+      "statement": "By decision, the Head may exempt non-Qatari companies from the classification requirement when contracting by direct agreement or practice, and in supply tenders.",
+      "quote": "ويجوز بقرار من الرئيس استثناء الشركات غير القطرية في حالات التعاقد بطريق الاتفاق المباشر أو الممارسة وفي مناقصات التوريد من شرط التصنيف",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "quote": "في حالات التعاقد بطريق الاتفاق المباشر أو الممارسة"
+        },
+        {
+          "quote": "وفي مناقصات التوريد"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "decision",
+          "by": "head",
+          "quote": "بقرار من الرئيس"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-96.1",
+          "quote": "استثناء الشركات غير القطرية"
+        }
+      ],
+      "note": "The decision need not be reasoned and needs no recommendation. Read as also lifting the certificate route of reg-96.5 for those companies, since it exempts from the classification requirement itself; the text does not say. The Committee must be notified (reg-96.9)."
+    },
+    {
+      "id": "reg-96.9",
+      "at": "¶3",
+      "kind": "duty",
+      "actor": "head",
+      "statement": "The Committee must be notified of the Head's decision exempting non-Qatari companies from classification.",
+      "quote": "على أن يتم إخطار اللجنة بهذا القرار",
+      "steps": [
+        {
+          "kind": "notification",
+          "by": "head",
+          "quote": "إخطار اللجنة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-96.8",
+          "quote": "بهذا القرار"
+        }
+      ],
+      "note": "Proviso (على أن) of reg-96.8, passive: the Head, who takes the decision, is taken as the notifier. Notification follows the decision; the text does not make it a condition of the decision's validity and sets no period."
+    }
+  ]
+}

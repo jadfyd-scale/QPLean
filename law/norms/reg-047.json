@@ -1,0 +1,183 @@
+{
+  "article": "reg-47",
+  "encoder": "claude, first pass; fix cycle 1 after second reading",
+  "norms": [
+    {
+      "id": "reg-47.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee must meet sufficiently ahead of the expiry of the bids' validity to make its recommendation on the tender.",
+      "quote": "تجتمع اللجنة قبل انتهاء الموعد المحدد لسريان العطاءات بوقت كاف لإبداء توصيتها بشأن المناقصة",
+      "periods": [
+        {
+          "bound": "unstated",
+          "from": "before the expiry of the bid validity period",
+          "quote": "قبل انتهاء الموعد المحدد لسريان العطاءات بوقت كاف"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-26.1",
+          "quote": "الموعد المحدد لسريان العطاءات"
+        }
+      ],
+      "note": "A present-tense command (تجتمع). 'Sufficient time' has no figure. Reg Art. 29 ¶2 (reg-29.3) separately requires a decision within the first sixty days of validity, a tighter limit than this one."
+    },
+    {
+      "id": "reg-47.2",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee must recommend awarding the tender to the best bid.",
+      "quote": "وتوصي اللجنة بإرساء المناقصة على أفضل عطاء",
+      "note": "A present-tense command (توصي). 'Best' is fixed by reg-47.3 (by default) and reg-47.7 (local-value tenders)."
+    },
+    {
+      "id": "reg-47.3",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "As the default rule, the best bid is the one with the lowest total price, provided it meets all the conditions and conforms to the required technical specifications, the comparison being made after the bases of comparison between the bids have been unified in every technical and financial respect.",
+      "quote": "وتكون الأفضلية، بحسب الأصل، للعطاء الذي قدم أقل سعر إجمالي، إذا كان مستوفياً لجميع الشروط ومطابقاً للمواصفات الفنية المطلوبة، وذلك بعد توحيد أسس المقارنة بين العطاءات من جميع النواحي الفنية والمالية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "إذا كان مستوفياً لجميع الشروط"
+        },
+        {
+          "quote": "ومطابقاً للمواصفات الفنية المطلوبة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-47.2",
+          "quote": "وتكون الأفضلية"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-49.1",
+          "quote": "أقل سعر إجمالي"
+        }
+      ],
+      "note": "'As the default rule' (بحسب الأصل) signals the exceptions in ¶2 (reg-47.4) and ¶5 (reg-47.7). Unifying the bases of comparison is the manner of the comparison, not a condition of the bid, so it is kept in the quote and statement but not as a condition. The total price is the one Reg Art. 49 fixes (form total, lower total on arithmetic error, words over figures)."
+    },
+    {
+      "id": "reg-47.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "By unanimity of the members present and by a reasoned recommendation, the Committee may recommend awarding the tender to the bid immediately higher in price (the next one up from the lowest bid or bids), where the lowest bids are unrealistically low and give no reassurance, or where the bids' quality levels differ and the price difference is small relative to the quality difference.",
+      "quote": "ويجوز للجنة، بإجماع آراء أعضائها الحاضرين، أن توصي بإرساء المناقصة على العطاء الأعلى في السعر مباشرة، بموجب توصية مسببة",
+      "conditions_logic": "any",
+      "conditions": [
+        {
+          "at": "¶2.1",
+          "quote": "إذا كانت أسعار أقل العطاءات منخفضة بصورة غير واقعية ولا تدعو للاطمئنان"
+        },
+        {
+          "at": "¶2.2",
+          "quote": "إذا كانت مستويات الجودة المقدمة من العطاءات متباينة، وكان الفرق بين السعر الأقل والسعر الأعلى ضئيلاً بالقياس إلى فارق الجودة"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "recommendation",
+          "by": "committee",
+          "reasoned": true,
+          "quote": "بموجب توصية مسببة"
+        }
+      ],
+      "votes": [
+        {
+          "what": "decision",
+          "rule": "unanimity",
+          "of": "present",
+          "quote": "بإجماع آراء أعضائها الحاضرين"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-47.3",
+          "quote": "أن توصي بإرساء المناقصة على العطاء الأعلى في السعر مباشرة"
+        }
+      ],
+      "note": "Two cases, either enough (في الحالتين التاليتين). Case ¶2.2 has two limbs that must both hold (quality levels differ, and the price gap is small against the quality gap); it is kept as one condition. مباشرة follows and qualifies الأعلى في السعر: 'the bid immediately higher in price', the next one up (as in الوظيفة الأدنى مباشرة, Law Art. 32). The other reading, 'directly' qualifying the recommendation (award to any higher bid without first exhausting the lower ones), would need توصي مباشرة; second reading preferred the first and the statement follows it. Whether, if the next-higher bid also falls under ¶2.1, the Committee may go further up is not said. 'Small' has no figure. The exception edge is functional: no استثناء word."
+    },
+    {
+      "id": "reg-47.5",
+      "at": "¶3",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "Where the value of the best bid is higher than the estimated value, the Committee may award the tender to that bidder.",
+      "quote": "يجوز للجنة الترسية على صاحبه",
+      "conditions": [
+        {
+          "quote": "وفي الحالات التي تكون فيها قيمة العطاء الأفضل أعلى من القيمة التقديرية"
+        }
+      ],
+      "note": "The Arabic says the Committee may award (الترسية), where ¶1 and ¶2 say it recommends award (توصي بإرساء) and Reg Art. 46 speaks of approval of its award recommendation. No ceiling on the excess over the estimate is set. ¶4 (reg-47.6) applies 'in all cases', so the financial allocation must still be confirmed."
+    },
+    {
+      "id": "reg-47.6",
+      "at": "¶4",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "In every case, before recommending award of the tender, the Committee must make sure that the necessary financial allocations are available.",
+      "quote": "وفي جميع الأحوال، يجب على اللجنة قبل إبداء التوصية بإرساء المناقصة، التأكد من توفر الاعتمادات المالية اللازمة لها",
+      "note": "'Before recommending' is the time of the duty, not a condition. The text does not say from whom the Committee confirms the allocation (the Government Body's finance function) or what follows if it is not available."
+    },
+    {
+      "id": "reg-47.7",
+      "at": "¶5",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "By exception, in tenders where local value applies, award is to the best bid, and the best bid is the one with the lowest financial result after applying the local-value percentage offered by the bidders, provided it meets all the conditions and conforms to the required technical specifications, after the bases of comparison have been unified in every technical and financial respect.",
+      "quote": "تكون الترسية في المناقصات التي تُطبق فيها القيمة المحلية، على أفضل عطاء، وتكون الأفضلية، للعطاء الذي قدم أقل نتيجة مالية بعد حساب نسبة القيمة المحلية المقدمة من المناقصين، إذا كان مستوفياً لجميع لشروط ومطابقاً للمواصفات الفنية المطلوبة، وذلك بعد توحيد أسس المقارنة بين العطاءات من جميع النواحي الفنية والمالية",
+      "conditions_logic": "all",
+      "conditions": [
+        {
+          "quote": "في المناقصات التي تُطبق فيها القيمة المحلية"
+        },
+        {
+          "quote": "إذا كان مستوفياً لجميع لشروط"
+        },
+        {
+          "quote": "ومطابقاً للمواصفات الفنية المطلوبة"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-47.3",
+          "quote": "واستثناءً مما تقدم"
+        },
+        {
+          "kind": "refers",
+          "target": "reg-47.8",
+          "quote": "في المناقصات التي تُطبق فيها القيمة المحلية"
+        }
+      ],
+      "note": "'The foregoing' (مما تقدم) is all of ¶1 to ¶4; the rule it displaces is the lowest-total-price default (reg-47.3), so the edge targets that norm. Whether the higher-price power of ¶2 (reg-47.4) and the over-estimate power of ¶3 (reg-47.5) still apply to local-value tenders is not said. The text does not say how the local-value percentage enters the 'financial result' (the formula). The Arabic has a typo: لجميع لشروط for لجميع الشروط."
+    },
+    {
+      "id": "reg-47.8",
+      "at": "¶5",
+      "kind": "duty",
+      "actor": "department",
+      "statement": "The Department, after the Minister's approval, must specify the tenders to which local value applies and the controls needed for it.",
+      "quote": "على أن تُحدد الإدارة المناقصات والضوابط اللازمة لذلك بعد موافقة الوزير",
+      "steps": [
+        {
+          "kind": "approval",
+          "by": "minister",
+          "quote": "بعد موافقة الوزير"
+        }
+      ],
+      "note": "الإدارة here is the Ministry's procurement department (defined term), not the Competent Department. The English 'specifies the bids' mistranslates المناقصات (the tenders)."
+    }
+  ]
+}

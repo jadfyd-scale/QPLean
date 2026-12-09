@@ -1,0 +1,120 @@
+{
+  "article": "reg-11",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-11.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee is competent for the matters listed in ¶1.1 to ¶1.6 (reg-11.2 to reg-11.7).",
+      "quote": "تختص اللجنة بما يلي",
+      "note": "Carries the stem that confers the competences; each listed competence is its own norm, at its item. Law Art. 9 ¶1 already gives the Committee the competence of ¶1.1, and Law Art. 9 ¶4 leaves 'the other competences' to the Regulation; this article does not say which items are the 'other' ones."
+    },
+    {
+      "id": "reg-11.2",
+      "at": "¶1.1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee conducts tenders, auctions, practices, competitions and direct agreements, in accordance with the Law and this Regulation.",
+      "quote": "إجراء المناقصات والمزايدات والممارسات والمسابقات والاتفاق المباشر",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "وفقاً لأحكام القانون وهذه اللائحة"}
+      ],
+      "note": "Restates Law Art. 9 ¶1 (law-9). The reference is to the Law and the Regulation generally, so it targets 'words'."
+    },
+    {
+      "id": "reg-11.3",
+      "at": "¶1.2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee announces tenders and competitions, and invites the qualified companies in limited tenders, two-stage tenders and practices, in accordance with the Law and this Regulation.",
+      "quote": "الإعلان عن المناقصات والمسابقات وتوجيه الدعوة للشركات المؤهلة للمناقصات المحدودة وعلى مرحلتين والممارسات",
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "وفقاً لأحكام القانون وهذه اللائحة"}
+      ],
+      "note": "The Arabic lists three procedures joined by و: limited tenders, (tenders) in two stages, and practices. The English reads 'limited tenders in two phases', as if one procedure. Following the Arabic."
+    },
+    {
+      "id": "reg-11.4",
+      "at": "¶1.3",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee receives, opens, studies and evaluates bids, as the case may be, and recommends awarding to the best bid, under the controls and procedures of the Law and this Regulation.",
+      "quote": "تلقي وفضّ ودراسة وتقييم العطاءات، بحسب الأحوال، وإبداء التوصية بشأن إرسائها على أفضل عطاء",
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "quote": "وإبداء التوصية بشأن إرسائها على أفضل عطاء"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "words", "quote": "وفقاً للضوابط والإجراءات المنصوص عليها في القانون وهذه اللائحة"}
+      ],
+      "note": "The Committee only recommends the award; approval is the Head's (reg-17.1). The decision rule for its recommendations is in reg-13.27 (majority of members present) and reg-13.28 (unanimity by circulation)."
+    },
+    {
+      "id": "reg-11.5",
+      "at": "¶1.4",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee studies and evaluates requests to amend supply, works and services contracts, and gives directions on them.",
+      "quote": "دراسة وتقييم طلبات تعديل عقود التوريد ومقاولات الأعمال والخدمات والتوجيه بشأنها",
+      "note": "The text does not refer to the variations article (Reg Art. 81, where the Committee recommends and the Head decides). 'التوجيه بشأنها' (giving directions) sits uneasily with reg-81, under which the Committee only recommends."
+    },
+    {
+      "id": "reg-11.6",
+      "at": "¶1.5",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee submits recommendations to the Head on any violations relating to the application of the Law and this Regulation.",
+      "quote": "رفع التوصية إلى الرئيس بشأن أية مخالفات تتعلق بتطبيق أحكام القانون وهذه اللائحة",
+      "steps": [
+        {"kind": "recommendation", "by": "committee", "quote": "رفع التوصية إلى الرئيس"}
+      ],
+      "note": "Framed as a competence (تختص), so a power; the text does not say whether the Committee must report a violation it finds."
+    },
+    {
+      "id": "reg-11.7",
+      "at": "¶1.6",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "The Committee studies contract settlement requests submitted by the Competent Department and gives its opinion on them, unless the request includes a claim for compensation by the contractor.",
+      "quote": "دراسة طلبات تسويات العقود المُقدمة من الإدارة المختصة وإبداء الرأي بشأنها",
+      "steps": [
+        {"kind": "request", "by": "competentDept", "quote": "طلبات تسويات العقود المُقدمة من الإدارة المختصة"}
+      ],
+      "edges": [
+        {"kind": "unless", "target": "words", "quote": "ما لم تتضمن طلب تعويضات من قبل المتعاقد"}
+      ],
+      "note": "The text does not say who deals with a settlement that includes a compensation claim by the contractor. The Committee gives an opinion (إبداء الرأي), not a recommendation."
+    },
+    {
+      "id": "reg-11.8",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "The Competent Department submits contract settlement requests to the Committee only after agreeing with the contractor to end the contract.",
+      "quote": "وتُقدم طلبات تسوية العقود من الإدارة المختصة إلى اللجنة",
+      "conditions": [
+        {"quote": "بعد الاتفاق مع المتعاقد على إنهاء العقد"}
+      ],
+      "steps": [
+        {"kind": "consent", "by": "contractor", "quote": "الاتفاق مع المتعاقد على إنهاء العقد"}
+      ],
+      "edges": [
+        {"kind": "refers", "target": "reg-11.7", "quote": "طلبات تسوية العقود"}
+      ],
+      "note": "Present-tense command (تُقدم), read as a duty. The agreement with the contractor is a precondition of submission, hence both a condition and a consent step."
+    },
+    {
+      "id": "reg-11.9",
+      "at": "¶2",
+      "kind": "duty",
+      "actor": "competentDept",
+      "statement": "A settlement request must be submitted with a document signed by the Government Body and the contractor that sets out each party's final financial and contractual rights and obligations after performance of the contract.",
+      "quote": "وذلك بموجب مستند موقع من الجهة الحكومية والمتعاقد يُقدم للجنة موضحاً فيه حقوق والتزامات كل منهما المالية والتعاقدية النهائية بعد تنفيذ العقد",
+      "edges": [
+        {"kind": "refers", "target": "reg-11.8", "quote": "وذلك"}
+      ],
+      "note": "The document is a required form of the submission, not a condition. The paragraph speaks of agreement 'to end' (إنهاء) the contract, yet the document states rights and obligations 'after performance' (بعد تنفيذ), leaving unclear whether settlement covers early termination or only closing a performed contract."
+    }
+  ]
+}

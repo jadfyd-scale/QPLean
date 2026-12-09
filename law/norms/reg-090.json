@@ -1,0 +1,104 @@
+{
+  "article": "reg-90",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-90.1",
+      "at": "¶1",
+      "kind": "duty",
+      "actor": "committee",
+      "statement": "The Committee awards the auction to the bidder offering the highest price who meets the conditions, provided the price is not less than the basic value.",
+      "quote": "تتولى اللجنة إرساء المزايدة على مقدم أعلى سعر مستوف للشروط",
+      "conditions": [
+        {
+          "quote": "بشرط ألا يقل عن القيمة الأساسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "reg-87.5",
+          "quote": "القيمة الأساسية"
+        }
+      ],
+      "note": "If no compliant price reaches the basic value, Law Art. 29 ¶2.2 lets the Committee cancel the auction and offer it again (see reg-90.4). Law Art. 26 ¶4 fixes sale or lease at the basic value. تتولى read as a duty."
+    },
+    {
+      "id": "reg-90.2",
+      "at": "¶1",
+      "kind": "definition",
+      "actor": "instrument",
+      "statement": "By entering the auction, a bidder is deemed to acknowledge that he has fully inspected the items or real property offered, an inspection that excludes any claim of ignorance.",
+      "quote": "ويعتبر تقدم المزايد للمزايدة إقراراً منه بتمام معاينته للأصناف أو العقارات محل المزايدة، معاينة نافية للجهالة",
+      "note": "A deeming rule: it bars a later claim that the bidder did not know the condition of what he bought or leased. نافية للجهالة (excluding ignorance) is a term of Islamic sale law; the English 'with due diligence' weakens it. The English puts the next paragraph's first sentence (splitting the auction) at the end of ¶1."
+    },
+    {
+      "id": "reg-90.3",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the public interest requires, the Committee may split the auction among more than one bidder, according to the highest prices.",
+      "quote": "ويجوز للجنة تجزئة المزايدة على أكثر من مزايد وفقاً لأعلى الأسعار",
+      "conditions": [
+        {
+          "quote": "إذا اقتضت المصلحة العامة ذلك"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "exception",
+          "target": "reg-90.1",
+          "quote": "تجزئة المزايدة على أكثر من مزايد"
+        }
+      ],
+      "note": "The exception edge is functional: a split departs from award of the whole to the single highest bidder. 'According to the highest prices' is the manner. The text does not say whether each part must also reach its share of the basic value."
+    },
+    {
+      "id": "reg-90.4",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "If the auction is cancelled for any of the reasons in Law Art. 29, the Committee may offer it again after reducing its basic value, as agreed with the Inspection and Valuation Committee.",
+      "quote": "جاز للجنة إعادة طرح المزايدة بعد تخفيض قيمتها الأساسية",
+      "conditions": [
+        {
+          "quote": "وإذا ألغيت المزايدة لأي سبب من الأسباب المنصوص عليها في المادة (29) من القانون"
+        }
+      ],
+      "steps": [
+        {
+          "kind": "approval",
+          "by": {
+            "other": "Inspection and Valuation Committee"
+          },
+          "quote": "وفقاً لما يتم الاتفاق عليه مع لجنة المعاينة والتثمين"
+        }
+      ],
+      "amounts": [
+        {
+          "bound": "unstated",
+          "of": "the reduction of the basic value",
+          "quote": "تخفيض قيمتها الأساسية"
+        }
+      ],
+      "edges": [
+        {
+          "kind": "refers",
+          "target": "law-29.1",
+          "quote": "الأسباب المنصوص عليها في المادة (29) من القانون"
+        },
+        {
+          "kind": "refers",
+          "target": "law-29.2",
+          "quote": "الأسباب المنصوص عليها في المادة (29) من القانون"
+        },
+        {
+          "kind": "exception",
+          "target": "reg-87.5",
+          "quote": "بعد تخفيض قيمتها الأساسية"
+        }
+      ],
+      "note": "The reduction must be agreed with the Inspection and Valuation Committee, recorded as its approval. No floor on the reduction. 'Any of the reasons in Law Art. 29' takes in ¶1 (the Head cancels because the auction is no longer needed at all, استغني عنها نهائياً), where re-offering makes little sense, as well as ¶2 (the Committee cancels and re-offers: a single compliant bid, below the basic value, or the winner withdraws or fails to pay or sign). Law Art. 29 ¶2 already gives the Committee the re-offer; this norm adds the reduced basic value. The text names Art. 29, but its reasons sit in two norms: law-29.1 (Head's cancellation) and law-29.2 (Committee's cancellation grounds); edges point at both."
+    }
+  ]
+}

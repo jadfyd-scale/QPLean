@@ -1,0 +1,39 @@
+{
+  "article": "reg-48",
+  "encoder": "claude, first pass",
+  "norms": [
+    {
+      "id": "reg-48.1",
+      "at": "¶1",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In tenders for the purchase of items, where two or more bids are equal in price, the Committee may divide the required quantities among those bids, without prejudice to the specifications and the dates fixed for delivering the items.",
+      "quote": "يجوز للجنة، إذا تساوت الأسعار بين عطاءين أو أكثر في مناقصات شراء الأصناف، تجزئة الكميات المطلوبة بين هذه العطاءات",
+      "conditions_logic": "all",
+      "conditions": [
+        {"quote": "إذا تساوت الأسعار بين عطاءين أو أكثر"},
+        {"quote": "في مناقصات شراء الأصناف"}
+      ],
+      "amounts": [
+        {"value": 2, "unit": "count", "bound": "atLeast", "of": "bids equal in price", "quote": "عطاءين أو أكثر"}
+      ],
+      "edges": [
+        {"kind": "withoutPrejudice", "target": "words", "quote": "مع عدم الإخلال بالمواصفات والمواعيد المحددة لتوريد الأصناف"}
+      ],
+      "note": "The specifications and delivery dates are those of the tender, not provisions, so the edge targets 'words'. The text does not say the equal bids must be the lowest, nor how quantities are shared; nor does it give any other tie-break."
+    },
+    {
+      "id": "reg-48.2",
+      "at": "¶2",
+      "kind": "power",
+      "actor": "committee",
+      "statement": "In every case, a tender for the purchase or hire of items or the provision of services may be divided and awarded to more than one bidder according to the lowest prices, provided the specifications and the coherence of the tender's components are not prejudiced.",
+      "quote": "يجوز تجزئة مناقصة شراء واستئجار الأصناف وتقديم الخدمات وإرساؤها على أكثر من مناقص بحسب أقل الأسعار",
+      "edges": [
+        {"kind": "subjectTo", "target": "words", "quote": "مع مراعاة"},
+        {"kind": "withoutPrejudice", "target": "words", "quote": "عدم الإخلال بالمواصفات وترابط مواد المناقصة"}
+      ],
+      "note": "Impersonal (يجوز تجزئة); the Committee, which recommends award and holds the power in ¶1, is taken as actor. 'Purchase and hire … and provision' (واو) read as any of these tender types. 'In all cases' (وفي جميع الأحوال) makes the power independent of a price tie, which leaves ¶1 with little work. The doubled override (مع مراعاة عدم الإخلال) states one limit, recorded as two edges to 'words' so both markers are accounted for. 'According to the lowest prices' is read as per item or lot."
+    }
+  ]
+}
