@@ -30,6 +30,9 @@ def addWorkdays (d : Nat) : Nat → Nat
   | 0 => d
   | k + 1 => nextWorkday (addWorkdays d k + 1)
 
+-- Helper lemmas (no rule in their statement or proof) sit in `Lemmas`.
+namespace Lemmas
+
 theorem isWorkday_add7 (d : Nat) : isWorkday (d + 7) = isWorkday d := by
   simp [isWorkday, Nat.add_mod_right]
 
@@ -57,6 +60,9 @@ theorem addWorkdays_mod (d : Nat) (k : Nat) : addWorkdays d k = addWorkdays (d %
   | succ q ih =>
       rw [show d % 7 + 7 * (q + 1) = d % 7 + 7 * q + 7 by omega, addWorkdays_add7, ih]
       omega
+
+end Lemmas
+open Lemmas
 
 /-- How far `k` working days can reach, from the worst day of the week. -/
 def span (k : Nat) : Nat :=
@@ -100,7 +106,7 @@ theorem addWorkdays_le_span (d : Nat) (k : Nat) : addWorkdays d k ≤ d + span k
   omega
 
 /-- The spans the Regulation's periods need (computed, then fixed by the kernel). -/
-theorem span_values :
+theorem Lemmas.span_values :
     span 5 = 7 ∧ span 10 = 14 ∧ span 15 = 21 ∧ span 20 = 28 ∧ span 25 = 35 := by decide
 
 end QP.Semantics

@@ -60,6 +60,7 @@ the figure in force).
 
 namespace QP.Semantics.Partial
 open QP.Semantics
+open Lemmas  -- the helpers of `Answer.lean` and this file
 
 /-- Short names, for printing answers. -/
 def approverName : Approver → String
@@ -100,7 +101,7 @@ def PTender.of (t : Tender) (b : Bidder) : PTender :=
    some t.headWaivedPerf, some b.nationalMicro⟩
 
 def subjects : List Subject := [.consultancy, .technicalResearchMedia, .warrantyMaintenance, .other]
-theorem mem_subjects (s : Subject) : s ∈ subjects := by cases s <;> simp [subjects]
+theorem Lemmas.mem_subjects (s : Subject) : s ∈ subjects := by cases s <;> simp [subjects]
 
 /-- The figures the bonds model compares a tender value with, and 0: one value from each
     stretch. -/
@@ -332,6 +333,8 @@ def variationAsk (p : PVariation) : Answer (Option (List Approver)) := variation
 
 /-! ### Representative amounts suffice -/
 
+namespace Lemmas
+
 /-- A total split back into a stated part and a missing part lands between the snap and the
     true total. -/
 theorem split_bounds (eo ao : Option Nat) (e a s : Nat) (he : eo.all (· == e) = true)
@@ -344,6 +347,8 @@ theorem split_le (eo ao : Option Nat) (s B : Nat) (hs : s ≤ B) :
     eo.getD (s - ao.getD 0) + ao.getD (if eo.isNone then 0 else s - eo.getD 0) ≤
       eo.getD B + ao.getD B := by
   cases eo <;> cases ao <;> simp <;> omega
+
+end Lemmas
 
 /-- The core of `variation_cover`, for one direction: `e` is the earlier total in the order's
     direction, `eo` what `p` states of it. -/

@@ -1,0 +1,62 @@
+# Build the library, run the checks, and make sure the generated declaration map and theorem
+# index match the library. To fix a stale-output failure, run locally:
+#   lake build
+#   lake env lean --run docs/assets/DeclMap.lean > docs/assets/declmap.json
+#   python3 pipeline/theorems.py
+#   python3 docs/assets/declmap.py
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan and the pinned toolchain
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            | sh -s -- -y --default-toolchain "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache .lake
+        uses: actions/cache@v4
+        with:
+          path: .lake
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ hashFiles('QPLean.lean', 'QPLean/**/*.lean') }}
+          restore-keys: |
+            lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+
+      - name: lake build
+        run: lake build
+
+      - name: Check the rule files against the text
+        run: python3 pipeline/check_norms.py
+
+      - name: Regenerate the declaration map
+        run: |
+          cp docs/assets/declmap.json "$RUNNER_TEMP/declmap.committed.json"
+          lake env lean --run docs/assets/DeclMap.lean > docs/assets/declmap.json
+
+      - name: What changed (job summary)
+        run: python3 pipeline/declmap_diff.py "$RUNNER_TEMP/declmap.committed.json" docs/assets/declmap.json | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Every theorem in Semantics/ and Eval/ outside Lemmas rests on the law
+        run: python3 pipeline/theorems.py --check
+
+      - name: Generated files are up to date
+        run: |
+          python3 pipeline/theorems.py
+          if ! git diff --quiet -- docs/assets/declmap.json docs/THEOREMS.md; then
+            git diff --stat -- docs/assets/declmap.json docs/THEOREMS.md
+            echo "::error::docs/assets/declmap.json or docs/THEOREMS.md does not match the library. Regenerate them: lake build; lake env lean --run docs/assets/DeclMap.lean > docs/assets/declmap.json; python3 pipeline/theorems.py; python3 docs/assets/declmap.py. Then commit the results."
+            exit 1
+          fi

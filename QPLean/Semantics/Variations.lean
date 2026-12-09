@@ -76,7 +76,7 @@ def approvalsEN (k : Contract) (hs : List ChangeOrder) (c : ChangeOrder) : Optio
 def needsMinister (k : Contract) (hs : List ChangeOrder) (c : ChangeOrder) : Bool :=
   ((approvals k hs c).map (·.contains .minister)).getD false
 
-theorem upTotal_snoc (hs : List ChangeOrder) (c : ChangeOrder) :
+theorem Lemmas.upTotal_snoc (hs : List ChangeOrder) (c : ChangeOrder) :
     upTotal (hs ++ [c]) = upTotal hs + (if c.up then c.amount else 0) := by
   cases h : c.up <;> simp [upTotal, h]
 
@@ -123,7 +123,7 @@ theorem minister_sticks (k : Contract) (hs : List ChangeOrder) (c : ChangeOrder)
     (hu : c.up = true) (hpast : upTotal hs > ministerAbove) (ha : approvals k hs c ≠ none) :
     needsMinister k hs c = true := by
   rw [ministerAbove_eq] at hpast
-  have ht : upTotal (hs ++ [c]) > 50000000 := by rw [upTotal_snoc]; omega
+  have ht : upTotal (hs ++ [c]) > 50000000 := by rw [Lemmas.upTotal_snoc]; omega
   simp only [needsMinister, approvals, hu, ↓reduceIte, ministerAbove_eq] at ha ⊢
   by_cases hw : k.within (upTotal (hs ++ [c])) = true
   · simp [hw, ht]

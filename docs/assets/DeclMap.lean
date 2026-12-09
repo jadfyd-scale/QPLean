@@ -7,8 +7,8 @@ import Lean
 Loads the built library and writes, for every declaration a reader could name, its module, its
 kind (theorem, def, type) and the QPLean declarations its statement and proof use. Compiler
 leftovers (`match_1`, `_proof_1`, `eq_1`, recursors, constructors, field projections) are folded
-into the declaration they belong to, so an edge means "this mentions that". `figures.py` draws
-the map from the JSON.
+into the declaration they belong to, so an edge means "this mentions that". `declmap.py` draws
+the map from the JSON; `pipeline/theorems.py` lists what each theorem rests on.
 -/
 open Lean
 
@@ -17,7 +17,8 @@ def auxSuffix (s : String) : Bool :=
   s.startsWith "_" || s.startsWith "match_" || s.startsWith "eq_" || s.startsWith "proof_" ||
   ["rec", "recOn", "casesOn", "below", "brecOn", "ibelow", "binductionOn", "noConfusion",
    "noConfusionType", "induct", "inj", "injEq", "sizeOf_spec", "ctorIdx", "toCtorIdx", "eq_def",
-   "unfold", "fun_cases", "mutual_induct", "ofNat", "toNat", "ctorElim", "ctorElimType", "elim"].contains s
+   "unfold", "fun_cases", "mutual_induct", "ofNat", "toNat", "ofNat_ctorIdx", "ctorElim",
+   "ctorElimType", "elim"].contains s
 
 def inLib (env : Environment) (n : Name) : Option Name := do
   let idx ← env.getModuleIdxFor? n
@@ -68,6 +69,9 @@ def main : IO Unit := do
   for (n, s) in uses.toList do
     let some k := kind.get? n | continue
     let some m := inLib env n | continue
-    let deps := s.toList.filter (kind.contains ·) |>.map (jstr ·.toString)
-    out := out.push s!"\{\"name\":{jstr n.toString},\"module\":{jstr m.toString},\"kind\":{jstr k},\"uses\":[{",".intercalate deps}]}"
-  IO.println ("[\n" ++ ",\n".intercalate out.toList ++ "\n]")
+    let deps := ((s.toList.filter (kind.contains ·)).map (·.toString)).toArray.qsort (· < ·)
+      |>.toList.map jstr
+    out := out.push <| Prod.mk n.toString s!"\{\"name\":{jstr n.toString},\"module\":{jstr m.toString},\"kind\":{jstr k},\"uses\":[{",".intercalate deps}]}"
+  -- sorted by name, so two runs on the same library give the same file
+  let lines := (out.qsort (fun a b => a.1 < b.1)).toList.map (·.2)
+  IO.println ("[\n" ++ ",\n".intercalate lines ++ "\n]")

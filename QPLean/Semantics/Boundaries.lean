@@ -161,7 +161,7 @@ theorem perf_bond_foreign_20wd :
 /-- **The working week** (`Calendar`). Not in the Law or the Regulation: the model's
     assumption that the government works Sunday to Thursday. Thursday is a working day,
     Friday and Saturday are not, Sunday is. -/
-theorem working_week :
+theorem Lemmas.working_week :
     isWorkday 4 = true ∧ isWorkday 5 = false ∧ isWorkday 6 = false ∧ isWorkday 7 = true ∧
     nextWorkday 5 = 7 ∧ nextWorkday 6 = 7 ∧ nextWorkday 4 = 4 := by
   decide +kernel
@@ -212,7 +212,7 @@ theorem partial_delay_cap_10pc :
 
 /-- **One hour late is a day late** (reg-80.3, Reg 80 ¶1.1): «عن كل يوم أو جزء من اليوم». No
     delay, no day; 1 to 24 hours, one day; 25 to 48, two; 49, three. -/
-theorem part_of_day_boundaries :
+theorem Lemmas.part_of_day_boundaries :
     daysCharged 0 = 0 ∧ daysCharged 1 = 1 ∧ daysCharged 23 = 1 ∧ daysCharged 24 = 1 ∧
     daysCharged 25 = 2 ∧ daysCharged 47 = 2 ∧ daysCharged 48 = 2 ∧ daysCharged 49 = 3 := by
   decide +kernel
@@ -290,7 +290,7 @@ theorem threshold_250M :
 
 /-- In whole riyals, the least contract value at which the Minister can be needed inside the
     band is QAR 250,000,005. -/
-theorem least_value_minister_in_band (v t : Nat) (hb : 100 * t ≤ 20 * v) (ht : t > 50000000) :
+theorem Lemmas.least_value_minister_in_band (v t : Nat) (hb : 100 * t ≤ 20 * v) (ht : t > 50000000) :
     250000005 ≤ v := by
   omega
 

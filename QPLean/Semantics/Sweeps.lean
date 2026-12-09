@@ -143,7 +143,7 @@ def tkey (t : Tender) : Nat × TFacts := (t.value, t.subject, t.competition, t.h
 /-- 8 values × 4 subjects × 2³ flags = 256 tenders; with the two bidders, 512 patterns. -/
 def tenders : List Tender := bondValues.flatMap fun v => tfacts.map (mk v)
 
-theorem tenders_length : tenders.length = 256 := by decide +kernel
+theorem Lemmas.tenders_length : tenders.length = 256 := by decide +kernel
 
 /-- Everything the bonds model says about one tender. -/
 def bondAnswers (t : Tender) : List Bool :=
@@ -252,7 +252,7 @@ def appliedTo (id : String) : List String := ((applied.find? (·.1 == id)).map (
 
 /-- **Every exception a model applies is in the graph** against the norm it relaxes. -/
 theorem applied_in_graph :
-    applied.filter (fun (d, es) => !es.all (exceptionsOf d).contains) = [] := by decide +kernel
+    applied.filter (fun (d, es) => !es.all (exceptionsTo d).contains) = [] := by decide +kernel
 
 /-- **What the graph has and the models leave out.** law-8bis.1 (no tender bond in a practice or
     direct agreement) and law-14.1 (the Head's SME exemption on a Qatar Development Bank
@@ -264,7 +264,7 @@ theorem applied_in_graph :
     variation during the maintenance period; reg-81.11: change orders the Department lets bodies
     make without the Committee. -/
 theorem not_applied :
-    graphExceptions.filterMap (fun (d, es) =>
+    (watched.map fun d => (d, exceptionsTo d)).filterMap (fun (d, es) =>
       match es.filter (!(appliedTo d).contains ·) with
       | [] => none
       | l => some (d, l)) =
@@ -361,7 +361,7 @@ def okey (c : ChangeOrder) : Nat × Bool := (c.amount, c.up)
 def vkey (p : Contract × List ChangeOrder × ChangeOrder) : (Nat × Bool × Bool × Bool) × List (Nat × Bool) × Nat × Bool :=
   ((p.1.value, p.1.construction, p.1.urgent, p.1.funds), p.2.1.map okey, okey p.2.2)
 
-theorem vpatterns_length : vpatterns.length = 10944 := by decide +kernel
+theorem Lemmas.vpatterns_length : vpatterns.length = 10944 := by decide +kernel
 
 /-- The total that counts for an order: upward or downward, each on its own (reg-81.9). -/
 def dirTotal (hs : List ChangeOrder) (c : ChangeOrder) : Nat :=
@@ -528,7 +528,7 @@ def latestDue (ext : Nat) (foreign : Bool) (bx : Nat) : Nat :=
 /-- **Where the 120-day floor fails.** With no extension the bond is due by day 111 (domestic)
     or 118 (foreign); the 5-day bond extension adds 7; the 10-day validity extension adds 14.
     Above 120 days: the foreign winner given the bond extension (125), and any award after
-    the validity extension (125 to 139). The week repeats (`addWorkdays_add7`), so seven
+    the validity extension (125 to 139). The week repeats (`Lemmas.addWorkdays_add7`), so seven
     deadlines cover every date. -/
 theorem latest_due_table :
     [(0, false, 0), (0, false, 5), (0, true, 0), (0, true, 5),

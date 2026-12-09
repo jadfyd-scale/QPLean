@@ -19,7 +19,7 @@ cases complete a partial one), and the three guarantees, proved once:
 A new model adds its facts to `Fact`, builds a `Completions`, proves `Covers` for its
 questions, and gets the three as corollaries (see `Partial.lean` for bonds and variations).
 The `snap` lemmas help with `Covers` when a fact is an unbounded amount the model only
-compares with a few points.
+compares with a few points. Lemmas that mention no rule sit in the `Lemmas` sub-namespace.
 -/
 
 namespace QP.Semantics.Partial
@@ -98,6 +98,9 @@ def judge {X α : Type} [DecidableEq α] (f : X → α) (cands : List X)
 def gap {X β : Type} (o : Option β) (F : Fact) (vary : X → List X) : List (Fact × (X → List X)) :=
   if o.isNone then [(F, vary)] else []
 
+-- Helper lemmas (no rule in their statement or proof) sit in `Lemmas`.
+namespace Lemmas
+
 theorem judge_known {X α : Type} [DecidableEq α] (f : X → α) (cands : List X)
     (gaps : List (Fact × (X → List X))) (a : α) (h : judge f cands gaps = .known a) :
     ∀ y ∈ cands, f y = a := by
@@ -110,6 +113,9 @@ theorem judge_known {X α : Type} [DecidableEq α] (f : X → α) (cands : List 
       intro y hy
       simpa using (List.all_eq_true.mp hall) y hy
     · cases h
+
+end Lemmas
+open Lemmas
 
 /-! ## Completions: what a model supplies -/
 
@@ -187,6 +193,9 @@ end Completions
 /-! ## Tools for `Covers` -/
 
 def bools : List Bool := [false, true]
+
+namespace Lemmas
+
 theorem mem_bools (b : Bool) : b ∈ bools := by cases b <;> simp [bools]
 
 theorem mem_opts_of_all {β : Type} [BEq β] [LawfulBEq β] (o : Option β) (l : List β) (v : β)
@@ -196,6 +205,8 @@ theorem mem_opts_of_all {β : Type} [BEq β] [LawfulBEq β] (o : Option β) (l :
 theorem getD_mem_opts {β : Type} (o : Option β) (d : β) (l : List β) (h : d ∈ l) :
     o.getD d ∈ opts o l := by
   cases o <;> simp [opts, h]
+
+end Lemmas
 
 /-! ### Representative amounts
 
@@ -207,6 +218,8 @@ point comes out the same (`stretch`). So the points (with 0) stand for every amo
 def snap : List Nat → Nat → Nat
   | [], _ => 0
   | b :: bs, T => if b ≤ T then max b (snap bs T) else snap bs T
+
+namespace Lemmas
 
 theorem snap_le (bs : List Nat) (T : Nat) : snap bs T ≤ T := by
   induction bs with
@@ -248,5 +261,7 @@ theorem snap_mem (bs : List Nat) (T : Nat) (h0 : 0 ∈ bs) : snap bs T ∈ bs :=
 theorem stretch (bs : List Nat) (T T' b : Nat) (h1 : snap bs T ≤ T') (h2 : T' ≤ T) (hb : b ∈ bs) :
     b ≤ T' ↔ b ≤ T :=
   ⟨fun h => Nat.le_trans h h2, fun h => Nat.le_trans (le_snap bs T b hb h) h1⟩
+
+end Lemmas
 
 end QP.Semantics.Partial

@@ -6,9 +6,14 @@
     python3 docs/assets/declmap.py
 
 Every dot is a Lean declaration. Rows are dependency depth, foundations at the top, results at the
-bottom; columns are the parts of the library, in the colours of levels-*.svg. A line is a direct
-use that no longer chain already implies (the transitive reduction), so each rule shows one line,
-to `Norm`, rather than one to every type a Norm contains. The counters report every use.
+bottom; columns are the parts of the library, in the colours of levels-*.svg. In the text-and-rules
+column three blocks stand out: the provisions (sky, the Text level), the rules below them and the
+links between rules below those (teal, the Rules level), each in the order the law reads. A line is
+a direct use that no longer chain already implies (the transitive reduction), so a rule shows a
+line to `Norm` and to the provisions it quotes, rather than one to every type a Norm contains. The
+counters report every use. LAW THEOREMS and RULES BY NAME are counted as in docs/THEOREMS.md
+(pipeline/theorems.py): a law theorem has a generated declaration in its dependencies; a rule is
+read by name when some theorem reaches it other than through the list of all rules or links.
 """
 
 from __future__ import annotations
@@ -21,10 +26,12 @@ import re
 import sys
 from functools import lru_cache
 
-from figures import AMBER, MONO, SLATE, TEAL, THEME, VIOLET, t
+from figures import AMBER, MONO, SKY, SLATE, TEAL, THEME, VIOLET, t
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+from theorems import Library  # noqa: E402
 
 # column: (title, colour, width, module prefixes)
 COLUMNS = [
@@ -34,10 +41,11 @@ COLUMNS = [
      ("QPLean.Semantics.Figures", "QPLean.Semantics.Calendar", "QPLean.Semantics.BondGap",
       "QPLean.Semantics.Bonds", "QPLean.Semantics.Fines", "QPLean.Semantics.Variations")),
     ("CHECKS & ANSWERS", VIOLET, 236,
-     ("QPLean.Semantics.Boundaries", "QPLean.Semantics.Sweeps", "QPLean.Semantics.Partial",
-      "QPLean.Eval.")),
+     ("QPLean.Semantics.Boundaries", "QPLean.Semantics.Sweeps", "QPLean.Semantics.Answer",
+      "QPLean.Semantics.Partial", "QPLean.Semantics.Query", "QPLean.Eval.")),
 ]
 GUTTER, GAP, TOP = 64, 12, 214
+GEN = ("QP.Gen.p_", "QP.Gen.n_", "QP.Gen.e_")  # provisions, rules, links: one declaration each
 
 
 def column_of(module: str) -> int:
@@ -47,10 +55,16 @@ def column_of(module: str) -> int:
     raise SystemExit(f"declmap.py: no column for {module}")
 
 
-def norm_key(name: str):
-    """Rules in the order the law reads: Law before Regulation, then article, then paragraph."""
-    m = re.match(r"QP\.Gen\.n_(law|reg)_(\d+)(\w*?)_(def)?(\d+)$", name)
-    return (0 if m[1] == "law" else 1, int(m[2]), m[3], int(m[5]) + (0 if m[4] else 100)) if m else (2,)
+def law_key(name: str):
+    """Provisions and rules in the order the law reads: the Law (issuance articles first), then the
+    Regulation; then article, *bis*, paragraph, item; definitions after the paragraph they sit in."""
+    m = re.match(r"QP\.Gen\.[pn]_(lawiss|law|regiss|reg)_(\d+)(bis\d*)?_(.+)$", name)
+    if not m:
+        return (9,)
+    doc = ["lawiss", "law", "regiss", "reg"].index(m[1])
+    rest = tuple((1, int(x[3:])) if x.startswith("def") else (0, int(x)) if x.isdigit() else (2, 0)
+                 for x in m[4].split("_"))
+    return (doc, int(m[2]), m[3] or "", rest)
 
 
 def analyse(by):
@@ -74,6 +88,10 @@ def analyse(by):
     return depth, edges
 
 
+def spacing(names):
+    return 4.4 if len(names) >= 200 else 7.5
+
+
 def layout(by, depth):
     D = max(depth(n) for n in by)
     cells = collections.defaultdict(list)
@@ -84,8 +102,19 @@ def layout(by, depth):
         x0.append(x)
         x += c[2] + GAP
 
-    def spacing(names):
-        return 4.4 if len(names) > 200 else 7.5
+    def parts(names):
+        """A block of provisions, rules or links, and the few other declarations of its cell (the
+        list of all rules, say), which go on a line of their own under the block."""
+        big = [n for n in names if n.startswith(GEN)]
+        if len(big) < 200:
+            return names, []
+        return big, [n for n in names if not n.startswith(GEN)]
+
+    def extent(names, width):
+        s = spacing(names)
+        return (-(-len(names) // int(width // s)) - 1) * s
+
+    SEP = 10  # between a block and the line under it
 
     rows, y = [], TOP
     for d in range(D + 1):
@@ -93,34 +122,49 @@ def layout(by, depth):
         for col, c in enumerate(COLUMNS):
             names = cells.get((col, d), [])
             if names:
-                s = spacing(names)
-                per = int(c[2] // s)
-                need = max(need, (-(-len(names) // per) - 1) * s)
+                big, rest = parts(names)
+                need = max(need, extent(big, c[2]) + (SEP + extent(rest, c[2]) if rest else 0))
         h = max(34, need + 24)
         rows.append((y, h))
         y += h
 
     pos = {}
+
+    def place(names, col, top, order):
+        c = COLUMNS[col]
+        if order == "law":
+            names.sort(key=lambda n: (law_key(n), n))
+        else:  # barycentre of what each uses, already placed above
+            def bary(n):
+                xs = [pos[v][0] for v in by[n]["uses"] if v in pos]
+                return (sum(xs) / len(xs) if xs else x0[col] + c[2] / 2, n)
+            names.sort(key=bary)
+        s = spacing(names)
+        per = int(c[2] // s)
+        nrows = -(-len(names) // per)
+        if nrows == 1:
+            for k, n in enumerate(names):
+                pos[n] = (x0[col] + c[2] / 2 - (len(names) - 1) * s / 2 + k * s, top)
+            return
+        # a block of several rows fills column by column, so left to right follows the order
+        ncols = -(-len(names) // nrows)
+        for i, n in enumerate(names):
+            k, r = divmod(i, nrows)
+            pos[n] = (x0[col] + c[2] / 2 - (ncols - 1) * s / 2 + k * s, top + r * s)
+
     for d in range(D + 1):
         ry, rh = rows[d]
         for col, c in enumerate(COLUMNS):
             names = cells.get((col, d), [])
             if not names:
                 continue
-            if any(n.startswith("QP.Gen.n_") for n in names):
-                names.sort(key=lambda n: (norm_key(n), n))
-            else:  # barycentre of what each uses, already placed above
-                def bary(n):
-                    xs = [pos[v][0] for v in by[n]["uses"] if v in pos]
-                    return (sum(xs) / len(xs) if xs else x0[col] + c[2] / 2, n)
-                names.sort(key=bary)
-            s = spacing(names)
-            per = int(c[2] // s)
-            block = (-(-len(names) // per) - 1) * s
-            for i, n in enumerate(names):
-                r, k = divmod(i, per)
-                in_row = min(per, len(names) - r * per)
-                pos[n] = (x0[col] + c[2] / 2 - (in_row - 1) * s / 2 + k * s, ry + rh / 2 - block / 2 + r * s)
+            big, rest = parts(names)
+            h = extent(big, c[2]) + (SEP + extent(rest, c[2]) if rest else 0)
+            top = ry + rh / 2 - h / 2
+            law = any(n.startswith(("QP.Gen.p_", "QP.Gen.n_")) for n in big)
+            place(big, col, top, "law" if law else "bary")
+            if rest:
+                place(rest, col, top + extent(big, c[2]) + SEP, "bary")
     return pos, D, rows, x0, y
 
 
@@ -129,14 +173,32 @@ def source_lines() -> int:
                for p in glob.glob(os.path.join(ROOT, "QPLean", "**", "*.lean"), recursive=True))
 
 
-def declmap(mode: str, by) -> str:
+def counts(by) -> list[tuple[str, str]]:
+    lib = Library(by)
+    ths = lib.theorems()
+    law = [n for n in ths if lib.kind(n) == "law"]
+    named = set().union(*(lib.named_rules(n) for n in law)) if law else set()
+    return [(f"{len(by):,}", "DECLARATIONS"),
+            (f"{len(ths):,}", "THEOREMS"),
+            (f"{len(law):,}", "LAW THEOREMS"),
+            (f"{len(named):,}", "RULES BY NAME"),
+            (f"{sum(len(d['uses']) for d in by.values()):,}", "DEPENDENCIES"),
+            (f"{source_lines():,}", "SOURCE LINES")]
+
+
+def num(v: float) -> str:
+    s = f"{v:.1f}"
+    return s[:-2] if s.endswith(".0") else s
+
+
+def declmap(mode: str, by, counters) -> str:
     th = THEME[mode]
     depth, edges = analyse(by)
     pos, D, rows, x0, bottom = layout(by, depth)
     W, H = 1000, bottom + 10
 
     def ink(n):
-        c = COLUMNS[column_of(by[n]["module"])][1]
+        c = SKY if n.startswith("QP.Gen.p_") else COLUMNS[column_of(by[n]["module"])][1]
         return c[1] if mode == "light" else c[2]
 
     lbl = 'letter-spacing="1"'
@@ -144,15 +206,13 @@ def declmap(mode: str, by) -> str:
            f'aria-label="Lean declaration map of QPLean: {len(by)} declarations by dependency depth">',
            t(0, 22, "Qatar procurement law · a Lean declaration map", 17, th["muted"])]
 
-    counters = [(f"{len(by):,}", "DECLARATIONS"),
-                (f"{sum(d['kind'] == 'theorem' for d in by.values()):,}", "THEOREMS"),
-                (f"{sum(len(d['uses']) for d in by.values()):,}", "DEPENDENCIES"),
-                (f"{source_lines():,}", "SOURCE LINES"), (str(D), "MAX DEPTH")]
-    for i, (num, label) in enumerate(counters):
-        out.append(t(i * 190, 74, num, 30, th["fg"], 600))
-        out.append(t(i * 190, 96, label, 11.5, th["muted"], 400, MONO, lbl))
+    step = W / len(counters)
+    for i, (value, label) in enumerate(counters):
+        out.append(t(round(i * step), 74, value, 30, th["fg"], 600))
+        out.append(t(round(i * step), 96, label, 11.5, th["muted"], 400, MONO, lbl))
 
-    out.append(t(0, 144, "DEPENDENCY DEPTH ↓ · FOUNDATIONS TO RESULTS", 11.5, th["muted"], 400, MONO, lbl))
+    out.append(t(0, 144, f"DEPENDENCY DEPTH ↓ · FOUNDATIONS TO RESULTS · 0 TO {D}", 11.5, th["muted"], 400,
+                 MONO, lbl))
     for col, (title, c, w, _) in enumerate(COLUMNS):
         out.append(t(x0[col] + w / 2, 182, title, 11.5, c[0] if mode == "light" else c[2], 600, MONO,
                      f'text-anchor="middle" {lbl}'))
@@ -162,28 +222,40 @@ def declmap(mode: str, by) -> str:
                    f'stroke-opacity="0.5" stroke-width="1"/>')
         out.append(t(GUTTER - 22, cy + 4, str(d), 11.5, th["muted"], 400, MONO, 'text-anchor="end"'))
 
+    # Lines, grouped by colour and strength. The ~5,000 lines that join provisions, rules and links
+    # are drawn fainter, or they would drown the rest.
     op = 0.14 if mode == "light" else 0.12
-    rule = f' stroke-opacity="{op / 2.5:.3f}"'  # the 789 rules' lines would otherwise drown the rest
-    out.append(f'<g stroke-width=".5" fill="none" stroke-opacity="{op}">')
+    groups = collections.defaultdict(list)
     for a, b in edges:
-        (x1, y1), (x2, y2) = pos[a], pos[b]
-        my = (y1 + y2) / 2
-        out.append(f'<path d="M{x1:.1f} {y1:.1f}C{x1:.1f} {my:.1f} {x2:.1f} {my:.1f} {x2:.1f} {y2:.1f}" '
-                   f'stroke="{ink(a)}"{rule if "QP.Gen.n_" in a + b else ""}/>')
+        faint = a.startswith(GEN) or b.startswith(GEN)
+        groups[(ink(a), faint)].append((a, b))
+    out.append('<g stroke-width=".5" fill="none">')
+    for (colour, faint), es in sorted(groups.items(), key=lambda kv: (not kv[0][1], kv[0][0])):
+        out.append(f'<g stroke="{colour}" stroke-opacity="{op / 4 if faint else op:.3f}">')
+        for a, b in es:
+            (x1, y1), (x2, y2) = pos[a], pos[b]
+            my = num((y1 + y2) / 2)
+            out.append(f'<path d="M{num(x1)} {num(y1)}C{num(x1)} {my} {num(x2)} {my} {num(x2)} {num(y2)}"/>')
+        out.append("</g>")
     out.append("</g>")
-    out.append("<g>")
+    dots = collections.defaultdict(list)
     for n, (x, y) in pos.items():
-        r = 1.7 if by[n]["kind"] == "theorem" else 1.3
-        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{ink(n)}"><title>{n}</title></circle>')
-    out.append("</g></svg>")
+        dots[(ink(n), 1.7 if by[n]["kind"] == "theorem" else 1.3)].append((n, x, y))
+    for (colour, r), ds in sorted(dots.items()):
+        out.append(f'<g fill="{colour}">')
+        for n, x, y in ds:
+            out.append(f'<circle cx="{num(x)}" cy="{num(y)}" r="{r}"><title>{n}</title></circle>')
+        out.append("</g>")
+    out.append("</svg>")
     return "\n".join(out)
 
 
 if __name__ == "__main__":
     with open(os.path.join(HERE, "declmap.json"), encoding="utf-8") as f:
         by = {d["name"]: d for d in json.load(f)}
+    counters = counts(by)
     for mode in THEME:
         path = os.path.join(HERE, f"declmap-{mode}.svg")
         with open(path, "w", encoding="utf-8") as f:
-            f.write(declmap(mode, by) + "\n")
+            f.write(declmap(mode, by, counters) + "\n")
         print(path, f"{os.path.getsize(path) // 1024} KB")
