@@ -222,16 +222,38 @@ def declmap(mode: str, by, counters) -> str:
                    f'stroke-opacity="0.5" stroke-width="1"/>')
         out.append(t(GUTTER - 22, cy + 4, str(d), 11.5, th["muted"], 400, MONO, 'text-anchor="end"'))
 
-    # Lines, grouped by colour and strength. The ~5,000 lines that join provisions, rules and links
-    # are drawn fainter, or they would drown the rest.
+    # Lines, grouped by colour and strength. Every provision, rule and link uses its type and sits in
+    # its list: those ~2,400 identical lines become one line per block. What is left between the
+    # blocks (a rule to the provisions it quotes, a link to its two rules) is drawn faint, and a
+    # model reading one rule by name keeps its own line.
     op = 0.14 if mode == "light" else 0.12
     groups = collections.defaultdict(list)
+    bundles = set()
+    block = lambda n: next((g for g in GEN if n.startswith(g)), None)
     for a, b in edges:
-        faint = a.startswith(GEN) or b.startswith(GEN)
-        groups[(ink(a), faint)].append((a, b))
+        ga, gb = block(a), block(b)
+        other = b if ga and not gb else a if gb and not ga else None
+        if other is not None and (column_of(by[other]["module"]) == 0 or other.startswith("QP.Gen.")):
+            bundles.add((ga or gb, other, ga is None))
+            continue
+        groups[(ink(a), bool(ga or gb))].append((a, b))
+    centre = {}
+    for g in GEN:
+        ps = [xy for n, xy in pos.items() if n.startswith(g)]
+        if ps:
+            centre[g] = (sum(x for x, _ in ps) / len(ps), sum(y for _, y in ps) / len(ps))
+    for g, other, user_is_other in sorted(bundles):
+        key = f"\0{g}"
+        pos[key] = centre[g]
+        groups[("bundle", ink(other) if user_is_other else ink(next(n for n in pos if n.startswith(g))))].append(
+            (other, key) if user_is_other else (key, other))
     out.append('<g stroke-width=".5" fill="none">')
-    for (colour, faint), es in sorted(groups.items(), key=lambda kv: (not kv[0][1], kv[0][0])):
-        out.append(f'<g stroke="{colour}" stroke-opacity="{op / 4 if faint else op:.3f}">')
+    for (colour, faint), es in sorted(groups.items(), key=lambda kv: (kv[0][0] != "bundle", not kv[0][1], str(kv[0][1]))):
+        if colour == "bundle":
+            colour, style = faint, f'stroke-opacity="{op * 2.5:.3f}" stroke-width="1.2"'
+        else:
+            style = f'stroke-opacity="{op / 6 if faint else op:.3f}"'
+        out.append(f'<g stroke="{colour}" {style}>')
         for a, b in es:
             (x1, y1), (x2, y2) = pos[a], pos[b]
             my = num((y1 + y2) / 2)
@@ -240,6 +262,8 @@ def declmap(mode: str, by, counters) -> str:
     out.append("</g>")
     dots = collections.defaultdict(list)
     for n, (x, y) in pos.items():
+        if n.startswith("\0"):  # a block's centre, where its bundled line ends
+            continue
         dots[(ink(n), 1.7 if by[n]["kind"] == "theorem" else 1.3)].append((n, x, y))
     for (colour, r), ds in sorted(dots.items()):
         out.append(f'<g fill="{colour}">')
