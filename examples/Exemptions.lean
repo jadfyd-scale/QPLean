@@ -22,9 +22,9 @@ open QP QP.Gen QP.Semantics
 def at_ (id : String) : Nat := (norms.findIdx? (·.id == id)).getD 0
 
 /-- Every norm that prevails over `id`: an exception to it, or a provision that overrides it.
-    Read from the generated graph (`precedence`, built from each norm's edges). -/
+    Read from the generated graph (`precedence`, built from the links between norms). -/
 def exceptionsTo (id : String) : List String :=
-  (precedence norms).filterMap fun (lo, hi) =>
+  (precedence links).filterMap fun (lo, hi) =>
     if lo == at_ id then (norms[hi]?).map (·.id) else none
 
 def say (id : String) : String :=

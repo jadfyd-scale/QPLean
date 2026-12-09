@@ -204,7 +204,7 @@ def at_ (id : String) : Nat := (norms.findIdx? (·.id == id)).getD 0
 /-- Every norm that prevails over `id` (an exception to it, or a provision overriding it), from
     the generated graph. The same query as `examples/Exemptions.lean`. -/
 def exceptionsTo (id : String) : List String :=
-  (precedence norms).filterMap fun (lo, hi) =>
+  (precedence links).filterMap fun (lo, hi) =>
     if lo == at_ id then (norms[hi]?).map (·.id) else none
 
 /-- The duties the bonds model relaxes, and every norm whose figure a model uses. -/
@@ -328,7 +328,8 @@ theorem duty_twins_unlinked :
 theorem tender_duty_twins :
     n_law_13_1.kind = n_reg_18_1.kind ∧ n_law_13_1.actor = n_reg_18_1.actor ∧
     n_law_13_1.conditions = [] ∧ n_reg_18_1.conditions = [] ∧
-    n_law_13_1.edges.length = 0 ∧ n_reg_18_1.edges.length = 0 := by
+    n_law_13_1.edges.length = 0 ∧ n_reg_18_1.edges.length = 0 ∧
+    (n_law_13_1.links links).length = 0 ∧ (n_reg_18_1.links links).length = 0 := by
   decide +kernel
 
 /-! ## 4 · Variations over every fact pattern -/

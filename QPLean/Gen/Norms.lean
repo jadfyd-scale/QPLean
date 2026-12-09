@@ -13,7 +13,7 @@ open QP
 
     The definitions of Law Art. 1 apply throughout the instrument, unless the context requires otherwise. -/
 def n_law_1_0 : Norm :=
-  { id := "law-1.0", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.0", ix := 0, art := 5, kind := .definition, actor := .instrument,
     statement := "The definitions of Law Art. 1 apply throughout the instrument, unless the context requires otherwise.",
     span := ⟨10, 0, 20⟩,
     conditions := [], logic := .all,
@@ -28,7 +28,7 @@ def n_law_1_0 : Norm :=
 
     Defines the term «الوزارة». -/
 def n_law_1_def1 : Norm :=
-  { id := "law-1.def1", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def1", ix := 1, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الوزارة».",
     span := ⟨11, 0, 3⟩,
     conditions := [], logic := .all,
@@ -43,7 +43,7 @@ def n_law_1_def1 : Norm :=
 
     Defines the term «الوزير». -/
 def n_law_1_def2 : Norm :=
-  { id := "law-1.def2", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def2", ix := 2, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الوزير».",
     span := ⟨12, 0, 3⟩,
     conditions := [], logic := .all,
@@ -58,7 +58,7 @@ def n_law_1_def2 : Norm :=
 
     Defines the term «الإدارة». -/
 def n_law_1_def3 : Norm :=
-  { id := "law-1.def3", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def3", ix := 3, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الإدارة».",
     span := ⟨13, 0, 7⟩,
     conditions := [], logic := .all,
@@ -73,7 +73,7 @@ def n_law_1_def3 : Norm :=
 
     Defines the term «الجهة الحكومية». -/
 def n_law_1_def4 : Norm :=
-  { id := "law-1.def4", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def4", ix := 4, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الجهة الحكومية».",
     span := ⟨14, 0, 14⟩,
     conditions := [], logic := .all,
@@ -88,7 +88,7 @@ def n_law_1_def4 : Norm :=
 
     Defines the term «الرئيس». -/
 def n_law_1_def5 : Norm :=
-  { id := "law-1.def5", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def5", ix := 5, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الرئيس».",
     span := ⟨15, 0, 15⟩,
     conditions := [], logic := .all,
@@ -103,7 +103,7 @@ def n_law_1_def5 : Norm :=
 
     Defines the term «اللجنة». -/
 def n_law_1_def6 : Norm :=
-  { id := "law-1.def6", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def6", ix := 6, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «اللجنة».",
     span := ⟨16, 0, 12⟩,
     conditions := [], logic := .all,
@@ -118,7 +118,7 @@ def n_law_1_def6 : Norm :=
 
     Defines the term «الإدارة المختصة». -/
 def n_law_1_def7 : Norm :=
-  { id := "law-1.def7", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def7", ix := 7, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الإدارة المختصة».",
     span := ⟨17, 0, 7⟩,
     conditions := [], logic := .all,
@@ -133,7 +133,7 @@ def n_law_1_def7 : Norm :=
 
     Defines the term «الأصناف». -/
 def n_law_1_def8 : Norm :=
-  { id := "law-1.def8", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def8", ix := 8, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الأصناف».",
     span := ⟨18, 0, 14⟩,
     conditions := [], logic := .all,
@@ -148,7 +148,7 @@ def n_law_1_def8 : Norm :=
 
     Defines the term «مقاولات الأعمال». -/
 def n_law_1_def9 : Norm :=
-  { id := "law-1.def9", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def9", ix := 9, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «مقاولات الأعمال».",
     span := ⟨19, 0, 16⟩,
     conditions := [], logic := .all,
@@ -163,7 +163,7 @@ def n_law_1_def9 : Norm :=
 
     Defines the term «الخدمات». -/
 def n_law_1_def10 : Norm :=
-  { id := "law-1.def10", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def10", ix := 10, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الخدمات».",
     span := ⟨20, 0, 16⟩,
     conditions := [], logic := .all,
@@ -178,7 +178,7 @@ def n_law_1_def10 : Norm :=
 
     Defines the term «القيمة مقابل الثمن». -/
 def n_law_1_def11 : Norm :=
-  { id := "law-1.def11", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def11", ix := 11, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «القيمة مقابل الثمن».",
     span := ⟨21, 0, 24⟩,
     conditions := [], logic := .all,
@@ -193,7 +193,7 @@ def n_law_1_def11 : Norm :=
 
     Defines the term «الحالة الطارئة». -/
 def n_law_1_def12 : Norm :=
-  { id := "law-1.def12", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def12", ix := 12, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الحالة الطارئة».",
     span := ⟨22, 0, 45⟩,
     conditions := [], logic := .all,
@@ -208,7 +208,7 @@ def n_law_1_def12 : Norm :=
 
     Defines the term «الحالة العاجلة». -/
 def n_law_1_def13 : Norm :=
-  { id := "law-1.def13", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def13", ix := 13, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «الحالة العاجلة».",
     span := ⟨23, 0, 26⟩,
     conditions := [], logic := .all,
@@ -223,7 +223,7 @@ def n_law_1_def13 : Norm :=
 
     Defines the term «اللائحة». -/
 def n_law_1_def14 : Norm :=
-  { id := "law-1.def14", art := 5, kind := .definition, actor := .instrument,
+  { id := "law-1.def14", ix := 14, art := 5, kind := .definition, actor := .instrument,
     statement := "Defines the term «اللائحة».",
     span := ⟨24, 0, 5⟩,
     conditions := [], logic := .all,
@@ -238,7 +238,7 @@ def n_law_1_def14 : Norm :=
 
     The definitions of Reg Art. 1 apply throughout the instrument, unless the context requires otherwise. -/
 def n_reg_1_0 : Norm :=
-  { id := "reg-1.0", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.0", ix := 15, art := 51, kind := .definition, actor := .instrument,
     statement := "The definitions of Reg Art. 1 apply throughout the instrument, unless the context requires otherwise.",
     span := ⟨153, 0, 20⟩,
     conditions := [], logic := .all,
@@ -253,7 +253,7 @@ def n_reg_1_0 : Norm :=
 
     Defines the term «الوزارة». -/
 def n_reg_1_def1 : Norm :=
-  { id := "reg-1.def1", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def1", ix := 16, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الوزارة».",
     span := ⟨154, 0, 3⟩,
     conditions := [], logic := .all,
@@ -268,7 +268,7 @@ def n_reg_1_def1 : Norm :=
 
     Defines the term «الوزير». -/
 def n_reg_1_def2 : Norm :=
-  { id := "reg-1.def2", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def2", ix := 17, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الوزير».",
     span := ⟨155, 0, 3⟩,
     conditions := [], logic := .all,
@@ -283,7 +283,7 @@ def n_reg_1_def2 : Norm :=
 
     Defines the term «القانون». -/
 def n_reg_1_def3 : Norm :=
-  { id := "reg-1.def3", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def3", ix := 18, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «القانون».",
     span := ⟨156, 0, 11⟩,
     conditions := [], logic := .all,
@@ -298,7 +298,7 @@ def n_reg_1_def3 : Norm :=
 
     Defines the term «الإدارة». -/
 def n_reg_1_def4 : Norm :=
-  { id := "reg-1.def4", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def4", ix := 19, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الإدارة».",
     span := ⟨157, 0, 7⟩,
     conditions := [], logic := .all,
@@ -313,7 +313,7 @@ def n_reg_1_def4 : Norm :=
 
     Defines the term «الجهة الحكومية». -/
 def n_reg_1_def5 : Norm :=
-  { id := "reg-1.def5", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def5", ix := 20, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الجهة الحكومية».",
     span := ⟨158, 0, 14⟩,
     conditions := [], logic := .all,
@@ -328,7 +328,7 @@ def n_reg_1_def5 : Norm :=
 
     Defines the term «الرئيس». -/
 def n_reg_1_def6 : Norm :=
-  { id := "reg-1.def6", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def6", ix := 21, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الرئيس».",
     span := ⟨159, 0, 15⟩,
     conditions := [], logic := .all,
@@ -343,7 +343,7 @@ def n_reg_1_def6 : Norm :=
 
     Defines the term «اللجنة». -/
 def n_reg_1_def7 : Norm :=
-  { id := "reg-1.def7", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def7", ix := 22, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «اللجنة».",
     span := ⟨160, 0, 10⟩,
     conditions := [], logic := .all,
@@ -358,7 +358,7 @@ def n_reg_1_def7 : Norm :=
 
     Defines the term «الإدارة المختصة». -/
 def n_reg_1_def8 : Norm :=
-  { id := "reg-1.def8", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def8", ix := 23, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الإدارة المختصة».",
     span := ⟨161, 0, 10⟩,
     conditions := [], logic := .all,
@@ -373,7 +373,7 @@ def n_reg_1_def8 : Norm :=
 
     Defines the term «الإدارة الطالبة». -/
 def n_reg_1_def9 : Norm :=
-  { id := "reg-1.def9", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def9", ix := 24, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الإدارة الطالبة».",
     span := ⟨162, 0, 23⟩,
     conditions := [], logic := .all,
@@ -388,7 +388,7 @@ def n_reg_1_def9 : Norm :=
 
     Defines the term «الأصناف». -/
 def n_reg_1_def10 : Norm :=
-  { id := "reg-1.def10", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def10", ix := 25, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الأصناف».",
     span := ⟨163, 0, 14⟩,
     conditions := [], logic := .all,
@@ -403,7 +403,7 @@ def n_reg_1_def10 : Norm :=
 
     Defines the term «مقاولات الأعمال». -/
 def n_reg_1_def11 : Norm :=
-  { id := "reg-1.def11", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def11", ix := 26, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «مقاولات الأعمال».",
     span := ⟨164, 0, 16⟩,
     conditions := [], logic := .all,
@@ -418,7 +418,7 @@ def n_reg_1_def11 : Norm :=
 
     Defines the term «الخدمات». -/
 def n_reg_1_def12 : Norm :=
-  { id := "reg-1.def12", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def12", ix := 27, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «الخدمات».",
     span := ⟨165, 0, 16⟩,
     conditions := [], logic := .all,
@@ -433,7 +433,7 @@ def n_reg_1_def12 : Norm :=
 
     Defines the term «العقد الإطاري». -/
 def n_reg_1_def13 : Norm :=
-  { id := "reg-1.def13", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def13", ix := 28, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «العقد الإطاري».",
     span := ⟨166, 0, 29⟩,
     conditions := [], logic := .all,
@@ -448,7 +448,7 @@ def n_reg_1_def13 : Norm :=
 
     Defines the term «البنك المعتمد». -/
 def n_reg_1_def14 : Norm :=
-  { id := "reg-1.def14", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def14", ix := 29, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «البنك المعتمد».",
     span := ⟨167, 0, 27⟩,
     conditions := [], logic := .all,
@@ -463,7 +463,7 @@ def n_reg_1_def14 : Norm :=
 
     Defines the term «شركة التأمين المعتمدة». -/
 def n_reg_1_def15 : Norm :=
-  { id := "reg-1.def15", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def15", ix := 30, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «شركة التأمين المعتمدة».",
     span := ⟨168, 0, 28⟩,
     conditions := [], logic := .all,
@@ -478,7 +478,7 @@ def n_reg_1_def15 : Norm :=
 
     Defines the term «القيمة المحلية». -/
 def n_reg_1_def16 : Norm :=
-  { id := "reg-1.def16", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def16", ix := 31, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «القيمة المحلية».",
     span := ⟨169, 0, 51⟩,
     conditions := [], logic := .all,
@@ -493,7 +493,7 @@ def n_reg_1_def16 : Norm :=
 
     Defines the term «تسوية العقود». -/
 def n_reg_1_def17 : Norm :=
-  { id := "reg-1.def17", art := 51, kind := .definition, actor := .instrument,
+  { id := "reg-1.def17", ix := 32, art := 51, kind := .definition, actor := .instrument,
     statement := "Defines the term «تسوية العقود».",
     span := ⟨170, 0, 21⟩,
     conditions := [], logic := .all,
@@ -510,7 +510,7 @@ def n_reg_1_def17 : Norm :=
 
     Note: The general rule. Present-tense command (يكون التعاقد), no named actor; the Government Body, which contracts, is taken as actor. -/
 def n_law_2_1 : Norm :=
-  { id := "law-2.1", art := 6, kind := .duty, actor := .govBody,
+  { id := "law-2.1", ix := 33, art := 6, kind := .duty, actor := .govBody,
     statement := "Contracts for the purchase of items, construction works or services must be concluded by public tender.",
     span := ⟨25, 0, 14⟩,
     conditions := [], logic := .all,
@@ -527,14 +527,14 @@ def n_law_2_1 : Norm :=
 
     Note: The five items are the methods the Head may choose between, not conditions of the power, so they are encoded as edges to the norms that fix each method's cases (law-4.1 to law-8.1, encoded as gates on this power). Reg Arts. 56, 59, 63, 65 and 66 each repeat the Head's decision on a reasoned Committee recommendation. -/
 def n_law_2_2 : Norm :=
-  { id := "law-2.2", art := 6, kind := .power, actor := .head,
+  { id := "law-2.2", ix := 34, art := 6, kind := .power, actor := .head,
     statement := "As an exception to public tender, the Head may decide, on a reasoned recommendation of the Committee, to contract by one of: two-stage tender, limited tender, practice, competition or direct agreement.",
     span := ⟨25, 17, 14⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := true, span := ⟨25, 21, 6⟩ } /- «بناءً على توصية مسببة من اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨25, 18, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 33, span := ⟨25, 14, 3⟩ } /- «واستثناءً من ذلك،» -/, { kind := .refers, target := .norm 42, span := ⟨26, 0, 3⟩ } /- «المناقصة على مرحلتين.» -/, { kind := .refers, target := .norm 43, span := ⟨27, 0, 2⟩ } /- «المناقصة المحدودة.» -/, { kind := .refers, target := .norm 47, span := ⟨28, 0, 1⟩ } /- «الممارسة.» -/, { kind := .refers, target := .norm 49, span := ⟨29, 0, 1⟩ } /- «المسابقة.» -/, { kind := .refers, target := .norm 53, span := ⟨30, 0, 2⟩ } /- «الاتفاق المباشر.» -/] }
+    edges := [] }
 
 /-- **law-2.3** · Law Art. 2 ¶2 · prohibition · claude, first pass
 
@@ -544,14 +544,14 @@ def n_law_2_2 : Norm :=
 
     Note: Impersonal; the Head, who chooses the contracting method under ¶1, is taken as actor. Functional exception: it removes practice and direct agreement from the Head's choice once both events have happened (no استثناء word). Conversion into a two-stage or limited tender is not barred, nor is conversion after announcement but before any bid. The English 'shall not be converted' loses the modal لا يجوز. -/
 def n_law_2_3 : Norm :=
-  { id := "law-2.3", art := 6, kind := .prohibition, actor := .head,
+  { id := "law-2.3", ix := 35, art := 6, kind := .prohibition, actor := .head,
     statement := "Once a tender has been announced and bids have been submitted, it may not be converted into a practice or a direct agreement.",
     span := ⟨31, 0, 14⟩,
     conditions := [⟨31, 2, 4⟩ /- «بعد الإعلان عن المناقصة» -/, ⟨31, 6, 2⟩ /- «والتقدم بالعطاءات،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 34, span := ⟨31, 8, 6⟩ } /- «تحويلها إلى ممارسة أو اتفاق مباشر.» -/] }
+    edges := [] }
 
 /-- **law-2.4** · Law Art. 2 ¶3 · scope · claude, first pass
 
@@ -561,7 +561,7 @@ def n_law_2_3 : Norm :=
 
     Note: فيما لم يرد works as ما لم: a special provision for a method displaces the public-tender rule. It names no provision, so the unless edge targets 'words'; law-7.4 and law-8bis.1 (the bond disapplications) are such special provisions. 'The provisions governing public tender' are a body of rules (Law Art. 3 and Reg Arts. 24 to 55, among others), not one provision. -/
 def n_law_2_4 : Norm :=
-  { id := "law-2.4", art := 6, kind := .scope, actor := .instrument,
+  { id := "law-2.4", ix := 36, art := 6, kind := .scope, actor := .instrument,
     statement := "All provisions governing public tender apply to two-stage tender, limited tender, practice, competition and direct agreement, save where a special provision governs the method in question.",
     span := ⟨32, 0, 11⟩,
     conditions := [], logic := .all,
@@ -578,7 +578,7 @@ def n_law_2_4 : Norm :=
 
     Note: Passive (يتم التعاقد); the Government Body, which contracts, is taken as actor. The target is the Law and the Regulation as wholes, so 'words'. -/
 def n_law_2_5 : Norm :=
-  { id := "law-2.5", art := 6, kind := .duty, actor := .govBody,
+  { id := "law-2.5", ix := 37, art := 6, kind := .duty, actor := .govBody,
     statement := "In all cases, contracting must follow the controls and procedures set out in the Law and the Regulation.",
     span := ⟨32, 24, 14⟩,
     conditions := [], logic := .all,
@@ -595,14 +595,14 @@ def n_law_2_5 : Norm :=
 
     Note: Functional exception to the Law's scope (lawiss-2.1); استثناء here is a verbal noun followed by its object, not the override phrase استثناءً من. The English 'chairman of the Council of Ministers' is the Prime Minister. The exemption is case by case (أحد الأعمال), unlike the entity-level exclusions of lawiss-2.5, and is by the Prime Minister's approval, not a Council decision. The text sets no criteria for it. -/
 def n_law_2_6 : Norm :=
-  { id := "law-2.6", art := 6, kind := .power, actor := .primeMinister,
+  { id := "law-2.6", ix := 38, art := 6, kind := .power, actor := .primeMinister,
     statement := "With the approval of the Prime Minister, on the proposal of the Minister, a particular work or service, or the supply of a particular item, may be exempted from the Law.",
     span := ⟨33, 0, 23⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .minister, reasoned := false, span := ⟨33, 5, 4⟩ } /- «بناءً على اقتراح الوزير،» -/, { kind := .approval, by_ := .primeMinister, reasoned := false, span := ⟨33, 1, 4⟩ } /- «بموافقة رئيس مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 179, span := ⟨33, 9, 14⟩ } /- «استثناء أحد الأعمال أو الخدمات أو توريد أحد الأصناف من الخضوع لأحكام هذا القانون.» -/] }
+    edges := [] }
 
 /-- **law-3.1** · Law Art. 3 ¶1 · definition · claude, first pass
 
@@ -612,7 +612,7 @@ def n_law_2_6 : Norm :=
 
     Note: The purpose (بهدف الوصول إلى المناقص الذي يتقدم بأفضل عطاء) is part of the definition, not a condition. 'Best bid' is not defined here; Law Art. 1 defines value for money, and award rules elsewhere (Reg Art. 47) give it content. -/
 def n_law_3_1 : Norm :=
-  { id := "law-3.1", art := 7, kind := .definition, actor := .instrument,
+  { id := "law-3.1", ix := 39, art := 7, kind := .definition, actor := .instrument,
     statement := "A public tender is the set of procedures, announced under the conditions set out in the Law and the Regulation, aimed at reaching the bidder who submits the best bid.",
     span := ⟨34, 0, 22⟩,
     conditions := [], logic := .all,
@@ -629,14 +629,14 @@ def n_law_3_1 : Norm :=
 
     Note: A statement of governing principles, read as a duty to conduct public tenders in conformity with them. The text names no actor; the Government Body, which runs the tender through its Committee, is taken. Value for money is defined in Law Art. 1 as a balancing the Committee conducts. Through law-2.4 the principles extend to the other contracting methods, absent a special provision. -/
 def n_law_3_2 : Norm :=
-  { id := "law-3.2", art := 7, kind := .duty, actor := .govBody,
+  { id := "law-3.2", ix := 40, art := 7, kind := .duty, actor := .govBody,
     statement := "A public tender is governed by the principles of justice, openness, equality, equal opportunity, free competition, transparency and value for money.",
     span := ⟨35, 0, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 11, span := ⟨35, 12, 3⟩ } /- «والقيمة مقابل الثمن.» -/] }
+    edges := [] }
 
 /-- **law-3.3** · Law Art. 3 ¶3 · duty · claude, first pass
 
@@ -646,14 +646,14 @@ def n_law_3_2 : Norm :=
 
     Note: No actor named; the Committee is taken from Reg Art. 24 ¶1 (reg-24.1), which gives it the announcement of public tenders. The text names only the Regulation; its controls on the announcement are reg-24.1 (where and how) and reg-25.1 (contents), so the edge points at both. -/
 def n_law_3_3 : Norm :=
-  { id := "law-3.3", art := 7, kind := .duty, actor := .committee,
+  { id := "law-3.3", ix := 41, art := 7, kind := .duty, actor := .committee,
     statement := "A public tender must be announced in accordance with the controls and procedures set by the Regulation.",
     span := ⟨36, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 336, span := ⟨36, 5, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تُحددها اللائحة.» -/, { kind := .refers, target := .norm 338, span := ⟨36, 5, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تُحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-4.1** · Law Art. 4 ¶1 · gate · claude, first pass
 
@@ -663,14 +663,14 @@ def n_law_3_3 : Norm :=
 
     Note: Read with law-2.2: the Head may choose two-stage tender (law-2 ¶1.1), and this article fixes the case in which that choice is open, so it is a gate on law-2.2 for this method rather than a free-standing duty (the literal يكون التعاقد could be read as a duty to use two-stage tender whenever the case holds). The purpose (من أجل الحصول على أكثر الحلول تلبية لاحتياجات الجهة الحكومية) is the reason for the method, not a further condition. The Regulation's procedure is Reg Arts. 56 to 58. The Regulation's edge points at reg-56.1, where the Regulation restates the Head's decision on a reasoned Committee recommendation; the procedure itself runs through reg-56.2 to reg-58.3, which no single norm covers. -/
 def n_law_4_1 : Norm :=
-  { id := "law-4.1", art := 8, kind := .gate, actor := .head,
+  { id := "law-4.1", ix := 42, art := 8, kind := .gate, actor := .head,
     statement := "The Head may choose two-stage tender under law-2.2 only where the Government Body cannot prepare detailed technical specifications for the items, construction works or services; the method aims at the solutions that best meet the Government Body's needs and follows the Regulation's controls and procedures.",
     span := ⟨37, 0, 6⟩,
     conditions := [⟨37, 6, 19⟩ /- «في الحالات التي يتعذر فيها على الجهة الحكومية القيام بإعداد مواصفات فنية مفصلة للأصناف أو مقاولات الأعمال أو الخدمات،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 34, span := ⟨37, 0, 6⟩ } /- «يكون التعاقد بطريق المناقصة على مرحلتين» -/, { kind := .refers, target := .norm 518, span := ⟨37, 35, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-5.1** · Law Art. 5 ¶1 · gate · claude, first pass
 
@@ -680,14 +680,14 @@ def n_law_4_1 : Norm :=
 
     Note: Gate on law-2.2 for limited tender (see law-4.1). Only the nature of the case fixes when the method is open; the listing or prequalification and the competence and reputation requirements qualify the invitees (فيهم) and are encoded in law-5.4 (second reading). معينين بذواتهم (specific, identified individually) qualifies the whole list of participants; the English renders it as 'self-designated technicians', which is wrong. Reg Art. 59 ¶1 narrows the class to those classified with the Department (من المصنفين بالإدارة) and to a limited number, and drops the prequalified alternative from ¶1, treating qualification in its ¶2. -/
 def n_law_5_1 : Norm :=
-  { id := "law-5.1", art := 9, kind := .gate, actor := .head,
+  { id := "law-5.1", ix := 43, art := 9, kind := .gate, actor := .head,
     statement := "The Head may choose limited tender under law-2.2 only where the nature of the case requires participation to be restricted to particular, individually identified suppliers, contractors, service providers, consultants or technicians. Who may then be invited is fixed by law-5.4.",
     span := ⟨38, 0, 5⟩,
     conditions := [⟨38, 5, 21⟩ /- «في الحالات التي تتطلب طبيعتها قصر الاشتراك فيها على موردين أو مقاولين أو مقدمي خدمات أو استشاريين أو فنيين معينين بذواتهم،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 34, span := ⟨38, 0, 5⟩ } /- «يكون التعاقد بطريق المناقصة المحدودة» -/] }
+    edges := [] }
 
 /-- **law-5.2** · Law Art. 5 ¶1 · power · claude, first pass
 
@@ -697,7 +697,7 @@ def n_law_5_1 : Norm :=
 
     Note: Implied by the relative clause in ¶1 rather than stated as a command. Read as a power: the Government Body may instead rely on prequalification, so it need not keep lists. Reg Art. 59 ¶2 makes qualification a duty where no lists exist. -/
 def n_law_5_2 : Norm :=
-  { id := "law-5.2", art := 9, kind := .power, actor := .govBody,
+  { id := "law-5.2", ix := 44, art := 9, kind := .power, actor := .govBody,
     statement := "The Government Body may draw up lists of suppliers, contractors, service providers, consultants and technicians for limited tenders, which the Committee approves.",
     span := ⟨38, 29, 9⟩,
     conditions := [], logic := .all,
@@ -714,14 +714,14 @@ def n_law_5_2 : Norm :=
 
     Note: A delegation to the Regulation. Its author, the Council of Ministers (lawiss-3.1), is taken as actor. The qualification referred to (المشار إليه) is the prequalification limb of law-5.4. The Regulation's qualification rules are reg-60.1 (procedure) and reg-61.1 (documents); the invitation is reg-62.1. -/
 def n_law_5_3 : Norm :=
-  { id := "law-5.3", art := 9, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-5.3", ix := 45, art := 9, kind := .duty, actor := .councilOfMinisters,
     statement := "The Regulation must set the rules and controls for the prequalification referred to in ¶1, and the procedures and rules for inviting participation in a limited tender.",
     span := ⟨39, 0, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 46, span := ⟨39, 4, 3⟩ } /- «التأهيل المشار إليه،» -/, { kind := .refers, target := .norm 533, span := ⟨39, 2, 3⟩ } /- «قواعد وضوابط التأهيل» -/, { kind := .refers, target := .norm 547, span := ⟨39, 2, 3⟩ } /- «قواعد وضوابط التأهيل» -/, { kind := .refers, target := .norm 554, span := ⟨39, 7, 8⟩ } /- «وإجراءات وأحكام توجيه الدعوة للاشتراك في المناقصة المحدودة.» -/] }
+    edges := [] }
 
 /-- **law-5.4** · Law Art. 5 ¶1 · duty · claude, first pass
 
@@ -731,14 +731,14 @@ def n_law_5_3 : Norm :=
 
     Note: Added after the second reading: the who-may-be-invited rule of ¶1. Actor the Committee, which invites under Reg Art. 62 (reg-62.1). The first condition is itself a disjunction (listed OR prequalified) and is quoted whole, because conditions_logic is flat and cannot express (A or B) and C; the second (competence and good reputation, all three) must hold in addition. The operative quote overlaps law-5.1's condition: the same words fix both the case and the restricted class. -/
 def n_law_5_4 : Norm :=
-  { id := "law-5.4", art := 9, kind := .duty, actor := .committee,
+  { id := "law-5.4", ix := 46, art := 9, kind := .duty, actor := .committee,
     statement := "Participation in a limited tender may be restricted only to suppliers, contractors, service providers, consultants or technicians who are entered on lists drawn up by the Government Body for the purpose and approved by the Committee, or who have been prequalified for the tender, and who have technical and financial competence and a good reputation.",
     span := ⟨38, 10, 16⟩,
     conditions := [⟨38, 26, 19⟩ /- «من المقيدين في القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة، أو ممن سبق تأهيلهم للاشتراك في المناقصة،» -/, ⟨38, 45, 9⟩ /- «بشرط أن تتوافر فيهم الكفاءة الفنية والمالية وحسن السمعة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 44, span := ⟨38, 29, 9⟩ } /- «القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة،» -/, { kind := .refers, target := .norm 554, span := ⟨38, 10, 3⟩ } /- «قصر الاشتراك فيها» -/] }
+    edges := [] }
 
 /-- **law-6.1** · Law Art. 6 ¶1 · gate · claude, first pass
 
@@ -748,14 +748,14 @@ def n_law_5_4 : Norm :=
 
     Note: Gate on law-2.2 for practice (see law-4.1). Urgent case is defined in Law Art. 1. The condition is double: the case must be urgent, and the urgency must be such that a tender cannot be run. Reg Art. 63 ¶1 adds cases where a tender drew no bids or only unacceptable prices and an urgent need bars re-tendering; these fit the Law only through the urgency limb. -/
 def n_law_6_1 : Norm :=
-  { id := "law-6.1", art := 10, kind := .gate, actor := .head,
+  { id := "law-6.1", ix := 47, art := 10, kind := .gate, actor := .head,
     statement := "The Head may choose practice under law-2.2 only in urgent cases that cannot bear the tender procedure, under the Regulation's controls and procedures.",
     span := ⟨40, 0, 4⟩,
     conditions := [⟨40, 4, 8⟩ /- «في الحالات العاجلة التي لا تحتمل إجراء المناقصة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 34, span := ⟨40, 0, 4⟩ } /- «يكون التعاقد بطريق الممارسة» -/, { kind := .refers, target := .norm 13, span := ⟨40, 5, 2⟩ } /- «الحالات العاجلة» -/, { kind := .refers, target := .norm 557, span := ⟨40, 42, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-6.2** · Law Art. 6 ¶1 · duty · claude, first pass
 
@@ -765,14 +765,14 @@ def n_law_6_1 : Norm :=
 
     Note: Expressed as the purpose of the practice (للاختيار), read as a requirement of how it is conducted. No actor named; the Committee, which conducts practices (Law Art. 9) and invites participants (Reg Art. 64 ¶1), is taken. The condition says who counts toward the three. Reg Art. 64 ¶2 requires at least three companies to be invited; the Law speaks of selecting from among three, which could be read as at least three bids. Consultants, named in law-5.1 and law-8.1, are not named here. -/
 def n_law_6_2 : Norm :=
-  { id := "law-6.2", art := 10, kind := .duty, actor := .committee,
+  { id := "law-6.2", ix := 48, art := 10, kind := .duty, actor := .committee,
     statement := "A practice must select from among at least three suppliers, contractors or service providers who have the items to be purchased or can carry out the works or perform the services required.",
     span := ⟨40, 12, 13⟩,
     conditions := [⟨40, 25, 17⟩ /- «ممن تتوافر لديهم الأصناف المطلوب شراؤها، أو يمكن لهم تنفيذ الأعمال أو أداء الخدمات المطلوب القيام بها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 3, unit := .count, bound := .atLeast, of_ := "suppliers, contractors or service providers among whom the practice selects", span := ⟨40, 15, 3⟩ } /- «ثلاثة على الأقل» -/],
-    edges := [{ kind := .refers, target := .norm 560, span := ⟨40, 42, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 562, span := ⟨40, 42, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-7.1** · Law Art. 7 ¶1 · gate · claude, first pass
 
@@ -782,14 +782,14 @@ def n_law_6_2 : Norm :=
 
     Note: Gate on law-2.2 for competition (see law-4.1). The case is defined by subject (studies, designs and other technical works for a given project), not by urgency. -/
 def n_law_7_1 : Norm :=
-  { id := "law-7.1", art := 11, kind := .gate, actor := .head,
+  { id := "law-7.1", ix := 49, art := 11, kind := .gate, actor := .head,
     statement := "The Head may choose competition under law-2.2 only for studies, designs, plans, models or other technical works needed for a particular project, under the Regulation's controls and procedures.",
     span := ⟨41, 0, 4⟩,
     conditions := [⟨41, 7, 18⟩ /- «بغرض إجراء دراسات أو إعداد تصاميم أو مخططات أو مجسمات وغير ذلك من الأعمال الفنية اللازمة لمشروع معين،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 34, span := ⟨41, 0, 4⟩ } /- «يكون التعاقد بطريق المسابقة» -/, { kind := .refers, target := .norm 563, span := ⟨41, 35, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-7.2** · Law Art. 7 ¶1 · duty · claude, first pass
 
@@ -799,14 +799,14 @@ def n_law_7_1 : Norm :=
 
     Note: No actor named; the Committee is taken from Reg Art. 65 ¶2 (reg-65.2), which gives it the announcement of competitions. -/
 def n_law_7_2 : Norm :=
-  { id := "law-7.2", art := 11, kind := .duty, actor := .committee,
+  { id := "law-7.2", ix := 50, art := 11, kind := .duty, actor := .committee,
     statement := "A competition must be conducted by public announcement.",
     span := ⟨41, 4, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 564, span := ⟨41, 35, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-7.3** · Law Art. 7 ¶1 · duty · claude, first pass
 
@@ -816,14 +816,14 @@ def n_law_7_2 : Norm :=
 
     Note: No actor named; the Government Body whose project it is is taken. Reg Art. 65 ¶2.1 (reg-65.4) requires the announcement to state the project's purposes, scope and detailed specifications. -/
 def n_law_7_3 : Norm :=
-  { id := "law-7.3", art := 11, kind := .duty, actor := .govBody,
+  { id := "law-7.3", ix := 51, art := 11, kind := .duty, actor := .govBody,
     statement := "Before a competition is announced, the purposes, scope and specifications of the project must be determined.",
     span := ⟨41, 25, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 50, span := ⟨41, 28, 2⟩ } /- «الإعلان عنها» -/] }
+    edges := [] }
 
 /-- **law-7.4** · Law Art. 7 ¶2 · scope · claude, first pass
 
@@ -833,14 +833,14 @@ def n_law_7_3 : Norm :=
 
     Note: Functional exception (no استثناء word) to the tender-bond duty (law-13.1) and the performance-bond duty (law-13.2), which law-2.4 would otherwise carry over to competitions. The bond forfeitures of law-12.2 and law-12.3 fall away with them, having no bond to bite on; no edge is drawn to them, since refers would misstate the relation. Only bond provisions 'in this Law' are named; the Regulation's bond chapter (Reg Arts. 18 to 23) implements them and presumably falls away with them. The English places this paragraph's text at the end of ¶1 and leaves ¶2 empty. -/
 def n_law_7_4 : Norm :=
-  { id := "law-7.4", art := 11, kind := .scope, actor := .instrument,
+  { id := "law-7.4", ix := 52, art := 11, kind := .scope, actor := .instrument,
     statement := "The Law's provisions on the tender bond and the performance bond do not apply to a competition.",
     span := ⟨42, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 81, span := ⟨42, 0, 9⟩ } /- «ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي» -/, { kind := .exception, target := .norm 82, span := ⟨42, 0, 9⟩ } /- «ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي» -/] }
+    edges := [] }
 
 /-- **law-8.1** · Law Art. 8 ¶1 · gate · claude, first pass
 
@@ -850,14 +850,14 @@ def n_law_7_4 : Norm :=
 
     Note: Gate on law-2.2 for direct agreement (see law-4.1). Two alternative cases: an emergency or urgent case (both defined in Law Art. 1) that cannot bear a tender or a practice; or the nature and particularity of what is required. Reg Art. 66 ¶1 lists eight cases; ¶1.1 and ¶1.2 drop the 'cannot bear tender or practice' qualifier, and ¶1.6 and ¶1.8 fit the 'nature and particularity' limb only loosely. -/
 def n_law_8_1 : Norm :=
-  { id := "law-8.1", art := 12, kind := .gate, actor := .head,
+  { id := "law-8.1", ix := 53, art := 12, kind := .gate, actor := .head,
     statement := "The Head may choose direct agreement under law-2.2, with a single supplier, contractor, consultant or service provider for specified items, works or services, only in emergency or urgent cases that cannot bear tender or practice procedures, or because of the nature and particularity of the items, works or services required, under the Regulation's controls and procedures.",
     span := ⟨43, 0, 23⟩,
     conditions := [⟨43, 24, 13⟩ /- «في الحالات الطارئة أو العاجلة، التي لا تحتمل اتباع إجراءات المناقصة أو الممارسة،» -/, ⟨43, 37, 10⟩ /- «أو نظراً لطبيعة وخصوصية الأصناف أو الأعمال أو الخدمات المطلوبة،» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 34, span := ⟨43, 0, 5⟩ } /- «يكون التعاقد بطريق الاتفاق المباشر» -/, { kind := .refers, target := .norm 12, span := ⟨43, 25, 4⟩ } /- «الحالات الطارئة أو العاجلة،» -/, { kind := .refers, target := .norm 13, span := ⟨43, 25, 4⟩ } /- «الحالات الطارئة أو العاجلة،» -/, { kind := .refers, target := .norm 573, span := ⟨43, 47, 7⟩ } /- «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-8bis.1** · Law Art. 8 bis ¶1 · scope · claude, first pass
 
@@ -867,14 +867,14 @@ def n_law_8_1 : Norm :=
 
     Note: Functional exception (no استثناء word) to the tender-bond duty (law-13.1), which law-2.4 would otherwise carry over. The tender-bond forfeiture (law-12.2) falls away with it; no edge drawn. Only the tender bond is disapplied, unlike law-7.4 for competitions, so the performance bond (law-13.2) still applies to practice and direct agreement (Reg Art. 21 ¶5 lets the Head exempt it before tendering). -/
 def n_law_8bis_1 : Norm :=
-  { id := "law-8bis.1", art := 13, kind := .scope, actor := .instrument,
+  { id := "law-8bis.1", ix := 54, art := 13, kind := .scope, actor := .instrument,
     statement := "The Law's provisions on the tender bond do not apply to practice or direct agreement.",
     span := ⟨44, 0, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 81, span := ⟨44, 0, 10⟩ } /- «لا تسري على الممارسة والاتفاق المباشر الأحكام المتعلقة بالتأمين المؤقت» -/] }
+    edges := [] }
 
 /-- **law-9.1** · Law Art. 9 ¶1 · duty · claude, first pass
 
@@ -884,7 +884,7 @@ def n_law_8bis_1 : Norm :=
 
     Note: Passive (تُنشأ); the Government Body, in which the Committee is set up, is taken as actor. The members are named by the Head (law-9.8). -/
 def n_law_9_1 : Norm :=
-  { id := "law-9.1", art := 14, kind := .duty, actor := .govBody,
+  { id := "law-9.1", ix := 55, art := 14, kind := .duty, actor := .govBody,
     statement := "A Tenders and Auctions Committee must be established in each Government Body.",
     span := ⟨45, 0, 4⟩,
     conditions := [], logic := .all,
@@ -901,7 +901,7 @@ def n_law_9_1 : Norm :=
 
     Note: Its other competencies are left to the Regulation (law-9.7; reg-11). -/
 def n_law_9_2 : Norm :=
-  { id := "law-9.2", art := 14, kind := .power, actor := .committee,
+  { id := "law-9.2", ix := 56, art := 14, kind := .power, actor := .committee,
     statement := "The Committee is competent to conduct tenders, auctions, practices, competitions and direct agreements.",
     span := ⟨45, 4, 8⟩,
     conditions := [], logic := .all,
@@ -918,7 +918,7 @@ def n_law_9_2 : Norm :=
 
     Note: A composition fixed by the text, so a definition. 'From the Government Body's employees' (من موظفي الجهة الحكومية) is part of the composition, qualified by the outside member of law-9.4. -/
 def n_law_9_3 : Norm :=
-  { id := "law-9.3", art := 14, kind := .definition, actor := .instrument,
+  { id := "law-9.3", ix := 57, art := 14, kind := .definition, actor := .instrument,
     statement := "The Committee is composed of at least five and at most seven members, drawn from the Government Body's employees, including the Committee's chair and deputy chair.",
     span := ⟨45, 12, 22⟩,
     conditions := [], logic := .all,
@@ -935,14 +935,14 @@ def n_law_9_3 : Norm :=
 
     Note: Impersonal (يجوز أن يُضم); no one is named. The Head, who names the members (law-9.8), is taken as actor. The Arabic says one member (عضو), singular. The text does not say whether the outside member counts within the five-to-seven of law-9.3. The exception edge is functional (no استثناء word): it relaxes the 'employees of the Government Body' composition. -/
 def n_law_9_4 : Norm :=
-  { id := "law-9.4", art := 14, kind := .power, actor := .head,
+  { id := "law-9.4", ix := 58, art := 14, kind := .power, actor := .head,
     statement := "A member from outside the Government Body may be added to the Committee.",
     span := ⟨45, 34, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 57, span := ⟨45, 40, 5⟩ } /- «عضو من خارج الجهة الحكومية.» -/] }
+    edges := [] }
 
 /-- **law-9.5** · Law Art. 9 ¶2 · power · claude, first pass
 
@@ -952,14 +952,14 @@ def n_law_9_4 : Norm :=
 
     Note: رئيس مجلس الوزراء is the Prime Minister (the English says 'chairman of the Council of Ministers'). The exception edge is functional: law-9.1 sets up one Committee per Government Body. -/
 def n_law_9_5 : Norm :=
-  { id := "law-9.5", art := 14, kind := .power, actor := .primeMinister,
+  { id := "law-9.5", ix := 59, art := 14, kind := .power, actor := .primeMinister,
     statement := "With the Prime Minister's approval, on the Head's proposal and a reasoned recommendation of the Minister, more than one Committee may be established in a Government Body.",
     span := ⟨46, 0, 19⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .head, reasoned := false, span := ⟨46, 5, 4⟩ } /- «بناءً على اقتراح الرئيس،» -/, { kind := .recommendation, by_ := .minister, reasoned := true, span := ⟨46, 9, 4⟩ } /- «وتوصية مسببة من الوزير،» -/, { kind := .approval, by_ := .primeMinister, reasoned := false, span := ⟨46, 1, 4⟩ } /- «بموافقة رئيس مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 55, span := ⟨46, 13, 6⟩ } /- «إنشاء أكثر من لجنة بالجهة الحكومية.» -/] }
+    edges := [] }
 
 /-- **law-9.6** · Law Art. 9 ¶3 · gate · claude, first pass
 
@@ -969,7 +969,7 @@ def n_law_9_5 : Norm :=
 
     Note: Both representatives are required (كل من … و…). 'As an observer member' (بصفة عضو مراقب) is the capacity in which they sit, not a condition; it is in the statement. The article does not say whether observers count towards any quorum or vote; the Regulation's quorum rule (reg-13) governs the members. No duty is placed on the Bureau or the Department to send a representative. -/
 def n_law_9_6 : Norm :=
-  { id := "law-9.6", art := 14, kind := .gate, actor := .committee,
+  { id := "law-9.6", ix := 60, art := 14, kind := .gate, actor := .committee,
     statement := "A Committee meeting is valid only if a representative of the State Audit Bureau and a representative of the Department each attend, in the capacity of observer members.",
     span := ⟨47, 0, 15⟩,
     conditions := [⟨47, 4, 8⟩ /- «حضور ممثل عن كل من ديوان المحاسبة والإدارة،» -/], logic := .all,
@@ -986,14 +986,14 @@ def n_law_9_6 : Norm :=
 
     Note: A delegation to the Regulation. The schema has no kind for delegation; it is read as a duty of the Council of Ministers, which issues the Regulation (lawiss-3.1, the text-stated target). Map of the delegated matters, by chapeau or first norm: other competencies reg-11.1; working rules and procedures reg-13.1 (meetings), reg-14.1 (minutes), reg-16.1 (confidentiality); approval of recommendations reg-17.1; membership rules reg-12.1 (term), reg-15.1 (conflict of interest), reg-15.5 (no one both sits and approves). These reg-* refers edges are implementation links, not stated by the text, which names only 'the Regulation'. -/
 def n_law_9_7 : Norm :=
-  { id := "law-9.7", art := 14, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-9.7", ix := 61, art := 14, kind := .duty, actor := .councilOfMinisters,
     statement := "The Regulation must set the Committee's other competencies, its working rules, the procedures followed before it, the mechanism for approving its recommendations, and the rules on membership.",
     span := ⟨48, 0, 17⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 185, span := ⟨48, 0, 2⟩ } /- «وتُحدد اللائحة» -/, { kind := .refers, target := .norm 249, span := ⟨48, 2, 3⟩ } /- «الاختصاصات الأخرى للجنة،» -/, { kind := .refers, target := .norm 260, span := ⟨48, 5, 6⟩ } /- «ونظام عملها والإجراءات التي تُتبع أمامها،» -/, { kind := .refers, target := .norm 292, span := ⟨48, 5, 6⟩ } /- «ونظام عملها والإجراءات التي تُتبع أمامها،» -/, { kind := .refers, target := .norm 305, span := ⟨48, 5, 6⟩ } /- «ونظام عملها والإجراءات التي تُتبع أمامها،» -/, { kind := .refers, target := .norm 309, span := ⟨48, 11, 3⟩ } /- «وآلية اعتماد توصياتها،» -/, { kind := .refers, target := .norm 258, span := ⟨48, 14, 3⟩ } /- «وضوابط العضوية فيها.» -/, { kind := .refers, target := .norm 300, span := ⟨48, 14, 3⟩ } /- «وضوابط العضوية فيها.» -/, { kind := .refers, target := .norm 304, span := ⟨48, 14, 3⟩ } /- «وضوابط العضوية فيها.» -/] }
+    edges := [] }
 
 /-- **law-9.8** · Law Art. 9 ¶5 · duty · claude, first pass
 
@@ -1003,7 +1003,7 @@ def n_law_9_7 : Norm :=
 
     Note: Present-tense allocation (يصدر … قرار من الرئيس), read as a duty: the Committee must exist (law-9.1), so the naming must be done, and only the Head does it. The English places this sentence in ¶6. -/
 def n_law_9_8 : Norm :=
-  { id := "law-9.8", art := 14, kind := .duty, actor := .head,
+  { id := "law-9.8", ix := 62, art := 14, kind := .duty, actor := .head,
     statement := "The members of the Committee are named by decision of the Head.",
     span := ⟨49, 0, 7⟩,
     conditions := [], logic := .all,
@@ -1020,7 +1020,7 @@ def n_law_9_8 : Norm :=
 
     Note: Read as a duty, as law-9.8. No amount is set by the Law. The secretariat (أمانة السر) is not set up by this article; it appears here for the first time. -/
 def n_law_9_9 : Norm :=
-  { id := "law-9.9", art := 14, kind := .duty, actor := .minister,
+  { id := "law-9.9", ix := 63, art := 14, kind := .duty, actor := .minister,
     statement := "The remuneration of the Committee members and of the secretariat, and the rules for its entitlement and payment, are set by decision of the Minister.",
     span := ⟨50, 0, 13⟩,
     conditions := [], logic := .all,
@@ -1037,14 +1037,14 @@ def n_law_9_9 : Norm :=
 
     Note: Functional exception to law-9.1 (a Committee per Government Body): a shared Committee serves several bodies. Unlike law-9.5, no proposal of the Head and no reasoned recommendation is required. The provision sits in the paragraph on remuneration, probably an artefact of amendment. -/
 def n_law_9_10 : Norm :=
-  { id := "law-9.10", art := 14, kind := .power, actor := .primeMinister,
+  { id := "law-9.10", ix := 64, art := 14, kind := .power, actor := .primeMinister,
     statement := "By decision of the Prime Minister, on the Minister's proposal, one or more Committees may be established, each competent to conduct tenders, auctions, practices, competitions and direct agreements for more than one Government Body.",
     span := ⟨50, 13, 28⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .minister, reasoned := false, span := ⟨50, 19, 4⟩ } /- «بناءً على اقتراح الوزير،» -/, { kind := .decision, by_ := .primeMinister, reasoned := false, span := ⟨50, 14, 5⟩ } /- «بقرار من رئيس مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 55, span := ⟨50, 37, 4⟩ } /- «لأكثر من جهة حكومية،» -/] }
+    edges := [] }
 
 /-- **law-9.11** · Law Art. 9 ¶6 · definition · claude, first pass
 
@@ -1054,14 +1054,14 @@ def n_law_9_10 : Norm :=
 
     Note: 'The same controls stipulated in this article' is read as the composition rules (law-9.3, five to seven members with chair and deputy; law-9.4, outside member). The observer gate (law-9.6) applies to any Committee's meetings in any case. The text does not say which Head names a shared Committee's members (law-9.8). -/
 def n_law_9_11 : Norm :=
-  { id := "law-9.11", art := 14, kind := .definition, actor := .instrument,
+  { id := "law-9.11", ix := 65, art := 14, kind := .definition, actor := .instrument,
     statement := "A shared Committee is composed of employees of the Government Bodies it serves, under the same composition rules as this article sets.",
     span := ⟨50, 41, 20⟩,
     conditions := [⟨50, 43, 3⟩ /- «في هذه الحالة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 64, span := ⟨50, 43, 3⟩ } /- «في هذه الحالة» -/, { kind := .refers, target := .norm 57, span := ⟨50, 54, 7⟩ } /- «بذات الضوابط المنصوص عليها في هذه المادة.» -/, { kind := .refers, target := .norm 58, span := ⟨50, 54, 7⟩ } /- «بذات الضوابط المنصوص عليها في هذه المادة.» -/] }
+    edges := [] }
 
 /-- **law-10.1** · Law Art. 10 ¶1 · duty · claude, first pass
 
@@ -1071,7 +1071,7 @@ def n_law_9_11 : Norm :=
 
     Note: Present-tense command (يكون الطرح). The three limits (actual needs, financial allocations, precise specifications) are what the duty requires of every tender, not triggers, so they are in the operative words, not conditions (fix after second reading). Reg Art. 3 ¶1 restates ¶1 but omits the financial allocations. -/
 def n_law_10_1 : Norm :=
-  { id := "law-10.1", art := 15, kind := .duty, actor := .govBody,
+  { id := "law-10.1", ix := 66, art := 15, kind := .duty, actor := .govBody,
     statement := "Tendering must be within the actual needs estimated by the Government Body, within the financial allocations made to it, and on the basis of precise and detailed technical specifications of the items, works or services required.",
     span := ⟨51, 0, 29⟩,
     conditions := [], logic := .all,
@@ -1088,7 +1088,7 @@ def n_law_10_1 : Norm :=
 
     Note: Impersonal (يجوز إبرام); the Government Body, the contracting party, is taken as actor. The period is 'exceeding the fiscal year', recorded as more than one year; the text may mean running past the end of the current fiscal year rather than a duration over twelve months. No start is stated. Whether 'periodic' (الدورية) qualifies supplies as well as services is ambiguous; the English attaches it to services only. -/
 def n_law_10_2 : Norm :=
-  { id := "law-10.2", art := 15, kind := .power, actor := .govBody,
+  { id := "law-10.2", ix := 67, art := 15, kind := .power, actor := .govBody,
     statement := "Supply contracts and periodic service contracts may be concluded for a period exceeding the fiscal year, provided this does not increase the obligations in any following fiscal year above what is budgeted for the fiscal year in which the contract was made.",
     span := ⟨52, 0, 10⟩,
     conditions := [⟨52, 10, 21⟩ /- «بشرط ألا يترتب عليها زيادة الالتزامات في إحدى السنوات المالية التالية عما هو مقرر في السنة المالية التي تم فيها التعاقد.» -/], logic := .all,
@@ -1105,14 +1105,14 @@ def n_law_10_2 : Norm :=
 
     Note: A delegation to the Regulation, read as a duty of the Council of Ministers (lawiss-3.1, the text-stated target); no delegation kind exists. Map of the delegated matters, by chapeau or first norm: tendering reg-24.1 (announcement), reg-25.1 (its contents); tender documents reg-4.1 (specifications), reg-5.1 (samples), reg-7.1 (points evaluation), reg-8.2 and reg-8.5 (preparation and contents), reg-9.1 (language); bid submission reg-27.1, reg-28.1, reg-29.1, reg-30.1, reg-32.1, reg-37.1, reg-38.1; electronic means reg-38.3; estimated value reg-10.1. These reg-* refers edges are implementation links, not stated by the text, which names only 'the Regulation'. -/
 def n_law_10_3 : Norm :=
-  { id := "law-10.3", art := 15, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-10.3", ix := 68, art := 15, kind := .duty, actor := .councilOfMinisters,
     statement := "The Regulation must set the rules and procedures for tendering, preparing the tender documents and submitting bids, by ordinary or electronic means, and for fixing the tender's estimated value.",
     span := ⟨53, 0, 24⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 185, span := ⟨53, 0, 2⟩ } /- «وتُحدد اللائحة» -/, { kind := .refers, target := .norm 336, span := ⟨53, 5, 2⟩ } /- «بطرح المناقصة» -/, { kind := .refers, target := .norm 338, span := ⟨53, 5, 2⟩ } /- «بطرح المناقصة» -/, { kind := .refers, target := .norm 202, span := ⟨53, 7, 2⟩ } /- «وإعداد وثائقها» -/, { kind := .refers, target := .norm 204, span := ⟨53, 7, 2⟩ } /- «وإعداد وثائقها» -/, { kind := .refers, target := .norm 214, span := ⟨53, 7, 2⟩ } /- «وإعداد وثائقها» -/, { kind := .refers, target := .norm 227, span := ⟨53, 7, 2⟩ } /- «وإعداد وثائقها» -/, { kind := .refers, target := .norm 230, span := ⟨53, 7, 2⟩ } /- «وإعداد وثائقها» -/, { kind := .refers, target := .norm 243, span := ⟨53, 7, 2⟩ } /- «وإعداد وثائقها» -/, { kind := .refers, target := .norm 355, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 368, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 378, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 383, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 393, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 416, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 422, span := ⟨53, 9, 2⟩ } /- «وتقديم العطاءات،» -/, { kind := .refers, target := .norm 424, span := ⟨53, 11, 7⟩ } /- «سواء كان ذلك بالطرق العادية أو الإلكترونية،» -/, { kind := .refers, target := .norm 247, span := ⟨53, 20, 4⟩ } /- «بتحديد القيمة التقديرية للمناقصة.» -/] }
+    edges := [] }
 
 /-- **law-11.1** · Law Art. 11 ¶1 · definition · claude, first pass
 
@@ -1122,7 +1122,7 @@ def n_law_10_3 : Norm :=
 
     Note: No figure and no start: the period is whatever the announcement states. Reg Art. 26 ¶1 (reg-26.1) instead fixes it at ninety days from the end of the submission period, so the Law defers to the announcement while the Regulation fixes the figure. -/
 def n_law_11_1 : Norm :=
-  { id := "law-11.1", art := 16, kind := .definition, actor := .instrument,
+  { id := "law-11.1", ix := 69, art := 16, kind := .definition, actor := .instrument,
     statement := "Submitted bids remain valid for the period specified in the tender announcement.",
     span := ⟨54, 0, 10⟩,
     conditions := [], logic := .all,
@@ -1137,14 +1137,14 @@ def n_law_11_1 : Norm :=
 
     A bidder may not withdraw its bid during the bid's validity period. -/
 def n_law_11_2 : Norm :=
-  { id := "law-11.2", art := 16, kind := .prohibition, actor := .bidder,
+  { id := "law-11.2", ix := 70, art := 16, kind := .prohibition, actor := .bidder,
     statement := "A bidder may not withdraw its bid during the bid's validity period.",
     span := ⟨54, 10, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 69, span := ⟨54, 16, 3⟩ } /- «خلال مدة سريانه،» -/] }
+    edges := [] }
 
 /-- **law-11.3** · Law Art. 11 ¶1 · penalty · claude, first pass
 
@@ -1154,14 +1154,14 @@ def n_law_11_2 : Norm :=
 
     Note: The consequence of breaching law-11.2. Being deemed withdrawn (منسحب) is the status law-12.1 attaches sanctions to. -/
 def n_law_11_3 : Norm :=
-  { id := "law-11.3", art := 16, kind := .penalty, actor := .bidder,
+  { id := "law-11.3", ix := 71, art := 16, kind := .penalty, actor := .bidder,
     statement := "A bidder who withdraws its bid during its validity period is deemed to have withdrawn, and so becomes subject to the sanctions of Law Art. 12.",
     span := ⟨54, 19, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 70, span := ⟨54, 19, 1⟩ } /- «وإلا» -/] }
+    edges := [] }
 
 /-- **law-11.4** · Law Art. 11 ¶2 · penalty · claude, first pass
 
@@ -1171,14 +1171,14 @@ def n_law_11_3 : Norm :=
 
     Note: The period is set by the Government Body; the text gives no figure and no start. Reg Art. 22 (reg-22.1, reg-22.2) fixes 15 working days for the bond and up to 20 working days for signing, set by the Competent Department. The Arabic joins the two refusals with و (lodging the bond and signing); the text does not say whether refusing either one alone suffices. -/
 def n_law_11_4 : Norm :=
-  { id := "law-11.4", art := 16, kind := .penalty, actor := .bidder,
+  { id := "law-11.4", ix := 72, art := 16, kind := .penalty, actor := .bidder,
     statement := "An awarded bidder who refrains from lodging the performance bond and signing the contract within the period the Government Body sets is also deemed to have withdrawn.",
     span := ⟨55, 0, 9⟩,
     conditions := [⟨55, 9, 13⟩ /- «وامتنع عن تقديم التأمين النهائي وتوقيع العقد خلال المدة التي تحددها الجهة الحكومية.» -/], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨55, 16, 6⟩ } /- «خلال المدة التي تحددها الجهة الحكومية.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 82, span := ⟨55, 11, 3⟩ } /- «تقديم التأمين النهائي» -/] }
+    edges := [] }
 
 /-- **law-12.1** · Law Art. 12 ¶1 · power · claude, first pass
 
@@ -1188,14 +1188,14 @@ def n_law_11_4 : Norm :=
 
     Note: The second condition is itself a disjunction: the bidder was heard, or was notified and did not appear. The schema's conditions_logic cannot nest 'any' inside 'all', so it is one condition. Who notifies the bidder is not stated; the Committee, before which the bidder is to appear, is taken. على الرغم من here means 'despite having been notified', not an override of another provision; the notwithstanding edge to 'words' only accounts for the marker. The sanctions are listed as penalties law-12.2 to law-12.4. -/
 def n_law_12_1 : Norm :=
-  { id := "law-12.1", art := 17, kind := .power, actor := .head,
+  { id := "law-12.1", ix := 73, art := 17, kind := .power, actor := .head,
     statement := "By decision of the Head, on the Committee's recommendation, one or more of the sanctions in ¶1.1 to ¶1.3 may be imposed on a withdrawing bidder, after the bidder has been heard before the Committee or has failed to appear before it despite being notified.",
     span := ⟨56, 0, 19⟩,
     conditions := [⟨56, 15, 4⟩ /- «على صاحب العطاء المنسحب،» -/, ⟨56, 19, 14⟩ /- «بعد سماع أقواله أمام اللجنة أو عدم حضوره للمثول أمامها على الرغم من إخطاره:» -/], logic := .all,
     steps := [{ kind := .notification, by_ := .committee, reasoned := false, span := ⟨56, 32, 1⟩ } /- «إخطاره:» -/, { kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨56, 4, 4⟩ } /- «بناءً على توصية اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨56, 1, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 71, span := ⟨56, 16, 3⟩ } /- «صاحب العطاء المنسحب،» -/, { kind := .refers, target := .norm 72, span := ⟨56, 16, 3⟩ } /- «صاحب العطاء المنسحب،» -/, { kind := .notwithstanding, target := .words, span := ⟨56, 29, 4⟩ } /- «على الرغم من إخطاره:» -/] }
+    edges := [{ kind := .notwithstanding, target := .words, span := ⟨56, 29, 4⟩ } /- «على الرغم من إخطاره:» -/] }
 
 /-- **law-12.2** · Law Art. 12 ¶1.1 · penalty · claude, first pass
 
@@ -1203,14 +1203,14 @@ def n_law_12_1 : Norm :=
 
     Sanction available under law-12.1: forfeiture of the withdrawing bidder's tender bond. -/
 def n_law_12_2 : Norm :=
-  { id := "law-12.2", art := 17, kind := .penalty, actor := .bidder,
+  { id := "law-12.2", ix := 74, art := 17, kind := .penalty, actor := .bidder,
     statement := "Sanction available under law-12.1: forfeiture of the withdrawing bidder's tender bond.",
     span := ⟨57, 0, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 73, span := ⟨56, 13, 2⟩ } /- «الجزاءات التالية،» -/, { kind := .refers, target := .norm 81, span := ⟨57, 1, 2⟩ } /- «التأمين المؤقت.» -/] }
+    edges := [] }
 
 /-- **law-12.3** · Law Art. 12 ¶1.2 · penalty · claude, first pass
 
@@ -1220,14 +1220,14 @@ def n_law_12_2 : Norm :=
 
     Note: A bidder deemed withdrawn under law-11.4 for not lodging the performance bond has none to forfeit; this sanction can bite only where the bond was lodged and the contract not signed. -/
 def n_law_12_3 : Norm :=
-  { id := "law-12.3", art := 17, kind := .penalty, actor := .bidder,
+  { id := "law-12.3", ix := 75, art := 17, kind := .penalty, actor := .bidder,
     statement := "Sanction available under law-12.1: forfeiture of the withdrawing bidder's performance bond.",
     span := ⟨58, 0, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 73, span := ⟨56, 13, 2⟩ } /- «الجزاءات التالية،» -/, { kind := .refers, target := .norm 82, span := ⟨58, 1, 2⟩ } /- «التأمين النهائي.» -/] }
+    edges := [] }
 
 /-- **law-12.4** · Law Art. 12 ¶1.3 · penalty · claude, first pass
 
@@ -1237,14 +1237,14 @@ def n_law_12_3 : Norm :=
 
     Note: No figure for the suspension period and no maximum; the alternative is permanent suspension. The text does not say who notifies the Department; the Head, whose decision it is, is taken. It does not say whether the suspension binds only the Government Body or all Government Bodies. -/
 def n_law_12_4 : Norm :=
-  { id := "law-12.4", art := 17, kind := .penalty, actor := .bidder,
+  { id := "law-12.4", ix := 76, art := 17, kind := .penalty, actor := .bidder,
     statement := "Sanction available under law-12.1: suspension of dealings with the bidder for a set period or permanently, after seeking the Department's opinion, and with the Department notified of the decision.",
     span := ⟨59, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .consultation, by_ := .department, reasoned := false, span := ⟨59, 10, 4⟩ } /- «بعد أخذ رأي الإدارة،» -/, { kind := .notification, by_ := .head, reasoned := false, span := ⟨59, 14, 7⟩ } /- «مع إخطارها بالقرار الصادر في هذا الشأن.» -/],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨59, 5, 2⟩ } /- «لمدة معينة» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 73, span := ⟨56, 13, 2⟩ } /- «الجزاءات التالية،» -/] }
+    edges := [] }
 
 /-- **law-12.5** · Law Art. 12 ¶2 · power · claude, first pass
 
@@ -1254,14 +1254,14 @@ def n_law_12_4 : Norm :=
 
     Note: An awarded bidder may be deemed withdrawn under either law-11.3 (recall during validity) or law-11.4 (refusing the bond and signature). An alternative to law-12.6. -/
 def n_law_12_5 : Norm :=
-  { id := "law-12.5", art := 17, kind := .power, actor := .head,
+  { id := "law-12.5", ix := 77, art := 17, kind := .power, actor := .head,
     statement := "If the awarded bidder withdraws, the Head may, by decision on the Committee's recommendation, cancel the tender and put it out again.",
     span := ⟨60, 0, 23⟩,
     conditions := [⟨60, 8, 9⟩ /- «في حالة انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨60, 4, 4⟩ } /- «بناءً على توصية اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨60, 1, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 71, span := ⟨60, 10, 7⟩ } /- «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/, { kind := .refers, target := .norm 72, span := ⟨60, 10, 7⟩ } /- «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/] }
+    edges := [] }
 
 /-- **law-12.6** · Law Art. 12 ¶2 · power · claude, first pass
 
@@ -1271,14 +1271,14 @@ def n_law_12_5 : Norm :=
 
     Note: The modal (ويجوز) is shared with law-12.5, whose quote carries it. The text does not say whether the next bidder's bid must still be valid or must be at the same price. -/
 def n_law_12_6 : Norm :=
-  { id := "law-12.6", art := 17, kind := .power, actor := .head,
+  { id := "law-12.6", ix := 78, art := 17, kind := .power, actor := .head,
     statement := "If the awarded bidder withdraws, the Head may instead, by decision on the Committee's recommendation, award the tender to the next bidder in order of preference.",
     span := ⟨60, 23, 10⟩,
     conditions := [⟨60, 8, 9⟩ /- «في حالة انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨60, 4, 4⟩ } /- «بناءً على توصية اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨60, 1, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 71, span := ⟨60, 10, 7⟩ } /- «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/, { kind := .refers, target := .norm 72, span := ⟨60, 10, 7⟩ } /- «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/] }
+    edges := [] }
 
 /-- **law-12.7** · Law Art. 12 ¶3 · permission · claude, first pass
 
@@ -1288,14 +1288,14 @@ def n_law_12_6 : Norm :=
 
     Note: صاحب الشأن (the person concerned) is wider than the sanctioned bidder; 'bidder' is the nearest listed actor. The grievance goes to the Head, who made the decision. Reg Art. 52 ¶1 (reg-52.1) implements it only for a withdrawing bidder on whom a sanction was imposed, not for decisions under ¶2 (cancellation, award to the next bidder). -/
 def n_law_12_7 : Norm :=
-  { id := "law-12.7", art := 17, kind := .permission, actor := .bidder,
+  { id := "law-12.7", ix := 79, art := 17, kind := .permission, actor := .bidder,
     statement := "The person concerned may file a grievance with the Head against the decisions in ¶1 and ¶2, under the rules and procedures the Regulation sets.",
     span := ⟨61, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 73, span := ⟨61, 4, 3⟩ } /- «القرارات المشار إليها» -/, { kind := .refers, target := .norm 77, span := ⟨61, 4, 3⟩ } /- «القرارات المشار إليها» -/, { kind := .refers, target := .norm 78, span := ⟨61, 4, 3⟩ } /- «القرارات المشار إليها» -/, { kind := .refers, target := .norm 497, span := ⟨61, 9, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-12.8** · Law Art. 12 ¶4 · saving · claude, first pass
 
@@ -1305,14 +1305,14 @@ def n_law_12_7 : Norm :=
 
     Note: The condition 'if warranted' (إن كان له مقتض) qualifies the compensation claim. The preserved rights arise outside this Law (general civil law), so the withoutPrejudice edge targets 'words'. -/
 def n_law_12_8 : Norm :=
-  { id := "law-12.8", art := 17, kind := .saving, actor := .govBody,
+  { id := "law-12.8", ix := 80, art := 17, kind := .saving, actor := .govBody,
     statement := "In all cases, taking any of the measures above does not prejudice the Government Body's right to recover from the withdrawing bidder any rights it has against it, or to claim compensation where warranted.",
     span := ⟨62, 0, 19⟩,
     conditions := [⟨62, 26, 4⟩ /- «إن كان له مقتض.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 73, span := ⟨62, 6, 4⟩ } /- «أي من الإجراءات السابقة» -/, { kind := .refers, target := .norm 77, span := ⟨62, 6, 4⟩ } /- «أي من الإجراءات السابقة» -/, { kind := .refers, target := .norm 78, span := ⟨62, 6, 4⟩ } /- «أي من الإجراءات السابقة» -/, { kind := .withoutPrejudice, target := .words, span := ⟨62, 19, 7⟩ } /- «بأي حقوق لها عليه أو مطالبته بالتعويض» -/] }
+    edges := [{ kind := .withoutPrejudice, target := .words, span := ⟨62, 19, 7⟩ } /- «بأي حقوق لها عليه أو مطالبته بالتعويض» -/] }
 
 /-- **law-13.1** · Law Art. 13 ¶1 · duty · claude, first pass
 
@@ -1322,7 +1322,7 @@ def n_law_12_8 : Norm :=
 
     Note: Restated in the Regulation as reg-18.1. -/
 def n_law_13_1 : Norm :=
-  { id := "law-13.1", art := 18, kind := .duty, actor := .bidder,
+  { id := "law-13.1", ix := 81, art := 18, kind := .duty, actor := .bidder,
     statement := "A tender bond must be submitted with every bid.",
     span := ⟨63, 0, 8⟩,
     conditions := [], logic := .all,
@@ -1339,7 +1339,7 @@ def n_law_13_1 : Norm :=
 
     Note: Applies only once the award is made. The Regulation sets the form and period (reg-21.2, reg-22.1). -/
 def n_law_13_2 : Norm :=
-  { id := "law-13.2", art := 18, kind := .duty, actor := .bidder,
+  { id := "law-13.2", ix := 82, art := 18, kind := .duty, actor := .bidder,
     statement := "The bidder to whom the tender is awarded must lodge a performance bond.",
     span := ⟨63, 8, 13⟩,
     conditions := [⟨63, 13, 4⟩ /- «الذي تمت الترسية عليه» -/], logic := .all,
@@ -1356,14 +1356,14 @@ def n_law_13_2 : Norm :=
 
     Note: A delegation to the Regulation, read as a duty of the Council of Ministers (lawiss-3.1); no delegation kind exists. The reg edges point at the norms that carry each delegated matter; they are implementation links, not stated by the text. Exemptions also come from the Law itself (law-14.1). The delegation covers exemption cases, but reg-108bis.1 exempts national micro companies directly, where law-14.1 covers only small and medium enterprises and needs a Head's decision and a QDB pledge. -/
 def n_law_13_3 : Norm :=
-  { id := "law-13.3", art := 18, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-13.3", ix := 83, art := 18, kind := .duty, actor := .councilOfMinisters,
     statement := "The Regulation must set the rules, procedures and dates for the tender and performance bonds, the value of each and how it is lodged and returned, and the cases of exemption from them.",
     span := ⟨63, 21, 19⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 185, span := ⟨63, 21, 2⟩ } /- «وتحدد اللائحة» -/, { kind := .refers, target := .norm 321, span := ⟨63, 25, 1⟩ } /- «والمواعيد» -/, { kind := .refers, target := .norm 331, span := ⟨63, 25, 1⟩ } /- «والمواعيد» -/, { kind := .refers, target := .norm 315, span := ⟨63, 31, 1⟩ } /- «وقيمة» -/, { kind := .refers, target := .norm 325, span := ⟨63, 31, 1⟩ } /- «وقيمة» -/, { kind := .refers, target := .norm 320, span := ⟨63, 32, 4⟩ } /- «وكيفية أداء كل منهما» -/, { kind := .refers, target := .norm 326, span := ⟨63, 32, 4⟩ } /- «وكيفية أداء كل منهما» -/, { kind := .refers, target := .norm 323, span := ⟨63, 36, 1⟩ } /- «وردهما» -/, { kind := .refers, target := .norm 335, span := ⟨63, 36, 1⟩ } /- «وردهما» -/, { kind := .refers, target := .norm 317, span := ⟨63, 37, 3⟩ } /- «وحالات الإعفاء منهما.» -/, { kind := .refers, target := .norm 330, span := ⟨63, 37, 3⟩ } /- «وحالات الإعفاء منهما.» -/, { kind := .refers, target := .norm 779, span := ⟨63, 37, 3⟩ } /- «وحالات الإعفاء منهما.» -/] }
+    edges := [] }
 
 /-- **law-13.4** · Law Art. 13 ¶2 · power · claude, first pass
 
@@ -1373,14 +1373,14 @@ def n_law_13_3 : Norm :=
 
     Note: The Law sets no percentage and does not say which contracts ('some contracts'). Reg Art. 85 ¶1 (reg-85.1) gives the Competent Department, in works contracts, a retention of up to 10%; the edge is an implementation link, not stated by the text, which cites only 'the Regulation'. -/
 def n_law_13_4 : Norm :=
-  { id := "law-13.4", art := 18, kind := .power, actor := .govBody,
+  { id := "law-13.4", ix := 84, art := 18, kind := .power, actor := .govBody,
     statement := "The Government Body may withhold a percentage of the total value of certain contracts to secure their performance, under the rules and procedures the Regulation sets.",
     span := ⟨64, 0, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .percent, bound := .unstated, of_ := "the total value of the contract", span := ⟨64, 4, 6⟩ } /- «نسبة من القيمة الإجمالية لبعض العقود» -/],
-    edges := [{ kind := .refers, target := .norm 666, span := ⟨64, 12, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-14.1** · Law Art. 14 ¶1 · power · claude, first pass
 
@@ -1390,14 +1390,14 @@ def n_law_13_4 : Norm :=
 
     Note: Qatar Development Bank's undertaking (تعهد) is a prerequisite act by a third party; the step kinds have no 'undertaking', so it is recorded as a condition. The Arabic runs الصغيرةوالمتوسطة together with no space (a typesetting slip). Micro companies are not named; reg-108bis.1 exempts national micro companies directly, without a Head's decision or a QDB undertaking. No value limit is set. The exception edges are functional (no استثناء word); the advance-payment guarantee is a condition of advance payments under reg-83.1. -/
 def n_law_14_1 : Norm :=
-  { id := "law-14.1", art := 19, kind := .power, actor := .head,
+  { id := "law-14.1", ix := 85, art := 19, kind := .power, actor := .head,
     statement := "By decision of the Head, on an undertaking from Qatar Development Bank, small and medium-sized enterprises may be exempted, wholly or partly, from lodging the tender bond, the performance bond and the advance-payment guarantee.",
     span := ⟨65, 0, 25⟩,
     conditions := [⟨65, 4, 7⟩ /- «بناءً على تعهد من بنك قطر للتنمية،» -/], logic := .all,
     steps := [{ kind := .decision, by_ := .head, reasoned := false, span := ⟨65, 1, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 81, span := ⟨65, 17, 5⟩ } /- «من تقديم التأمين المؤقت والنهائي» -/, { kind := .exception, target := .norm 82, span := ⟨65, 17, 5⟩ } /- «من تقديم التأمين المؤقت والنهائي» -/, { kind := .exception, target := .norm 654, span := ⟨65, 22, 3⟩ } /- «وضمان الدفعة المقدمة.» -/] }
+    edges := [] }
 
 /-- **law-15.1** · Law Art. 15 ¶1 · duty · claude, first pass
 
@@ -1407,14 +1407,14 @@ def n_law_14_1 : Norm :=
 
     Note: Present-tense command (يكون … وفقاً), which binds whoever opens, evaluates and decides to the Regulation; the delegation is implied and the lawiss-3.1 edge carries it. No one is named; the Committee, competent to conduct tenders (law-9.2) and to open and evaluate bids (reg-11.4), is taken as actor, though under the Regulation the Competent Department studies the bids (reg-41, reg-42) and the Head approves the Committee's recommendation (reg-17.1). The reg edges are implementation links, not stated by the text: opening reg-39.1, evaluation reg-42.1, deciding the tender reg-29.3 (decision within sixty days) and reg-47.2 (recommend award to the best bid). -/
 def n_law_15_1 : Norm :=
-  { id := "law-15.1", art := 20, kind := .duty, actor := .committee,
+  { id := "law-15.1", ix := 86, art := 20, kind := .duty, actor := .committee,
     statement := "Opening the envelopes, evaluating the bids technically and financially, and deciding on them must follow the rules and procedures the Regulation sets.",
     span := ⟨66, 0, 18⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 426, span := ⟨66, 1, 2⟩ } /- «فض المظاريف،» -/, { kind := .refers, target := .norm 453, span := ⟨66, 3, 7⟩ } /- «وتقييم العطاءات المقدمة من الناحيتين الفنية والمالية،» -/, { kind := .refers, target := .norm 380, span := ⟨66, 10, 2⟩ } /- «والبت فيها،» -/, { kind := .refers, target := .norm 475, span := ⟨66, 10, 2⟩ } /- «والبت فيها،» -/, { kind := .refers, target := .norm 185, span := ⟨66, 12, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-16.1** · Law Art. 16 ¶1 · prohibition · claude, first pass
 
@@ -1424,7 +1424,7 @@ def n_law_15_1 : Norm :=
 
     Note: The exceptions (إلا في الحالات الآتية) are encoded as powers law-16.2, 16.3, 16.5 and 16.8, each with an exception edge to this norm, and the follow-on powers 16.4, 16.6 and 16.9. The English of ¶1 also carries the last sentence of ¶1.3 (law-16.7), misplaced. -/
 def n_law_16_1 : Norm :=
-  { id := "law-16.1", art := 21, kind := .prohibition, actor := .committee,
+  { id := "law-16.1", ix := 87, art := 21, kind := .prohibition, actor := .committee,
     statement := "After the envelopes are opened, the Committee may not negotiate with bidders on amending their bids, except in the cases in ¶1.1 to ¶1.4.",
     span := ⟨67, 0, 10⟩,
     conditions := [⟨67, 10, 3⟩ /- «بعد فض المظاريف،» -/], logic := .all,
@@ -1441,14 +1441,14 @@ def n_law_16_1 : Norm :=
 
     Note: The purpose (to extend the period) limits what may be negotiated; it is the operative words, not a condition. The text says the period has ended (انتهت), not that it is about to end. Reg-26.3 separately lets the Committee ask bidders to extend validity before it ends. -/
 def n_law_16_2 : Norm :=
-  { id := "law-16.2", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.2", ix := 88, art := 21, kind := .power, actor := .committee,
     statement := "If the bids' validity period has expired because of exceptional circumstances, the Committee may negotiate with bidders to extend that period.",
     span := ⟨68, 8, 6⟩,
     conditions := [⟨68, 0, 8⟩ /- «إذا انتهت مدة سريان العطاءات بسبب ظروف استثنائية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/, { kind := .refers, target := .norm 69, span := ⟨68, 2, 3⟩ } /- «مدة سريان العطاءات» -/] }
+    edges := [] }
 
 /-- **law-16.3** · Law Art. 16 ¶1.2 · power · claude, first pass
 
@@ -1456,14 +1456,14 @@ def n_law_16_2 : Norm :=
 
     If the best bid carries reservations, the Committee may negotiate with its bidder to have the reservations waived. -/
 def n_law_16_3 : Norm :=
-  { id := "law-16.3", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.3", ix := 89, art := 21, kind := .power, actor := .committee,
     statement := "If the best bid carries reservations, the Committee may negotiate with its bidder to have the reservations waived.",
     span := ⟨69, 6, 5⟩,
     conditions := [⟨69, 0, 6⟩ /- «إذا كان العطاء الأفضل مقترناً بتحفظات،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/] }
+    edges := [] }
 
 /-- **law-16.4** · Law Art. 16 ¶1.2 · power · claude, first pass
 
@@ -1473,14 +1473,14 @@ def n_law_16_3 : Norm :=
 
     Note: The text does not say whether the next bidder's bid must itself carry reservations for the negotiation to be on waiving them; it is read as a negotiation on the same subject. -/
 def n_law_16_4 : Norm :=
-  { id := "law-16.4", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.4", ix := 90, art := 21, kind := .power, actor := .committee,
     statement := "If the best bidder refuses to waive its reservations, the Committee may negotiate with the next bidder in order of preference.",
     span := ⟨69, 13, 11⟩,
     conditions := [⟨69, 11, 2⟩ /- «فإذا رفض» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 89, span := ⟨69, 11, 2⟩ } /- «فإذا رفض» -/, { kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/] }
+    edges := [] }
 
 /-- **law-16.5** · Law Art. 16 ¶1.3 · power · claude, first pass
 
@@ -1490,14 +1490,14 @@ def n_law_16_4 : Norm :=
 
     Note: The English says 'the Committee may reduce its … price'; the Arabic is a negotiation to lower it. The same circumstance is a ground for cancellation under law-17.2 (¶2.2); the text does not order the two. -/
 def n_law_16_5 : Norm :=
-  { id := "law-16.5", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.5", ix := 91, art := 21, kind := .power, actor := .committee,
     statement := "If the best bid's price exceeds the estimated value, the Committee may negotiate with its bidder to lower the total or unit price to the estimated value or to the limit the Committee accepts.",
     span := ⟨70, 9, 14⟩,
     conditions := [⟨70, 0, 9⟩ /- «إذا كان العطاء الأفضل يزيد سعره على القيمة التقديرية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/] }
+    edges := [] }
 
 /-- **law-16.6** · Law Art. 16 ¶1.3 · power · claude, first pass
 
@@ -1505,14 +1505,14 @@ def n_law_16_5 : Norm :=
 
     If the best bidder refuses to lower its price, the Committee may negotiate with the next bidder in order of preference. -/
 def n_law_16_6 : Norm :=
-  { id := "law-16.6", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.6", ix := 92, art := 21, kind := .power, actor := .committee,
     statement := "If the best bidder refuses to lower its price, the Committee may negotiate with the next bidder in order of preference.",
     span := ⟨70, 25, 11⟩,
     conditions := [⟨70, 23, 2⟩ /- «فإذا رفض» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 91, span := ⟨70, 23, 2⟩ } /- «فإذا رفض» -/, { kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/] }
+    edges := [] }
 
 /-- **law-16.7** · Law Art. 16 ¶1.3 · gate · claude, first pass
 
@@ -1522,14 +1522,14 @@ def n_law_16_6 : Norm :=
 
     Note: A condition on whether the negotiated price above the estimate may be accepted (law-16.5, law-16.6). It echoes law-10.1 (tendering within financial allocations). The English places this sentence in ¶1 and omits it from ¶1.3. -/
 def n_law_16_7 : Norm :=
-  { id := "law-16.7", art := 21, kind := .gate, actor := .committee,
+  { id := "law-16.7", ix := 93, art := 21, kind := .gate, actor := .committee,
     statement := "If the limit the Committee accepts is above the estimated value, accepting it requires that financial allocations be available to cover the difference.",
     span := ⟨70, 46, 8⟩,
     conditions := [⟨70, 36, 10⟩ /- «فإذا كان الحد الذي قبلته اللجنة أعلى من القيمة التقديرية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 91, span := ⟨70, 47, 1⟩ } /- «لذلك» -/, { kind := .refers, target := .norm 92, span := ⟨70, 47, 1⟩ } /- «لذلك» -/] }
+    edges := [] }
 
 /-- **law-16.8** · Law Art. 16 ¶1.4 · power · claude, first pass
 
@@ -1537,14 +1537,14 @@ def n_law_16_7 : Norm :=
 
     If the best bid's price is within the estimated value and market prices fell before the tender was decided, the Committee may negotiate with its bidder to lower the price to the limit the Committee accepts. -/
 def n_law_16_8 : Norm :=
-  { id := "law-16.8", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.8", ix := 94, art := 21, kind := .power, actor := .committee,
     statement := "If the best bid's price is within the estimated value and market prices fell before the tender was decided, the Committee may negotiate with its bidder to lower the price to the limit the Committee accepts.",
     span := ⟨71, 16, 8⟩,
     conditions := [⟨71, 0, 9⟩ /- «إذا كان سعر العطاء الأفضل في حدود القيمة التقديرية،» -/, ⟨71, 9, 7⟩ /- «وانخفضت أسعار السوق قبل البت في المناقصة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/] }
+    edges := [] }
 
 /-- **law-16.9** · Law Art. 16 ¶1.4 · power · claude, first pass
 
@@ -1554,14 +1554,14 @@ def n_law_16_8 : Norm :=
 
     Note: Impersonal (جاز التفاوض), unlike ¶1.2 and ¶1.3 (جاز للجنة); the Committee is taken as actor from ¶1. -/
 def n_law_16_9 : Norm :=
-  { id := "law-16.9", art := 21, kind := .power, actor := .committee,
+  { id := "law-16.9", ix := 95, art := 21, kind := .power, actor := .committee,
     statement := "If, in the case of ¶1.4, the best bidder refuses to lower its price, negotiation may be held with the next bidder in order of preference.",
     span := ⟨71, 26, 10⟩,
     conditions := [⟨71, 24, 2⟩ /- «فإذا رفض» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 94, span := ⟨71, 24, 2⟩ } /- «فإذا رفض» -/, { kind := .exception, target := .norm 87, span := ⟨67, 13, 4⟩ } /- «إلا في الحالات الآتية:» -/] }
+    edges := [] }
 
 /-- **law-16.10** · Law Art. 16 ¶1.4 · power · claude, first pass
 
@@ -1571,14 +1571,14 @@ def n_law_16_9 : Norm :=
 
     Note: Impersonal; the modal (جاز) is shared with law-16.9. Cancellation is given to the Head by law-17 (law-17.1, law-17.2), so the Head is taken as actor; the text names no one and sets no step. A ground of cancellation outside the list of law-17.2: the best bid is within the estimated value. ¶1.2 and ¶1.3 give no cancellation alternative. -/
 def n_law_16_10 : Norm :=
-  { id := "law-16.10", art := 21, kind := .power, actor := .head,
+  { id := "law-16.10", ix := 96, art := 21, kind := .power, actor := .head,
     statement := "If, in the case of ¶1.4, the best bidder refuses to lower its price, the tender may instead be cancelled.",
     span := ⟨71, 36, 3⟩,
     conditions := [⟨71, 24, 2⟩ /- «فإذا رفض» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 94, span := ⟨71, 24, 2⟩ } /- «فإذا رفض» -/] }
+    edges := [] }
 
 /-- **law-17.1** · Law Art. 17 ¶1 · duty · claude, first pass
 
@@ -1588,7 +1588,7 @@ def n_law_16_10 : Norm :=
 
     Note: Present-tense command (تُلغى), read as a duty: once a ground holds, the tender is cancelled. 'Before it is decided' (قبل البت فيها) is a time limit on the duty, kept in the quote rather than as a condition, since the two grounds are alternatives (any) and the schema cannot mix 'all' with 'any'. No Committee recommendation is required, unlike ¶2. The English 'shall be cancelled' agrees. -/
 def n_law_17_1 : Norm :=
-  { id := "law-17.1", art := 22, kind := .duty, actor := .head,
+  { id := "law-17.1", ix := 97, art := 22, kind := .duty, actor := .head,
     statement := "Before it is decided, the tender must be cancelled by decision of the Head if it is no longer needed at all, or if the public interest requires it.",
     span := ⟨72, 0, 8⟩,
     conditions := [⟨72, 8, 4⟩ /- «إذا استغني عنها نهائياً،» -/, ⟨72, 12, 5⟩ /- «أو اقتضت المصلحة العامة ذلك.» -/], logic := .any,
@@ -1605,7 +1605,7 @@ def n_law_17_1 : Norm :=
 
     Note: The reasons are required of the Head's decision (قرار مسبب), not of the Committee's recommendation. It is a discretion: the Head may instead proceed with the single bid. ¶2.2 overlaps law-16.5 (negotiating the price down) and ¶2.3 overlaps law-16.3 (negotiating a waiver of reservations); the text does not say which comes first. 'Most' (أكثرها) is not quantified. -/
 def n_law_17_2 : Norm :=
-  { id := "law-17.2", art := 22, kind := .power, actor := .head,
+  { id := "law-17.2", ix := 98, art := 22, kind := .power, actor := .head,
     statement := "By reasoned decision, on the Committee's recommendation, the Head may cancel the tender and put it out again if only one bid was submitted or only one remains after exclusions, if the best bid's value exceeds the estimated value, or if all or most bids carry reservations.",
     span := ⟨73, 0, 15⟩,
     conditions := [⟨74, 0, 6⟩ /- «إذا لم يقدم سوى عطاء وحيد،» -/, ⟨74, 6, 9⟩ /- «أو لم يبق بعد العطاءات المستبعدة إلا عطاء واحد.» -/, ⟨75, 0, 9⟩ /- «إذا كانت قيمة العطاء الأفضل تزيد على القيمة التقديرية.» -/, ⟨76, 0, 7⟩ /- «إذا اقترنت العطاءات كلها أو أكثرها بتحفظات.» -/], logic := .any,
@@ -1622,14 +1622,14 @@ def n_law_17_2 : Norm :=
 
     Note: A right (الحق), so a permission. Every bidder, not only those who were excluded. The Disputes Settlement Committee is set up by Law Art. 37 ¶1 (law-37.1; named, not cited, here). The announcement on the website is the one Reg Art. 45 requires. -/
 def n_law_17bis_1 : Norm :=
-  { id := "law-17bis.1", art := 23, kind := .permission, actor := .bidder,
+  { id := "law-17bis.1", ix := 99, art := 23, kind := .permission, actor := .bidder,
     statement := "Every bidder may file a grievance against the award decision with the Disputes Settlement Committee, within five working days from the day after the award decision is announced on the Unified State Procurement Website.",
     span := ⟨77, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 5, unit := .workingDays, bound := .within, from_ := "the day after the award decision is announced on the Unified State Procurement Website", span := ⟨77, 13, 17⟩ } /- «خلال خمسة أيام عمل من اليوم التالي لتاريخ إعلان قرار الترسية على الموقع الإلكتروني الموحد لمشتريات الدولة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 166, span := ⟨77, 10, 3⟩ } /- «لجنة فض المنازعات،» -/] }
+    edges := [] }
 
 /-- **law-17bis.2** · Law Art. 17 bis ¶2 · duty · claude, first pass
 
@@ -1639,14 +1639,14 @@ def n_law_17bis_1 : Norm :=
 
     Note: اللجنة is the Law's defined term for the Tenders and Auctions Committee (law-1 def 6), but here it can only mean the Disputes Settlement Committee of ¶1. The period runs from receipt (من تاريخ استلام), where ¶1 runs from the day after (من اليوم التالي). No consequence is set if the Committee does not decide in time. -/
 def n_law_17bis_2 : Norm :=
-  { id := "law-17bis.2", art := 23, kind := .duty, actor := .other "Disputes Settlement Committee",
+  { id := "law-17bis.2", ix := 100, art := 23, kind := .duty, actor := .other "Disputes Settlement Committee",
     statement := "The Disputes Settlement Committee must decide the grievance within five working days from the date its secretariat receives the request for a ruling.",
     span := ⟨78, 0, 5⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 5, unit := .workingDays, bound := .within, from_ := "the date the Disputes Settlement Committee's secretariat receives the request for a ruling", span := ⟨78, 5, 12⟩ } /- «خلال خمسة أيام عمل من تاريخ استلام أمانة سرها طلب الفصل فيه.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 99, span := ⟨78, 4, 1⟩ } /- «التظلم» -/] }
+    edges := [] }
 
 /-- **law-17bis.3** · Law Art. 17 bis ¶3 · prohibition · claude, first pass
 
@@ -1656,7 +1656,7 @@ def n_law_17bis_2 : Norm :=
 
     Note: A standstill. The two events that lift the bar (إلا بعد …) are the conditions of the power law-17bis.6, which carries an exception edge to this norm (fix after second reading: they were wrongly conditions of the prohibition). Silent on a grievance the Disputes Settlement Committee upholds, and on one it does not decide within law-17bis.2's five working days: completion then stays barred. -/
 def n_law_17bis_3 : Norm :=
-  { id := "law-17bis.3", art := 23, kind := .prohibition, actor := .competentDept,
+  { id := "law-17bis.3", ix := 101, art := 23, kind := .prohibition, actor := .competentDept,
     statement := "The Competent Department may not complete the award procedures, except as law-17bis.6 allows.",
     span := ⟨79, 0, 7⟩,
     conditions := [], logic := .all,
@@ -1673,7 +1673,7 @@ def n_law_17bis_3 : Norm :=
 
     Note: 'In all cases' (وفي جميع الأحوال): whether or not a grievance is filed. Applies to the awarded bidder, before it becomes the contractor. -/
 def n_law_17bis_4 : Norm :=
-  { id := "law-17bis.4", art := 23, kind := .prohibition, actor := .bidder,
+  { id := "law-17bis.4", ix := 102, art := 23, kind := .prohibition, actor := .bidder,
     statement := "In all cases, the bidder awarded the tender may not start performing the required works before the contract is concluded.",
     span := ⟨80, 0, 19⟩,
     conditions := [], logic := .all,
@@ -1690,14 +1690,14 @@ def n_law_17bis_4 : Norm :=
 
     Note: Allocates the loss to the bidder (it bears the cost of early work), so liability; it is also the consequence of breaching law-17bis.4. 'Even if at the Government Body's request' (ولو كان …) widens the rule and is not a condition. Same pattern as reg-82.3 for variation works. Nothing is said of the Government Body official who requests early performance. -/
 def n_law_17bis_5 : Norm :=
-  { id := "law-17bis.5", art := 23, kind := .liability, actor := .bidder,
+  { id := "law-17bis.5", ix := 103, art := 23, kind := .liability, actor := .bidder,
     statement := "An awarded bidder that performs before the contract is concluded has no right to claim any compensation, even if it performed at the Government Body's request.",
     span := ⟨80, 19, 21⟩,
     conditions := [⟨80, 25, 6⟩ /- «إذا قام بالتنفيذ على خلاف ذلك،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 102, span := ⟨80, 28, 3⟩ } /- «على خلاف ذلك،» -/] }
+    edges := [] }
 
 /-- **law-17bis.6** · Law Art. 17 bis ¶3 · power · claude, first pass
 
@@ -1707,14 +1707,14 @@ def n_law_17bis_5 : Norm :=
 
     Note: The «لا … إلا» form: the power is implied by the exception to law-17bis.3, as law-16 does for إلا في الحالات الآتية. Either event suffices (any). 'This period' is the five working days of law-17bis.1. -/
 def n_law_17bis_6 : Norm :=
-  { id := "law-17bis.6", art := 23, kind := .power, actor := .competentDept,
+  { id := "law-17bis.6", ix := 104, art := 23, kind := .power, actor := .competentDept,
     statement := "The Competent Department may complete the award procedures once the grievance period has passed with no grievance filed, or once the Disputes Settlement Committee has decided that the award decision is valid.",
     span := ⟨79, 7, 17⟩,
     conditions := [⟨79, 9, 5⟩ /- «انتهاء هذه المدة دون تظلم،» -/, ⟨79, 14, 10⟩ /- «أو صدور قرار من لجنة فض المنازعات بصحة قرار الترسية.» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 101, span := ⟨79, 7, 2⟩ } /- «إلا بعد» -/, { kind := .refers, target := .norm 99, span := ⟨79, 10, 2⟩ } /- «هذه المدة» -/, { kind := .refers, target := .norm 100, span := ⟨79, 15, 6⟩ } /- «صدور قرار من لجنة فض المنازعات» -/] }
+    edges := [] }
 
 /-- **law-18.1** · Law Art. 18 ¶1 · power · claude, first pass
 
@@ -1724,14 +1724,14 @@ def n_law_17bis_6 : Norm :=
 
     Note: The Law fixes no percentage; the 20% cap, the QAR 50m Minister threshold and the other controls come from Reg Art. 81 (reg-81.1, reg-81.2 and following). As in reg-81.1, 'وفقاً لأحكام هذا القانون واللائحة' may qualify المبرمة (contracts concluded under the Law) or the adjustment; edge to 'words'. The closing 'وفقًا للضوابط وفي الحدود التي تبينها اللائحة' is read as governing the whole power, not only the no-compensation clause. Second reading: the controls and limits are the set in Reg Arts. 81 and 82, so the edge reaches reg-81.1 to reg-81.5 and reg-82.1, reg-82.2. -/
 def n_law_18_1 : Norm :=
-  { id := "law-18.1", art := 24, kind := .power, actor := .head,
+  { id := "law-18.1", ix := 105, art := 24, kind := .power, actor := .head,
     statement := "On the Committee's recommendation and as the public interest requires, the Head may increase or decrease the quantities or volume of a concluded contract on the same terms and prices, under the controls and within the limits the Regulation sets.",
     span := ⟨81, 0, 26⟩,
     conditions := [⟨81, 5, 4⟩ /- «ووفقاً لمقتضيات المصلحة العامة،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨81, 1, 4⟩ } /- «بناء على توصية اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .words, span := ⟨81, 15, 5⟩ } /- «وفقاً لأحكام هذا القانون واللائحة» -/, { kind := .refers, target := .norm 640, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/, { kind := .refers, target := .norm 641, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/, { kind := .refers, target := .norm 642, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/, { kind := .refers, target := .norm 643, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/, { kind := .refers, target := .norm 644, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/, { kind := .refers, target := .norm 651, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/, { kind := .refers, target := .norm 652, span := ⟨81, 40, 7⟩ } /- «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨81, 15, 5⟩ } /- «وفقاً لأحكام هذا القانون واللائحة» -/] }
 
 /-- **law-18.2** · Law Art. 18 ¶1 · liability · claude, first pass
 
@@ -1741,14 +1741,14 @@ def n_law_18_1 : Norm :=
 
     Note: A negative liability: the text denies the contractor a claim rather than assigning a loss. Actor is the Government Body, which is relieved of compensation. The bar covers only adjustments made within the Regulation's controls and limits (the clause ends with 'وفقًا للضوابط وفي الحدود التي تبينها اللائحة'); the text does not say whether compensation is owed for an adjustment beyond them. The English 'submit a claim to the Government Authority' renders المتعاقد مع الجهة الحكومية (the contractor with the Government Body). -/
 def n_law_18_2 : Norm :=
-  { id := "law-18.2", art := 24, kind := .liability, actor := .govBody,
+  { id := "law-18.2", ix := 106, art := 24, kind := .liability, actor := .govBody,
     statement := "The Government Body owes no compensation for an adjustment of quantities or volume made under ¶1: the contractor has no right to claim any compensation for it.",
     span := ⟨81, 26, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 105, span := ⟨81, 38, 2⟩ } /- «عن ذلك،» -/] }
+    edges := [] }
 
 /-- **law-18.3** · Law Art. 18 ¶2 · power · claude, first pass
 
@@ -1758,7 +1758,7 @@ def n_law_18_2 : Norm :=
 
     Note: Impersonal (يجوز تعديل); no actor named. The Head is taken from ¶1, which gives the adjustment power (كما, 'also'). The text does not say whether the no-compensation rule of ¶1 (law-18.2) extends to scope changes, nor whether the Committee recommends. The edge points to Reg Art. 82, titled 'Adjustment of Works Scope', although its text speaks of quantities or volume. Edge kept on the article key reg-82: no single norm fits, since reg-82.1 to reg-82.3 govern quantities or volume, not scope; the Regulation in effect sets no scope controls. -/
 def n_law_18_3 : Norm :=
-  { id := "law-18.3", art := 24, kind := .power, actor := .head,
+  { id := "law-18.3", ix := 107, art := 24, kind := .power, actor := .head,
     statement := "The scope of the works or services of a contract may also be amended, under the controls the Regulation sets.",
     span := ⟨82, 0, 7⟩,
     conditions := [], logic := .all,
@@ -1775,14 +1775,14 @@ def n_law_18_3 : Norm :=
 
     Note: The guarantee's validity runs to 'the actual due date of those amounts' (تاريخ الاستحقاق الفعلي), i.e. when the advanced sums would fall due under the contract; no start is stated. The Law sets no cap; Reg Art. 83 sets 20% of the contract value, lets the Minister exceed it, and pays the advance 'to bidders' (للمناقصين) where the Law says the contractor. Reg Art. 83 also keeps the guarantee valid until the advance is fully repaid, a different end point. The English renders معتمد as 'certified'. The edge reaches the Reg Art. 83 controls and procedures: reg-83.1 (cap and guarantee), reg-83.2 (guarantee validity), reg-83.4 (exceeding the cap), reg-83.5 (rate in the tender conditions), reg-83.6 (timing). -/
 def n_law_19_1 : Norm :=
-  { id := "law-19.1", art := 25, kind := .power, actor := .head,
+  { id := "law-19.1", ix := 108, art := 25, kind := .power, actor := .head,
     statement := "With the Head's approval, on the Competent Department's request, advance payments on account may be paid to the contractor, against a certified bank guarantee letter of the same value and currency (or their equivalent), unconditional and valid until the actual due date of those amounts, under the controls and procedures the Regulation sets.",
     span := ⟨83, 0, 17⟩,
     conditions := [⟨83, 17, 11⟩ /- «مقابل خطاب ضمان بنكي معتمد بذات القيمة والعملة أو ما يعادلهما» -/, ⟨83, 28, 4⟩ /- «وغير مقيد بأي شرط» -/, ⟨83, 32, 8⟩ /- «وساري المفعول حتى تاريخ الاستحقاق الفعلي لتلك المبالغ،» -/], logic := .all,
     steps := [{ kind := .request, by_ := .competentDept, reasoned := false, span := ⟨83, 3, 5⟩ } /- «بناءً على طلب الإدارة المختصة،» -/, { kind := .approval, by_ := .head, reasoned := false, span := ⟨83, 1, 2⟩ } /- «بموافقة الرئيس،» -/],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨83, 34, 6⟩ } /- «حتى تاريخ الاستحقاق الفعلي لتلك المبالغ،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 654, span := ⟨83, 41, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 655, span := ⟨83, 41, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 657, span := ⟨83, 41, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 658, span := ⟨83, 41, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 659, span := ⟨83, 41, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-20.1** · Law Art. 20 ¶1 · prohibition · claude, first pass
 
@@ -1792,7 +1792,7 @@ def n_law_19_1 : Norm :=
 
     Note: The Head's prior approval lifts the prohibition (إلا بعد, 'except after'): approval must precede the assignment. كلها أو بعضها is read as qualifying both the contract and the amounts. -/
 def n_law_20_1 : Norm :=
-  { id := "law-20.1", art := 26, kind := .prohibition, actor := .contractor,
+  { id := "law-20.1", ix := 109, art := 26, kind := .prohibition, actor := .contractor,
     statement := "The contractor may not assign the contract, or the amounts due to it, in whole or in part, to another party, except after the Head's approval.",
     span := ⟨84, 0, 16⟩,
     conditions := [], logic := .all,
@@ -1809,14 +1809,14 @@ def n_law_20_1 : Norm :=
 
     Note: Joint (solidary) liability, بطريق التضامن. The text does not say whether the assignee becomes 'the contractor' for Arts. 21 to 25 (fines, rescission, suspension). -/
 def n_law_20_2 : Norm :=
-  { id := "law-20.2", art := 26, kind := .liability, actor := .contractor,
+  { id := "law-20.2", ix := 110, art := 26, kind := .liability, actor := .contractor,
     statement := "Where the contract is assigned, the contractor remains jointly liable with the assignee for performing the contract.",
     span := ⟨85, 5, 11⟩,
     conditions := [⟨85, 0, 5⟩ /- «وفي حالة التنازل عن العقد،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 109, span := ⟨85, 2, 3⟩ } /- «التنازل عن العقد،» -/] }
+    edges := [] }
 
 /-- **law-20.3** · Law Art. 20 ¶2 · saving · claude, first pass
 
@@ -1826,14 +1826,14 @@ def n_law_20_2 : Norm :=
 
     Note: The saved rights are not named; they would include set-off of fines and losses against amounts due (law-24.2), so an assignee of receivables takes them subject to the Government Body's claims. 'لا يخل' is a saving without the مع عدم الإخلال formula; the edge targets 'words' (the Government Body's rights). The English 'his waiver of his due amounts' renders تنازل as waiver; the Arabic means assignment, as in ¶1. -/
 def n_law_20_3 : Norm :=
-  { id := "law-20.3", art := 26, kind := .saving, actor := .govBody,
+  { id := "law-20.3", ix := 111, art := 26, kind := .saving, actor := .govBody,
     statement := "Accepting the contractor's assignment of the amounts due to it does not prejudice any rights the Government Body holds against the contractor.",
     span := ⟨85, 16, 16⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 109, span := ⟨85, 19, 6⟩ } /- «قبول تنازله عن المبالغ المستحقة له» -/, { kind := .withoutPrejudice, target := .words, span := ⟨85, 25, 7⟩ } /- «بما يكون للجهة الحكومية قبله من حقوق.» -/] }
+    edges := [{ kind := .withoutPrejudice, target := .words, span := ⟨85, 25, 7⟩ } /- «بما يكون للجهة الحكومية قبله من حقوق.» -/] }
 
 /-- **law-20.4** · Law Art. 20 ¶3 · permission · claude, first pass
 
@@ -1843,14 +1843,14 @@ def n_law_20_3 : Norm :=
 
     Note: Where the deceased's person was a consideration, the heirs have no right to continue and the Government Body may end the contract under Art. 25 ¶1.1 (law-25.1); the edge points there. The text does not say who judges whether the heirs' guarantees are adequate, nor what follows if they are not (Art. 25 ¶1.1 covers only death where the person was a consideration). Applies to a natural-person contractor. -/
 def n_law_20_4 : Norm :=
-  { id := "law-20.4", art := 26, kind := .permission, actor := .other "contractor's heirs",
+  { id := "law-20.4", ix := 112, art := 26, kind := .permission, actor := .other "contractor's heirs",
     statement := "On the contractor's death, its heirs may continue performing the contract, provided they have adequate technical and financial guarantees, unless the deceased's person was a consideration in concluding the contract.",
     span := ⟨86, 5, 6⟩,
     conditions := [⟨86, 0, 5⟩ /- «أما في حالة وفاة المتعاقد،» -/, ⟨86, 11, 8⟩ /- «شريطة توافر الضمانات الفنية والمالية الكافية لدى الورثة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .unless, target := .norm 129, span := ⟨86, 20, 10⟩ } /- «ما لم تكن شخصية المورث محل اعتبار في إبرام العقد.» -/] }
+    edges := [] }
 
 /-- **law-21.1** · Law Art. 21 ¶1 · duty · claude, first pass
 
@@ -1860,7 +1860,7 @@ def n_law_20_4 : Norm :=
 
     Note: The date is the contract's own; the Law states no figure and no start. Restated in Reg Art. 80 ¶1 (reg-80.1). -/
 def n_law_21_1 : Norm :=
-  { id := "law-21.1", art := 27, kind := .duty, actor := .contractor,
+  { id := "law-21.1", ix := 113, art := 27, kind := .duty, actor := .contractor,
     statement := "The contractor must perform the contract by the date fixed for it.",
     span := ⟨87, 0, 9⟩,
     conditions := [], logic := .all,
@@ -1877,14 +1877,14 @@ def n_law_21_1 : Norm :=
 
     Note: No length or cap for the additional period, in the Law or in Reg Art. 80 (reg-80.2). Granting it is discretionary; without it, Art. 22 (rescission or execution at the contractor's expense) is the remedy for the breach. -/
 def n_law_21_2 : Norm :=
-  { id := "law-21.2", art := 27, kind := .power, actor := .govBody,
+  { id := "law-21.2", ix := 114, art := 27, kind := .power, actor := .govBody,
     statement := "If the contractor is late, the Government Body may, for reasons of public interest, give it an additional period to complete performance.",
     span := ⟨87, 13, 11⟩,
     conditions := [⟨87, 9, 4⟩ /- «فإذا تأخر عن ذلك» -/, ⟨87, 16, 3⟩ /- «لدواعي المصلحة العامة» -/], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨87, 20, 4⟩ } /- «مهلة إضافية لإتمام التنفيذ،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 113, span := ⟨87, 10, 3⟩ } /- «تأخر عن ذلك» -/] }
+    edges := [] }
 
 /-- **law-21.3** · Law Art. 21 ¶1 · penalty · claude, first pass
 
@@ -1894,14 +1894,14 @@ def n_law_21_2 : Norm :=
 
     Note: على أن makes the fine a term of the extension: the body that extends must fine (the Government Body imposes it). The Law fixes no rate (unstated amount, no unit); the controls, bases and rates are Reg Art. 80's: reg-80.3 (per day of delay), reg-80.4 (rate on the late part only), reg-80.5 (without warning or proof of damage). -/
 def n_law_21_3 : Norm :=
-  { id := "law-21.3", art := 27, kind := .penalty, actor := .contractor,
+  { id := "law-21.3", ix := 115, art := 27, kind := .penalty, actor := .contractor,
     statement := "Where an additional period is given, a fine for the period of delay must be imposed on the contractor, under the controls, bases and rates the Regulation sets.",
     span := ⟨87, 24, 8⟩,
     conditions := [⟨87, 19, 5⟩ /- «إعطاؤه مهلة إضافية لإتمام التنفيذ،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the delay fine (rate left to the Regulation)", span := ⟨87, 28, 4⟩ } /- «غرامة عن مدة التأخير،» -/],
-    edges := [{ kind := .refers, target := .norm 114, span := ⟨87, 19, 3⟩ } /- «إعطاؤه مهلة إضافية» -/, { kind := .refers, target := .norm 636, span := ⟨87, 32, 7⟩ } /- «وفقاً للضوابط والأسس والنسب التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 637, span := ⟨87, 32, 7⟩ } /- «وفقاً للضوابط والأسس والنسب التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 638, span := ⟨87, 32, 7⟩ } /- «وفقاً للضوابط والأسس والنسب التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-21.4** · Law Art. 21 ¶2 · duty · claude, first pass
 
@@ -1911,14 +1911,14 @@ def n_law_21_3 : Norm :=
 
     Note: Read as a duty, not a power: the indicative يُعفى ('is exempted') with a proven condition, against ¶3's وللرئيس ('the Head may'). The Head decides only the extent (whole or part). The text does not say who must prove the cause, nor to whom. The Committee's opinion is consultative, not a recommendation. Functional exception to the fine (law-21.3); no استثناء word. -/
 def n_law_21_4 : Norm :=
-  { id := "law-21.4", art := 27, kind := .duty, actor := .head,
+  { id := "law-21.4", ix := 116, art := 27, kind := .duty, actor := .head,
     statement := "If it is proven that the delay was due to causes beyond the contractor's control, the contractor is exempted from the fine, in whole or in part, by decision of the Head after taking the Committee's opinion.",
     span := ⟨88, 0, 10⟩,
     conditions := [⟨88, 14, 8⟩ /- «إذا ثبت أن التأخير لأسباب خارجة عن إرادته.» -/], logic := .all,
     steps := [{ kind := .consultation, by_ := .committee, reasoned := false, span := ⟨88, 10, 4⟩ } /- «بعد أخذ رأي اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨88, 7, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 115, span := ⟨88, 0, 7⟩ } /- «ويُعفى المتعاقد من الغرامة أو جزء منها،» -/] }
+    edges := [] }
 
 /-- **law-21.5** · Law Art. 21 ¶3 · power · claude, first pass
 
@@ -1928,14 +1928,14 @@ def n_law_21_4 : Norm :=
 
     Note: Exemption in full only (no 'or part', unlike ¶2). Step order inferred: the text does not say whether the Competent Department's opinion is sought by the Committee or the Head; it is placed first. Sits uneasily with Reg Art. 80 ¶3 (reg-80.5), which imposes the fine without proof of damage: the fine does not need damage, but its absence can lift it. Functional exception; no استثناء word. -/
 def n_law_21_5 : Norm :=
-  { id := "law-21.5", art := 27, kind := .power, actor := .head,
+  { id := "law-21.5", ix := 117, art := 27, kind := .power, actor := .head,
     statement := "The Head may, on a reasoned recommendation of the Committee and after seeking the Competent Department's opinion, exempt the contractor from the fine if the delay caused no damage.",
     span := ⟨89, 0, 16⟩,
     conditions := [⟨89, 16, 6⟩ /- «إذا لم ينتج عن التأخير ضرر.» -/], logic := .all,
     steps := [{ kind := .consultation, by_ := .competentDept, reasoned := false, span := ⟨89, 7, 5⟩ } /- «وبعد استطلاع رأي الإدارة المختصة،» -/, { kind := .recommendation, by_ := .committee, reasoned := true, span := ⟨89, 1, 6⟩ } /- «بناءً على توصية مسببة من اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨89, 0, 1⟩ } /- «وللرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 115, span := ⟨89, 12, 4⟩ } /- «إعفاء المتعاقد من الغرامة» -/] }
+    edges := [] }
 
 /-- **law-21.6** · Law Art. 21 ¶4 · saving · claude, first pass
 
@@ -1945,14 +1945,14 @@ def n_law_21_5 : Norm :=
 
     Note: The fine and compensation are cumulative: the text does not say the fine is credited against the compensation. -/
 def n_law_21_6 : Norm :=
-  { id := "law-21.6", art := 27, kind := .saving, actor := .govBody,
+  { id := "law-21.6", ix := 118, art := 27, kind := .saving, actor := .govBody,
     statement := "Imposing the delay fine does not prejudice the Government Body's right to recover from the contractor full compensation for the damage the delay caused it.",
     span := ⟨90, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 115, span := ⟨90, 2, 2⟩ } /- «توقيع الغرامة» -/, { kind := .withoutPrejudice, target := .norm 119, span := ⟨90, 4, 7⟩ } /- «بحق الجهة الحكومية في الرجوع على المتعاقد» -/] }
+    edges := [] }
 
 /-- **law-21.7** · Law Art. 21 ¶4 · liability · claude, first pass
 
@@ -1962,7 +1962,7 @@ def n_law_21_6 : Norm :=
 
     Note: Split from law-21.6: the saving presupposes a liability. 'Full' (كامل) compensation, so not capped by the fine; the sum has no figure (unstated amount, no unit). -/
 def n_law_21_7 : Norm :=
-  { id := "law-21.7", art := 27, kind := .liability, actor := .contractor,
+  { id := "law-21.7", ix := 119, art := 27, kind := .liability, actor := .contractor,
     statement := "The contractor is liable to the Government Body for full compensation for the damage caused it by the delay.",
     span := ⟨90, 11, 9⟩,
     conditions := [], logic := .all,
@@ -1979,7 +1979,7 @@ def n_law_21_7 : Norm :=
 
     Note: ¶1 gives the Government Body a right to take ONE of two measures (أحد الإجراءين), split here into law-22.1 and law-22.2; 'as the public interest requires' (وفقاً لما تقتضيه المصلحة العامة) guides the choice between them and is read as a manner, not a condition. ¶2 ('in all cases') makes either measure a decision of the Head on the Committee's recommendation, so the Government Body acts through the Head. The cure period has no figure and no stated start (presumably the warning). The order of warning and cure period is not fixed by the text: the warning may set the period or follow its lapse. 'National address' comes from the 2024 amendment (Law 17/2024). The English 'with receipt of acknowledgement' is narrower than تفيد العلم (gives knowledge). -/
 def n_law_22_1 : Norm :=
-  { id := "law-22.1", art := 28, kind := .power, actor := .govBody,
+  { id := "law-22.1", ix := 120, art := 28, kind := .power, actor := .govBody,
     statement := "If the contractor breaches any of its contractual obligations and does not remedy the effect within the period the Government Body sets, the Government Body may, after warning it at its national address or by any other means that gives notice, and as the public interest requires, rescind the contract, by decision of the Head on the Committee's recommendation.",
     span := ⟨92, 0, 2⟩,
     conditions := [⟨91, 0, 7⟩ /- «إذا أخل المتعاقد بأي من التزاماته التعاقدية،» -/, ⟨91, 7, 11⟩ /- «ولم يتدارك أثر ذلك خلال المدة التي تحددها له الجهة الحكومية،» -/], logic := .all,
@@ -1996,7 +1996,7 @@ def n_law_22_1 : Norm :=
 
     Note: Alternative to law-22.1 (أحد الإجراءين); same conditions, warning and ¶2 decision route. 'Same terms and specifications' binds the substitute performance; the text does not say who performs it or how the excess cost is charged (Art. 24 ¶1 lets the body deduct its losses, law-24.2). -/
 def n_law_22_2 : Norm :=
-  { id := "law-22.2", art := 28, kind := .power, actor := .govBody,
+  { id := "law-22.2", ix := 121, art := 28, kind := .power, actor := .govBody,
     statement := "If the contractor breaches any of its contractual obligations and does not remedy the effect within the period the Government Body sets, the Government Body may instead, after warning it and as the public interest requires, have the contract performed at the contractor's expense on the same contracted terms and specifications, by decision of the Head on the Committee's recommendation.",
     span := ⟨93, 0, 9⟩,
     conditions := [⟨91, 0, 7⟩ /- «إذا أخل المتعاقد بأي من التزاماته التعاقدية،» -/, ⟨91, 7, 11⟩ /- «ولم يتدارك أثر ذلك خلال المدة التي تحددها له الجهة الحكومية،» -/], logic := .all,
@@ -2013,7 +2013,7 @@ def n_law_22_2 : Norm :=
 
     Note: Deemed rescission (يُعتبر مفسوخاً) operates by the Law: no warning, cure period, Committee recommendation or Head decision, unlike Art. 22. Encoded as a penalty on the contractor. The text does not say who must establish the fraud or bribery (ثبت), nor how (a court, or the Government Body). شرع ('set about') reaches an attempt, not only a completed bribe. إضراراً بالجهة الحكومية ('to harm the Government Body') is read as qualifying collusion; it may also qualify bribery. The saved liability (civil, criminal) is outside the Law: edge to 'words'. Art. 24 ¶2 bars relief from the sanctions in these cases (law-24.3). -/
 def n_law_23_1 : Norm :=
-  { id := "law-23.1", art := 29, kind := .penalty, actor := .contractor,
+  { id := "law-23.1", ix := 122, art := 29, kind := .penalty, actor := .contractor,
     statement := "The contract is deemed rescinded if it is proven that the contractor used fraud or manipulation in performing or obtaining the contract, or that it set about, itself or through others, directly or indirectly, bribing a State employee or colluding with one to harm the contracting Government Body; without prejudice to any other liability the law prescribes.",
     span := ⟨95, 9, 8⟩,
     conditions := [⟨96, 0, 15⟩ /- «إذا ثبت أن المتعاقد استعمل الغش أو التلاعب في تنفيذ العقد أو في الحصول عليه.» -/, ⟨97, 0, 27⟩ /- «إذا ثبت أن المتعاقد شرع بنفسه أو بواسطة غيره بطريق مباشر أو غير مباشر في رشوة أحد موظفي الدولة أو التواطؤ معه إضراراً بالجهة الحكومية المتعاقد معها.» -/], logic := .any,
@@ -2030,14 +2030,14 @@ def n_law_23_1 : Norm :=
 
     Note: Forfeiture of the whole performance bond, by the Law, with no decision required. 'All cases of rescission' (فسخ) covers Art. 22 ¶1.1 and Art. 23's deemed rescission. Art. 25 uses a different word, إنهاء (termination), so forfeiture does not reach death, bankruptcy, dissolution or public-interest termination; the English blurs this ('revoking' here, 'terminate' in Art. 25). -/
 def n_law_24_1 : Norm :=
-  { id := "law-24.1", art := 30, kind := .penalty, actor := .contractor,
+  { id := "law-24.1", ix := 123, art := 30, kind := .penalty, actor := .contractor,
     statement := "In every case of rescission of the contract or its performance at the contractor's expense, the performance bond belongs to the Government Body.",
     span := ⟨98, 10, 7⟩,
     conditions := [⟨98, 0, 10⟩ /- «في جميع حالات فسخ العقد أو تنفيذه على حساب المتعاقد،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 120, span := ⟨98, 3, 2⟩ } /- «فسخ العقد» -/, { kind := .refers, target := .norm 122, span := ⟨98, 3, 2⟩ } /- «فسخ العقد» -/, { kind := .refers, target := .norm 121, span := ⟨98, 6, 4⟩ } /- «تنفيذه على حساب المتعاقد،» -/] }
+    edges := [] }
 
 /-- **law-24.2** · Law Art. 24 ¶1 · power · claude, first pass
 
@@ -2047,14 +2047,14 @@ def n_law_24_1 : Norm :=
 
     Note: Set-off reaches amounts held by any other Government Body, and needs no court or other procedure (دون حاجة إلى اتخاذ أي إجراء آخر). كما ('also') ties it to the rescission and execution cases of the opening words. The text does not say how another body is to be asked to withhold, nor whether the forfeited bond is credited against the loss. -/
 def n_law_24_2 : Norm :=
-  { id := "law-24.2", art := 30, kind := .power, actor := .govBody,
+  { id := "law-24.2", ix := 124, art := 30, kind := .power, actor := .govBody,
     statement := "In those cases the Government Body may also deduct the fines due to it, and any loss it suffered, from any amounts due or falling due to the contractor from it or from any other Government Body, without any further procedure.",
     span := ⟨98, 17, 28⟩,
     conditions := [⟨98, 0, 10⟩ /- «في جميع حالات فسخ العقد أو تنفيذه على حساب المتعاقد،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the fines and losses deducted", span := ⟨98, 22, 9⟩ } /- «ما تستحقه من غرامات أو أي خسارة لحقت بها،» -/],
-    edges := [{ kind := .refers, target := .norm 115, span := ⟨98, 22, 4⟩ } /- «ما تستحقه من غرامات» -/, { kind := .refers, target := .norm 119, span := ⟨98, 27, 4⟩ } /- «أي خسارة لحقت بها،» -/] }
+    edges := [] }
 
 /-- **law-24.3** · Law Art. 24 ¶2 · power · claude, first pass
 
@@ -2064,14 +2064,14 @@ def n_law_24_2 : Norm :=
 
     Note: رئيس مجلس الوزراء is the Prime Minister (English: 'chairman of the Council of Ministers'). Impersonal (يجوز ... استثناء); the Prime Minister, whose approval is final, is taken as actor. 'Sanctions' (الجزاءات) is not defined: read as the bond forfeiture and set-off of ¶1, and possibly the suspensions of ¶3 and ¶4. Step order inferred (the text does not say whether the Committee is consulted before or after the Minister recommends). The word استثناء here is followed by المتعاقد, not من, so it is not the exception formula; the edges are functional. -/
 def n_law_24_3 : Norm :=
-  { id := "law-24.3", art := 30, kind := .power, actor := .primeMinister,
+  { id := "law-24.3", ix := 125, art := 30, kind := .power, actor := .primeMinister,
     statement := "With the Prime Minister's approval, on a reasoned recommendation of the Minister and after seeking the Committee's opinion, the contractor may be relieved of all or some of the sanctions that follow rescission or execution at its expense, except where the contract is deemed rescinded under Art. 23.",
     span := ⟨99, 0, 45⟩,
     conditions := [⟨99, 15, 15⟩ /- «في غير الحالات التي يعتبر العقد فيها مفسوخاً وفقاً لحكم المادة (23) من هذا القانون،» -/], logic := .all,
     steps := [{ kind := .consultation, by_ := .committee, reasoned := false, span := ⟨99, 11, 4⟩ } /- «وبعد استطلاع رأي اللجنة،» -/, { kind := .recommendation, by_ := .minister, reasoned := true, span := ⟨99, 5, 6⟩ } /- «بناءً على توصية مسببة من الوزير،» -/, { kind := .approval, by_ := .primeMinister, reasoned := false, span := ⟨99, 1, 4⟩ } /- «بموافقة رئيس مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 123, span := ⟨99, 30, 7⟩ } /- «استثناء المتعاقد من كل أو بعض الجزاءات» -/, { kind := .exception, target := .norm 124, span := ⟨99, 30, 7⟩ } /- «استثناء المتعاقد من كل أو بعض الجزاءات» -/, { kind := .refers, target := .norm 122, span := ⟨99, 23, 7⟩ } /- «وفقاً لحكم المادة (23) من هذا القانون،» -/] }
+    edges := [] }
 
 /-- **law-24.4** · Law Art. 24 ¶3 · power · claude, first pass
 
@@ -2081,7 +2081,7 @@ def n_law_24_3 : Norm :=
 
     Note: No grounds are stated: placed after ¶1 and ¶2, it is likely meant for rescission and execution cases, but the text does not limit it. No maximum for the fixed period. The suspension is by the Head, so it binds his Government Body only; ¶4 extends it to all bodies. الإدارة is the Ministry's procurement department. Step order inferred. -/
 def n_law_24_4 : Norm :=
-  { id := "law-24.4", art := 30, kind := .power, actor := .head,
+  { id := "law-24.4", ix := 126, art := 30, kind := .power, actor := .head,
     statement := "By decision of the Head, on the Committee's recommendation and after taking the Department's opinion, dealings with the contractor may be suspended for a fixed period or permanently.",
     span := ⟨100, 0, 21⟩,
     conditions := [], logic := .all,
@@ -2098,14 +2098,14 @@ def n_law_24_4 : Norm :=
 
     Note: Passive; the Head, who issues the decision, is taken as the one who must notify. No period for the notice. -/
 def n_law_24_5 : Norm :=
-  { id := "law-24.5", art := 30, kind := .duty, actor := .head,
+  { id := "law-24.5", ix := 127, art := 30, kind := .duty, actor := .head,
     statement := "A decision suspending dealings with the contractor must be notified to the Department.",
     span := ⟨100, 21, 8⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .notification, by_ := .head, reasoned := false, span := ⟨100, 21, 3⟩ } /- «مع إخطار الإدارة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 126, span := ⟨100, 24, 5⟩ } /- «بالقرار الصادر في هذا الشأن.» -/] }
+    edges := [] }
 
 /-- **law-24.6** · Law Art. 24 ¶4 · power · claude, first pass
 
@@ -2115,14 +2115,14 @@ def n_law_24_5 : Norm :=
 
     Note: Reaches bidders (صاحب العطاء), not only contractors, through ¶4.1. ¶4.1's underlying suspension is the one Law Art. 12 ¶1.3 imposes on a withdrawing bidder (law-12.4); withdrawal under Art. 11 is either of its deemed withdrawals (law-11.3, law-11.4). Arts. 22 and 23 provide rescission and execution, not suspension: ¶4.2 is read as a suspension under ¶3 (law-24.4) in a case of Art. 22 or 23. The word differs: ¶3 وقف, ¶4 إيقاف; read as the same measure. Second reading corrected an earlier note that said the Law states no suspension for withdrawal. -/
 def n_law_24_6 : Norm :=
-  { id := "law-24.6", art := 30, kind := .power, actor := .minister,
+  { id := "law-24.6", ix := 128, art := 30, kind := .power, actor := .minister,
     statement := "With the Minister's approval, on the Department's proposal, dealings with a bidder or contractor may be suspended in all Government Bodies, for a fixed period or permanently, if dealings with it were suspended in more than one Government Body for withdrawal under Art. 11, or in any Government Body in a case under Arts. 22 or 23.",
     span := ⟨101, 0, 23⟩,
     conditions := [⟨102, 0, 18⟩ /- «إذا أوقف التعامل معه في أكثر من جهة حكومية بسبب انسحابه وفقاً لأحكام المادة (11) من هذا القانون.» -/, ⟨103, 0, 21⟩ /- «إذا أوقف التعامل معه في أي جهة حكومية، وفقاً لأي من الحالات المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/], logic := .any,
     steps := [{ kind := .proposal, by_ := .department, reasoned := false, span := ⟨101, 3, 4⟩ } /- «بناءً على اقتراح الإدارة،» -/, { kind := .approval, by_ := .minister, reasoned := false, span := ⟨101, 1, 2⟩ } /- «بموافقة الوزير،» -/],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨101, 18, 2⟩ } /- «لمدة محددة» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 76, span := ⟨102, 0, 9⟩ } /- «إذا أوقف التعامل معه في أكثر من جهة حكومية» -/, { kind := .refers, target := .norm 71, span := ⟨102, 11, 7⟩ } /- «وفقاً لأحكام المادة (11) من هذا القانون.» -/, { kind := .refers, target := .norm 72, span := ⟨102, 11, 7⟩ } /- «وفقاً لأحكام المادة (11) من هذا القانون.» -/, { kind := .refers, target := .norm 126, span := ⟨103, 0, 8⟩ } /- «إذا أوقف التعامل معه في أي جهة حكومية،» -/, { kind := .refers, target := .norm 120, span := ⟨103, 12, 9⟩ } /- «المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/, { kind := .refers, target := .norm 121, span := ⟨103, 12, 9⟩ } /- «المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/, { kind := .refers, target := .norm 122, span := ⟨103, 12, 9⟩ } /- «المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/] }
+    edges := [] }
 
 /-- **law-25.1** · Law Art. 25 ¶1 · power · claude, first pass
 
@@ -2132,7 +2132,7 @@ def n_law_24_6 : Norm :=
 
     Note: Split from law-25.2: the cases in ¶1.1 to ¶1.3 carry no procedure, while ¶1.4 requires a reasoned Head decision on the Committee's recommendation. Who decides in ¶1.1 to ¶1.3 is not stated. ¶1.1 is the counterpart of Art. 20 ¶3 (law-20.4). 'The law' in ¶1.3 is the law governing the entity (e.g. commercial companies), not this Law: edge to 'words'. Termination (إنهاء) is not rescission (فسخ), so Art. 24 ¶1's forfeiture does not apply. -/
 def n_law_25_1 : Norm :=
-  { id := "law-25.1", art := 31, kind := .power, actor := .govBody,
+  { id := "law-25.1", ix := 129, art := 31, kind := .power, actor := .govBody,
     statement := "The Government Body may terminate the contract on the contractor's death where its person was a consideration in the contract, on the contractor's bankruptcy or insolvency, or on the dissolution of the contracting company or establishment under the law.",
     span := ⟨104, 0, 11⟩,
     conditions := [⟨105, 0, 9⟩ /- «وفاة المتعاقد حال كون شخصيته محل اعتبار في العقد.» -/, ⟨106, 0, 4⟩ /- «إفلاس أو إعسار المتعاقد.» -/, ⟨107, 0, 8⟩ /- «انقضاء الشركة أو المؤسسة المتعاقدة وفقاً لأحكام القانون.» -/], logic := .any,
@@ -2149,7 +2149,7 @@ def n_law_25_1 : Norm :=
 
     Note: Termination for convenience: no breach is needed. The Law is silent on compensation to the contractor, on return of the performance bond and on payment for work done in this case. The decision is reasoned (مسبب); the Committee's recommendation need not be. -/
 def n_law_25_2 : Norm :=
-  { id := "law-25.2", art := 31, kind := .power, actor := .govBody,
+  { id := "law-25.2", ix := 130, art := 31, kind := .power, actor := .govBody,
     statement := "The Government Body may terminate the contract if the public interest so requires, by a reasoned decision of the Head on the Committee's recommendation.",
     span := ⟨104, 0, 6⟩,
     conditions := [⟨108, 0, 5⟩ /- «إذا اقتضت المصلحة العامة ذلك،» -/], logic := .all,
@@ -2166,14 +2166,14 @@ def n_law_25_2 : Norm :=
 
     Note: The text names no actor (يكون بيع…); the Government Body that owns the items or property is taken as actor. Read as mandatory: the two auction forms are the default method, displaced only by ¶2 and ¶6. The Regulation's controls start with reg-86.2 (the Competent Department notifies the Committee which of the two methods is followed); the announcement rules are reg-86.3 to reg-86.5. -/
 def n_law_26_1 : Norm :=
-  { id := "law-26.1", art := 32, kind := .duty, actor := .govBody,
+  { id := "law-26.1", ix := 131, art := 32, kind := .duty, actor := .govBody,
     statement := "A Government Body must sell or rent out items, and let real property, by public auction or by sealed-bid auction, after the Head's approval, under the controls and procedures set by the Regulation.",
     span := ⟨109, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .approval, by_ := .head, reasoned := false, span := ⟨109, 13, 3⟩ } /- «بعد موافقة الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 673, span := ⟨109, 17, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-26.2** · Law Art. 26 ¶2 · power · claude, first pass
 
@@ -2183,14 +2183,14 @@ def n_law_26_1 : Norm :=
 
     Note: The Law states no grounds; the cases are in Reg Art. 91 ¶1 (reg-91.1). The exception edge is functional: no استثناء word, but practice and direct agreement displace the auction required by ¶1. -/
 def n_law_26_2 : Norm :=
-  { id := "law-26.2", art := 32, kind := .power, actor := .head,
+  { id := "law-26.2", ix := 132, art := 32, kind := .power, actor := .head,
     statement := "By a reasoned decision, on the Committee's recommendation, the Head may have the sale or rental contracted by practice or by direct agreement instead of auction, under the controls set by the Regulation.",
     span := ⟨110, 0, 15⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨110, 5, 4⟩ } /- «بناءً على توصية اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := true, span := ⟨110, 1, 4⟩ } /- «بقرار مسبب من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 131, span := ⟨110, 9, 6⟩ } /- «التعاقد بطريق الممارسة أو الاتفاق المباشر،» -/, { kind := .refers, target := .norm 696, span := ⟨110, 15, 5⟩ } /- «وفقاً للضوابط التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-26.3** · Law Art. 26 ¶3 · gate · claude, first pass
 
@@ -2200,14 +2200,14 @@ def n_law_26_2 : Norm :=
 
     Note: Read as an exhaustive list gating the sale limb of law-26.1, although the Arabic has no 'only' (لا… إلا). It governs the sale of items only: renting items and letting real property are not limited to these cases. -/
 def n_law_26_3 : Norm :=
-  { id := "law-26.3", art := 32, kind := .gate, actor := .govBody,
+  { id := "law-26.3", ix := 133, art := 32, kind := .gate, actor := .govBody,
     statement := "Items may be sold only in one of these cases: they are unfit for use; they are at risk of damage; they are obsolete; they are surplus to need; storing them costs more than they are worth; or they are damaged or irreparable, or their repair is not economically viable.",
     span := ⟨111, 0, 6⟩,
     conditions := [⟨112, 0, 5⟩ /- «إذا كانت غير صالحة للاستعمال.» -/, ⟨113, 0, 5⟩ /- «أن يخشى عليها من التلف.» -/, ⟨114, 0, 5⟩ /- «إذا كان قد بطل استعمالها.» -/, ⟨115, 0, 5⟩ /- «إذا كانت زائدة على الحاجة.» -/, ⟨116, 0, 7⟩ /- «إذا كانت تكلفة تخزينها أعلى من قيمتها.» -/, ⟨117, 0, 13⟩ /- «إذا كانت تالفة أو غير قابلة للإصلاح، أو كان إصلاحها غير مجد اقتصادياً.» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 131, span := ⟨111, 1, 2⟩ } /- «بيع الأصناف» -/] }
+    edges := [] }
 
 /-- **law-26.4** · Law Art. 26 ¶4 · duty · claude, first pass
 
@@ -2217,14 +2217,14 @@ def n_law_26_3 : Norm :=
 
     Note: Passive; the Government Body is taken as actor as in law-26.1. 'At the basic value' is read as a floor (reg-90.1 awards to the highest price not below it; reg-91.2). The Regulation's procedure is the valuation by the Inspection and Valuation Committee (reg-87.1), whose estimate is the basic price (reg-87.5). The subjectTo edge points at law-29.2 (the Committee may cancel and re-tender, among others when the result does not reach the basic value): read with reg-90.4, a cancellation under Art. 29 lets the Committee re-tender after reducing the basic value, so Art. 29 ¶2 does qualify the basic-value rule. Art. 28 (law-28.1), which allows sale without regard to the basic value, is a further exception that this paragraph does not cite. -/
 def n_law_26_4 : Norm :=
-  { id := "law-26.4", art := 32, kind := .duty, actor := .govBody,
+  { id := "law-26.4", ix := 134, art := 32, kind := .duty, actor := .govBody,
     statement := "Sale or rental must be at the basic value fixed by the Ministry's Inspection and Valuation Committee, under the controls and procedures set by the Regulation, subject to Law Art. 29 ¶2.",
     span := ⟨118, 9, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 145, span := ⟨118, 0, 9⟩ } /- «ومع مراعاة حكم المادة(29 / فقرة ثانية) من هذا القانون،» -/, { kind := .refers, target := .norm 135, span := ⟨118, 14, 7⟩ } /- «للقيمة الأساسية التي تحددها لجنة المعاينة والتثمين» -/, { kind := .refers, target := .norm 677, span := ⟨118, 25, 6⟩ } /- «وطبقاً للضوابط والإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 681, span := ⟨118, 25, 6⟩ } /- «وطبقاً للضوابط والإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-26.5** · Law Art. 26 ¶4 · duty · claude, first pass
 
@@ -2232,7 +2232,7 @@ def n_law_26_4 : Norm :=
 
     The Inspection and Valuation Committee, formed in the Ministry for this purpose, fixes the basic value for sale or rental. -/
 def n_law_26_5 : Norm :=
-  { id := "law-26.5", art := 32, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "law-26.5", ix := 135, art := 32, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "The Inspection and Valuation Committee, formed in the Ministry for this purpose, fixes the basic value for sale or rental.",
     span := ⟨118, 16, 9⟩,
     conditions := [], logic := .all,
@@ -2247,14 +2247,14 @@ def n_law_26_5 : Norm :=
 
     The Minister issues the decision forming the Inspection and Valuation Committee, setting its working rules and fixing its remuneration. -/
 def n_law_26_6 : Norm :=
-  { id := "law-26.6", art := 32, kind := .duty, actor := .minister,
+  { id := "law-26.6", ix := 136, art := 32, kind := .duty, actor := .minister,
     statement := "The Minister issues the decision forming the Inspection and Valuation Committee, setting its working rules and fixing its remuneration.",
     span := ⟨119, 0, 12⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .decision, by_ := .minister, reasoned := false, span := ⟨119, 9, 3⟩ } /- «قرار من الوزير.» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 135, span := ⟨119, 2, 3⟩ } /- «اللجنة المشار إليها» -/] }
+    edges := [] }
 
 /-- **law-26.7** · Law Art. 26 ¶6 · power · claude, first pass
 
@@ -2264,7 +2264,7 @@ def n_law_26_6 : Norm :=
 
     Note: The text excepts from the whole article, so the edge targets the article. Which of law-26.1 to law-26.6 the company is relieved of (the Head's approval, the cases of ¶3, the basic value) is not said. -/
 def n_law_26_7 : Norm :=
-  { id := "law-26.7", art := 32, kind := .power, actor := .primeMinister,
+  { id := "law-26.7", ix := 137, art := 32, kind := .power, actor := .primeMinister,
     statement := "As an exception to this article, the Prime Minister may approve, on the Minister's proposal, that auctions for all or some Government Bodies be conducted through one or more companies; the approval must state how the companies are selected and how they operate.",
     span := ⟨120, 5, 21⟩,
     conditions := [⟨120, 26, 10⟩ /- «على أن تشتمل الموافقة على بيان آلية اختيارها وطريقة عملها.» -/], logic := .all,
@@ -2281,14 +2281,14 @@ def n_law_26_7 : Norm :=
 
     Note: The auction winner (من ترسو عليه المزايدة) is taken as 'bidder'. The Law fixes no time for payment; the Regulation sets it in two articles: for public auctions, a cash advance (reg-88.2) and the balance within at most 2 working days of award (reg-88.3); for sealed-envelope auctions, full value or the instalment due within 7 working days of notification of award (reg-92.1). -/
 def n_law_27_1 : Norm :=
-  { id := "law-27.1", art := 33, kind := .duty, actor := .bidder,
+  { id := "law-27.1", ix := 138, art := 33, kind := .duty, actor := .bidder,
     statement := "The winner of an auction must pay the full value of the items, or the instalment due of the rent, as the case may be, under the procedures set by the Regulation.",
     span := ⟨121, 0, 19⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 685, span := ⟨121, 21, 5⟩ } /- «وفقاً للإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 686, span := ⟨121, 21, 5⟩ } /- «وفقاً للإجراءات التي تحددها اللائحة.» -/, { kind := .refers, target := .norm 698, span := ⟨121, 21, 5⟩ } /- «وفقاً للإجراءات التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-27.2** · Law Art. 27 ¶1 · power · claude, first pass
 
@@ -2298,14 +2298,14 @@ def n_law_27_1 : Norm :=
 
     Note: 'Late' is measured against no period in the Law (see law-27.1). Who judges the excuse acceptable is not said; the Committee, which recommends, and the Head, who decides, are the natural readers. -/
 def n_law_27_2 : Norm :=
-  { id := "law-27.2", art := 33, kind := .power, actor := .head,
+  { id := "law-27.2", ix := 139, art := 33, kind := .power, actor := .head,
     statement := "If the auction winner is late in paying without an acceptable excuse, the Head may, on the Committee's recommendation, cancel the award to him.",
     span := ⟨121, 37, 9⟩,
     conditions := [⟨121, 26, 8⟩ /- «فإذا تأخر من رست عليه المزايدة عن الدفع» -/, ⟨121, 34, 3⟩ /- «دون عذر مقبول،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨121, 39, 4⟩ } /- «بناءً على توصية اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨121, 37, 2⟩ } /- «جاز للرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 138, span := ⟨121, 27, 7⟩ } /- «تأخر من رست عليه المزايدة عن الدفع» -/] }
+    edges := [] }
 
 /-- **law-27.3** · Law Art. 27 ¶1 · penalty · claude, first pass
 
@@ -2315,14 +2315,14 @@ def n_law_27_2 : Norm :=
 
     Note: Discretionary (governed by جاز للرئيس, quoted in law-27.2): forfeiture is not automatic. Whether it may be ordered without cancelling the award is not said; the two are joined by 'and'. -/
 def n_law_27_3 : Norm :=
-  { id := "law-27.3", art := 33, kind := .penalty, actor := .bidder,
+  { id := "law-27.3", ix := 140, art := 33, kind := .penalty, actor := .bidder,
     statement := "In the same case, the Head may, on the Committee's recommendation, forfeit the late winner's tender bond or performance bond, as the case may be.",
     span := ⟨121, 46, 7⟩,
     conditions := [⟨121, 26, 8⟩ /- «فإذا تأخر من رست عليه المزايدة عن الدفع» -/, ⟨121, 34, 3⟩ /- «دون عذر مقبول،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨121, 39, 4⟩ } /- «بناءً على توصية اللجنة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨121, 37, 2⟩ } /- «جاز للرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 138, span := ⟨121, 27, 7⟩ } /- «تأخر من رست عليه المزايدة عن الدفع» -/] }
+    edges := [] }
 
 /-- **law-27.4** · Law Art. 27 ¶1 · saving · claude, first pass
 
@@ -2332,7 +2332,7 @@ def n_law_27_3 : Norm :=
 
     Note: The right to compensation comes from the general law, not from a provision of this Law, so the edge targets 'words'. -/
 def n_law_27_4 : Norm :=
-  { id := "law-27.4", art := 33, kind := .saving, actor := .govBody,
+  { id := "law-27.4", ix := 141, art := 33, kind := .saving, actor := .govBody,
     statement := "Cancelling the award and forfeiting the bond do not affect the Government Body's right to claim any further compensation from the late winner.",
     span := ⟨121, 53, 12⟩,
     conditions := [], logic := .all,
@@ -2349,14 +2349,14 @@ def n_law_27_4 : Norm :=
 
     Note: The exception to law-26.4 is functional (no استثناء word). 'على الرغم من' here is concessive ('even though it was put to auction'), not an override of another rule; it is recorded as a notwithstanding edge to 'words' only because the checker counts الرغم as an override marker. No approval step is required for selling below the basic value, unlike donation or destruction (law-28.2). The English joins ¶1 and ¶2. -/
 def n_law_28_1 : Norm :=
-  { id := "law-28.1", art := 34, kind := .power, actor := .govBody,
+  { id := "law-28.1", ix := 142, art := 34, kind := .power, actor := .govBody,
     statement := "A Government Body may sell items without regard to the basic value if they could not be sold although they were put to auction, or if their basic value is less than the cost of putting them to auction.",
     span := ⟨122, 0, 9⟩,
     conditions := [⟨122, 9, 11⟩ /- «في حالة تعذر بيعها على الرغم من سبق طرحها في مزايدة،» -/, ⟨122, 20, 9⟩ /- «أو إذا كانت قيمتها الأساسية أقل من تكلفة الطرح.» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 134, span := ⟨122, 5, 4⟩ } /- «دون التقيد بالقيمة الأساسية،» -/, { kind := .notwithstanding, target := .words, span := ⟨122, 13, 7⟩ } /- «على الرغم من سبق طرحها في مزايدة،» -/] }
+    edges := [{ kind := .notwithstanding, target := .words, span := ⟨122, 13, 7⟩ } /- «على الرغم من سبق طرحها في مزايدة،» -/] }
 
 /-- **law-28.2** · Law Art. 28 ¶2 · power · claude, first pass
 
@@ -2366,14 +2366,14 @@ def n_law_28_1 : Norm :=
 
     Note: 'This case' (singular) follows two cases in ¶1; read as either of them. Whether the body must first try to sell below the basic value before donating or destroying is not said. -/
 def n_law_28_2 : Norm :=
-  { id := "law-28.2", art := 34, kind := .power, actor := .govBody,
+  { id := "law-28.2", ix := 143, art := 34, kind := .power, actor := .govBody,
     statement := "In that case, the Government Body may, after the Minister's approval, donate the items to any body or destroy them.",
     span := ⟨123, 0, 17⟩,
     conditions := [⟨123, 3, 3⟩ /- «في هذه الحالة،» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .minister, reasoned := false, span := ⟨123, 6, 3⟩ } /- «بعد موافقة الوزير،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 142, span := ⟨123, 3, 3⟩ } /- «في هذه الحالة،» -/] }
+    edges := [] }
 
 /-- **law-29.1** · Law Art. 29 ¶1 · power · claude, first pass
 
@@ -2383,7 +2383,7 @@ def n_law_28_2 : Norm :=
 
     Note: The window (after announcement, before the recommendation) is part of the power itself, quoted in the operative words; the two grounds are alternatives. The English joins ¶1 and the lead of ¶2. -/
 def n_law_29_1 : Norm :=
-  { id := "law-29.1", art := 35, kind := .power, actor := .head,
+  { id := "law-29.1", ix := 144, art := 35, kind := .power, actor := .head,
     statement := "By a reasoned decision, the Head may cancel an auction after it is announced and before a recommendation on it is made, if it is no longer needed at all or the public interest requires.",
     span := ⟨124, 0, 14⟩,
     conditions := [⟨124, 15, 4⟩ /- «إذا استغني عنها نهائياً،» -/, ⟨124, 19, 5⟩ /- «أو اقتضت المصلحة العامة ذلك.» -/], logic := .any,
@@ -2400,14 +2400,14 @@ def n_law_29_1 : Norm :=
 
     Note: ¶2.3 gives no period and no start; the period 'fixed for him' comes from the auction documents or the Regulation: 2 working days from award for the balance in a public auction (reg-88.3), 7 working days from notification in a sealed-envelope auction (reg-92.1). ¶2.3 overlaps law-27.2, under which the Head, not the Committee, cancels the award for late payment. -/
 def n_law_29_2 : Norm :=
-  { id := "law-29.2", art := 35, kind := .power, actor := .committee,
+  { id := "law-29.2", ix := 145, art := 35, kind := .power, actor := .committee,
     statement := "The Committee may cancel an auction and put it out again if only one compliant bid was submitted; if the result does not reach the basic value; or if the winning bidder withdraws, fails to pay the value of the items or the instalment due of the rent, or refuses to sign the contract, within the period fixed for him.",
     span := ⟨125, 0, 14⟩,
     conditions := [⟨126, 0, 9⟩ /- «إذا لم يتقدم للمزايدة سوى عطاء وحيد مستوف للشروط.» -/, ⟨127, 0, 8⟩ /- «إذا لم تصل نتيجة المزايدة إلى القيمة الأساسية.» -/, ⟨128, 0, 28⟩ /- «إذا انسحب المزايد الذي تمت الترسية عليه، أو لم يقم بسداد قيمة الأصناف، أو القسط المستحق من القيمة الإيجارية، أو امتنع عن توقيع العقد، في المدة المحددة له.» -/], logic := .any,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨128, 24, 4⟩ } /- «في المدة المحددة له.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 134, span := ⟨127, 6, 2⟩ } /- «القيمة الأساسية.» -/] }
+    edges := [] }
 
 /-- **law-29.3** · Law Art. 29 ¶3 · power · claude, first pass
 
@@ -2417,14 +2417,14 @@ def n_law_29_2 : Norm :=
 
     Note: 'The last case' is ¶2.3. The next bid must not fall below the basic value and must still be valid. The bid validity period is the tender rule (reg-26.1), applied to auctions by Law Art. 30 unless the Regulation's auction articles provide otherwise. -/
 def n_law_29_3 : Norm :=
-  { id := "law-29.3", art := 35, kind := .power, actor := .committee,
+  { id := "law-29.3", ix := 146, art := 35, kind := .power, actor := .committee,
     statement := "In the case of ¶2.3, the Committee may instead award the auction to the next bidder in price or rent, having regard to the basic value and the bid validity period.",
     span := ⟨129, 3, 13⟩,
     conditions := [⟨129, 0, 3⟩ /- «وفي الحالة الأخيرة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 145, span := ⟨129, 0, 3⟩ } /- «وفي الحالة الأخيرة» -/, { kind := .subjectTo, target := .norm 134, span := ⟨129, 16, 4⟩ } /- «مع مراعاة القيمة الأساسية» -/, { kind := .subjectTo, target := .norm 352, span := ⟨129, 20, 3⟩ } /- «ومدة صلاحية العطاء.» -/] }
+    edges := [] }
 
 /-- **law-30.1** · Law Art. 30 ¶1 · scope · claude, first pass
 
@@ -2434,7 +2434,7 @@ def n_law_29_3 : Norm :=
 
     Note: The special provisions that displace the tender rules are Law Arts. 26-29 and the Regulation's auction articles (Reg Arts. 86-95); the edge targets 'words' because it names a class, not one provision. No ما لم word: the 'unless' edge is functional. The English says the tender provisions apply 'to the public tenders'; the Arabic says to the auction (على المزايدة). -/
 def n_law_30_1 : Norm :=
-  { id := "law-30.1", art := 36, kind := .scope, actor := .instrument,
+  { id := "law-30.1", ix := 147, art := 36, kind := .scope, actor := .instrument,
     statement := "Where neither this chapter nor the Regulation has a special provision, all the provisions governing public tenders apply to auctions.",
     span := ⟨130, 11, 8⟩,
     conditions := [], logic := .all,
@@ -2451,14 +2451,14 @@ def n_law_30_1 : Norm :=
 
     Note: Value for money is defined (Law Art. 1, def. 11) as a balancing made by the Committee; here it binds contracts made outside the Committee's procedures, and who makes the balancing is not said. The exception edge is functional and targets 'words': it relieves of the Law's and Regulation's procedures as a whole. -/
 def n_law_31_1 : Norm :=
-  { id := "law-31.1", art := 37, kind := .power, actor := .govBody,
+  { id := "law-31.1", ix := 148, art := 37, kind := .power, actor := .govBody,
     statement := "Government Bodies may contract with one another without following the procedures of this Law and the Regulation, without prejudice to the principle of value for money.",
     span := ⟨131, 7, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .withoutPrejudice, target := .norm 11, span := ⟨131, 0, 7⟩ } /- «مع عدم الإخلال بمبدأ القيمة مقابل الثمن،» -/, { kind := .exception, target := .words, span := ⟨131, 13, 9⟩ } /- «دون التقيد بالإجراءات المنصوص عليها في هذا القانون واللائحة.» -/] }
+    edges := [{ kind := .exception, target := .words, span := ⟨131, 13, 9⟩ } /- «دون التقيد بالإجراءات المنصوص عليها في هذا القانون واللائحة.» -/] }
 
 /-- **law-31.2** · Law Art. 31 ¶2 · power · claude, first pass
 
@@ -2468,7 +2468,7 @@ def n_law_31_1 : Norm :=
 
     Note: 'The Head in each body' is read as the Heads of both the acting and the represented body. Whether the acting body is freed from the Law's procedures (as in ¶1) or must follow them when buying from third parties is not said. -/
 def n_law_31_2 : Norm :=
-  { id := "law-31.2", art := 37, kind := .power, actor := .govBody,
+  { id := "law-31.2", ix := 149, art := 37, kind := .power, actor := .govBody,
     statement := "Government Bodies may also act for one another in procuring their needs, with the approval of the Head of each body.",
     span := ⟨132, 0, 10⟩,
     conditions := [], logic := .all,
@@ -2485,7 +2485,7 @@ def n_law_31_2 : Norm :=
 
     Note: 'دون سواهما' (no one other than these two) limits the delegates; it is part of the power, not a separate prohibition. 'من يليه' is read as the holder of the next post down; the English 'who succeeds him' is ambiguous. The Arabic 'أي من صلاحياته' is 'any of his powers'; the English says 'some'. No power is excluded from delegation, and sub-delegation is not addressed. -/
 def n_law_32_1 : Norm :=
-  { id := "law-32.1", art := 38, kind := .power, actor := .head,
+  { id := "law-32.1", ix := 150, art := 38, kind := .power, actor := .head,
     statement := "The Head may delegate any of his powers under this Law and the Regulation to the holder of the post directly below him in the Government Body, or to the one next below that, and to no one else.",
     span := ⟨133, 0, 25⟩,
     conditions := [], logic := .all,
@@ -2502,7 +2502,7 @@ def n_law_32_1 : Norm :=
 
     Note: 'Procurement employee' names the class in the condition: employees whose functions relate to the body's contracting, not all employees. -/
 def n_law_33_1 : Norm :=
-  { id := "law-33.1", art := 39, kind := .prohibition, actor := .other "procurement employee",
+  { id := "law-33.1", ix := 151, art := 39, kind := .prohibition, actor := .other "procurement employee",
     statement := "Employees of a Government Body whose duties relate to the contracts that body makes must not have any direct or indirect interest in those contracts.",
     span := ⟨134, 0, 28⟩,
     conditions := [⟨134, 5, 11⟩ /- «ممن يتولون مهام واختصاصات وظيفية تتعلق بالتعاقدات التي تجريها هذه الجهة،» -/], logic := .all,
@@ -2519,14 +2519,14 @@ def n_law_33_1 : Norm :=
 
     Note: Unlike law-33.1, not limited to the body's own contracts: the bar covers any tenderer or auction bidder. -/
 def n_law_33_2 : Norm :=
-  { id := "law-33.2", art := 39, kind := .prohibition, actor := .other "procurement employee",
+  { id := "law-33.2", ix := 152, art := 39, kind := .prohibition, actor := .other "procurement employee",
     statement := "No such employee may be a partner of a tenderer or auction bidder, or its agent, a member of its board, or its employee.",
     span := ⟨134, 28, 23⟩,
     conditions := [⟨134, 5, 11⟩ /- «ممن يتولون مهام واختصاصات وظيفية تتعلق بالتعاقدات التي تجريها هذه الجهة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 151, span := ⟨134, 18, 2⟩ } /- «لأي منهم» -/] }
+    edges := [] }
 
 /-- **law-33.3** · Law Art. 33 ¶1 · duty · claude, first pass
 
@@ -2536,14 +2536,14 @@ def n_law_33_2 : Norm :=
 
     Note: 'In this case' has no clear antecedent: read as 'being employees with contracting functions'. Read literally, as the case of a prohibited interest, it would require declaring what may not exist. To whom, when and in what form the declaration is made is not said. -/
 def n_law_33_3 : Norm :=
-  { id := "law-33.3", art := 39, kind := .duty, actor := .other "procurement employee",
+  { id := "law-33.3", ix := 153, art := 39, kind := .duty, actor := .other "procurement employee",
     statement := "Such employees must declare any interest of theirs that may conflict with the nature of their contracting functions.",
     span := ⟨134, 51, 16⟩,
     conditions := [⟨134, 53, 3⟩ /- «في هذه الحالة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 151, span := ⟨134, 64, 3⟩ } /- «اختصاصاتهم المشار إليها.» -/] }
+    edges := [] }
 
 /-- **law-33.4** · Law Art. 33 ¶2 · exemption · claude, first pass
 
@@ -2553,14 +2553,14 @@ def n_law_33_3 : Norm :=
 
     Note: 'يُستثنى من ذلك' is an exception word the checker does not flag. 'ذلك' is read as the bar on an interest in the body's contracts (law-33.1); whether it also lifts law-33.2 is not said. The last condition speaks of 'the required work', so it bites on the assignment of technical work, not the purchase of books. Who judges necessity is not said. -/
 def n_law_33_4 : Norm :=
-  { id := "law-33.4", art := 39, kind := .exemption, actor := .other "procurement employee",
+  { id := "law-33.4", ix := 154, art := 39, kind := .exemption, actor := .other "procurement employee",
     statement := "Where necessary, the body may buy books such employees have written, or assign them technical work related to the body's work, provided they take no part in the purchase or assignment procedure and the work is not within, or an extension of, their job functions.",
     span := ⟨135, 0, 20⟩,
     conditions := [⟨135, 3, 3⟩ /- «في حالة الضرورة،» -/, ⟨135, 20, 12⟩ /- «على ألا يشاركوا بأي صورة من الصور في إجراءات الشراء أو التكليف،» -/, ⟨135, 32, 13⟩ /- «وألا يكون العمل المطلوب داخلاً ضمن الاختصاص الوظيفي للموظف أو يعتبر امتداداً له.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 151, span := ⟨135, 0, 3⟩ } /- «ويُستثنى من ذلك،» -/] }
+    edges := [] }
 
 /-- **law-34.1** · Law Art. 34 ¶1 · permission · claude, first pass
 
@@ -2570,7 +2570,7 @@ def n_law_33_4 : Norm :=
 
     Note: The actor is both parties jointly (the Government Body and the contractor), so neither 'permission' nor 'power' fits exactly; 'permission' is chosen because the act is an agreement with a private party. The text speaks of a dispute that has arisen: an arbitration clause agreed in advance at signature is not addressed. عرض (submission) is recorded as a proposal. -/
 def n_law_34_1 : Norm :=
-  { id := "law-34.1", art := 40, kind := .permission, actor := .other "contract parties",
+  { id := "law-34.1", ix := 155, art := 40, kind := .permission, actor := .other "contract parties",
     statement := "Where a dispute arises between the parties out of the contract, they may agree to settle it by arbitration, with the Minister's approval on the Head's submission.",
     span := ⟨136, 0, 17⟩,
     conditions := [⟨136, 3, 8⟩ /- «في حالة حدوث خلاف بينهما ناشئ عن العقد،» -/], logic := .all,
@@ -2587,14 +2587,14 @@ def n_law_34_1 : Norm :=
 
     Note: Read as binding during the dispute and the arbitration. Whether it is a condition of the Minister's approval or a duty imposed by law is not said. -/
 def n_law_34_2 : Norm :=
-  { id := "law-34.2", art := 40, kind := .duty, actor := .other "contract parties",
+  { id := "law-34.2", ix := 156, art := 40, kind := .duty, actor := .other "contract parties",
     statement := "Each party must continue to perform its obligations under the contract.",
     span := ⟨136, 23, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 155, span := ⟨136, 23, 4⟩ } /- «مع التزام كل طرف» -/] }
+    edges := [] }
 
 /-- **law-35.1** · Law Art. 35 ¶1 · duty · claude, first pass
 
@@ -2604,14 +2604,14 @@ def n_law_34_2 : Norm :=
 
     Note: The website (a manner, not a condition) is established by Reg Art. 107 ¶1 (reg-107.1). Reg Art. 45 (2022, reg-45.1) lists acceptance, award and cancellation but not exclusion, and sets no period: the Law's text (2024) is wider and stricter. 'Final' decisions is undefined. -/
 def n_law_35_1 : Norm :=
-  { id := "law-35.1", art := 41, kind := .duty, actor := .govBody,
+  { id := "law-35.1", ix := 157, art := 41, kind := .duty, actor := .govBody,
     statement := "The Government Body must announce the final decisions made under this Law and the Regulation, including decisions to accept, exclude or award bids or to cancel a tender, on the Unified State Procurement Website, within two working days of the decision's approval by the Committee or the Head, as the case may be, under the controls set by the Regulation.",
     span := ⟨137, 0, 27⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 2, unit := .workingDays, bound := .within, from_ := "the date the decision is approved by the Committee or the Head, as the case may be", span := ⟨137, 35, 11⟩ } /- «خلال يومي عمل من تاريخ اعتماد القرار من اللجنة أو الرئيس،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 770, span := ⟨137, 27, 8⟩ } /- «ويكون الإعلان على الموقع الإلكتروني الموحد لمشتريات الدولة،» -/, { kind := .refers, target := .norm 471, span := ⟨137, 48, 5⟩ } /- «وفقاً للضوابط التي تحددها اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-36.1** · Law Art. 36 ¶1 · duty · claude, first pass
 
@@ -2621,7 +2621,7 @@ def n_law_35_1 : Norm :=
 
     Note: A delegation to the Regulation; the Council of Ministers, which issues it (Law issuance Art. 3), is taken as actor. The criteria (بحسب مقدرتهم…) say what classification turns on, not when the duty applies. Implemented by Reg Arts. 96-106. -/
 def n_law_36_1 : Norm :=
-  { id := "law-36.1", art := 42, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-36.1", ix := 158, art := 42, kind := .duty, actor := .councilOfMinisters,
     statement := "The Regulation must set the rules, controls and procedures for classifying contractors, suppliers and service providers into categories and specialisations by their financial and technical capacity, experience, competence and track record, and for evaluating their performance.",
     span := ⟨138, 0, 14⟩,
     conditions := [], logic := .all,
@@ -2638,7 +2638,7 @@ def n_law_36_1 : Norm :=
 
     Note: Read as a duty to issue the decision, its content (a fee, or an exemption) left to the Minister. No figure in the text. Reg Art. 108 bis ¶3 (reg-108bis.3) halves the fee for micro and small companies. -/
 def n_law_36_2 : Norm :=
-  { id := "law-36.2", art := 42, kind := .duty, actor := .minister,
+  { id := "law-36.2", ix := 159, art := 42, kind := .duty, actor := .minister,
     statement := "The Minister fixes, by decision on the Department's proposal, the fee for issuing a classification certificate, or the exemption from it.",
     span := ⟨139, 0, 12⟩,
     conditions := [], logic := .all,
@@ -2653,14 +2653,14 @@ def n_law_36_2 : Norm :=
 
     The Department may publish the results of the classification and performance evaluation of contractors, suppliers and service providers on the Unified State Procurement Website. -/
 def n_law_36_3 : Norm :=
-  { id := "law-36.3", art := 42, kind := .power, actor := .department,
+  { id := "law-36.3", ix := 160, art := 42, kind := .power, actor := .department,
     statement := "The Department may publish the results of the classification and performance evaluation of contractors, suppliers and service providers on the Unified State Procurement Website.",
     span := ⟨140, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 770, span := ⟨140, 10, 6⟩ } /- «على الموقع الإلكتروني الموحد لمشتريات الدولة.» -/] }
+    edges := [] }
 
 /-- **law-36bis.1** · Law Art. 36 bis ¶1 · power · claude, first pass
 
@@ -2668,7 +2668,7 @@ def n_law_36_3 : Norm :=
 
     The Council of Ministers may, by decision on the Minister's proposal, designate the items that Government Bodies must source from national products. -/
 def n_law_36bis_1 : Norm :=
-  { id := "law-36bis.1", art := 43, kind := .power, actor := .councilOfMinisters,
+  { id := "law-36bis.1", ix := 161, art := 43, kind := .power, actor := .councilOfMinisters,
     statement := "The Council of Ministers may, by decision on the Minister's proposal, designate the items that Government Bodies must source from national products.",
     span := ⟨141, 0, 11⟩,
     conditions := [], logic := .all,
@@ -2685,14 +2685,14 @@ def n_law_36bis_1 : Norm :=
 
     Note: The duty arises only for items designated by the Council's decision. 'National products' is not defined in the Law, and the article does not say what happens when no national product is available or competitive. -/
 def n_law_36bis_2 : Norm :=
-  { id := "law-36bis.2", art := 43, kind := .duty, actor := .govBody,
+  { id := "law-36bis.2", ix := 162, art := 43, kind := .duty, actor := .govBody,
     statement := "Government Bodies must source the items so designated from national products.",
     span := ⟨141, 11, 8⟩,
     conditions := [⟨141, 9, 2⟩ /- «تحديد الأصناف» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 161, span := ⟨141, 9, 2⟩ } /- «تحديد الأصناف» -/] }
+    edges := [] }
 
 /-- **law-36bis1.1** · Law Art. 36 bis (1) ¶1 · scope · claude, first pass
 
@@ -2702,7 +2702,7 @@ def n_law_36bis_2 : Norm :=
 
     Note: The target is a Council of Ministers decision, an external instrument. The article presupposes that such entities may take part; whether they may before the decision issues is not said. -/
 def n_law_36bis1_1 : Norm :=
-  { id := "law-36bis1.1", art := 44, kind := .scope, actor := .instrument,
+  { id := "law-36bis1.1", ix := 163, art := 44, kind := .scope, actor := .instrument,
     statement := "Companies and entities established and registered with the Free Zones Authority, the Qatar Financial Centre or any other body legally licensed to register them take part in tenders, auctions, practices, competitions and direct agreements on the terms and controls set by a Council of Ministers decision.",
     span := ⟨142, 0, 30⟩,
     conditions := [], logic := .all,
@@ -2719,7 +2719,7 @@ def n_law_36bis1_1 : Norm :=
 
     Note: Present-tense 'يصدر' read as a duty; no time is set. -/
 def n_law_36bis1_2 : Norm :=
-  { id := "law-36bis1.2", art := 44, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-36bis1.2", ix := 164, art := 44, kind := .duty, actor := .councilOfMinisters,
     statement := "The Council of Ministers issues, on the Minister's proposal, the decision setting those terms and controls.",
     span := ⟨142, 33, 11⟩,
     conditions := [], logic := .all,
@@ -2736,14 +2736,14 @@ def n_law_36bis1_2 : Norm :=
 
     Note: Impersonal (يجوز منح); the grant is made 'as the Regulation specifies', so the Council of Ministers, which issues the Regulation, is taken as actor. The Regulation (2022) provides for SMEs only (Reg Arts. 108 bis and 108 bis (1)); nothing in it addresses environmentally friendly projects, which this article (2024) adds. -/
 def n_law_36bis2_1 : Norm :=
-  { id := "law-36bis2.1", art := 45, kind := .power, actor := .councilOfMinisters,
+  { id := "law-36bis2.1", ix := 165, art := 45, kind := .power, actor := .councilOfMinisters,
     statement := "Micro, small and medium-sized enterprises and environmentally friendly projects may be granted advantages, exemptions and facilities, as the Regulation specifies.",
     span := ⟨143, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 779, span := ⟨143, 13, 4⟩ } /- «وفقاً لما تحدده اللائحة.» -/, { kind := .refers, target := .norm 780, span := ⟨143, 13, 4⟩ } /- «وفقاً لما تحدده اللائحة.» -/, { kind := .refers, target := .norm 781, span := ⟨143, 13, 4⟩ } /- «وفقاً لما تحدده اللائحة.» -/, { kind := .refers, target := .norm 784, span := ⟨143, 13, 4⟩ } /- «وفقاً لما تحدده اللائحة.» -/] }
+    edges := [] }
 
 /-- **law-37.1** · Law Art. 37 ¶1 · definition · claude, first pass
 
@@ -2753,7 +2753,7 @@ def n_law_36bis2_1 : Norm :=
 
     Note: Who decides whether there is more than one committee, and how cases are divided between them, is not said. -/
 def n_law_37_1 : Norm :=
-  { id := "law-37.1", art := 46, kind := .definition, actor := .instrument,
+  { id := "law-37.1", ix := 166, art := 46, kind := .definition, actor := .instrument,
     statement := "One or more committees called the Disputes Settlement Committee are established in the Ministry.",
     span := ⟨144, 0, 9⟩,
     conditions := [], logic := .all,
@@ -2770,7 +2770,7 @@ def n_law_37_1 : Norm :=
 
     Note: The chair's selection and the members' nomination feed the Council of Ministers' naming decision (law-37.3). The two steps are parallel, not sequential. 'Experience' is not specified. -/
 def n_law_37_2 : Norm :=
-  { id := "law-37.2", art := 46, kind := .definition, actor := .instrument,
+  { id := "law-37.2", ix := 167, art := 46, kind := .definition, actor := .instrument,
     statement := "The Committee is chaired by a judge of the rank of president at the Court of First Instance, chosen by the Supreme Judicial Council, with two experienced members nominated by the Minister.",
     span := ⟨144, 9, 18⟩,
     conditions := [], logic := .all,
@@ -2787,14 +2787,14 @@ def n_law_37_2 : Norm :=
 
     Note: The English joins ¶1 and ¶2. -/
 def n_law_37_3 : Norm :=
-  { id := "law-37.3", art := 46, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-37.3", ix := 168, art := 46, kind := .duty, actor := .councilOfMinisters,
     statement := "The Council of Ministers names the Committee's chair and members and fixes their remuneration, by decision.",
     span := ⟨145, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .decision, by_ := .councilOfMinisters, reasoned := false, span := ⟨145, 7, 4⟩ } /- «قرار من مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 167, span := ⟨145, 2, 3⟩ } /- «رئيس وأعضاء اللجنة» -/] }
+    edges := [] }
 
 /-- **law-37.4** · Law Art. 37 ¶2 · duty · claude, first pass
 
@@ -2804,14 +2804,14 @@ def n_law_37_3 : Norm :=
 
     Note: The Committee's procedure is delegated to a Council of Ministers decision, not to the Regulation. The fee is a sum with no figure and no unit stated (bound unstated). -/
 def n_law_37_4 : Norm :=
-  { id := "law-37.4", art := 46, kind := .duty, actor := .councilOfMinisters,
+  { id := "law-37.4", ix := 169, art := 46, kind := .duty, actor := .councilOfMinisters,
     statement := "That decision must set the procedure for hearing applications, the rules and procedures to be followed before the Committee, the mechanism for enforcing its decisions, and the fees to be collected on applications.",
     span := ⟨145, 11, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the fee on applications to the Committee", span := ⟨145, 25, 7⟩ } /- «والرسوم الواجب تحصيلها عن الطلبات المقدمة إليها.» -/],
-    edges := [{ kind := .refers, target := .norm 168, span := ⟨145, 11, 2⟩ } /- «ويحدد القرار» -/] }
+    edges := [] }
 
 /-- **law-37.5** · Law Art. 37 ¶3 · definition · claude, first pass
 
@@ -2819,7 +2819,7 @@ def n_law_37_4 : Norm :=
 
     The Committee has a secretariat drawn from the Department's employees. -/
 def n_law_37_5 : Norm :=
-  { id := "law-37.5", art := 46, kind := .definition, actor := .instrument,
+  { id := "law-37.5", ix := 170, art := 46, kind := .definition, actor := .instrument,
     statement := "The Committee has a secretariat drawn from the Department's employees.",
     span := ⟨146, 0, 7⟩,
     conditions := [], logic := .all,
@@ -2834,14 +2834,14 @@ def n_law_37_5 : Norm :=
 
     The Minister seconds the secretariat's members and fixes their functions and remuneration, by decision. -/
 def n_law_37_6 : Norm :=
-  { id := "law-37.6", art := 46, kind := .duty, actor := .minister,
+  { id := "law-37.6", ix := 171, art := 46, kind := .duty, actor := .minister,
     statement := "The Minister seconds the secretariat's members and fixes their functions and remuneration, by decision.",
     span := ⟨146, 7, 8⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .decision, by_ := .minister, reasoned := false, span := ⟨146, 12, 3⟩ } /- «قرار من الوزير.» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 170, span := ⟨146, 8, 1⟩ } /- «بندبهم» -/] }
+    edges := [] }
 
 /-- **law-38.1** · Law Art. 38 ¶1 · power · claude, first pass
 
@@ -2851,14 +2851,14 @@ def n_law_37_6 : Norm :=
 
     Note: 'Urgently' sets no time limit and no start. Post-contract disputes fall outside (cf. Law Art. 34, arbitration). The Regulation's grievance route (Reg Art. 52, to the Head) predates this article (2024) and is not reconciled with it. -/
 def n_law_38_1 : Norm :=
-  { id := "law-38.1", art := 47, kind := .power, actor := .other "Disputes Settlement Committee",
+  { id := "law-38.1", ix := 172, art := 47, kind := .power, actor := .other "Disputes Settlement Committee",
     statement := "The Disputes Settlement Committee is competent to decide, urgently and by reasoned decision, all administrative disputes that arise before the contract is concluded from the application of this Law and the Regulation.",
     span := ⟨147, 0, 14⟩,
     conditions := [⟨147, 14, 4⟩ /- «السابقة على إبرام العقد،» -/, ⟨147, 18, 7⟩ /- «الناشئة عن تطبيق أحكام هذا القانون واللائحة،» -/], logic := .all,
     steps := [{ kind := .decision, by_ := .other "Disputes Settlement Committee", reasoned := true, span := ⟨147, 5, 2⟩ } /- «بقرار مسبب،» -/],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨147, 7, 3⟩ } /- «على وجه الاستعجال،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 166, span := ⟨147, 1, 3⟩ } /- «لجنة فض المنازعات» -/] }
+    edges := [] }
 
 /-- **law-38.2** · Law Art. 38 ¶1 · power · claude, first pass
 
@@ -2868,14 +2868,14 @@ def n_law_38_1 : Norm :=
 
     Note: The text says 'grievance' (التظلم) where the competence is over 'disputes' (المنازعات), and 'tender' where the competence covers all pre-contract procedures (auctions, practices, direct agreements). Read as the dispute before the Committee. -/
 def n_law_38_2 : Norm :=
-  { id := "law-38.2", art := 47, kind := .power, actor := .other "Disputes Settlement Committee",
+  { id := "law-38.2", ix := 173, art := 47, kind := .power, actor := .other "Disputes Settlement Committee",
     statement := "The Committee may suspend the tender procedure until the grievance is decided.",
     span := ⟨147, 25, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 172, span := ⟨147, 32, 1⟩ } /- «التظلم.» -/] }
+    edges := [] }
 
 /-- **law-38.3** · Law Art. 38 ¶2 · definition · claude, first pass
 
@@ -2885,7 +2885,7 @@ def n_law_38_2 : Norm :=
 
     Note: Fixes the legal effect of the decisions; read as binding on the parties, the Government Body included, from issue. 'واجبة' is not the modal يجب. -/
 def n_law_38_3 : Norm :=
-  { id := "law-38.3", art := 47, kind := .definition, actor := .instrument,
+  { id := "law-38.3", ix := 174, art := 47, kind := .definition, actor := .instrument,
     statement := "Decisions of the Disputes Settlement Committee are enforceable.",
     span := ⟨148, 0, 9⟩,
     conditions := [], logic := .all,
@@ -2902,14 +2902,14 @@ def n_law_38_3 : Norm :=
 
     Note: No time limit for the challenge is set. 'Parties concerned' may include the Government Body. -/
 def n_law_38_4 : Norm :=
-  { id := "law-38.4", art := 47, kind := .permission, actor := .other "party concerned",
+  { id := "law-38.4", ix := 175, art := 47, kind := .permission, actor := .other "party concerned",
     statement := "Parties concerned may challenge the Committee's decision before the competent administrative chamber of the Court of Appeal.",
     span := ⟨149, 0, 16⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 172, span := ⟨149, 4, 6⟩ } /- «القرار الصادر من اللجنة المشار إليها» -/] }
+    edges := [] }
 
 /-- **law-38.5** · Law Art. 38 ¶3 · definition · claude, first pass
 
@@ -2917,14 +2917,14 @@ def n_law_38_4 : Norm :=
 
     A challenge does not suspend enforcement of the decision unless the competent chamber decides otherwise. -/
 def n_law_38_5 : Norm :=
-  { id := "law-38.5", art := 47, kind := .definition, actor := .instrument,
+  { id := "law-38.5", ix := 176, art := 47, kind := .definition, actor := .instrument,
     statement := "A challenge does not suspend enforcement of the decision unless the competent chamber decides otherwise.",
     span := ⟨149, 16, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 174, span := ⟨149, 20, 3⟩ } /- «وقف تنفيذ القرار» -/, { kind := .unless, target := .norm 177, span := ⟨149, 23, 7⟩ } /- «ما لم تقرر الدائرة المختصة غير ذلك.» -/] }
+    edges := [] }
 
 /-- **law-38.6** · Law Art. 38 ¶3 · power · claude, first pass
 
@@ -2934,7 +2934,7 @@ def n_law_38_5 : Norm :=
 
     Note: Implied power, stated only as the 'unless' of law-38.5; its grounds are not given. -/
 def n_law_38_6 : Norm :=
-  { id := "law-38.6", art := 47, kind := .power, actor := .other "Court of Appeal administrative chamber",
+  { id := "law-38.6", ix := 177, art := 47, kind := .power, actor := .other "Court of Appeal administrative chamber",
     statement := "The competent chamber of the Court of Appeal may order that enforcement of the Committee's decision be suspended pending the challenge.",
     span := ⟨149, 23, 7⟩,
     conditions := [], logic := .all,
@@ -2951,7 +2951,7 @@ def n_law_38_6 : Norm :=
 
     Note: The date from which the attached Law applies is fixed by Art. 5 of the issuing Law (lawiss-5.2): six months after publication in the Official Gazette. To whom it applies is fixed by Art. 2 (lawiss-2.1). -/
 def n_lawiss_1_1 : Norm :=
-  { id := "lawiss-1.1", art := 0, kind := .scope, actor := .instrument,
+  { id := "lawiss-1.1", ix := 178, art := 0, kind := .scope, actor := .instrument,
     statement := "The provisions of the Law on the Regulation of Tenders and Auctions, attached to this issuing Law, apply.",
     span := ⟨0, 0, 9⟩,
     conditions := [], logic := .all,
@@ -2968,7 +2968,7 @@ def n_lawiss_1_1 : Norm :=
 
     Note: The English 'take effect on' glosses تسري على (applies to). The class matches the definition of Government Body in Law Art. 1 (law-1). -/
 def n_lawiss_2_1 : Norm :=
-  { id := "lawiss-2.1", art := 1, kind := .scope, actor := .instrument,
+  { id := "lawiss-2.1", ix := 179, art := 1, kind := .scope, actor := .instrument,
     statement := "The attached Law applies to the ministries, the other government bodies, and the public authorities and institutions.",
     span := ⟨1, 0, 12⟩,
     conditions := [], logic := .all,
@@ -2985,14 +2985,14 @@ def n_lawiss_2_1 : Norm :=
 
     Note: The exclusion is limited twice: by subject (secret contracts only; these bodies' other contracts stay under the Law) and by extent (في حدود ما تنص عليه الأداة التشريعية ذات الصلة, which governs every item of the list). The Amiri Decision both identifies the secret contracts and regulates their tender conditions. The exception edge is functional: يُستثنى is a verb, not the استثناءً من override phrase. The National Cyber Security Agency was added by Law 17/2024. -/
 def n_lawiss_2_2 : Norm :=
-  { id := "lawiss-2.2", art := 1, kind := .scope, actor := .instrument,
+  { id := "lawiss-2.2", ix := 180, art := 1, kind := .scope, actor := .instrument,
     statement := "Excluded from the attached Law, to the extent the relevant legislative instrument provides: the Armed Forces, the Police, the other military bodies and the National Cyber Security Agency, as to contracts of a secret character that an Amiri Decision specifies and whose tender and contract conditions it regulates.",
     span := ⟨1, 12, 5⟩,
     conditions := [⟨2, 0, 10⟩ /- «القوات المسلحة والشرطة والجهات العسكرية الأخرى، والوكالة الوطنية للأمن السيبراني،» -/, ⟨2, 10, 5⟩ /- «بالنسبة للتعاقدات ذات الصفة السرية» -/], logic := .all,
     steps := [{ kind := .decision, by_ := .other "the Amir", reasoned := false, span := ⟨2, 15, 9⟩ } /- «التي يصدر بتحديدها وتنظيم شروط مناقصاتها وتعاقداتها قرار أميري.» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 179, span := ⟨1, 12, 5⟩ } /- «ويُستثنى من نطاق تطبيق أحكامه،» -/, { kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
 
 /-- **lawiss-2.3** · Law Art. 2 (issuance) ¶1 · scope · claude, first pass
 
@@ -3002,14 +3002,14 @@ def n_lawiss_2_2 : Norm :=
 
     Note: Functional exception (see lawiss-2.2). The relevant legislative instrument is not named; it is presumably QatarEnergy's own establishing instrument. -/
 def n_lawiss_2_3 : Norm :=
-  { id := "lawiss-2.3", art := 1, kind := .scope, actor := .instrument,
+  { id := "lawiss-2.3", ix := 181, art := 1, kind := .scope, actor := .instrument,
     statement := "QatarEnergy is excluded from the attached Law, to the extent the relevant legislative instrument provides.",
     span := ⟨1, 12, 5⟩,
     conditions := [⟨3, 0, 2⟩ /- «قطر للطاقة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 179, span := ⟨1, 12, 5⟩ } /- «ويُستثنى من نطاق تطبيق أحكامه،» -/, { kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
 
 /-- **lawiss-2.4** · Law Art. 2 (issuance) ¶1 · scope · claude, first pass
 
@@ -3019,14 +3019,14 @@ def n_lawiss_2_3 : Norm :=
 
     Note: Functional exception (see lawiss-2.2). -/
 def n_lawiss_2_4 : Norm :=
-  { id := "lawiss-2.4", art := 1, kind := .scope, actor := .instrument,
+  { id := "lawiss-2.4", ix := 182, art := 1, kind := .scope, actor := .instrument,
     statement := "The Qatar Investment Authority is excluded from the attached Law, to the extent the relevant legislative instrument provides.",
     span := ⟨1, 12, 5⟩,
     conditions := [⟨4, 0, 3⟩ /- «جهاز قطر للاستثمار.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 179, span := ⟨1, 12, 5⟩ } /- «ويُستثنى من نطاق تطبيق أحكامه،» -/, { kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
 
 /-- **lawiss-2.5** · Law Art. 2 (issuance) ¶1.4 · power · claude, first pass
 
@@ -3036,14 +3036,14 @@ def n_lawiss_2_4 : Norm :=
 
     Note: The text lists the class of entities excluded by such a decision; since an authority must decide, it is encoded as the Council's power (ENCODING.md, power or exemption). One decision carries both the exclusion and the entity's own regulation (وبلائحة … الخاصة بها), so an exclusion without a replacement regulation is not contemplated. The English 'that their exclusion … are issued' is ungrammatical but carries the same sense. -/
 def n_lawiss_2_5 : Norm :=
-  { id := "lawiss-2.5", art := 1, kind := .power, actor := .councilOfMinisters,
+  { id := "lawiss-2.5", ix := 183, art := 1, kind := .power, actor := .councilOfMinisters,
     statement := "The Council of Ministers may, on the proposal of the Minister of Finance, exclude entities from the attached Law by a decision that also issues each such entity's own tenders and auctions regulation; the exclusion then holds to the extent the relevant legislative instrument provides.",
     span := ⟨5, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .minister, reasoned := false, span := ⟨5, 13, 5⟩ } /- «بناءً على اقتراح وزير المالية.» -/, { kind := .decision, by_ := .councilOfMinisters, reasoned := false, span := ⟨5, 9, 4⟩ } /- «قرار من مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 179, span := ⟨1, 12, 5⟩ } /- «ويُستثنى من نطاق تطبيق أحكامه،» -/, { kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨1, 17, 9⟩ } /- «وفي حدود ما تنص عليه الأداة التشريعية ذات الصلة،» -/] }
 
 /-- **lawiss-2.6** · Law Art. 2 (issuance) ¶2 · power · claude, first pass
 
@@ -3053,7 +3053,7 @@ def n_lawiss_2_5 : Norm :=
 
     Note: Extends the scope of lawiss-2.1; it is not an exception to it, so no edge. The text does not say whether the decision may apply the Law in part, nor how it interacts with an entity excluded under ¶1.4. -/
 def n_lawiss_2_6 : Norm :=
-  { id := "lawiss-2.6", art := 1, kind := .power, actor := .councilOfMinisters,
+  { id := "lawiss-2.6", ix := 184, art := 1, kind := .power, actor := .councilOfMinisters,
     statement := "The Council of Ministers may, by decision on the proposal of the Minister of Finance, apply the attached Law to entities whose budgets the State finances wholly or partly.",
     span := ⟨6, 0, 14⟩,
     conditions := [⟨6, 14, 10⟩ /- «على الجهات التي تمول موازنتها كلياً أو جزئياً من الدولة.» -/], logic := .all,
@@ -3070,7 +3070,7 @@ def n_lawiss_2_6 : Norm :=
 
     Note: Present-tense command (يُصدر), read as a duty. No deadline is set for issuing the Regulation, so no period is recorded. The Regulation was issued as Council of Ministers Decision No. 16 of 2019. وزير المالية is the Minister as defined in Law Art. 1. -/
 def n_lawiss_3_1 : Norm :=
-  { id := "lawiss-3.1", art := 2, kind := .duty, actor := .councilOfMinisters,
+  { id := "lawiss-3.1", ix := 185, art := 2, kind := .duty, actor := .councilOfMinisters,
     statement := "The Council of Ministers issues the Executive Regulation of the attached Law, on the proposal of the Minister of Finance.",
     span := ⟨7, 0, 12⟩,
     conditions := [], logic := .all,
@@ -3087,14 +3087,14 @@ def n_lawiss_3_1 : Norm :=
 
     Note: Transitional. The first condition is temporal (the norm lapses when the Regulation issues); the second limits which earlier rules survive, and works as a subjection of those rules to the two Laws as wholes, so it is a condition rather than an edge to a provision. 'Currently' (حالياً) is read as at the issuing Law's entry into force; the text does not say whether it means publication or entry into force (lawiss-5.2). -/
 def n_lawiss_3_2 : Norm :=
-  { id := "lawiss-3.2", art := 2, kind := .scope, actor := .instrument,
+  { id := "lawiss-3.2", ix := 186, art := 2, kind := .scope, actor := .instrument,
     statement := "Until the Executive Regulation is issued, the decisions and regulations in force at the time continue to apply, to the extent they do not conflict with the issuing Law and the attached Law.",
     span := ⟨7, 17, 7⟩,
     conditions := [⟨7, 12, 5⟩ /- «وإلى حين صدور هذه اللائحة» -/, ⟨7, 24, 9⟩ /- «بما لا يتعارض مع أحكام هذا القانون والقانون المرفق.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 185, span := ⟨7, 14, 3⟩ } /- «صدور هذه اللائحة» -/] }
+    edges := [] }
 
 /-- **lawiss-4.1** · Law Art. 4 (issuance) ¶1 · scope · claude, first pass
 
@@ -3104,7 +3104,7 @@ def n_lawiss_3_2 : Norm :=
 
     Note: المشار إليه points to the issuing Law's preamble, which is not a provision in the corpus; the repealed law is presumably Law No. 26 of 2005, but the corpus text does not name it. Encoded as scope (what no longer applies), per ENCODING.md. -/
 def n_lawiss_4_1 : Norm :=
-  { id := "lawiss-4.1", art := 3, kind := .scope, actor := .instrument,
+  { id := "lawiss-4.1", ix := 187, art := 3, kind := .scope, actor := .instrument,
     statement := "The earlier Law Regulating Tenders and Auctions, referred to in the preamble, is repealed.",
     span := ⟨8, 0, 7⟩,
     conditions := [], logic := .all,
@@ -3121,7 +3121,7 @@ def n_lawiss_4_1 : Norm :=
 
     Note: General implied-repeal clause. No بالرغم / notwithstanding words, so no notwithstanding edge. Compare lawiss-3.2, which keeps earlier decisions and regulations alive until the Regulation issues, but only so far as they do not conflict: the two are consistent. -/
 def n_lawiss_4_2 : Norm :=
-  { id := "lawiss-4.2", art := 3, kind := .scope, actor := .instrument,
+  { id := "lawiss-4.2", ix := 188, art := 3, kind := .scope, actor := .instrument,
     statement := "Every provision contrary to the issuing Law and the attached Law is repealed.",
     span := ⟨8, 7, 10⟩,
     conditions := [], logic := .all,
@@ -3138,7 +3138,7 @@ def n_lawiss_4_2 : Norm :=
 
     Note: Duty by على + verbal noun. الجهات المختصة here means the State's competent authorities generally, not the Competent Department (الإدارة المختصة) of Law Art. 1. The English 'shall apply' glosses تنفيذ (implement). -/
 def n_lawiss_5_1 : Norm :=
-  { id := "lawiss-5.1", art := 4, kind := .duty, actor := .other "competent authorities",
+  { id := "lawiss-5.1", ix := 189, art := 4, kind := .duty, actor := .other "competent authorities",
     statement := "All competent authorities, each within its remit, must implement the issuing Law.",
     span := ⟨9, 0, 10⟩,
     conditions := [], logic := .all,
@@ -3155,7 +3155,7 @@ def n_lawiss_5_1 : Norm :=
 
     Note: به refers to هذا القانون, the issuing Law; the attached Law applies through lawiss-1.1, so the same date governs it. The English adds 'Corresponding to: 18/11/2015 (AD)', which is the signature date line, not part of the Arabic provision. -/
 def n_lawiss_5_2 : Norm :=
-  { id := "lawiss-5.2", art := 4, kind := .definition, actor := .instrument,
+  { id := "lawiss-5.2", ix := 190, art := 4, kind := .definition, actor := .instrument,
     statement := "The issuing Law comes into force six months after the date of its publication in the Official Gazette.",
     span := ⟨9, 10, 11⟩,
     conditions := [], logic := .all,
@@ -3172,7 +3172,7 @@ def n_lawiss_5_2 : Norm :=
 
     Note: Present-tense command (تقدم) read as a duty. The supporting study is the form the request must take (a manner), so it is in the statement, not a condition. -/
 def n_reg_2_1 : Norm :=
-  { id := "reg-2.1", art := 52, kind := .duty, actor := .requestingDept,
+  { id := "reg-2.1", ix := 191, art := 52, kind := .duty, actor := .requestingDept,
     statement := "The Requesting Department submits its needs to the Competent Department by purchase requests supported by a study of how important the requested needs are.",
     span := ⟨171, 0, 16⟩,
     conditions := [], logic := .all,
@@ -3189,14 +3189,14 @@ def n_reg_2_1 : Norm :=
 
     Note: Impersonal (the needs must be); the Requesting Department, which submits them, is taken as the one bound. The Competent Department's role in checking this is not stated. -/
 def n_reg_2_2 : Norm :=
-  { id := "reg-2.2", art := 52, kind := .duty, actor := .requestingDept,
+  { id := "reg-2.2", ix := 192, art := 52, kind := .duty, actor := .requestingDept,
     statement := "The needs requested must be actual, necessary and required for the conduct of work.",
     span := ⟨171, 16, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 191, span := ⟨171, 19, 2⟩ } /- «تلك الاحتياجات» -/] }
+    edges := [] }
 
 /-- **reg-2.3** · Reg Art. 2 ¶1 · duty · claude, first pass
 
@@ -3206,7 +3206,7 @@ def n_reg_2_2 : Norm :=
 
     Note: Second object of the same ويجب as reg-2.2, split off because it is a separate requirement with two alternative limbs (أو): within the approved budget needs, or justified by new reasons. The text does not say who judges that new reasons have arisen, nor whether they must be documented in the study of reg-2.1. -/
 def n_reg_2_3 : Norm :=
-  { id := "reg-2.3", art := 52, kind := .duty, actor := .requestingDept,
+  { id := "reg-2.3", ix := 193, art := 52, kind := .duty, actor := .requestingDept,
     statement := "The needs requested must either fall within the total needs approved when the State's general budget was prepared, or arise from new reasons and justifications that have made contracting for them necessary.",
     span := ⟨171, 26, 20⟩,
     conditions := [], logic := .all,
@@ -3223,7 +3223,7 @@ def n_reg_2_3 : Norm :=
 
     Note: 'Before tendering' (قبل الطرح) fixes when the duty falls; no period is given. The article does not say what follows if the appropriation is not available. -/
 def n_reg_2_4 : Norm :=
-  { id := "reg-2.4", art := 52, kind := .duty, actor := .competentDept,
+  { id := "reg-2.4", ix := 194, art := 52, kind := .duty, actor := .competentDept,
     statement := "Before tendering, the Competent Department must provide the Committee with evidence that the necessary financial appropriation is available.",
     span := ⟨172, 0, 14⟩,
     conditions := [], logic := .all,
@@ -3240,7 +3240,7 @@ def n_reg_2_4 : Norm :=
 
     Note: A negative command (يجب ألا, 'must not'), so a prohibition. The Government Body, whose appropriations are meant, is taken as the one bound. 'In all cases' (وفي جميع الأحوال) extends it to every contracting method. The test turns on intent (بقصد), which the text gives no way to establish. -/
 def n_reg_2_5 : Norm :=
-  { id := "reg-2.5", art := 52, kind := .prohibition, actor := .govBody,
+  { id := "reg-2.5", ix := 195, art := 52, kind := .prohibition, actor := .govBody,
     statement := "In all cases, contracting must not be undertaken with the aim of exhausting the financial appropriations allocated to the Government Body.",
     span := ⟨173, 0, 14⟩,
     conditions := [], logic := .all,
@@ -3257,7 +3257,7 @@ def n_reg_2_5 : Norm :=
 
     Note: Present-tense command (يكون الطرح) read as a duty; the Government Body, which estimates the needs and tenders, is taken as the one bound. 'Actual needs' echoes Reg Art. 2 ¶1 (reg-2.2), but the text makes no reference to it, so no edge. -/
 def n_reg_3_1 : Norm :=
-  { id := "reg-3.1", art := 53, kind := .duty, actor := .govBody,
+  { id := "reg-3.1", ix := 196, art := 53, kind := .duty, actor := .govBody,
     statement := "Tendering must stay within the limits of the actual needs as estimated by the Government Body.",
     span := ⟨174, 0, 10⟩,
     conditions := [], logic := .all,
@@ -3272,7 +3272,7 @@ def n_reg_3_1 : Norm :=
 
     Tendering must be on the basis of accurate and detailed technical specifications, drawn up by the Competent Department in coordination with the Requesting Department. -/
 def n_reg_3_2 : Norm :=
-  { id := "reg-3.2", art := 53, kind := .duty, actor := .competentDept,
+  { id := "reg-3.2", ix := 197, art := 53, kind := .duty, actor := .competentDept,
     statement := "Tendering must be on the basis of accurate and detailed technical specifications, drawn up by the Competent Department in coordination with the Requesting Department.",
     span := ⟨174, 10, 13⟩,
     conditions := [], logic := .all,
@@ -3289,7 +3289,7 @@ def n_reg_3_2 : Norm :=
 
     Note: Passive (تُراعى); the Competent Department, which draws up the specifications (reg-3.2), is taken as actor. تُراعى is 'taken into account', weaker than 'complied with'. The standards are external instruments, so the edge targets 'words'. -/
 def n_reg_3_3 : Norm :=
-  { id := "reg-3.3", art := 53, kind := .duty, actor := .competentDept,
+  { id := "reg-3.3", ix := 198, art := 53, kind := .duty, actor := .competentDept,
     statement := "In drawing up the specifications, the Qatari standard specifications, and other specifications issued or approved by the competent technical bodies, must be taken into account.",
     span := ⟨174, 23, 14⟩,
     conditions := [], logic := .all,
@@ -3306,7 +3306,7 @@ def n_reg_3_3 : Norm :=
 
     Note: Impersonal (يجوز تضمين); the Competent Department, which draws up the specifications (reg-3.2), is taken as actor. The second sentence (ويكون الطرح بهذا الأسلوب في حالة المشاريع التي تتطلب أفكاراً إبداعية) is read as limiting the price-cap method to creative-idea projects; it could also be read as requiring the method in such projects, or as merely describing its usual use. The ceiling has no figure; it is fixed tender by tender. -/
 def n_reg_3_4 : Norm :=
-  { id := "reg-3.4", art := 53, kind := .power, actor := .competentDept,
+  { id := "reg-3.4", ix := 199, art := 53, kind := .power, actor := .competentDept,
     statement := "The tender specifications may include a maximum price limit for the items, works or services to be contracted, in the case of projects that require creative ideas.",
     span := ⟨175, 0, 16⟩,
     conditions := [⟨175, 16, 11⟩ /- «ويكون الطرح بهذا الأسلوب في حالة المشاريع التي تتطلب أفكاراً إبداعية.» -/], logic := .all,
@@ -3323,7 +3323,7 @@ def n_reg_3_4 : Norm :=
 
     Note: Added by CoM Decision 11/2022. Coordination is with الإدارة (the Ministry's procurement department), where ¶1 coordinates with the Requesting Department; the English 'the department' (lower case) blurs this. -/
 def n_reg_3_5 : Norm :=
-  { id := "reg-3.5", art := 53, kind := .power, actor := .competentDept,
+  { id := "reg-3.5", ix := 200, art := 53, kind := .power, actor := .competentDept,
     statement := "The Competent Department may, in coordination with the Department, include in the tender conditions a requirement to comply with environmental, social and corporate-governance practices.",
     span := ⟨176, 0, 16⟩,
     conditions := [], logic := .all,
@@ -3340,14 +3340,14 @@ def n_reg_3_5 : Norm :=
 
     Note: عرض (a submission) is recorded as a proposal step. The text does not say whether the technical committee replaces the Competent Department in drawing up the specifications under reg-3.2 or assists it, so the edge is refers, not exception. Who judges that a case 'requires it' is not stated (presumably the Head). -/
 def n_reg_3_6 : Norm :=
-  { id := "reg-3.6", art := 53, kind := .power, actor := .head,
+  { id := "reg-3.6", ix := 201, art := 53, kind := .power, actor := .head,
     statement := "By decision of the Head, on a submission from the Competent Department, a specialised technical committee may be formed to draw up the required specifications, in cases that require it.",
     span := ⟨177, 0, 16⟩,
     conditions := [⟨177, 16, 5⟩ /- «في الحالات التي تتطلب ذلك.»» -/], logic := .all,
     steps := [{ kind := .proposal, by_ := .competentDept, reasoned := false, span := ⟨177, 4, 5⟩ } /- «بناءً على عرض الإدارة المختصة،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨177, 1, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 197, span := ⟨177, 13, 3⟩ } /- «لوضع المواصفات المطلوبة،» -/] }
+    edges := [] }
 
 /-- **reg-4.1** · Reg Art. 4 ¶1 · duty · claude, first pass
 
@@ -3357,14 +3357,14 @@ def n_reg_3_6 : Norm :=
 
     Note: Passive (يُراعى); the Competent Department, which draws up the specifications (reg-3.2), is taken as actor. علامة معينة is a particular trade mark or brand (English 'specific mark'). -/
 def n_reg_4_1 : Norm :=
-  { id := "reg-4.1", art := 54, kind := .duty, actor := .competentDept,
+  { id := "reg-4.1", ix := 202, art := 54, kind := .duty, actor := .competentDept,
     statement := "The specifications on which tendering is based must be general, without naming a country of origin or a particular brand, and without specifications that only fit special or distinctive models.",
     span := ⟨178, 0, 26⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 197, span := ⟨178, 3, 6⟩ } /- «المواصفات التي يتم الطرح على أساسها،» -/] }
+    edges := [] }
 
 /-- **reg-4.2** · Reg Art. 4 ¶2 · scope · claude, first pass
 
@@ -3374,14 +3374,14 @@ def n_reg_4_1 : Norm :=
 
     Note: The text itself lifts ¶1 for a class of needs, so scope (what a provision does not apply to); the exception edge is functional (no استثناء word). It is unclear whether 'linked to devices and equipment used within the Government Body' qualifies only software (البرامج) or also maintenance and spare parts; read as qualifying all three, since spare parts and maintenance only make sense for existing equipment. -/
 def n_reg_4_2 : Norm :=
-  { id := "reg-4.2", art := 54, kind := .scope, actor := .instrument,
+  { id := "reg-4.2", ix := 203, art := 54, kind := .scope, actor := .instrument,
     statement := "The generality rule of ¶1 does not apply to needs for maintenance services, spare parts, or software linked to devices and equipment used within the Government Body.",
     span := ⟨179, 0, 5⟩,
     conditions := [⟨179, 5, 17⟩ /- «على الاحتياجات المتعلقة بتوفير خدمات الصيانة وقطع الغيار أو البرامج المرتبطة بأجهزة ومعدات تستخدم داخل الجهة الحكومية.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 202, span := ⟨179, 0, 5⟩ } /- «ولا يسري حكم الفقرة السابقة» -/] }
+    edges := [] }
 
 /-- **reg-5.1** · Reg Art. 5 ¶1 · duty · claude, first pass
 
@@ -3391,7 +3391,7 @@ def n_reg_4_2 : Norm :=
 
     Note: Impersonal (يجب النص); the Competent Department, which prepares the tender documents (Reg Art. 8 ¶2), is taken as actor. -/
 def n_reg_5_1 : Norm :=
-  { id := "reg-5.1", art := 55, kind := .duty, actor := .competentDept,
+  { id := "reg-5.1", ix := 204, art := 55, kind := .duty, actor := .competentDept,
     statement := "Where tendering is based on the submission of samples, the tender conditions must state the samples' weight, measurement or size.",
     span := ⟨180, 10, 8⟩,
     conditions := [⟨180, 0, 10⟩ /- «في الحالات التي يتم فيها الطرح على أساس تقديم عينات،» -/], logic := .all,
@@ -3408,7 +3408,7 @@ def n_reg_5_1 : Norm :=
 
     Note: Impersonal; actor as in reg-5.1. The samples condition opening the sentence is read as governing this clause too; the clause could also be read as applying to all items supplied in containers, samples or not. -/
 def n_reg_5_2 : Norm :=
-  { id := "reg-5.2", art := 55, kind := .duty, actor := .competentDept,
+  { id := "reg-5.2", ix := 205, art := 55, kind := .duty, actor := .competentDept,
     statement := "Where tendering is based on samples, for items that must be supplied in containers, the tender conditions must state the type, capacity and specifications of those containers.",
     span := ⟨180, 25, 7⟩,
     conditions := [⟨180, 0, 10⟩ /- «في الحالات التي يتم فيها الطرح على أساس تقديم عينات،» -/, ⟨180, 18, 7⟩ /- «وفي الأصناف التي يلزم توريدها داخل عبوات،» -/], logic := .all,
@@ -3425,7 +3425,7 @@ def n_reg_5_2 : Norm :=
 
     Note: The dates are those fixed in the tender conditions; the article gives no figure and no start, so the period is unstated with no 'from'. The receipt (مقابل إيصال استلام) is the manner of submission, kept in the statement. -/
 def n_reg_5_3 : Norm :=
-  { id := "reg-5.3", art := 55, kind := .duty, actor := .bidder,
+  { id := "reg-5.3", ix := 206, art := 55, kind := .duty, actor := .bidder,
     statement := "The bidder must submit the samples to the body named in the tender conditions, by the dates fixed for that, against a receipt.",
     span := ⟨180, 32, 20⟩,
     conditions := [⟨180, 0, 10⟩ /- «في الحالات التي يتم فيها الطرح على أساس تقديم عينات،» -/], logic := .all,
@@ -3442,14 +3442,14 @@ def n_reg_5_3 : Norm :=
 
     Note: Non-acceptance of the bid is the consequence of breaching reg-5.3. The text does not say whether samples submitted late (after the dates in reg-5.3) count as 'not accompanied'. -/
 def n_reg_5_4 : Norm :=
-  { id := "reg-5.4", art := 55, kind := .penalty, actor := .bidder,
+  { id := "reg-5.4", ix := 207, art := 55, kind := .penalty, actor := .bidder,
     statement := "A bid not accompanied by the required samples is not accepted.",
     span := ⟨180, 52, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 206, span := ⟨180, 57, 2⟩ } /- «بتلك العينات،» -/] }
+    edges := [] }
 
 /-- **reg-5.5** · Reg Art. 5 ¶1 · power · claude, first pass
 
@@ -3459,7 +3459,7 @@ def n_reg_5_4 : Norm :=
 
     Note: Amended by CoM Decision 11/2022. معاينة is inspection (English 'view'). The Arabic speaks of the showrooms of 'the bidders of the bids submitted to the tender' (مقدمي العطاءات المتقدمة للمناقصة). -/
 def n_reg_5_5 : Norm :=
-  { id := "reg-5.5", art := 55, kind := .power, actor := .competentDept,
+  { id := "reg-5.5", ix := 208, art := 55, kind := .power, actor := .competentDept,
     statement := "The Competent Department may, in coordination with the Requesting Department and after the Committee's approval, inspect the samples at the showrooms of the bidders in the tender, in cases that call for it.",
     span := ⟨180, 59, 16⟩,
     conditions := [⟨180, 75, 5⟩ /- «في الأحوال التي تستدعي ذلك.» -/], logic := .all,
@@ -3476,7 +3476,7 @@ def n_reg_5_5 : Norm :=
 
     Note: Passive (تُرد); the Competent Department, given the power over uncollected samples in the same paragraph and custody in ¶2, is taken as actor. -/
 def n_reg_6_1 : Norm :=
-  { id := "reg-6.1", art := 56, kind := .duty, actor := .competentDept,
+  { id := "reg-6.1", ix := 209, art := 56, kind := .duty, actor := .competentDept,
     statement := "Samples must be returned to the bidders whose bids were rejected within seven working days of the date of rejection.",
     span := ⟨181, 0, 14⟩,
     conditions := [], logic := .all,
@@ -3493,14 +3493,14 @@ def n_reg_6_1 : Norm :=
 
     Note: The notification is a precondition: the power arises only once the bidders have been notified and still not collected. No period is given between notification and destruction, nor the form of the notice. 'As it sees fit' (وفقاً لما تراه مناسباً) is discretion, not a reference. -/
 def n_reg_6_2 : Norm :=
-  { id := "reg-6.2", art := 56, kind := .power, actor := .competentDept,
+  { id := "reg-6.2", ix := 210, art := 56, kind := .power, actor := .competentDept,
     statement := "If the rejected bidders do not collect their samples despite being notified, the Competent Department may destroy or donate them, as it sees fit.",
     span := ⟨181, 20, 11⟩,
     conditions := [⟨181, 14, 3⟩ /- «فإذا لم يتسلموها،» -/], logic := .all,
     steps := [{ kind := .notification, by_ := .competentDept, reasoned := false, span := ⟨181, 17, 3⟩ } /- «رغم إخطارهم بذلك،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 209, span := ⟨181, 14, 3⟩ } /- «فإذا لم يتسلموها،» -/] }
+    edges := [] }
 
 /-- **reg-6.3** · Reg Art. 6 ¶2 · duty · claude, first pass
 
@@ -3510,7 +3510,7 @@ def n_reg_6_2 : Norm :=
 
     Note: Passive (تُحفظ); the text lets either the Competent Department or the Requesting Department hold them. The Competent Department is recorded as actor (the schema takes one); the Requesting Department is an alternative custodian. The period is the contract's term: no figure, and no start beyond the contract itself. -/
 def n_reg_6_3 : Norm :=
-  { id := "reg-6.3", art := 56, kind := .duty, actor := .competentDept,
+  { id := "reg-6.3", ix := 211, art := 56, kind := .duty, actor := .competentDept,
     statement := "Samples submitted by the contractor are kept by the Competent Department or the Requesting Department throughout the term of the contract.",
     span := ⟨182, 0, 16⟩,
     conditions := [], logic := .all,
@@ -3527,14 +3527,14 @@ def n_reg_6_3 : Norm :=
 
     Note: A renvoi: tells which rules apply, so scope. The seven working days of reg-6.1 run from the date of rejection, which has no counterpart for a contractor; the start of the period (end of the contract, presumably) is not stated. -/
 def n_reg_6_4 : Norm :=
-  { id := "reg-6.4", art := 56, kind := .scope, actor := .instrument,
+  { id := "reg-6.4", ix := 212, art := 56, kind := .scope, actor := .instrument,
     statement := "The rules on returning rejected bidders' samples (return within seven working days; destruction or donation if not collected after notice) apply to the return of the contractor's samples.",
     span := ⟨182, 16, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 209, span := ⟨182, 22, 7⟩ } /- «الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة.» -/, { kind := .refers, target := .norm 210, span := ⟨182, 22, 7⟩ } /- «الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة.» -/] }
+    edges := [] }
 
 /-- **reg-6.5** · Reg Art. 6 ¶3 · duty · claude, first pass
 
@@ -3544,14 +3544,14 @@ def n_reg_6_4 : Norm :=
 
     Note: The duty falls on either department (أو); the Competent Department is recorded as actor, as in reg-6.3. How much of the supply may be kept, and whether the contractor is paid for it, is not stated. -/
 def n_reg_6_5 : Norm :=
-  { id := "reg-6.5", art := 56, kind := .duty, actor := .competentDept,
+  { id := "reg-6.5", ix := 213, art := 56, kind := .duty, actor := .competentDept,
     statement := "If the contractor's samples are damaged for any reason during the supply period, the Competent Department or the Requesting Department must keep part of the supplied and accepted items as substitute samples, to guide the receipt of the remaining items.",
     span := ⟨183, 14, 23⟩,
     conditions := [⟨183, 0, 11⟩ /- «وفي حال تلف العينات المقدمة من المتعاقد لأي سبب من الأسباب،» -/, ⟨183, 11, 3⟩ /- «أثناء مدة التوريد،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 211, span := ⟨183, 3, 4⟩ } /- «العينات المقدمة من المتعاقد» -/] }
+    edges := [] }
 
 /-- **reg-7.1** · Reg Art. 7 ¶1 · duty · claude, first pass
 
@@ -3561,7 +3561,7 @@ def n_reg_6_5 : Norm :=
 
     Note: The grammatical subject is the tender conditions; the Competent Department, which sets the points (¶2) and prepares the documents (Reg Art. 8 ¶2), is taken as actor. Who decides that a case's technical nature requires points evaluation is not stated. -/
 def n_reg_7_1 : Norm :=
-  { id := "reg-7.1", art := 57, kind := .duty, actor := .competentDept,
+  { id := "reg-7.1", ix := 214, art := 57, kind := .duty, actor := .competentDept,
     statement := "Where the technical nature of a case requires bids to be evaluated by points, the tender conditions must set out the evaluation elements and bases, the details and bases for obtaining points, the evaluation points and the minimum technical acceptance level for each element, after the Committee has approved them.",
     span := ⟨184, 0, 33⟩,
     conditions := [⟨184, 1, 11⟩ /- «في الحالات التي تتطلب الطبيعة الفنية فيها تقييم العطاءات بنظام النقاط،» -/], logic := .all,
@@ -3578,14 +3578,14 @@ def n_reg_7_1 : Norm :=
 
     Note: Items ¶1.1–¶1.6 are listed as 'the most important' elements (وأهم هذه العناصر), not as a closed or mandatory list; each is encoded as a definition of a principal element. Whether every points evaluation must use all of them is not stated. -/
 def n_reg_7_2 : Norm :=
-  { id := "reg-7.2", art := 57, kind := .definition, actor := .instrument,
+  { id := "reg-7.2", ix := 215, art := 57, kind := .definition, actor := .instrument,
     statement := "One of the principal evaluation elements is the length of experience in the field of the required work.",
     span := ⟨185, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.3** · Reg Art. 7 ¶1.2 · definition · claude, first pass
 
@@ -3593,14 +3593,14 @@ def n_reg_7_2 : Norm :=
 
     One of the principal evaluation elements is the technical and administrative staff permanently employed by the bidder. -/
 def n_reg_7_3 : Norm :=
-  { id := "reg-7.3", art := 57, kind := .definition, actor := .instrument,
+  { id := "reg-7.3", ix := 216, art := 57, kind := .definition, actor := .instrument,
     statement := "One of the principal evaluation elements is the technical and administrative staff permanently employed by the bidder.",
     span := ⟨186, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.4** · Reg Art. 7 ¶1.3 · definition · claude, first pass
 
@@ -3608,14 +3608,14 @@ def n_reg_7_3 : Norm :=
 
     One of the principal evaluation elements is the projects successfully completed, and the value of the largest project. -/
 def n_reg_7_4 : Norm :=
-  { id := "reg-7.4", art := 57, kind := .definition, actor := .instrument,
+  { id := "reg-7.4", ix := 217, art := 57, kind := .definition, actor := .instrument,
     statement := "One of the principal evaluation elements is the projects successfully completed, and the value of the largest project.",
     span := ⟨187, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.5** · Reg Art. 7 ¶1.4 · definition · claude, first pass
 
@@ -3623,14 +3623,14 @@ def n_reg_7_4 : Norm :=
 
     One of the principal evaluation elements is the licences to practise specialised technical work. -/
 def n_reg_7_5 : Norm :=
-  { id := "reg-7.5", art := 57, kind := .definition, actor := .instrument,
+  { id := "reg-7.5", ix := 218, art := 57, kind := .definition, actor := .instrument,
     statement := "One of the principal evaluation elements is the licences to practise specialised technical work.",
     span := ⟨188, 0, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.6** · Reg Art. 7 ¶1.5 · definition · claude, first pass
 
@@ -3640,14 +3640,14 @@ def n_reg_7_5 : Norm :=
 
     Note: ميزانية مدققة is an audited balance sheet (English 'audited budget'). -/
 def n_reg_7_6 : Norm :=
-  { id := "reg-7.6", art := 57, kind := .definition, actor := .instrument,
+  { id := "reg-7.6", ix := 219, art := 57, kind := .definition, actor := .instrument,
     statement := "One of the principal evaluation elements is the bidder's financial capacity, shown by an audited balance sheet.",
     span := ⟨189, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.7** · Reg Art. 7 ¶1.6 · definition · claude, first pass
 
@@ -3655,14 +3655,14 @@ def n_reg_7_6 : Norm :=
 
     One of the principal evaluation elements is the equipment, machinery and devices available to the bidder and necessary to carry out the required work. -/
 def n_reg_7_7 : Norm :=
-  { id := "reg-7.7", art := 57, kind := .definition, actor := .instrument,
+  { id := "reg-7.7", ix := 220, art := 57, kind := .definition, actor := .instrument,
     statement := "One of the principal evaluation elements is the equipment, machinery and devices available to the bidder and necessary to carry out the required work.",
     span := ⟨190, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.8** · Reg Art. 7 ¶1.7 · power · claude, first pass
 
@@ -3672,14 +3672,14 @@ def n_reg_7_7 : Norm :=
 
     Note: An open item: it leaves the Government Body free to add elements, so a power rather than a definition. The added elements remain subject to the Committee's approval under reg-7.1. -/
 def n_reg_7_8 : Norm :=
-  { id := "reg-7.8", art := 57, kind := .power, actor := .govBody,
+  { id := "reg-7.8", ix := 221, art := 57, kind := .power, actor := .govBody,
     statement := "The Government Body may add as an evaluation element any data or information it deems necessary.",
     span := ⟨191, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨184, 37, 5⟩ } /- «وأهم هذه العناصر ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-7.9** · Reg Art. 7 ¶2 · duty · claude, first pass
 
@@ -3689,14 +3689,14 @@ def n_reg_7_8 : Norm :=
 
     Note: 'According to the nature and importance of the subject' is the measure for assigning points (a manner), not a reference to a provision. The points so assigned are those the Committee approves under reg-7.1. -/
 def n_reg_7_9 : Norm :=
-  { id := "reg-7.9", art := 57, kind := .duty, actor := .competentDept,
+  { id := "reg-7.9", ix := 222, art := 57, kind := .duty, actor := .competentDept,
     statement := "The Competent Department, in coordination with the Requesting Department, assigns points to each element according to the nature and importance of the tender's subject.",
     span := ⟨192, 0, 16⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .coordination, by_ := .requestingDept, reasoned := false, span := ⟨192, 3, 4⟩ } /- «بالتنسيق مع الإدارة الطالبة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨192, 9, 2⟩ } /- «لكل عنصر» -/] }
+    edges := [] }
 
 /-- **reg-7.10** · Reg Art. 7 ¶3 · duty · claude, first pass
 
@@ -3706,14 +3706,14 @@ def n_reg_7_9 : Norm :=
 
     Note: Passive (تتم الترسية); the Committee, which applies the award rule and recommends award (its recommendation being approved by the Head under the Law), is taken as actor. The technical minimum is a threshold (pass/fail) here; price alone ranks the bids that pass. Unlike ¶4, ¶3 sets no price ceiling against the estimated value. -/
 def n_reg_7_10 : Norm :=
-  { id := "reg-7.10", art := 57, kind := .duty, actor := .committee,
+  { id := "reg-7.10", ix := 223, art := 57, kind := .duty, actor := .committee,
     statement := "In a points evaluation, the tender is awarded to the lowest-priced bid that meets the minimum technical acceptance level.",
     span := ⟨193, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 214, span := ⟨193, 9, 4⟩ } /- «الحد الأدنى للقبول الفني.» -/] }
+    edges := [] }
 
 /-- **reg-7.11** · Reg Art. 7 ¶4 · power · claude, first pass
 
@@ -3723,7 +3723,7 @@ def n_reg_7_10 : Norm :=
 
     Note: Impersonal (يجوز أن يكون التقييم); the Competent Department, which sets the evaluation bases in the tender conditions (reg-7.1), is taken as actor, subject to the Committee's approval there. The text does not say who chooses between the ¶3 and ¶4 methods, nor how technical and financial points are weighted. -/
 def n_reg_7_11 : Norm :=
-  { id := "reg-7.11", art := 57, kind := .power, actor := .competentDept,
+  { id := "reg-7.11", ix := 224, art := 57, kind := .power, actor := .competentDept,
     statement := "A points evaluation may instead combine technical and financial points into a single joint score.",
     span := ⟨194, 0, 14⟩,
     conditions := [], logic := .all,
@@ -3740,14 +3740,14 @@ def n_reg_7_11 : Norm :=
 
     Note: Passive; actor as in reg-7.10 (the Committee recommends award; the Head approves). The exception to reg-7.10 is functional (no استثناء word): under the joint method the highest joint score, not the lowest price, wins. The ceiling has no figure of its own; 'or the limit the Committee accepts' lets the Committee go above the estimated value with no stated cap. The text does not say what happens if the highest-scoring bid is over the limit (move to the next bid, or cancel). -/
 def n_reg_7_12 : Norm :=
-  { id := "reg-7.12", art := 57, kind := .duty, actor := .committee,
+  { id := "reg-7.12", ix := 225, art := 57, kind := .duty, actor := .committee,
     statement := "Where the joint evaluation is used, the tender is awarded to the bid with the highest joint score, provided its price is within the estimated value or the limit the Committee accepts.",
     span := ⟨194, 17, 11⟩,
     conditions := [⟨194, 14, 3⟩ /- «وفي هذه الحالة» -/, ⟨194, 28, 15⟩ /- «بشرط أن يكون السعر المقدم منه في حدود القيمة التقديرية أو الحد الذي تقبله اللجنة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the bid price: a ceiling equal to the estimated value, or a limit the Committee accepts", span := ⟨194, 34, 9⟩ } /- «في حدود القيمة التقديرية أو الحد الذي تقبله اللجنة.» -/],
-    edges := [{ kind := .refers, target := .norm 224, span := ⟨194, 14, 3⟩ } /- «وفي هذه الحالة» -/, { kind := .exception, target := .norm 223, span := ⟨194, 17, 11⟩ } /- «تتم الترسية على العطاء الحاصل على أعلى النقاط في التقييم المشترك» -/, { kind := .refers, target := .norm 247, span := ⟨194, 36, 2⟩ } /- «القيمة التقديرية» -/] }
+    edges := [] }
 
 /-- **reg-8.1** · Reg Art. 8 ¶1 · duty · claude, first pass
 
@@ -3757,7 +3757,7 @@ def n_reg_7_12 : Norm :=
 
     Note: 'Before tendering' (قبل الطرح) fixes when the duty falls; no period. Which approvals and licences are required is left to other instruments. -/
 def n_reg_8_1 : Norm :=
-  { id := "reg-8.1", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.1", ix := 226, art := 58, kind := .duty, actor := .competentDept,
     statement := "Before tendering, the Competent Department must obtain the approvals and licences that the tender's subject requires from the concerned State authorities.",
     span := ⟨195, 0, 18⟩,
     conditions := [], logic := .all,
@@ -3774,7 +3774,7 @@ def n_reg_8_1 : Norm :=
 
     Note: Present-tense command (تعد) read as a duty. 'Sufficient time' has no figure. -/
 def n_reg_8_2 : Norm :=
-  { id := "reg-8.2", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.2", ix := 227, art := 58, kind := .duty, actor := .competentDept,
     statement := "The Competent Department prepares the tender documents sufficiently in advance of the start of tendering.",
     span := ⟨196, 0, 9⟩,
     conditions := [], logic := .all,
@@ -3791,14 +3791,14 @@ def n_reg_8_2 : Norm :=
 
     Note: A purpose clause (ليتم تسليمها) of reg-8.2, read as a duty to deliver once the fee is paid. The fee has no figure here; it is fixed in the announcement. -/
 def n_reg_8_3 : Norm :=
-  { id := "reg-8.3", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.3", ix := 228, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents are delivered to anyone who requests them, after payment of the fee fixed in the announcement.",
     span := ⟨196, 9, 4⟩,
     conditions := [⟨196, 11, 2⟩ /- «لمن يطلبها،» -/, ⟨196, 13, 6⟩ /- «بعد سداد المقابل النقدي المقرر بالإعلان.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the documents fee fixed in the announcement", span := ⟨196, 15, 4⟩ } /- «المقابل النقدي المقرر بالإعلان.» -/],
-    edges := [{ kind := .refers, target := .norm 227, span := ⟨196, 9, 2⟩ } /- «ليتم تسليمها» -/] }
+    edges := [] }
 
 /-- **reg-8.4** · Reg Art. 8 ¶3 · power · claude, first pass
 
@@ -3808,14 +3808,14 @@ def n_reg_8_3 : Norm :=
 
     Note: Functional exception to the fee in reg-8.3 (no استثناء word). The recommendation need not be reasoned, and no grounds for waiver are given. Unlike the bond waivers (reg-18.4, reg-21.6), it is the Committee, not the Head, that waives. -/
 def n_reg_8_4 : Norm :=
-  { id := "reg-8.4", art := 58, kind := .power, actor := .committee,
+  { id := "reg-8.4", ix := 229, art := 58, kind := .power, actor := .committee,
     statement := "The Committee may, on the Competent Department's recommendation, waive the price of the tender documents.",
     span := ⟨197, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .competentDept, reasoned := false, span := ⟨197, 2, 5⟩ } /- «بناءً على توصية الإدارة المختصة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 228, span := ⟨197, 7, 4⟩ } /- «الإعفاء من قيمة الوثائق،» -/] }
+    edges := [] }
 
 /-- **reg-8.5** · Reg Art. 8 ¶3 · duty · claude, first pass
 
@@ -3825,7 +3825,7 @@ def n_reg_8_4 : Norm :=
 
     Note: Impersonal; the Competent Department, which prepares the documents (reg-8.2), is taken as actor. Each listed item is encoded as its own norm (reg-8.6 to reg-8.17), since they are contents, not conditions. -/
 def n_reg_8_5 : Norm :=
-  { id := "reg-8.5", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.5", ix := 230, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the items listed in ¶3.1 to ¶3.11.",
     span := ⟨197, 11, 7⟩,
     conditions := [], logic := .all,
@@ -3840,14 +3840,14 @@ def n_reg_8_5 : Norm :=
 
     The tender documents must include the tender announcement form. -/
 def n_reg_8_6 : Norm :=
-  { id := "reg-8.6", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.6", ix := 231, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the tender announcement form.",
     span := ⟨198, 0, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.7** · Reg Art. 8 ¶3.2 · duty · claude, first pass
 
@@ -3855,14 +3855,14 @@ def n_reg_8_6 : Norm :=
 
     The tender documents must include the tender (bid) form. -/
 def n_reg_8_7 : Norm :=
-  { id := "reg-8.7", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.7", ix := 232, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the tender (bid) form.",
     span := ⟨199, 0, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.8** · Reg Art. 8 ¶3.3 · duty · claude, first pass
 
@@ -3870,14 +3870,14 @@ def n_reg_8_7 : Norm :=
 
     The tender documents must include the general instructions and conditions of the tender, which are the legal provisions the bidder must observe when submitting its bid. -/
 def n_reg_8_8 : Norm :=
-  { id := "reg-8.8", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.8", ix := 233, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the general instructions and conditions of the tender, which are the legal provisions the bidder must observe when submitting its bid.",
     span := ⟨200, 0, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.9** · Reg Art. 8 ¶3.3 · duty · claude, first pass
 
@@ -3887,14 +3887,14 @@ def n_reg_8_8 : Norm :=
 
     Note: A duty embedded in the definition of the general instructions and conditions (a relative clause with يجب). -/
 def n_reg_8_9 : Norm :=
-  { id := "reg-8.9", art := 58, kind := .duty, actor := .bidder,
+  { id := "reg-8.9", ix := 234, art := 58, kind := .duty, actor := .bidder,
     statement := "The bidder must observe the general instructions and conditions of the tender when submitting its bid.",
     span := ⟨200, 7, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 233, span := ⟨200, 7, 5⟩ } /- «التي يجب أن يراعيها المناقص» -/] }
+    edges := [] }
 
 /-- **reg-8.10** · Reg Art. 8 ¶3.4 · duty · claude, first pass
 
@@ -3902,14 +3902,14 @@ def n_reg_8_9 : Norm :=
 
     The tender documents must include the special conditions of the tender, which are the technical matters particular to each tender according to its type. -/
 def n_reg_8_10 : Norm :=
-  { id := "reg-8.10", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.10", ix := 235, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the special conditions of the tender, which are the technical matters particular to each tender according to its type.",
     span := ⟨201, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.11** · Reg Art. 8 ¶3.5 · duty · claude, first pass
 
@@ -3917,14 +3917,14 @@ def n_reg_8_10 : Norm :=
 
     The tender documents must include the tender bond and performance bond forms. -/
 def n_reg_8_11 : Norm :=
-  { id := "reg-8.11", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.11", ix := 236, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the tender bond and performance bond forms.",
     span := ⟨202, 0, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.12** · Reg Art. 8 ¶3.6 · duty · claude, first pass
 
@@ -3934,14 +3934,14 @@ def n_reg_8_11 : Norm :=
 
     Note: جداول الكميات is bills of quantities (English 'charts of quantities'); مفردات البنود are the items' components (English 'units of the Items'). -/
 def n_reg_8_12 : Norm :=
-  { id := "reg-8.12", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.12", ix := 237, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include detailed and accurate bills of quantities showing the components of the items.",
     span := ⟨203, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.13** · Reg Art. 8 ¶3.7 · duty · claude, first pass
 
@@ -3949,14 +3949,14 @@ def n_reg_8_12 : Norm :=
 
     The tender documents must include complete detailed drawings and specifications. -/
 def n_reg_8_13 : Norm :=
-  { id := "reg-8.13", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.13", ix := 238, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include complete detailed drawings and specifications.",
     span := ⟨204, 0, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.14** · Reg Art. 8 ¶3.8 · duty · claude, first pass
 
@@ -3964,14 +3964,14 @@ def n_reg_8_13 : Norm :=
 
     The tender documents must include the contract form. -/
 def n_reg_8_14 : Norm :=
-  { id := "reg-8.14", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.14", ix := 239, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the contract form.",
     span := ⟨205, 0, 2⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.15** · Reg Art. 8 ¶3.9 · duty · claude, first pass
 
@@ -3981,14 +3981,14 @@ def n_reg_8_14 : Norm :=
 
     Note: The same wording as Reg Art. 7 ¶1 (reg-7.1). ¶3.9 is unconditional, though points evaluation is used only where the technical nature requires it (reg-7.1); the text does not say what the documents contain on this item when no points evaluation is used. -/
 def n_reg_8_15 : Norm :=
-  { id := "reg-8.15", art := 58, kind := .duty, actor := .competentDept,
+  { id := "reg-8.15", ix := 240, art := 58, kind := .duty, actor := .competentDept,
     statement := "The tender documents must include the evaluation elements and bases, and the details and bases for obtaining points.",
     span := ⟨206, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/, { kind := .refers, target := .norm 214, span := ⟨206, 0, 8⟩ } /- «عناصر وأسس التقييم وتفاصيل وأسس الحصول على النقاط.» -/] }
+    edges := [] }
 
 /-- **reg-8.16** · Reg Art. 8 ¶3.10 · duty · claude, first pass
 
@@ -3998,14 +3998,14 @@ def n_reg_8_15 : Norm :=
 
     Note: The Government Body prepares these conditions and notifies the Department (the Ministry's procurement department) first; notification, not approval, so the Department has no stated power to object. -/
 def n_reg_8_16 : Norm :=
-  { id := "reg-8.16", art := 58, kind := .duty, actor := .govBody,
+  { id := "reg-8.16", ix := 241, art := 58, kind := .duty, actor := .govBody,
     statement := "The tender documents must include the general conditions of contracting prepared by the Government Body, after it has notified the Department.",
     span := ⟨207, 0, 7⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .notification, by_ := .govBody, reasoned := false, span := ⟨207, 7, 3⟩ } /- «بعد إخطار الإدارة.» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-8.17** · Reg Art. 8 ¶3.11 · power · claude, first pass
 
@@ -4015,14 +4015,14 @@ def n_reg_8_16 : Norm :=
 
     Note: An open item giving the Department (الإدارة, the Ministry's procurement department) a power to add documents, so a power rather than a listed content. -/
 def n_reg_8_17 : Norm :=
-  { id := "reg-8.17", art := 58, kind := .power, actor := .department,
+  { id := "reg-8.17", ix := 242, art := 58, kind := .power, actor := .department,
     statement := "The Department may, after coordinating with the Competent Department, add any other relevant documents it sees fit.",
     span := ⟨208, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .coordination, by_ := .competentDept, reasoned := false, span := ⟨208, 7, 5⟩ } /- «بعد التنسيق مع الإدارة المختصة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 230, span := ⟨197, 11, 7⟩ } /- «ويجب أن تشتمل الوثائق على ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-9.1** · Reg Art. 9 ¶1 · duty · claude, first pass
 
@@ -4032,7 +4032,7 @@ def n_reg_8_17 : Norm :=
 
     Note: Present-tense command (يكون تحرير) read as a duty on whoever drafts the documents; the Government Body (through its Competent Department, which prepares tender documents under Reg Art. 8 ¶2) is taken as actor. -/
 def n_reg_9_1 : Norm :=
-  { id := "reg-9.1", art := 59, kind := .duty, actor := .govBody,
+  { id := "reg-9.1", ix := 243, art := 59, kind := .duty, actor := .govBody,
     statement := "The documents of tenders, auctions and contracts are drawn up in Arabic or in English.",
     span := ⟨209, 0, 11⟩,
     conditions := [], logic := .all,
@@ -4049,14 +4049,14 @@ def n_reg_9_1 : Norm :=
 
     Note: Impersonal (يجب تقديم); actor as in reg-9.1. 'In this case' is read as the English option. The text does not say to whom the summary is provided, nor which text prevails if the English and the Arabic summary differ. -/
 def n_reg_9_2 : Norm :=
-  { id := "reg-9.2", art := 59, kind := .duty, actor := .govBody,
+  { id := "reg-9.2", ix := 244, art := 59, kind := .duty, actor := .govBody,
     statement := "Where those documents are drawn up in English, a translated summary of them in Arabic must be provided.",
     span := ⟨209, 14, 7⟩,
     conditions := [⟨209, 11, 3⟩ /- «وفي هذه الحالة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 243, span := ⟨209, 11, 3⟩ } /- «وفي هذه الحالة» -/] }
+    edges := [] }
 
 /-- **reg-9.3** · Reg Art. 9 ¶2 · duty · claude, first pass
 
@@ -4064,7 +4064,7 @@ def n_reg_9_2 : Norm :=
 
     Bids are submitted in Arabic. -/
 def n_reg_9_3 : Norm :=
-  { id := "reg-9.3", art := 59, kind := .duty, actor := .bidder,
+  { id := "reg-9.3", ix := 245, art := 59, kind := .duty, actor := .bidder,
     statement := "Bids are submitted in Arabic.",
     span := ⟨210, 0, 5⟩,
     conditions := [], logic := .all,
@@ -4081,14 +4081,14 @@ def n_reg_9_3 : Norm :=
 
     Note: Impersonal (يجوز … قبول); the Committee, whose approval is the operative act, is taken as actor. The exception speaks of accepting 'documents' (المستندات) in another language, not 'bids' (العطاءات), so it is unclear whether the bid itself, or only its supporting documents, may be in another language. Read with ¶1, a tender whose documents are in English still requires bids in Arabic unless the Committee approves. -/
 def n_reg_9_4 : Norm :=
-  { id := "reg-9.4", art := 59, kind := .power, actor := .committee,
+  { id := "reg-9.4", ix := 246, art := 59, kind := .power, actor := .committee,
     statement := "As an exception, with the Committee's approval and as the public interest requires, documents written in another language may be accepted, provided they come with a summary translated into Arabic.",
     span := ⟨210, 8, 12⟩,
     conditions := [⟨210, 11, 4⟩ /- «وفقاً لمقتضيات المصلحة العامة،» -/, ⟨210, 20, 9⟩ /- «على أن تكون مصحوبة بملخص مترجم إلى اللغة العربية.» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .committee, reasoned := false, span := ⟨210, 9, 2⟩ } /- «بموافقة اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 245, span := ⟨210, 5, 3⟩ } /- «واستثناءً من ذلك،» -/] }
+    edges := [] }
 
 /-- **reg-10.1** · Reg Art. 10 ¶1 · duty · claude, first pass
 
@@ -4098,7 +4098,7 @@ def n_reg_9_4 : Norm :=
 
     Note: The roles are the reverse of the specifications (Reg Art. 3 ¶1, reg-3.2): here the Requesting Department leads and the Competent Department coordinates. -/
 def n_reg_10_1 : Norm :=
-  { id := "reg-10.1", art := 60, kind := .duty, actor := .requestingDept,
+  { id := "reg-10.1", ix := 247, art := 60, kind := .duty, actor := .requestingDept,
     statement := "The Requesting Department, in coordination with the Competent Department, sets the estimated value of the subject of the contract.",
     span := ⟨211, 0, 12⟩,
     conditions := [], logic := .all,
@@ -4115,14 +4115,14 @@ def n_reg_10_1 : Norm :=
 
     Note: A mandatory proviso (على أن) on reg-10.1, read as a duty of the same department. مع مراعاة here means 'taking into account' the affecting elements (a manner of setting the value, carried in the statement), not deference to another rule. Second reading said the subjectTo edge misstates this; kept because the checker requires every مع مراعاة to carry a subjectTo edge, and a 'words' target creates no precedence. -/
 def n_reg_10_2 : Norm :=
-  { id := "reg-10.2", art := 60, kind := .duty, actor := .requestingDept,
+  { id := "reg-10.2", ix := 248, art := 60, kind := .duty, actor := .requestingDept,
     statement := "The estimated value must be in line with market prices at the time of tendering, taking into account all the elements that affect it given the circumstances and nature of the contract.",
     span := ⟨211, 12, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 247, span := ⟨211, 12, 3⟩ } /- «على أن تكون» -/, { kind := .subjectTo, target := .words, span := ⟨211, 20, 9⟩ } /- «مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة التعاقد.» -/] }
+    edges := [{ kind := .subjectTo, target := .words, span := ⟨211, 20, 9⟩ } /- «مع مراعاة جميع العناصر المؤثرة وفقاً لظروف وطبيعة التعاقد.» -/] }
 
 /-- **reg-11.1** · Reg Art. 11 ¶1 · power · claude, first pass
 
@@ -4132,7 +4132,7 @@ def n_reg_10_2 : Norm :=
 
     Note: Carries the stem that confers the competences; each listed competence is its own norm, at its item. Law Art. 9 ¶1 already gives the Committee the competence of ¶1.1, and Law Art. 9 ¶4 leaves 'the other competences' to the Regulation; this article does not say which items are the 'other' ones. -/
 def n_reg_11_1 : Norm :=
-  { id := "reg-11.1", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.1", ix := 249, art := 61, kind := .power, actor := .committee,
     statement := "The Committee is competent for the matters listed in ¶1.1 to ¶1.6 (reg-11.2 to reg-11.7).",
     span := ⟨212, 0, 4⟩,
     conditions := [], logic := .all,
@@ -4149,7 +4149,7 @@ def n_reg_11_1 : Norm :=
 
     Note: Restates Law Art. 9 ¶1 (law-9). The reference is to the Law and the Regulation generally, so it targets 'words'. -/
 def n_reg_11_2 : Norm :=
-  { id := "reg-11.2", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.2", ix := 250, art := 61, kind := .power, actor := .committee,
     statement := "The Committee conducts tenders, auctions, practices, competitions and direct agreements, in accordance with the Law and this Regulation.",
     span := ⟨213, 0, 7⟩,
     conditions := [], logic := .all,
@@ -4166,7 +4166,7 @@ def n_reg_11_2 : Norm :=
 
     Note: The Arabic lists three procedures joined by و: limited tenders, (tenders) in two stages, and practices. The English reads 'limited tenders in two phases', as if one procedure. Following the Arabic. -/
 def n_reg_11_3 : Norm :=
-  { id := "reg-11.3", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.3", ix := 251, art := 61, kind := .power, actor := .committee,
     statement := "The Committee announces tenders and competitions, and invites the qualified companies in limited tenders, two-stage tenders and practices, in accordance with the Law and this Regulation.",
     span := ⟨214, 0, 13⟩,
     conditions := [], logic := .all,
@@ -4183,7 +4183,7 @@ def n_reg_11_3 : Norm :=
 
     Note: The Committee only recommends the award; approval is the Head's (reg-17.1). The decision rule for its recommendations is in reg-13.27 (majority of members present) and reg-13.28 (unanimity by circulation). -/
 def n_reg_11_4 : Norm :=
-  { id := "reg-11.4", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.4", ix := 252, art := 61, kind := .power, actor := .committee,
     statement := "The Committee receives, opens, studies and evaluates bids, as the case may be, and recommends awarding to the best bid, under the controls and procedures of the Law and this Regulation.",
     span := ⟨215, 0, 14⟩,
     conditions := [], logic := .all,
@@ -4200,7 +4200,7 @@ def n_reg_11_4 : Norm :=
 
     Note: The text does not refer to the variations article (Reg Art. 81, where the Committee recommends and the Head decides). 'التوجيه بشأنها' (giving directions) sits uneasily with reg-81, under which the Committee only recommends. -/
 def n_reg_11_5 : Norm :=
-  { id := "reg-11.5", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.5", ix := 253, art := 61, kind := .power, actor := .committee,
     statement := "The Committee studies and evaluates requests to amend supply, works and services contracts, and gives directions on them.",
     span := ⟨216, 0, 11⟩,
     conditions := [], logic := .all,
@@ -4217,7 +4217,7 @@ def n_reg_11_5 : Norm :=
 
     Note: Framed as a competence (تختص), so a power; the text does not say whether the Committee must report a violation it finds. -/
 def n_reg_11_6 : Norm :=
-  { id := "reg-11.6", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.6", ix := 254, art := 61, kind := .power, actor := .committee,
     statement := "The Committee submits recommendations to the Head on any violations relating to the application of the Law and this Regulation.",
     span := ⟨217, 0, 13⟩,
     conditions := [], logic := .all,
@@ -4234,7 +4234,7 @@ def n_reg_11_6 : Norm :=
 
     Note: The text does not say who deals with a settlement that includes a compensation claim by the contractor. The Committee gives an opinion (إبداء الرأي), not a recommendation. -/
 def n_reg_11_7 : Norm :=
-  { id := "reg-11.7", art := 61, kind := .power, actor := .committee,
+  { id := "reg-11.7", ix := 255, art := 61, kind := .power, actor := .committee,
     statement := "The Committee studies contract settlement requests submitted by the Competent Department and gives its opinion on them, unless the request includes a claim for compensation by the contractor.",
     span := ⟨218, 0, 11⟩,
     conditions := [], logic := .all,
@@ -4251,14 +4251,14 @@ def n_reg_11_7 : Norm :=
 
     Note: Present-tense command (تُقدم), read as a duty. The agreement with the contractor is a precondition of submission, hence both a condition and a consent step. -/
 def n_reg_11_8 : Norm :=
-  { id := "reg-11.8", art := 61, kind := .duty, actor := .competentDept,
+  { id := "reg-11.8", ix := 256, art := 61, kind := .duty, actor := .competentDept,
     statement := "The Competent Department submits contract settlement requests to the Committee only after agreeing with the contractor to end the contract.",
     span := ⟨219, 0, 9⟩,
     conditions := [⟨219, 9, 7⟩ /- «بعد الاتفاق مع المتعاقد على إنهاء العقد» -/], logic := .all,
     steps := [{ kind := .consent, by_ := .contractor, reasoned := false, span := ⟨219, 10, 6⟩ } /- «الاتفاق مع المتعاقد على إنهاء العقد» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 255, span := ⟨219, 1, 3⟩ } /- «طلبات تسوية العقود» -/] }
+    edges := [] }
 
 /-- **reg-11.9** · Reg Art. 11 ¶2 · duty · claude, first pass
 
@@ -4268,14 +4268,14 @@ def n_reg_11_8 : Norm :=
 
     Note: The document is a required form of the submission, not a condition. The paragraph speaks of agreement 'to end' (إنهاء) the contract, yet the document states rights and obligations 'after performance' (بعد تنفيذ), leaving unclear whether settlement covers early termination or only closing a performed contract. -/
 def n_reg_11_9 : Norm :=
-  { id := "reg-11.9", art := 61, kind := .duty, actor := .competentDept,
+  { id := "reg-11.9", ix := 257, art := 61, kind := .duty, actor := .competentDept,
     statement := "A settlement request must be submitted with a document signed by the Government Body and the contractor that sets out each party's final financial and contractual rights and obligations after performance of the contract.",
     span := ⟨219, 16, 22⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 256, span := ⟨219, 16, 1⟩ } /- «وذلك» -/] }
+    edges := [] }
 
 /-- **reg-12.1** · Reg Art. 12 ¶1 · definition · claude, first pass
 
@@ -4285,7 +4285,7 @@ def n_reg_11_9 : Norm :=
 
     Note: The text names no start for the term; presumably the decision naming the members (Law Art. 9 ¶5), but the text does not say so. It also does not say whether the term is of each member or of the Committee as a whole. -/
 def n_reg_12_1 : Norm :=
-  { id := "reg-12.1", art := 62, kind := .definition, actor := .instrument,
+  { id := "reg-12.1", ix := 258, art := 62, kind := .definition, actor := .instrument,
     statement := "Membership of the Committee lasts three years.",
     span := ⟨220, 0, 6⟩,
     conditions := [], logic := .all,
@@ -4302,14 +4302,14 @@ def n_reg_12_1 : Norm :=
 
     Note: Passive (قابلة للتجديد); no one is named. The Head, who names the members by decision under Law Art. 9 ¶5 (law-9), is taken as the one who renews. The figure 3 is taken from 'مماثلة' (similar), which refers back to reg-12.1. -/
 def n_reg_12_2 : Norm :=
-  { id := "reg-12.2", art := 62, kind := .power, actor := .head,
+  { id := "reg-12.2", ix := 259, art := 62, kind := .power, actor := .head,
     statement := "Committee membership may be renewed for one or more further periods of the same length (three years each), with no limit on the number of renewals.",
     span := ⟨220, 6, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 3, unit := .years, bound := .exactly, from_ := "", span := ⟨220, 8, 5⟩ } /- «لمدة أو مدد أخرى مماثلة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 258, span := ⟨220, 12, 1⟩ } /- «مماثلة.» -/] }
+    edges := [] }
 
 /-- **reg-13.1** · Reg Art. 13 ¶1 · duty · claude, first pass
 
@@ -4319,7 +4319,7 @@ def n_reg_12_2 : Norm :=
 
     Note: Present-tense command, read as a duty. No fixed frequency of meetings is set. The text does not say who judges that the need has arisen; the chair or vice-chair, who issues the invitation, is the natural reading. -/
 def n_reg_13_1 : Norm :=
-  { id := "reg-13.1", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.1", ix := 260, art := 63, kind := .duty, actor := .committee,
     statement := "The Committee holds its meetings whenever the need arises, on an invitation from its chair or vice-chair.",
     span := ⟨221, 0, 3⟩,
     conditions := [⟨221, 3, 7⟩ /- «بناء على دعوة من رئيسها أو نائبه،» -/, ⟨221, 10, 3⟩ /- «كلما دعت الحاجة،» -/], logic := .all,
@@ -4336,14 +4336,14 @@ def n_reg_13_1 : Norm :=
 
     Note: Passive (يُحدد); the chair or vice-chair, who issues the invitation (reg-13.1), is taken as actor. No minimum notice to members is set; the one-working-day notice in ¶2 is to the Department and the State Audit Bureau only. -/
 def n_reg_13_2 : Norm :=
-  { id := "reg-13.2", art := 63, kind := .duty, actor := .committeeChair,
+  { id := "reg-13.2", ix := 261, art := 63, kind := .duty, actor := .committeeChair,
     statement := "The invitation to a Committee meeting must state the place and time of the meeting.",
     span := ⟨221, 13, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 260, span := ⟨221, 14, 2⟩ } /- «في الدعوة» -/] }
+    edges := [] }
 
 /-- **reg-13.3** · Reg Art. 13 ¶1 · gate · claude, first pass
 
@@ -4353,7 +4353,7 @@ def n_reg_13_2 : Norm :=
 
     Note: Restates and extends Law Art. 9 ¶3 (law-9), which makes validity depend on the attendance of the two observers; the Regulation adds the majority of members. The text does not refer to law-9. Whether the observers count towards 'أغلبية أعضائها' is not stated; read as the voting members (5 to 7 under Law Art. 9 ¶1), with the two observers required in addition. -/
 def n_reg_13_3 : Norm :=
-  { id := "reg-13.3", art := 63, kind := .gate, actor := .committee,
+  { id := "reg-13.3", ix := 262, art := 63, kind := .gate, actor := .committee,
     statement := "A Committee meeting is valid only if a majority of its members and both observer members attend.",
     span := ⟨221, 19, 9⟩,
     conditions := [⟨221, 23, 3⟩ /- «حضور أغلبية أعضائها» -/, ⟨221, 26, 2⟩ /- «والعضوين المراقبين،» -/], logic := .all,
@@ -4371,7 +4371,7 @@ def n_reg_13_3 : Norm :=
 
     Note: الأعلى درجة: the member of highest (civil-service) grade. The English says 'members with the highest degree'. The text says الأعلى درجة without 'among the members present', but only a present member can preside. -/
 def n_reg_13_4 : Norm :=
-  { id := "reg-13.4", art := 63, kind := .definition, actor := .instrument,
+  { id := "reg-13.4", ix := 263, art := 63, kind := .definition, actor := .instrument,
     statement := "If both the Committee chair and the vice-chair are absent, the member of highest grade chairs the Committee.",
     span := ⟨221, 34, 5⟩,
     conditions := [⟨221, 28, 6⟩ /- «وفي حال غياب رئيس اللجنة ونائبه،» -/], logic := .all,
@@ -4388,14 +4388,14 @@ def n_reg_13_4 : Norm :=
 
     Note: Functional exception (no استثناء word): the tie-break displaces reg-13.4 when the highest grade is held by more than one member. 'أكبر الأعضاء سناً' is read as the eldest among those of equal highest grade; the text could also be read as the eldest member overall. -/
 def n_reg_13_5 : Norm :=
-  { id := "reg-13.5", art := 63, kind := .definition, actor := .instrument,
+  { id := "reg-13.5", ix := 264, art := 63, kind := .definition, actor := .instrument,
     statement := "If both the chair and the vice-chair are absent and the highest grade is shared, the eldest member chairs the Committee.",
     span := ⟨221, 43, 5⟩,
     conditions := [⟨221, 28, 6⟩ /- «وفي حال غياب رئيس اللجنة ونائبه،» -/, ⟨221, 39, 4⟩ /- «وفي حالة تساوي الدرجة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 263, span := ⟨221, 39, 4⟩ } /- «وفي حالة تساوي الدرجة» -/] }
+    edges := [] }
 
 /-- **reg-13.6** · Reg Art. 13 ¶1 · prohibition · claude, first pass
 
@@ -4405,7 +4405,7 @@ def n_reg_13_5 : Norm :=
 
     Note: The text names no addressee. The Head, who names the members (Law Art. 9 ¶5), is taken as the one bound to compose the Committee so that this does not occur. Because the meeting chair can change (reg-13.4, reg-13.5), the rule bites at each meeting; the text does not say what follows if the substitute chair by grade is a member's superior (whether the meeting is invalid or the next member presides). -/
 def n_reg_13_6 : Norm :=
-  { id := "reg-13.6", art := 63, kind := .prohibition, actor := .head,
+  { id := "reg-13.6", ix := 265, art := 63, kind := .prohibition, actor := .head,
     statement := "No Committee member may be an administrative subordinate of the person chairing the meeting.",
     span := ⟨221, 48, 10⟩,
     conditions := [], logic := .all,
@@ -4422,7 +4422,7 @@ def n_reg_13_6 : Norm :=
 
     Note: Applies also to a substitute chair under reg-13.4 and reg-13.5: a Competent Department employee of highest grade is passed over. The text does not bar such an employee from membership. -/
 def n_reg_13_7 : Norm :=
-  { id := "reg-13.7", art := 63, kind := .prohibition, actor := .other "Competent Department employee",
+  { id := "reg-13.7", ix := 266, art := 63, kind := .prohibition, actor := .other "Competent Department employee",
     statement := "No employee of the Competent Department may chair a meeting of the Committee.",
     span := ⟨221, 58, 11⟩,
     conditions := [], logic := .all,
@@ -4439,7 +4439,7 @@ def n_reg_13_7 : Norm :=
 
     Note: Impersonal (يجب إخطار); the Committee (through its chair or secretariat) is taken as actor. These are the two observer members' bodies (Law Art. 9 ¶3); their attendance is a condition of validity (reg-13.3). -/
 def n_reg_13_8 : Norm :=
-  { id := "reg-13.8", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.8", ix := 267, art := 63, kind := .duty, actor := .committee,
     statement := "The Department and the State Audit Bureau must each be notified of a Committee meeting at least one working day before it, so that a representative of each can attend.",
     span := ⟨222, 0, 12⟩,
     conditions := [], logic := .all,
@@ -4454,14 +4454,14 @@ def n_reg_13_8 : Norm :=
 
     The notification to the Department and the State Audit Bureau must include the agenda and its attachments. -/
 def n_reg_13_9 : Norm :=
-  { id := "reg-13.9", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.9", ix := 268, art := 63, kind := .duty, actor := .committee,
     statement := "The notification to the Department and the State Audit Bureau must include the agenda and its attachments.",
     span := ⟨222, 18, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 267, span := ⟨222, 21, 1⟩ } /- «الإخطار» -/] }
+    edges := [] }
 
 /-- **reg-13.10** · Reg Art. 13 ¶2 · power · claude, first pass
 
@@ -4471,14 +4471,14 @@ def n_reg_13_9 : Norm :=
 
     Note: يمكن (it is possible) is not one of the checker's modal words but grants a discretion; read as a power of the notifying party. -/
 def n_reg_13_10 : Norm :=
-  { id := "reg-13.10", art := 63, kind := .power, actor := .committee,
+  { id := "reg-13.10", ix := 269, art := 63, kind := .power, actor := .committee,
     statement := "The notification may be made by electronic means.",
     span := ⟨222, 29, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 267, span := ⟨222, 30, 3⟩ } /- «في هذه الحالة» -/] }
+    edges := [] }
 
 /-- **reg-13.11** · Reg Art. 13 ¶2 · duty · claude, first pass
 
@@ -4488,14 +4488,14 @@ def n_reg_13_10 : Norm :=
 
     Note: One sentence with two addressees; split into reg-13.11 (the Department) and reg-13.12 (the State Audit Bureau). The text does not say whether the method fixed binds the Committee in place of, or alongside, reg-13.10. -/
 def n_reg_13_11 : Norm :=
-  { id := "reg-13.11", art := 63, kind := .duty, actor := .department,
+  { id := "reg-13.11", ix := 270, art := 63, kind := .duty, actor := .department,
     statement := "The Department fixes the appropriate method of notifying it.",
     span := ⟨222, 36, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 267, span := ⟨222, 42, 3⟩ } /- «لإخطار كل منهما،» -/] }
+    edges := [] }
 
 /-- **reg-13.12** · Reg Art. 13 ¶2 · duty · claude, first pass
 
@@ -4503,14 +4503,14 @@ def n_reg_13_11 : Norm :=
 
     The State Audit Bureau fixes the appropriate method of notifying it. -/
 def n_reg_13_12 : Norm :=
-  { id := "reg-13.12", art := 63, kind := .duty, actor := .other "State Audit Bureau",
+  { id := "reg-13.12", ix := 271, art := 63, kind := .duty, actor := .other "State Audit Bureau",
     statement := "The State Audit Bureau fixes the appropriate method of notifying it.",
     span := ⟨222, 36, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 267, span := ⟨222, 42, 3⟩ } /- «لإخطار كل منهما،» -/] }
+    edges := [] }
 
 /-- **reg-13.13** · Reg Art. 13 ¶2 · power · claude, first pass
 
@@ -4520,14 +4520,14 @@ def n_reg_13_12 : Norm :=
 
     Note: Impersonal (يجوز تقصير); the notifying Committee is taken as actor. The text does not define an emergency or say who decides one exists. 'A suitable time' has no figure. Functional exception to the one-working-day minimum of reg-13.8 (no استثناء word). -/
 def n_reg_13_13 : Norm :=
-  { id := "reg-13.13", art := 63, kind := .power, actor := .committee,
+  { id := "reg-13.13", ix := 272, art := 63, kind := .power, actor := .committee,
     statement := "In emergencies, the notice period may be shortened, provided notification is still made a suitable time before the meeting.",
     span := ⟨222, 45, 7⟩,
     conditions := [⟨222, 46, 3⟩ /- «في الحالات الطارئة» -/], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "the meeting (counted back)", span := ⟨222, 52, 7⟩ } /- «بحيث تكون قبل انعقاد اللجنة بوقت مناسب.» -/],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 267, span := ⟨222, 49, 3⟩ } /- «تقصير مدة الإخطار» -/] }
+    edges := [] }
 
 /-- **reg-13.14** · Reg Art. 13 ¶3 · power · claude, first pass
 
@@ -4537,7 +4537,7 @@ def n_reg_13_13 : Norm :=
 
     Note: The observer acts for a public body (the Department or the State Audit Bureau), so his rights are read as powers, not a private party's permissions. -/
 def n_reg_13_14 : Norm :=
-  { id := "reg-13.14", art := 63, kind := .power, actor := .other "observer member",
+  { id := "reg-13.14", ix := 273, art := 63, kind := .power, actor := .other "observer member",
     statement := "An observer member may inspect the documents of the items on the Committee's agenda before the meeting.",
     span := ⟨223, 0, 15⟩,
     conditions := [], logic := .all,
@@ -4552,7 +4552,7 @@ def n_reg_13_14 : Norm :=
 
     An observer member may put any question or enquiry to the Committee about the items before it. -/
 def n_reg_13_15 : Norm :=
-  { id := "reg-13.15", art := 63, kind := .power, actor := .other "observer member",
+  { id := "reg-13.15", ix := 274, art := 63, kind := .power, actor := .other "observer member",
     statement := "An observer member may put any question or enquiry to the Committee about the items before it.",
     span := ⟨223, 15, 9⟩,
     conditions := [], logic := .all,
@@ -4567,7 +4567,7 @@ def n_reg_13_15 : Norm :=
 
     An observer member may express his opinion, observations and reservations orally during the meeting. -/
 def n_reg_13_16 : Norm :=
-  { id := "reg-13.16", art := 63, kind := .power, actor := .other "observer member",
+  { id := "reg-13.16", ix := 275, art := 63, kind := .power, actor := .other "observer member",
     statement := "An observer member may express his opinion, observations and reservations orally during the meeting.",
     span := ⟨223, 24, 7⟩,
     conditions := [], logic := .all,
@@ -4584,14 +4584,14 @@ def n_reg_13_16 : Norm :=
 
     Note: The text says 'decisions' (قرارات), although the Committee mostly issues recommendations (توصيات). Reg Art. 14 ¶1 requires the minutes to record members' reservations; it is not clear that 'members' there includes observers, so this right is what secures the observer's reservations. -/
 def n_reg_13_17 : Norm :=
-  { id := "reg-13.17", art := 63, kind := .power, actor := .other "observer member",
+  { id := "reg-13.17", ix := 276, art := 63, kind := .power, actor := .other "observer member",
     statement := "An observer member may have his opinion, observations and reservations recorded in the minutes of the Committee's proceedings and in the decisions it issues.",
     span := ⟨223, 31, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 275, span := ⟨223, 31, 2⟩ } /- «وإثبات ذلك» -/] }
+    edges := [] }
 
 /-- **reg-13.18** · Reg Art. 13 ¶3 · power · claude, first pass
 
@@ -4601,7 +4601,7 @@ def n_reg_13_17 : Norm :=
 
     Note: Framed here as a right; Reg Art. 14 ¶1 (reg-14.3) makes the observers' signature of the minutes part of a duty. The two are consistent only if the right is read as one the observer cannot be denied. -/
 def n_reg_13_18 : Norm :=
-  { id := "reg-13.18", art := 63, kind := .power, actor := .other "observer member",
+  { id := "reg-13.18", ix := 277, art := 63, kind := .power, actor := .other "observer member",
     statement := "An observer member may sign the minutes and the decisions of the Committee.",
     span := ⟨223, 42, 2⟩,
     conditions := [], logic := .all,
@@ -4616,7 +4616,7 @@ def n_reg_13_18 : Norm :=
 
     An observer member may obtain a copy of the minutes and decisions, and of the minutes of bid opening and of determination (البت). -/
 def n_reg_13_19 : Norm :=
-  { id := "reg-13.19", art := 63, kind := .power, actor := .other "observer member",
+  { id := "reg-13.19", ix := 278, art := 63, kind := .power, actor := .other "observer member",
     statement := "An observer member may obtain a copy of the minutes and decisions, and of the minutes of bid opening and of determination (البت).",
     span := ⟨223, 44, 9⟩,
     conditions := [], logic := .all,
@@ -4633,7 +4633,7 @@ def n_reg_13_19 : Norm :=
 
     Note: The two purposes (لفض مظاريف العطاءات، لدراسة أي من المسائل المعروضة عليها) say what a sub-committee is formed for; they are kept in the statement and the quote, not as conditions (second reading). The quote runs through the observers' proviso, which is encoded separately as reg-13.21. Members only: the text does not allow outsiders on a sub-committee. -/
 def n_reg_13_20 : Norm :=
-  { id := "reg-13.20", art := 63, kind := .power, actor := .committee,
+  { id := "reg-13.20", ix := 279, art := 63, kind := .power, actor := .committee,
     statement := "The Committee may form one or more sub-committees from among its members, to open bid envelopes or to study any matter put before it, following the procedures of this Regulation.",
     span := ⟨224, 0, 26⟩,
     conditions := [], logic := .all,
@@ -4650,14 +4650,14 @@ def n_reg_13_20 : Norm :=
 
     Note: A proviso (على أن) on the power in reg-13.20. Unlike reg-13.3, the text does not say the sub-committee's meeting is invalid without them, nor set a quorum of its members. The Committee, which forms the sub-committee, is taken as actor; the observers' own duty to attend is not stated. -/
 def n_reg_13_21 : Norm :=
-  { id := "reg-13.21", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.21", ix := 280, art := 63, kind := .duty, actor := .committee,
     statement := "Both observer members must attend the meetings of a sub-committee.",
     span := ⟨224, 10, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 279, span := ⟨224, 13, 1⟩ } /- «اجتماعاتها» -/] }
+    edges := [] }
 
 /-- **reg-13.22** · Reg Art. 13 ¶4 · duty · claude, first pass
 
@@ -4665,7 +4665,7 @@ def n_reg_13_21 : Norm :=
 
     A sub-committee must submit its recommendations to the Committee, which takes the decision. -/
 def n_reg_13_22 : Norm :=
-  { id := "reg-13.22", art := 63, kind := .duty, actor := .other "sub-committee",
+  { id := "reg-13.22", ix := 281, art := 63, kind := .duty, actor := .other "sub-committee",
     statement := "A sub-committee must submit its recommendations to the Committee, which takes the decision.",
     span := ⟨224, 33, 12⟩,
     conditions := [], logic := .all,
@@ -4682,14 +4682,14 @@ def n_reg_13_22 : Norm :=
 
     Note: The subject of تُحيل is feminine and follows اللجنة الفرعية, so the sub-committee is taken as actor; it could also be read as the Committee. Functional exception (no استثناء word): the bids bypass the Committee on their way to the Competent Department for study. Exclusion still needs the Committee (reg-13.24). -/
 def n_reg_13_23 : Norm :=
-  { id := "reg-13.23", art := 63, kind := .power, actor := .other "sub-committee",
+  { id := "reg-13.23", ix := 282, art := 63, kind := .power, actor := .other "sub-committee",
     statement := "Where a sub-committee is charged with opening bid envelopes, it may refer the bids, once opened, directly to the Competent Department.",
     span := ⟨224, 45, 20⟩,
     conditions := [⟨224, 46, 10⟩ /- «في الحالات التي تُكلف فيها اللجنة الفرعية بفض مظاريف العطاءات» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 281, span := ⟨224, 56, 9⟩ } /- «أن تُحيل العطاءات بعد فضها إلى الإدارة المختصة مباشرة،» -/] }
+    edges := [] }
 
 /-- **reg-13.24** · Reg Art. 13 ¶4 · prohibition · claude, first pass
 
@@ -4699,14 +4699,14 @@ def n_reg_13_23 : Norm :=
 
     Note: So neither a sub-committee nor the Competent Department may exclude a bid. 'The majority required for validity' refers to the quorum of reg-13.3; the text mentions only the majority, not the observers, though reg-13.3 requires them too for any valid meeting. The decision to exclude is then taken by the decision rule of reg-13.27. -/
 def n_reg_13_24 : Norm :=
-  { id := "reg-13.24", art := 63, kind := .prohibition, actor := .committee,
+  { id := "reg-13.24", ix := 283, art := 63, kind := .prohibition, actor := .committee,
     statement := "In all cases, no bid may be excluded except at a meeting of the Committee held with the majority required for its meetings to be valid.",
     span := ⟨224, 65, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 262, span := ⟨224, 76, 5⟩ } /- «وفق الأغلبية المطلوبة لصحة اجتماعاتها.» -/],
+    edges := [],
     votes := [{ what := .quorum, rule := .majority, of_ := .members, chairCasts := false, span := ⟨224, 76, 5⟩ } /- «وفق الأغلبية المطلوبة لصحة اجتماعاتها.» -/] }
 
 /-- **reg-13.25** · Reg Art. 13 ¶5 · power · claude, first pass
@@ -4717,7 +4717,7 @@ def n_reg_13_24 : Norm :=
 
     Note: Present tense, but 'whom it sees fit' (من ترى) leaves the choice to the Committee, so a power. The English runs this paragraph into ¶4. -/
 def n_reg_13_25 : Norm :=
-  { id := "reg-13.25", art := 63, kind := .power, actor := .committee,
+  { id := "reg-13.25", ix := 284, art := 63, kind := .power, actor := .committee,
     statement := "The Committee may invite to its meetings anyone it sees fit to consult, from the Government Body's employees or others with expertise in the subject of the contract.",
     span := ⟨225, 0, 21⟩,
     conditions := [], logic := .all,
@@ -4734,14 +4734,14 @@ def n_reg_13_25 : Norm :=
 
     Note: No لا يجوز; the text denies the right to vote. The text does not say whether invitees count towards the quorum (reg-13.3); read as not, since they are not members. The confidentiality duty of Reg Art. 16 reaches 'those working with' the Committee; whether it binds invited outsiders is unclear. -/
 def n_reg_13_26 : Norm :=
-  { id := "reg-13.26", art := 63, kind := .prohibition, actor := .other "invited expert",
+  { id := "reg-13.26", ix := 285, art := 63, kind := .prohibition, actor := .other "invited expert",
     statement := "Persons invited to Committee meetings under ¶5 have no right to vote.",
     span := ⟨225, 21, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 284, span := ⟨225, 24, 1⟩ } /- «لهم» -/] }
+    edges := [] }
 
 /-- **reg-13.27** · Reg Art. 13 ¶6 · duty · claude, first pass
 
@@ -4751,7 +4751,7 @@ def n_reg_13_26 : Norm :=
 
     Note: The Arabic gives the tie to رئيس الاجتماع, whoever chairs the meeting (the chair, the vice-chair, or the substitute under reg-13.4 and reg-13.5). The English says 'the Head shall have the casting vote'; الرئيس (the Head) is the defined term for the Minister or head of the Government Body, who approves recommendations and may not sit on the Committee (Reg Art. 15 ¶3). Following the Arabic. Whether observers count among 'the members present' is not stated; read as not, since they observe. The rule governs all the Committee's recommendations (e.g. reg-11.4, reg-11.6) and its exclusions (reg-13.24); the text names no provision, so no edge (refers edge to reg-11.4 dropped after second reading). -/
 def n_reg_13_27 : Norm :=
-  { id := "reg-13.27", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.27", ix := 286, art := 63, kind := .duty, actor := .committee,
     statement := "The Committee issues its recommendations by a majority of the votes of the members present; on a tie, the side of the person chairing the meeting prevails.",
     span := ⟨226, 0, 3⟩,
     conditions := [], logic := .all,
@@ -4769,14 +4769,14 @@ def n_reg_13_27 : Norm :=
 
     Note: بالإجماع is read as unanimity of all members, since there are no 'members present' in a circulation. Functional exception to the majority rule of reg-13.27. The English 'issue its recommendation to pass the recommendation' garbles بالتمرير (by circulation). The means (any electronic or written means) is a manner, kept in the statement, not a condition. The text does not say whether bids may be excluded by circulation, given reg-13.24 requires a meeting. -/
 def n_reg_13_28 : Norm :=
-  { id := "reg-13.28", art := 63, kind := .power, actor := .committee,
+  { id := "reg-13.28", ix := 287, art := 63, kind := .power, actor := .committee,
     statement := "If needed, the Committee may issue a recommendation by circulation instead of at a meeting; a recommendation by circulation must be unanimous and may be made by any electronic or written means of communication, under controls set by the Department.",
     span := ⟨227, 0, 6⟩,
     conditions := [⟨227, 6, 4⟩ /- «إذا اقتضت الحاجة لذلك،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 286, span := ⟨227, 43, 5⟩ } /- «ويكون إصدار التوصيات بالتمرير بالإجماع،» -/, { kind := .refers, target := .norm 291, span := ⟨227, 56, 5⟩ } /- «وفقاً للضوابط التي تضعها الإدارة.» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .members, chairCasts := false, span := ⟨227, 43, 5⟩ } /- «ويكون إصدار التوصيات بالتمرير بالإجماع،» -/] }
 
 /-- **reg-13.29** · Reg Art. 13 ¶7 · duty · claude, first pass
@@ -4787,14 +4787,14 @@ def n_reg_13_28 : Norm :=
 
     Note: The observers see it before issue but, being non-voting, are not part of the unanimity. No period is set for their review. -/
 def n_reg_13_29 : Norm :=
-  { id := "reg-13.29", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.29", ix := 288, art := 63, kind := .duty, actor := .committee,
     statement := "A recommendation by circulation must be passed to both observer members before it is issued.",
     span := ⟨227, 10, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 287, span := ⟨227, 13, 1⟩ } /- «التوصية» -/] }
+    edges := [] }
 
 /-- **reg-13.30** · Reg Art. 13 ¶7 · duty · claude, first pass
 
@@ -4804,14 +4804,14 @@ def n_reg_13_29 : Norm :=
 
     Note: The text does not say whether the recommendation takes effect (or may go to the Head) before this signature. -/
 def n_reg_13_30 : Norm :=
-  { id := "reg-13.30", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.30", ix := 289, art := 63, kind := .duty, actor := .committee,
     statement := "A matter decided by circulation must be placed on the next meeting for the members to sign.",
     span := ⟨227, 19, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 287, span := ⟨227, 21, 1⟩ } /- «الموضوع» -/] }
+    edges := [] }
 
 /-- **reg-13.31** · Reg Art. 13 ¶7 · duty · claude, first pass
 
@@ -4819,14 +4819,14 @@ def n_reg_13_30 : Norm :=
 
     A matter circulated for a recommendation must include all the papers and documents relating to it. -/
 def n_reg_13_31 : Norm :=
-  { id := "reg-13.31", art := 63, kind := .duty, actor := .committee,
+  { id := "reg-13.31", ix := 290, art := 63, kind := .duty, actor := .committee,
     statement := "A matter circulated for a recommendation must include all the papers and documents relating to it.",
     span := ⟨227, 30, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 287, span := ⟨227, 31, 3⟩ } /- «في هذه الحالة» -/] }
+    edges := [] }
 
 /-- **reg-13.32** · Reg Art. 13 ¶7 · duty · claude, first pass
 
@@ -4836,7 +4836,7 @@ def n_reg_13_31 : Norm :=
 
     Note: Implied by the relative clause (التي تضعها الإدارة); no deadline is set for the controls. -/
 def n_reg_13_32 : Norm :=
-  { id := "reg-13.32", art := 63, kind := .duty, actor := .department,
+  { id := "reg-13.32", ix := 291, art := 63, kind := .duty, actor := .department,
     statement := "The Department sets the controls for issuing recommendations by circulation.",
     span := ⟨227, 56, 5⟩,
     conditions := [], logic := .all,
@@ -4853,7 +4853,7 @@ def n_reg_13_32 : Norm :=
 
     Note: Passive (يُحرر); no drafter is named. The Committee is taken as actor; in practice its secretary, who signs the minutes and keeps them (¶2). -/
 def n_reg_14_1 : Norm :=
-  { id := "reg-14.1", art := 64, kind := .duty, actor := .committee,
+  { id := "reg-14.1", ix := 292, art := 64, kind := .duty, actor := .committee,
     statement := "Minutes must be drawn up for every meeting of the Committee.",
     span := ⟨228, 0, 9⟩,
     conditions := [], logic := .all,
@@ -4870,14 +4870,14 @@ def n_reg_14_1 : Norm :=
 
     Note: 'إن وجدت' (if any) qualifies the reservations only, so it is not a condition of the norm. Whether 'الأعضاء' includes the observers is not stated; their right to have reservations recorded is in reg-13.17. -/
 def n_reg_14_2 : Norm :=
-  { id := "reg-14.2", art := 64, kind := .duty, actor := .committee,
+  { id := "reg-14.2", ix := 293, art := 64, kind := .duty, actor := .committee,
     statement := "The minutes must record the Committee's proceedings, recommendations and decisions, and the members' reservations, if any.",
     span := ⟨228, 9, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 292, span := ⟨228, 10, 1⟩ } /- «فيه» -/] }
+    edges := [] }
 
 /-- **reg-14.3** · Reg Art. 14 ¶1 · duty · claude, first pass
 
@@ -4887,14 +4887,14 @@ def n_reg_14_2 : Norm :=
 
     Note: Several signatories: each of them (the meeting chair, the members present, the two observers, the secretary) must sign. Encoded as one duty with the Committee as actor. Here 'الأعضاء الحاضرين بمن فيهم العضوين المراقبين' counts the observers among the members present, which bears on how reg-13.3 and reg-13.27 are read; the text does not resolve it. The observer's signature is also a right under reg-13.18. The text does not say what follows if a member refuses to sign. -/
 def n_reg_14_3 : Norm :=
-  { id := "reg-14.3", art := 64, kind := .duty, actor := .committee,
+  { id := "reg-14.3", ix := 294, art := 64, kind := .duty, actor := .committee,
     statement := "The minutes must be signed by the person chairing the meeting, the members present including both observer members, and the secretary.",
     span := ⟨228, 19, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 292, span := ⟨228, 20, 1⟩ } /- «عليه» -/] }
+    edges := [] }
 
 /-- **reg-14.4** · Reg Art. 14 ¶2 · duty · claude, first pass
 
@@ -4904,7 +4904,7 @@ def n_reg_14_3 : Norm :=
 
     Note: Passive (تُحفظ); the secretariat (أمانة سر), where the minutes are kept, is taken as actor. The English says 'secretary'; the Arabic says 'secretariat'. No retention period is set. -/
 def n_reg_14_4 : Norm :=
-  { id := "reg-14.4", art := 64, kind := .duty, actor := .committeeSecretary,
+  { id := "reg-14.4", ix := 295, art := 64, kind := .duty, actor := .committeeSecretary,
     statement := "The minutes are kept by the Committee's secretariat, in order of their numbers and the dates of their sessions.",
     span := ⟨229, 0, 13⟩,
     conditions := [], logic := .all,
@@ -4919,7 +4919,7 @@ def n_reg_14_4 : Norm :=
 
     All correspondence, letters, publications and instructions of the Committee must be signed by its chair or vice-chair. -/
 def n_reg_14_5 : Norm :=
-  { id := "reg-14.5", art := 64, kind := .duty, actor := .committeeChair,
+  { id := "reg-14.5", ix := 296, art := 64, kind := .duty, actor := .committeeChair,
     statement := "All correspondence, letters, publications and instructions of the Committee must be signed by its chair or vice-chair.",
     span := ⟨229, 13, 15⟩,
     conditions := [], logic := .all,
@@ -4936,14 +4936,14 @@ def n_reg_14_5 : Norm :=
 
     Note: Functional exception (no استثناء word) to reg-14.5. 'Administrative correspondence' is not defined. -/
 def n_reg_14_6 : Norm :=
-  { id := "reg-14.6", art := 64, kind := .power, actor := .committee,
+  { id := "reg-14.6", ix := 297, art := 64, kind := .power, actor := .committee,
     statement := "The Committee may decide that administrative correspondence be signed by its secretary.",
     span := ⟨229, 28, 13⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .decision, by_ := .committee, reasoned := false, span := ⟨229, 29, 3⟩ } /- «بقرار من اللجنة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 296, span := ⟨229, 32, 9⟩ } /- «أن تكون المراسلات الإدارية موقعة من أمين سر اللجنة.» -/] }
+    edges := [] }
 
 /-- **reg-14.7** · Reg Art. 14 ¶2 · power · claude, first pass
 
@@ -4951,7 +4951,7 @@ def n_reg_14_6 : Norm :=
 
     The Committee may use electronic means to hold its meetings and conduct its business, including drawing up its minutes, giving its recommendations and issuing its letters. -/
 def n_reg_14_7 : Norm :=
-  { id := "reg-14.7", art := 64, kind := .power, actor := .committee,
+  { id := "reg-14.7", ix := 298, art := 64, kind := .power, actor := .committee,
     statement := "The Committee may use electronic means to hold its meetings and conduct its business, including drawing up its minutes, giving its recommendations and issuing its letters.",
     span := ⟨229, 41, 19⟩,
     conditions := [], logic := .all,
@@ -4968,14 +4968,14 @@ def n_reg_14_7 : Norm :=
 
     Note: A manner attached to the power in reg-14.7, encoded as its own duty rather than as a condition. The Arabic 'صحة توقيع الأعضاء وعلى كافة المحاضر' is awkward (a stray و before على); read as 'the validity of the members' signatures on all the minutes and correspondence'. Electronic meetings bear on the attendance needed for the quorum (reg-13.3), which the text does not address. -/
 def n_reg_14_8 : Norm :=
-  { id := "reg-14.8", art := 64, kind := .duty, actor := .committee,
+  { id := "reg-14.8", ix := 299, art := 64, kind := .duty, actor := .committee,
     statement := "When the Committee uses electronic means, it must do so in a way that allows the members' signatures, and the signatures on all its minutes and correspondence, to be verified.",
     span := ⟨229, 60, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 298, span := ⟨229, 60, 2⟩ } /- «على نحو» -/] }
+    edges := [] }
 
 /-- **reg-15.1** · Reg Art. 15 ¶1 · prohibition · claude, first pass
 
@@ -4985,7 +4985,7 @@ def n_reg_14_8 : Norm :=
 
     Note: Actor 'Committee member' here includes the chair and vice-chair. The text does not say whether the observer members or the secretary are covered. ¶2 (reg-15.3, reg-15.4) treats the situation as one that may arise and is cured by disclosure and recusal, so the prohibition is in effect one on acting while interested. -/
 def n_reg_15_1 : Norm :=
-  { id := "reg-15.1", art := 65, kind := .prohibition, actor := .other "Committee member",
+  { id := "reg-15.1", ix := 300, art := 65, kind := .prohibition, actor := .other "Committee member",
     statement := "The Committee chair, the vice-chair and every member must not have any direct or indirect interest in the matters before the Committee.",
     span := ⟨230, 0, 23⟩,
     conditions := [], logic := .all,
@@ -5002,7 +5002,7 @@ def n_reg_15_1 : Norm :=
 
     Note: 'Whether a natural or legal person' (سواءً كان مقدم العطاء شخصاً طبيعياً أم معنوياً) widens the class of bidders; it is not a condition. Only tenders and auctions (المناقصين أو المزايدين) are named, not practices, competitions or direct agreements, although the Committee conducts all five (reg-11.2). 'Board member' fits only a legal person. -/
 def n_reg_15_2 : Norm :=
-  { id := "reg-15.2", art := 65, kind := .prohibition, actor := .other "Committee member",
+  { id := "reg-15.2", ix := 301, art := 65, kind := .prohibition, actor := .other "Committee member",
     statement := "None of the chair, vice-chair or members may be a partner, agent, board member or employee of a bidder in a tender or auction, whether the bidder is a natural or a legal person.",
     span := ⟨230, 23, 23⟩,
     conditions := [], logic := .all,
@@ -5019,14 +5019,14 @@ def n_reg_15_2 : Norm :=
 
     Note: The text does not say to whom, when or in what form the disclosure is made, nor what follows from a failure to disclose. 'الرئيس' here means the Committee chair, though it is the defined term for the Head (Reg Art. 1). -/
 def n_reg_15_3 : Norm :=
-  { id := "reg-15.3", art := 65, kind := .duty, actor := .other "Committee member",
+  { id := "reg-15.3", ix := 302, art := 65, kind := .duty, actor := .other "Committee member",
     statement := "A chair, vice-chair or member to whom any situation in ¶1 applies must disclose it.",
     span := ⟨231, 16, 5⟩,
     conditions := [⟨231, 0, 16⟩ /- «وفي حالة توافر أي مما ورد في الفقرة السابقة في حق الرئيس أو نائبه أو العضو،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 300, span := ⟨231, 3, 6⟩ } /- «أي مما ورد في الفقرة السابقة» -/, { kind := .refers, target := .norm 301, span := ⟨231, 3, 6⟩ } /- «أي مما ورد في الفقرة السابقة» -/] }
+    edges := [] }
 
 /-- **reg-15.4** · Reg Art. 15 ¶2 · duty · claude, first pass
 
@@ -5036,14 +5036,14 @@ def n_reg_15_3 : Norm :=
 
     Note: The modal يجب governs this verb too. Recusal is limited to 'those matters'. The text does not say whether a recused member counts towards the quorum (reg-13.3), nor what happens to proceedings he took part in. -/
 def n_reg_15_4 : Norm :=
-  { id := "reg-15.4", art := 65, kind := .duty, actor := .other "Committee member",
+  { id := "reg-15.4", ix := 303, art := 65, kind := .duty, actor := .other "Committee member",
     statement := "A chair, vice-chair or member to whom any situation in ¶1 applies must withdraw from taking part in the proceedings on those matters.",
     span := ⟨231, 21, 7⟩,
     conditions := [⟨231, 0, 16⟩ /- «وفي حالة توافر أي مما ورد في الفقرة السابقة في حق الرئيس أو نائبه أو العضو،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 300, span := ⟨231, 3, 6⟩ } /- «أي مما ورد في الفقرة السابقة» -/, { kind := .refers, target := .norm 301, span := ⟨231, 3, 6⟩ } /- «أي مما ورد في الفقرة السابقة» -/] }
+    edges := [] }
 
 /-- **reg-15.5** · Reg Art. 15 ¶3 · prohibition · claude, first pass
 
@@ -5053,14 +5053,14 @@ def n_reg_15_4 : Norm :=
 
     Note: Impersonal. Since the Head approves the recommendations (reg-17.1), the Head is taken as the one bound: he may not chair or be a member of the Committee. It would also bind anyone to whom approval is delegated. -/
 def n_reg_15_5 : Norm :=
-  { id := "reg-15.5", art := 65, kind := .prohibition, actor := .head,
+  { id := "reg-15.5", ix := 304, art := 65, kind := .prohibition, actor := .head,
     statement := "No one may both chair or sit on the Committee and approve its recommendations.",
     span := ⟨232, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 309, span := ⟨232, 8, 2⟩ } /- «واعتماد توصياتها.» -/] }
+    edges := [] }
 
 /-- **reg-16.1** · Reg Art. 16 ¶1 · definition · claude, first pass
 
@@ -5068,7 +5068,7 @@ def n_reg_15_5 : Norm :=
 
     All the Committee's work and deliberations are confidential. -/
 def n_reg_16_1 : Norm :=
-  { id := "reg-16.1", art := 66, kind := .definition, actor := .instrument,
+  { id := "reg-16.1", ix := 305, art := 66, kind := .definition, actor := .instrument,
     statement := "All the Committee's work and deliberations are confidential.",
     span := ⟨233, 0, 5⟩,
     conditions := [], logic := .all,
@@ -5085,14 +5085,14 @@ def n_reg_16_1 : Norm :=
 
     Note: 'العاملين بها' (those working in it) is read to include the members, the observers and the secretariat. The text sets no time limit on the duty and no penalty for breach. -/
 def n_reg_16_2 : Norm :=
-  { id := "reg-16.2", art := 66, kind := .duty, actor := .other "Committee staff",
+  { id := "reg-16.2", ix := 306, art := 66, kind := .duty, actor := .other "Committee staff",
     statement := "Everyone working with the Committee must keep its work and deliberations confidential.",
     span := ⟨233, 5, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 305, span := ⟨233, 11, 2⟩ } /- «تلك السرية» -/] }
+    edges := [] }
 
 /-- **reg-16.3** · Reg Art. 16 ¶1 · prohibition · claude, first pass
 
@@ -5102,7 +5102,7 @@ def n_reg_16_2 : Norm :=
 
     Note: Governed by على (a duty word) but negative in content, so encoded as a prohibition. The text makes no exception for disclosures required by law (for example to the State Audit Bureau, or of award results that are published). -/
 def n_reg_16_3 : Norm :=
-  { id := "reg-16.3", art := 66, kind := .prohibition, actor := .other "Committee staff",
+  { id := "reg-16.3", ix := 307, art := 66, kind := .prohibition, actor := .other "Committee staff",
     statement := "Everyone working with the Committee must not disclose any of its work.",
     span := ⟨233, 13, 7⟩,
     conditions := [], logic := .all,
@@ -5119,14 +5119,14 @@ def n_reg_16_3 : Norm :=
 
     Note: Only tenders (المناقصات) are named, not auctions, practices, competitions or direct agreements. 'موظف' (employee) leaves out outside experts invited under Reg Art. 13 ¶5 (reg-13.25) who are not employees. -/
 def n_reg_16_4 : Norm :=
-  { id := "reg-16.4", art := 66, kind := .scope, actor := .other "participating employee",
+  { id := "reg-16.4", ix := 308, art := 66, kind := .scope, actor := .other "participating employee",
     statement := "The duty of confidentiality also binds any employee who took part in the tenders or saw any of their procedures by virtue of his job.",
     span := ⟨233, 20, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 306, span := ⟨233, 21, 4⟩ } /- «الالتزام بالمحافظة على السرية» -/, { kind := .refers, target := .norm 307, span := ⟨233, 21, 4⟩ } /- «الالتزام بالمحافظة على السرية» -/] }
+    edges := [] }
 
 /-- **reg-17.1** · Reg Art. 17 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5136,14 +5136,14 @@ def n_reg_16_4 : Norm :=
 
     Note: مع مراعاة مدة سريان العطاءات names the bid validity period, not an article; it is fixed by Reg Art. 26 ¶1, so the edge targets reg-26.1. Read: the Head must act within 20 working days and also before the bids lapse. The English gloss of ¶1 also carries the first two sentences of ¶2 (objection, return of papers, insistence); the Arabic splits them. -/
 def n_reg_17_1 : Norm :=
-  { id := "reg-17.1", art := 67, kind := .duty, actor := .head,
+  { id := "reg-17.1", ix := 309, art := 67, kind := .duty, actor := .head,
     statement := "The Head must approve or object to the Committee's recommendation within at most 20 working days from the date it is submitted to him, having regard to the bid validity period.",
     span := ⟨234, 5, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 20, unit := .workingDays, bound := .atMost, from_ := "the date the recommendation is submitted to the Head", span := ⟨234, 14, 10⟩ } /- «خلال عشرين يوم عمل على الأكثر من تاريخ رفعها إليه.» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 352, span := ⟨234, 0, 5⟩ } /- «مع مراعاة مدة سريان العطاءات،» -/] }
+    edges := [] }
 
 /-- **reg-17.2** · Reg Art. 17 ¶2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5153,14 +5153,14 @@ def n_reg_17_1 : Norm :=
 
     Note: Passive (تُعاد الأوراق) with no actor named; the Head is taken as the one who returns the papers, since the objection is his. The objection need not be reasoned: the text does not say مسبب. -/
 def n_reg_17_2 : Norm :=
-  { id := "reg-17.2", art := 67, kind := .duty, actor := .head,
+  { id := "reg-17.2", ix := 310, art := 67, kind := .duty, actor := .head,
     statement := "If the Head objects to the Committee's recommendation within the 20-working-day period, the papers are returned to the Committee for it to study them in the light of the objection.",
     span := ⟨235, 14, 8⟩,
     conditions := [⟨235, 0, 14⟩ /- «وفي حال اعتراض الرئيس على توصية اللجنة خلال المدة المنصوص عليها في الفقرة السابقة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 309, span := ⟨235, 7, 7⟩ } /- «خلال المدة المنصوص عليها في الفقرة السابقة،» -/] }
+    edges := [] }
 
 /-- **reg-17.3** · Reg Art. 17 ¶2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5168,14 +5168,14 @@ def n_reg_17_2 : Norm :=
 
     When papers are returned to it after the Head's objection, the Committee must submit its recommendation to the Head within 3 working days from the date the papers are returned. -/
 def n_reg_17_3 : Norm :=
-  { id := "reg-17.3", art := 67, kind := .duty, actor := .committee,
+  { id := "reg-17.3", ix := 311, art := 67, kind := .duty, actor := .committee,
     statement := "When papers are returned to it after the Head's objection, the Committee must submit its recommendation to the Head within 3 working days from the date the papers are returned.",
     span := ⟨235, 22, 5⟩,
     conditions := [⟨235, 0, 14⟩ /- «وفي حال اعتراض الرئيس على توصية اللجنة خلال المدة المنصوص عليها في الفقرة السابقة،» -/], logic := .all,
     steps := [],
     periods := [{ n := 3, unit := .workingDays, bound := .within, from_ := "the date the papers are returned to the Committee", span := ⟨235, 27, 9⟩ } /- «خلال ثلاثة أيام عمل من تاريخ إعادة الأوراق إليها،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 310, span := ⟨235, 31, 5⟩ } /- «من تاريخ إعادة الأوراق إليها،» -/] }
+    edges := [] }
 
 /-- **reg-17.4** · Reg Art. 17 ¶2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5185,14 +5185,14 @@ def n_reg_17_3 : Norm :=
 
     Note: The period is in days (أيام), not working days, unlike every other period in this article (20 and 3 working days); the English matches ('(10) ten days'). The text does not say what the 10 days run from. After insistence the Head has no second objection: the Committee's view prevails. -/
 def n_reg_17_4 : Norm :=
-  { id := "reg-17.4", art := 67, kind := .duty, actor := .head,
+  { id := "reg-17.4", ix := 312, art := 67, kind := .duty, actor := .head,
     statement := "If the Committee insists on its recommendation, the Head must approve it within 10 days.",
     span := ⟨235, 41, 6⟩,
     conditions := [⟨235, 36, 5⟩ /- «وإذا أصرت اللجنة على توصيتها،» -/], logic := .all,
     steps := [],
     periods := [{ n := 10, unit := .days, bound := .within, from_ := "not stated; presumably the Committee's resubmission of its insisted recommendation", span := ⟨235, 47, 3⟩ } /- «خلال عشرة أيام.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 311, span := ⟨235, 37, 4⟩ } /- «أصرت اللجنة على توصيتها،» -/] }
+    edges := [] }
 
 /-- **reg-17.5** · Reg Art. 17 ¶2 · prohibition · claude, first pass; fix cycle 1 after second reading
 
@@ -5202,7 +5202,7 @@ def n_reg_17_4 : Norm :=
 
     Note: Impersonal (لا يجوز تنفيذ); no actor named. The Government Body, which acts on the recommendations, is taken as addressee. The approver is not named here; the Head is taken from ¶1. 'In all cases' covers the insistence case: even then, the recommendation waits for the Head's approval under reg-17.4. -/
 def n_reg_17_5 : Norm :=
-  { id := "reg-17.5", art := 67, kind := .prohibition, actor := .govBody,
+  { id := "reg-17.5", ix := 313, art := 67, kind := .prohibition, actor := .govBody,
     statement := "In all cases, the Committee's recommendations may not be implemented until they have been approved.",
     span := ⟨235, 50, 11⟩,
     conditions := [], logic := .all,
@@ -5217,7 +5217,7 @@ def n_reg_17_5 : Norm :=
 
     Every bid must be accompanied by a tender bond. -/
 def n_reg_18_1 : Norm :=
-  { id := "reg-18.1", art := 68, kind := .duty, actor := .bidder,
+  { id := "reg-18.1", ix := 314, art := 68, kind := .duty, actor := .bidder,
     statement := "Every bid must be accompanied by a tender bond.",
     span := ⟨236, 0, 6⟩,
     conditions := [], logic := .all,
@@ -5232,7 +5232,7 @@ def n_reg_18_1 : Norm :=
 
     The Competent Department fixes the tender bond's value, in coordination with the Requesting Department, in the conditions of the announcement or invitation, at no more than 5% of the estimated value. -/
 def n_reg_18_2 : Norm :=
-  { id := "reg-18.2", art := 68, kind := .duty, actor := .competentDept,
+  { id := "reg-18.2", ix := 315, art := 68, kind := .duty, actor := .competentDept,
     statement := "The Competent Department fixes the tender bond's value, in coordination with the Requesting Department, in the conditions of the announcement or invitation, at no more than 5% of the estimated value.",
     span := ⟨236, 6, 13⟩,
     conditions := [], logic := .all,
@@ -5247,14 +5247,14 @@ def n_reg_18_2 : Norm :=
 
     A bidder who does not lodge the required tender bond is excluded. -/
 def n_reg_18_3 : Norm :=
-  { id := "reg-18.3", art := 68, kind := .penalty, actor := .bidder,
+  { id := "reg-18.3", ix := 316, art := 68, kind := .penalty, actor := .bidder,
     statement := "A bidder who does not lodge the required tender bond is excluded.",
     span := ⟨237, 0, 2⟩,
     conditions := [⟨237, 2, 6⟩ /- «الذي لا يقدم التأمين المؤقت المطلوب.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 314, span := ⟨237, 5, 3⟩ } /- «التأمين المؤقت المطلوب.» -/] }
+    edges := [] }
 
 /-- **reg-18.4** · Reg Art. 18 ¶3 · power · claude, first pass (worked example for ENCODING.md)
 
@@ -5264,14 +5264,14 @@ def n_reg_18_3 : Norm :=
 
     Note: The exemption must be granted before tendering (قبل الطرح); it cannot be granted once bids are invited. The text has no استثناء word: the exception edge is functional, quoting the words that exempt. -/
 def n_reg_18_4 : Norm :=
-  { id := "reg-18.4", art := 68, kind := .power, actor := .head,
+  { id := "reg-18.4", ix := 317, art := 68, kind := .power, actor := .head,
     statement := "Before tendering, the Head may approve, on a reasoned recommendation of the Competent Department, an exemption from the tender bond for consultancy services, for technical, research, media, sponsorship and marketing services, or for tenders under QAR 500,000.",
     span := ⟨238, 0, 17⟩,
     conditions := [⟨239, 0, 4⟩ /- «المناقصات المتعلقة بالخدمات الاستشارية.» -/, ⟨240, 0, 8⟩ /- «المناقصات المتعلقة بالخدمات الفنية والبحثية والإعلامية والرعاية والتسويق.» -/, ⟨241, 0, 7⟩ /- «المناقصات التي تقل قيمتها عن (500,000) ريال.» -/], logic := .any,
     steps := [{ kind := .recommendation, by_ := .competentDept, reasoned := true, span := ⟨238, 3, 7⟩ } /- «بناءً على توصية مسببة من الإدارة المختصة» -/, { kind := .approval, by_ := .head, reasoned := false, span := ⟨238, 1, 2⟩ } /- «بموافقة الرئيس،» -/],
     periods := [],
     amounts := [{ value := 500000, unit := .qar, bound := .lessThan, of_ := "the value of the tender", span := ⟨241, 2, 5⟩ } /- «تقل قيمتها عن (500,000) ريال.» -/],
-    edges := [{ kind := .exception, target := .norm 314, span := ⟨238, 10, 7⟩ } /- «الإعفاء قبل الطرح من تقديم التأمين المؤقت» -/] }
+    edges := [] }
 
 /-- **reg-18.5** · Reg Art. 18 ¶4 · power · claude, first pass (worked example for ENCODING.md)
 
@@ -5281,14 +5281,14 @@ def n_reg_18_4 : Norm :=
 
     Note: The text does not name who fixes the per-item amount; the Competent Department is taken from ¶1, which gives it the fixing of the bond's value. -/
 def n_reg_18_5 : Norm :=
-  { id := "reg-18.5", art := 68, kind := .power, actor := .competentDept,
+  { id := "reg-18.5", ix := 318, art := 68, kind := .power, actor := .competentDept,
     statement := "In divisible supply tenders, with the Committee's approval, the tender bond may be fixed per item, at no more than 5% of each item's estimated value.",
     span := ⟨242, 0, 12⟩,
     conditions := [⟨242, 3, 5⟩ /- «في مناقصات التوريدات القابلة للتجزئة،» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .committee, reasoned := false, span := ⟨242, 1, 2⟩ } /- «بموافقة اللجنة،» -/],
     periods := [],
     amounts := [{ value := 5, unit := .percent, bound := .atMost, of_ := "the estimated value of each item", span := ⟨242, 12, 14⟩ } /- «بما لا يجاوز (5%) خمسة في المائة من القيمة التقديرية لكل بند على حده،» -/],
-    edges := [{ kind := .exception, target := .norm 315, span := ⟨242, 22, 4⟩ } /- «لكل بند على حده،» -/] }
+    edges := [] }
 
 /-- **reg-18.6** · Reg Art. 18 ¶4 · duty · claude, first pass (worked example for ENCODING.md)
 
@@ -5296,14 +5296,14 @@ def n_reg_18_5 : Norm :=
 
     Where the bond is fixed per item, a bidder must lodge the bond for each item it bids on. -/
 def n_reg_18_6 : Norm :=
-  { id := "reg-18.6", art := 68, kind := .duty, actor := .bidder,
+  { id := "reg-18.6", ix := 319, art := 68, kind := .duty, actor := .bidder,
     statement := "Where the bond is fixed per item, a bidder must lodge the bond for each item it bids on.",
     span := ⟨242, 29, 14⟩,
     conditions := [⟨242, 26, 3⟩ /- «وفي هذه الحالة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 318, span := ⟨242, 26, 3⟩ } /- «وفي هذه الحالة» -/] }
+    edges := [] }
 
 /-- **reg-19.1** · Reg Art. 19 ¶1 · duty · claude, first pass
 
@@ -5313,14 +5313,14 @@ def n_reg_18_6 : Norm :=
 
     Note: Passive (يُقدم); the bidder is taken as actor from Reg Art. 18 ¶1. The three qualities are masculine singular and could qualify either the guarantee letter alone or both instruments (شيك is also masculine); read as applying to both. Likewise صادر من بنك محلي أو معتمد may qualify only the guarantee letter. -/
 def n_reg_19_1 : Norm :=
-  { id := "reg-19.1", art := 69, kind := .duty, actor := .bidder,
+  { id := "reg-19.1", ix := 320, art := 69, kind := .duty, actor := .bidder,
     statement := "The tender bond must be lodged with the Committee in the name of the Government Body, as a payable cheque or a bank guarantee letter from a local or approved bank, unconditional, payable in full and irrevocable.",
     span := ⟨243, 0, 21⟩,
     conditions := [⟨243, 21, 6⟩ /- «غير مقترن بأي قيد أو شرط،» -/, ⟨243, 27, 3⟩ /- «وصالح للأداء بأكمله،» -/, ⟨243, 30, 4⟩ /- «وغير قابل للرجوع فيه،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 314, span := ⟨243, 0, 3⟩ } /- «يُقدم التأمين المؤقت» -/] }
+    edges := [] }
 
 /-- **reg-19.2** · Reg Art. 19 ¶1 · duty · claude, first pass
 
@@ -5330,14 +5330,14 @@ def n_reg_19_1 : Norm :=
 
     Note: سريانه (masculine) refers to the bond or the guarantee letter; a validity period fits a guarantee letter more than a cheque. Counted in days from the bid delivery date, while the bid validity period of Reg Art. 26 ¶1 is 90 days from the end of the submission period, extendable by up to 10 working days (reg-26.3). -/
 def n_reg_19_2 : Norm :=
-  { id := "reg-19.2", art := 69, kind := .duty, actor := .bidder,
+  { id := "reg-19.2", ix := 321, art := 69, kind := .duty, actor := .bidder,
     statement := "The tender bond must be valid for at least 120 days from the date fixed for the delivery of bids.",
     span := ⟨243, 34, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 120, unit := .days, bound := .atLeast, from_ := "the date fixed for delivery of bids", span := ⟨243, 36, 13⟩ } /- «تقل مدة سريانه عن (120) مائة وعشرين يوماً من التاريخ المحدد لتسليم العطاءات.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 320, span := ⟨243, 37, 2⟩ } /- «مدة سريانه» -/] }
+    edges := [] }
 
 /-- **reg-19.3** · Reg Art. 19 ¶2 · duty · claude, first pass
 
@@ -5347,14 +5347,14 @@ def n_reg_19_2 : Norm :=
 
     Note: Passive (تُقبل); the Committee is taken as actor because ¶1 lodges the bond with it. Read as a duty to accept once the conditions hold. It widens ¶1 only if ¶1's صادر من بنك محلي أو معتمد is read as covering cheques; otherwise it adds conditions for foreign cheques. Compare Reg Art. 21 ¶3, which accepts foreign-bank guarantees (not cheques) for the performance bond. -/
 def n_reg_19_3 : Norm :=
-  { id := "reg-19.3", art := 69, kind := .duty, actor := .committee,
+  { id := "reg-19.3", ix := 322, art := 69, kind := .duty, actor := .committee,
     statement := "Cheques drawn on foreign banks are accepted as tender bonds if a local or approved bank has endorsed them as accepted and undertakes to pay the Government Body an amount equal to the required bond, in full, on first demand, regardless of any objection by the bidder.",
     span := ⟨244, 0, 6⟩,
     conditions := [⟨244, 6, 12⟩ /- «بشرط أن يتم التأشير عليها بالقبول من أحد البنوك المحلية أو المعتمدة،» -/, ⟨244, 18, 14⟩ /- «وأن يتعهد البنك المحلي أو المعتمد بأن يدفع للجهة الحكومية مبلغاً يوازي التأمين المطلوب،» -/, ⟨244, 32, 16⟩ /- «وأنه ملتزم بأدائه بأكمله عند أول طلب منها دون الالتفات إلى أي معارضة من مقدم العطاء.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 315, span := ⟨244, 30, 2⟩ } /- «التأمين المطلوب،» -/] }
+    edges := [] }
 
 /-- **reg-20.1** · Reg Art. 20 ¶1 · duty · claude, first pass
 
@@ -5364,7 +5364,7 @@ def n_reg_19_3 : Norm :=
 
     Note: Passive (يُرد); no actor named. The Government Body, in whose name the bond is lodged (Reg Art. 19 ¶1), is taken as actor; the bond is physically lodged with the Committee. Two start events joined by أو; the 7 working days apply to the second by ellipsis, so its period quote has no number. The text does not say which event governs if both occur. -/
 def n_reg_20_1 : Norm :=
-  { id := "reg-20.1", art := 70, kind := .duty, actor := .govBody,
+  { id := "reg-20.1", ix := 323, art := 70, kind := .duty, actor := .govBody,
     statement := "The tender bond must be returned to unsuccessful bidders, without their having to ask, within at most 7 working days from the date of the non-acceptance decision or from the bond's expiry without renewal.",
     span := ⟨245, 0, 13⟩,
     conditions := [], logic := .all,
@@ -5381,7 +5381,7 @@ def n_reg_20_1 : Norm :=
 
     Note: Passive; actor inferred as in reg-20.1. Unlike ¶1, ¶2 does not say بغير توقف على طلب (without request); the English matches the Arabic on this. -/
 def n_reg_20_2 : Norm :=
-  { id := "reg-20.2", art := 70, kind := .duty, actor := .govBody,
+  { id := "reg-20.2", ix := 324, art := 70, kind := .duty, actor := .govBody,
     statement := "The tender bond must be returned to the awarded bidder within at most 7 working days from the date the performance bond is collected.",
     span := ⟨246, 0, 10⟩,
     conditions := [], logic := .all,
@@ -5398,7 +5398,7 @@ def n_reg_20_2 : Norm :=
 
     Note: The grammatical subject is the tender conditions, not a person. The Competent Department, which sets the announcement conditions (cf. Reg Art. 18 ¶1), is taken as actor. A floor (لا يقل عن), where the tender bond has a ceiling (reg-18.2). -/
 def n_reg_21_1 : Norm :=
-  { id := "reg-21.1", art := 71, kind := .duty, actor := .competentDept,
+  { id := "reg-21.1", ix := 325, art := 71, kind := .duty, actor := .competentDept,
     statement := "The conditions of the announced tender must fix the performance bond's value at no less than 10% of the contract value.",
     span := ⟨247, 0, 8⟩,
     conditions := [], logic := .all,
@@ -5415,14 +5415,14 @@ def n_reg_21_1 : Norm :=
 
     Note: Passive (يتم إيداعه); the awarded bidder is taken as actor, since Reg Art. 22 ¶1 has the performance bond lodged before the contract is signed (so before the bidder becomes the contractor). -/
 def n_reg_21_2 : Norm :=
-  { id := "reg-21.2", art := 71, kind := .duty, actor := .bidder,
+  { id := "reg-21.2", ix := 326, art := 71, kind := .duty, actor := .bidder,
     statement := "The performance bond must be deposited as an acceptable bank guarantee letter from a local or approved bank, unconditional, payable in full and irrevocable.",
     span := ⟨247, 19, 12⟩,
     conditions := [⟨247, 31, 6⟩ /- «غير مقترن بأي قيد أو شرط،» -/, ⟨247, 37, 3⟩ /- «وصالح للأداء بأكمله،» -/, ⟨247, 40, 4⟩ /- «وغير قابل للرجوع فيه.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 325, span := ⟨247, 19, 2⟩ } /- «يتم إيداعه» -/] }
+    edges := [] }
 
 /-- **reg-21.3** · Reg Art. 21 ¶2 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -5432,14 +5432,14 @@ def n_reg_21_2 : Norm :=
 
     Note: Impersonal (يجوز قبول); no actor named. The Competent Department, which handles the performance bond under Reg Art. 22, is taken as the one who may accept. Read as an authority's discretion, so a power, not a bidder's permission. No استثناء word: the exception edge is functional, the cheque being an alternative to the guarantee letter required by ¶1. -/
 def n_reg_21_3 : Norm :=
-  { id := "reg-21.3", art := 71, kind := .power, actor := .competentDept,
+  { id := "reg-21.3", ix := 327, art := 71, kind := .power, actor := .competentDept,
     statement := "The performance bond may instead be accepted as a payable cheque from a local or approved bank, unconditional, payable in full and irrevocable.",
     span := ⟨248, 0, 14⟩,
     conditions := [⟨248, 14, 6⟩ /- «غير مقترن بأي قيد أو شرط،» -/, ⟨248, 20, 3⟩ /- «وصالح للأداء بأكمله،» -/, ⟨248, 23, 4⟩ /- «وغير قابل للرجوع فيه.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 326, span := ⟨248, 1, 7⟩ } /- «قبول التأمين النهائي بموجب شيك مقبول الدفع» -/] }
+    edges := [] }
 
 /-- **reg-21.4** · Reg Art. 21 ¶3 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5449,14 +5449,14 @@ def n_reg_21_3 : Norm :=
 
     Note: Passive (تُقبل); actor inferred as in reg-21.3. Read as a duty to accept once the conditions hold. Reg Art. 19 ¶2 accepts foreign-bank cheques for the tender bond; this paragraph accepts foreign-bank guarantees for the performance bond, so foreign cheques for the performance bond are not addressed. The objecting party is called مقدم العطاء (bidder) although by then the bond secures a contract. Functional exception to reg-21.2, which requires a local or approved bank (no استثناء word). -/
 def n_reg_21_4 : Norm :=
-  { id := "reg-21.4", art := 71, kind := .duty, actor := .competentDept,
+  { id := "reg-21.4", ix := 328, art := 71, kind := .duty, actor := .competentDept,
     statement := "Guarantees from foreign banks are accepted as performance bonds if a local or approved bank has endorsed them as accepted and undertakes to pay the Government Body an amount equal to the required bond, in full, on first demand, regardless of any objection by the bidder.",
     span := ⟨249, 0, 5⟩,
     conditions := [⟨249, 5, 10⟩ /- «بشرط التأشير عليها بالقبول من أحد البنوك المحلية أو المعتمدة،» -/, ⟨249, 15, 15⟩ /- «على أن يتعهد البنك المحلي أو المعتمد بأن يدفع للجهة الحكومية مبلغاً يوازي التأمين المطلوب،» -/, ⟨249, 30, 16⟩ /- «وأنه ملتزم بأدائه بأكمله عند أول طلب منها دون الالتفات إلى أي معارضة من مقدم العطاء.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 325, span := ⟨249, 28, 2⟩ } /- «التأمين المطلوب،» -/, { kind := .exception, target := .norm 326, span := ⟨249, 0, 5⟩ } /- «وتُقبل الضمانات من البنوك الخارجية» -/] }
+    edges := [] }
 
 /-- **reg-21.5** · Reg Art. 21 ¶4 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5466,7 +5466,7 @@ def n_reg_21_4 : Norm :=
 
     Note: Impersonal (يجب الاحتفاظ); the Government Body, in whose favour the bond runs, is taken as actor. The warranty or maintenance period comes from the tender conditions, not from a provision, so the edge targets 'words'. Reg Art. 23 ('or what remains of it') implies the bond may be drawn on before return, which 'in full' here does not address. -/
 def n_reg_21_5 : Norm :=
-  { id := "reg-21.5", art := 71, kind := .duty, actor := .govBody,
+  { id := "reg-21.5", ix := 329, art := 71, kind := .duty, actor := .govBody,
     statement := "The performance bond must be retained in full until the contract is finally performed, including any warranty or maintenance period under the tender conditions.",
     span := ⟨250, 0, 12⟩,
     conditions := [], logic := .all,
@@ -5483,14 +5483,14 @@ def n_reg_21_5 : Norm :=
 
     Note: Mirrors Reg Art. 18 ¶3 (reg-18.4) but allows partial exemption, covers auctions, practices and direct agreements, and adds warranty and maintenance services (¶5.4). 'Before tendering' (قبل الطرح) sits oddly with direct agreements, which are not tendered. The exception edge is functional: no استثناء word. -/
 def n_reg_21_6 : Norm :=
-  { id := "reg-21.6", art := 71, kind := .power, actor := .head,
+  { id := "reg-21.6", ix := 330, art := 71, kind := .power, actor := .head,
     statement := "Before tendering, the Head may approve, on a reasoned recommendation of the Competent Department, a total or partial exemption from the performance bond in tenders, auctions, practices and direct agreements for consultancy services; technical, research, media, sponsorship and marketing services; operations under QAR 500,000; or warranty and maintenance services.",
     span := ⟨251, 0, 29⟩,
     conditions := [⟨252, 0, 2⟩ /- «الخدمات الاستشارية.» -/, ⟨253, 0, 6⟩ /- «الخدمات الفنية والبحثية والإعلامية والرعاية والتسويق.» -/, ⟨254, 0, 8⟩ /- «إذا كانت قيمة العملية تقل عن (500,000) ريال.» -/, ⟨255, 0, 3⟩ /- «خدمات الضمان والصيانة.» -/], logic := .any,
     steps := [{ kind := .recommendation, by_ := .competentDept, reasoned := true, span := ⟨251, 3, 7⟩ } /- «بناءً على توصية مسببة من الإدارة المختصة» -/, { kind := .approval, by_ := .head, reasoned := false, span := ⟨251, 1, 2⟩ } /- «بموافقة الرئيس،» -/],
     periods := [],
     amounts := [{ value := 500000, unit := .qar, bound := .lessThan, of_ := "the value of the operation", span := ⟨254, 2, 6⟩ } /- «قيمة العملية تقل عن (500,000) ريال.» -/],
-    edges := [{ kind := .exception, target := .norm 326, span := ⟨251, 10, 10⟩ } /- «الإعفاء قبل الطرح من تقديم التأمين النهائي كلياً أو جزئياً،» -/] }
+    edges := [] }
 
 /-- **reg-22.1** · Reg Art. 22 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5500,14 +5500,14 @@ def n_reg_21_6 : Norm :=
 
     Note: Two notices are involved: the award notice, given by the Committee Secretary under Reg Art. 69 (reg-69.1), and this summons by the Competent Department to attend and lodge the bond. The 15 working days are the bidder's time to lodge the bond, run from the day after the award notice. -/
 def n_reg_22_1 : Norm :=
-  { id := "reg-22.1", art := 72, kind := .duty, actor := .competentDept,
+  { id := "reg-22.1", ix := 331, art := 72, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must notify the bidder awarded the tender to attend and lodge the performance bond within 15 working days from the day after he is notified of the award.",
     span := ⟨256, 8, 12⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .notification, by_ := .competentDept, reasoned := false, span := ⟨256, 8, 8⟩ } /- «تُخطر الإدارة المختصة المناقص الذي رست عليه المناقصة» -/],
     periods := [{ n := 15, unit := .workingDays, bound := .within, from_ := "the day after the bidder is notified of the award", span := ⟨256, 20, 10⟩ } /- «خلال خمسة عشر يوم عمل من اليوم التالي لإخطاره بالترسية،» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 598, span := ⟨256, 0, 8⟩ } /- «مع مراعاة حكم المادة (69) من هذه اللائحة،» -/] }
+    edges := [] }
 
 /-- **reg-22.2** · Reg Art. 22 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -5517,14 +5517,14 @@ def n_reg_22_1 : Norm :=
 
     Note: Coordinated with reg-22.1 (تُخطر … بالحضور لتقديم … وتوقيع العقد): the same notification summons the bidder to sign. The opening مع مراعاة governs the whole of ¶1, so the edge is repeated here. -/
 def n_reg_22_2 : Norm :=
-  { id := "reg-22.2", art := 72, kind := .duty, actor := .competentDept,
+  { id := "reg-22.2", ix := 332, art := 72, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must also summon the awarded bidder to sign the contract within a period it sets, which may not exceed 20 working days from the date the performance bond is lodged.",
     span := ⟨256, 30, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 20, unit := .workingDays, bound := .atMost, from_ := "the date the performance bond is lodged", span := ⟨256, 37, 12⟩ } /- «على أن لا تتجاوز عشرين يوم عمل من تاريخ تقديم التأمين النهائي» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 598, span := ⟨256, 0, 8⟩ } /- «مع مراعاة حكم المادة (69) من هذه اللائحة،» -/] }
+    edges := [] }
 
 /-- **reg-22.3** · Reg Art. 22 ¶1 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -5534,14 +5534,14 @@ def n_reg_22_2 : Norm :=
 
     Note: Impersonal (يجوز … أن يكون); no one is named. Read as a discretion of the Competent Department, which sets the notification under reg-22.1; it could also be read as a permission to the foreign contractor. 'التأمين' is unqualified but is the performance bond from context. The exception edge is functional: no استثناء word; it lengthens the 15 working days of reg-22.1. -/
 def n_reg_22_3 : Norm :=
-  { id := "reg-22.3", art := 72, kind := .power, actor := .competentDept,
+  { id := "reg-22.3", ix := 333, art := 72, kind := .power, actor := .competentDept,
     statement := "In contracts concluded with a contractor from outside the State, the performance bond may be lodged within 20 working days from the day after notification of the award.",
     span := ⟨256, 49, 18⟩,
     conditions := [⟨256, 50, 9⟩ /- «في العقود التي تُبرم مع متعاقد من خارج الدولة» -/], logic := .all,
     steps := [],
     periods := [{ n := 20, unit := .workingDays, bound := .within, from_ := "the day after the contractor is notified of the award", span := ⟨256, 63, 10⟩ } /- «خلال عشرين يوم عمل تبدأ من اليوم التالي لإخطاره بالترسية.» -/],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 331, span := ⟨256, 59, 8⟩ } /- «أن يكون تقديم التأمين خلال عشرين يوم عمل» -/, { kind := .subjectTo, target := .norm 598, span := ⟨256, 0, 8⟩ } /- «مع مراعاة حكم المادة (69) من هذه اللائحة،» -/] }
+    edges := [] }
 
 /-- **reg-22.4** · Reg Art. 22 ¶2 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -5551,14 +5551,14 @@ def n_reg_22_3 : Norm :=
 
     Note: Drafting issue: 'the two cases provided for in the two preceding paragraphs' (الفقرتين السابقتين), but only one paragraph precedes; both cases (15 and 20 working days) now sit in ¶1, probably merged by the 2022 amendment. The English keeps 'preceding two paragraphs'. The 'from' of the extension is not stated; read as added to the period's end. Who asks for the extension is not stated. -/
 def n_reg_22_4 : Norm :=
-  { id := "reg-22.4", art := 72, kind := .power, actor := .competentDept,
+  { id := "reg-22.4", ix := 334, art := 72, kind := .power, actor := .competentDept,
     statement := "With the Competent Department's approval, the period for lodging the performance bond may be extended, in either case (15 working days, or 20 for a foreign contractor), by no more than 5 working days.",
     span := ⟨257, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .approval, by_ := .competentDept, reasoned := false, span := ⟨257, 2, 3⟩ } /- «بموافقة الإدارة المختصة،» -/],
     periods := [{ n := 5, unit := .workingDays, bound := .atMost, from_ := "the end of the period being extended", span := ⟨257, 18, 6⟩ } /- «بما لا يجاوز خمسة أيام عمل.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 331, span := ⟨257, 11, 7⟩ } /- «في الحالتين المنصوص عليهما في الفقرتين السابقتين،» -/, { kind := .refers, target := .norm 333, span := ⟨257, 11, 7⟩ } /- «في الحالتين المنصوص عليهما في الفقرتين السابقتين،» -/] }
+    edges := [] }
 
 /-- **reg-23.1** · Reg Art. 23 ¶1 · duty · claude, first pass
 
@@ -5568,14 +5568,14 @@ def n_reg_22_4 : Norm :=
 
     Note: Passive (يُرد); the Government Body, which retains the bond under reg-21.5, is taken as actor. 'Or what remains of it' (أو ما تبقى منه) implies deductions from the bond (e.g. fines or set-off) that this article does not itself authorise. The 7 working days run from final performance (بعد), matching the retention period of reg-21.5. -/
 def n_reg_23_1 : Norm :=
-  { id := "reg-23.1", art := 73, kind := .duty, actor := .govBody,
+  { id := "reg-23.1", ix := 335, art := 73, kind := .duty, actor := .govBody,
     statement := "The performance bond, or what remains of it, must be returned to its owner, without his having to ask, within at most 7 working days after the contract is finally performed, including the warranty or maintenance period.",
     span := ⟨258, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .atMost, from_ := "final performance of the contract, including the warranty or maintenance period", span := ⟨258, 14, 20⟩ } /- «خلال مدة لا تجاوز سبعة أيام عمل بعد إتمام تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 329, span := ⟨258, 21, 13⟩ } /- «بعد إتمام تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة.» -/] }
+    edges := [] }
 
 /-- **reg-24.1** · Reg Art. 24 ¶1 · duty · claude, first pass
 
@@ -5585,14 +5585,14 @@ def n_reg_23_1 : Norm :=
 
     Note: تتولى read as a duty: the Committee is charged with announcing. Announcement on the Unified Website is required; 'any other means' is read as in addition to the website, not instead of it (the conjunction is و). The subjectTo edge names the Law and the Regulation as a whole, not a provision, so its target is 'words'. The Arabic reads «مع مراعاة لشروط», evidently a typo for «للشروط». Reg Art. 107 ¶1 puts the duty to announce tenders on the Unified Website on the government bodies, not the Committee; the two are not reconciled in the text. -/
 def n_reg_24_1 : Norm :=
-  { id := "reg-24.1", art := 74, kind := .duty, actor := .committee,
+  { id := "reg-24.1", ix := 336, art := 74, kind := .duty, actor := .committee,
     statement := "Subject to the conditions, rules and provisions of the Law and this Regulation, the Committee announces public tenders on the Unified Website for State Procurement and by any other means of announcement, in accordance with the controls the Department sets.",
     span := ⟨259, 11, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .words, span := ⟨259, 0, 11⟩ } /- «مع مراعاة لشروط والقواعد والأحكام المنصوص عليها في القانون وهذه اللائحـة،» -/, { kind := .refers, target := .norm 337, span := ⟨259, 26, 5⟩ } /- «وفقاً للضوابط التي تًحددها الإدارة.» -/] }
+    edges := [{ kind := .subjectTo, target := .words, span := ⟨259, 0, 11⟩ } /- «مع مراعاة لشروط والقواعد والأحكام المنصوص عليها في القانون وهذه اللائحـة،» -/] }
 
 /-- **reg-24.2** · Reg Art. 24 ¶1 · duty · claude, first pass
 
@@ -5602,7 +5602,7 @@ def n_reg_24_1 : Norm :=
 
     Note: Implied by «وفقاً للضوابط التي تحددها الإدارة». Encoded as a duty, following the project-wide convention that «الضوابط التي تحددها الإدارة» charges the Department with setting the controls and leaves it only their content (first pass had power). The form of the controls (circular, decision) is not stated. -/
 def n_reg_24_2 : Norm :=
-  { id := "reg-24.2", art := 74, kind := .duty, actor := .department,
+  { id := "reg-24.2", ix := 337, art := 74, kind := .duty, actor := .department,
     statement := "The Department sets the controls governing the announcement of public tenders; only their content is left to it.",
     span := ⟨259, 27, 4⟩,
     conditions := [], logic := .all,
@@ -5619,14 +5619,14 @@ def n_reg_24_2 : Norm :=
 
     Note: The list items are required contents of the announcement, not conditions on the duty, so each is encoded as its own duty (reg-25.2 to reg-25.14) and this norm is the chapeau that carries the modal. Passive as to actor: the Committee is taken as the one who announces (reg-24.1). -/
 def n_reg_25_1 : Norm :=
-  { id := "reg-25.1", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.1", ix := 338, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement of a public tender must include the twelve particulars listed in ¶1.1 to ¶1.12 (reg-25.2 to reg-25.14).",
     span := ⟨260, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 336, span := ⟨260, 3, 4⟩ } /- «الإعلان عن المناقصة العامة،» -/] }
+    edges := [] }
 
 /-- **reg-25.2** · Reg Art. 25 ¶1.1 · duty · claude, first pass
 
@@ -5634,7 +5634,7 @@ def n_reg_25_1 : Norm :=
 
     The announcement must state the tender number and its subject. -/
 def n_reg_25_2 : Norm :=
-  { id := "reg-25.2", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.2", ix := 339, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the tender number and its subject.",
     span := ⟨261, 0, 3⟩,
     conditions := [], logic := .all,
@@ -5649,7 +5649,7 @@ def n_reg_25_2 : Norm :=
 
     The announcement must give a brief statement of the items, works or services to be purchased or carried out. -/
 def n_reg_25_3 : Norm :=
-  { id := "reg-25.3", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.3", ix := 340, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must give a brief statement of the items, works or services to be purchased or carried out.",
     span := ⟨262, 0, 12⟩,
     conditions := [], logic := .all,
@@ -5664,7 +5664,7 @@ def n_reg_25_3 : Norm :=
 
     The announcement must name the body from which the tender documents are obtained. -/
 def n_reg_25_4 : Norm :=
-  { id := "reg-25.4", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.4", ix := 341, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must name the body from which the tender documents are obtained.",
     span := ⟨263, 0, 6⟩,
     conditions := [], logic := .all,
@@ -5679,14 +5679,14 @@ def n_reg_25_4 : Norm :=
 
     The announcement must state the price of a copy of the tender documents, as fixed by the Competent Department. -/
 def n_reg_25_5 : Norm :=
-  { id := "reg-25.5", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.5", ix := 342, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the price of a copy of the tender documents, as fixed by the Competent Department.",
     span := ⟨264, 0, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 343, span := ⟨264, 4, 5⟩ } /- «وفقاً لما تحدده الإدارة المختصة.» -/] }
+    edges := [] }
 
 /-- **reg-25.6** · Reg Art. 25 ¶1.4 · duty · claude, first pass
 
@@ -5696,7 +5696,7 @@ def n_reg_25_5 : Norm :=
 
     Note: A duty, not a power: the price must appear in every announcement (reg-25.5), so it must be fixed; only the figure is left to the Competent Department. No ceiling, currency or method is given, so the amount has no figure and no unit. -/
 def n_reg_25_6 : Norm :=
-  { id := "reg-25.6", art := 75, kind := .duty, actor := .competentDept,
+  { id := "reg-25.6", ix := 343, art := 75, kind := .duty, actor := .competentDept,
     statement := "The Competent Department fixes the price of a copy of the tender documents.",
     span := ⟨264, 4, 5⟩,
     conditions := [], logic := .all,
@@ -5713,14 +5713,14 @@ def n_reg_25_6 : Norm :=
 
     Note: The list names only the one- and two-envelope systems. Reg Art. 27 ¶4 (reg-27.7) adds a technical-envelope-only system, which this item does not mention. -/
 def n_reg_25_7 : Norm :=
-  { id := "reg-25.7", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.7", ix := 344, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the bid submission system: one envelope or two envelopes.",
     span := ⟨265, 0, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 355, span := ⟨265, 6, 1⟩ } /- «مظروفين).» -/, { kind := .refers, target := .norm 360, span := ⟨265, 3, 2⟩ } /- «(مظروف واحد» -/] }
+    edges := [] }
 
 /-- **reg-25.8** · Reg Art. 25 ¶1.6 · duty · claude, first pass
 
@@ -5730,14 +5730,14 @@ def n_reg_25_7 : Norm :=
 
     Note: The deadline must respect the minimum submission period of reg-29.1 (15 working days from the announcement), unless shortened under reg-29.2. The edge is functional: the item has no referring word. -/
 def n_reg_25_8 : Norm :=
-  { id := "reg-25.8", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.8", ix := 345, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must name the body to which bids are submitted and the deadline for submitting them.",
     span := ⟨266, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 378, span := ⟨266, 5, 3⟩ } /- «وآخر موعد لتقديمها.» -/] }
+    edges := [] }
 
 /-- **reg-25.9** · Reg Art. 25 ¶1.7 · duty · claude, first pass
 
@@ -5747,7 +5747,7 @@ def n_reg_25_8 : Norm :=
 
     Note: No figure or minimum is set for the enquiry period, here or in reg-31 ¶2; reg-31.2 only requires it to end before the bid deadline. -/
 def n_reg_25_9 : Norm :=
-  { id := "reg-25.9", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.9", ix := 346, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the period fixed for receiving enquiries.",
     span := ⟨267, 0, 4⟩,
     conditions := [], logic := .all,
@@ -5762,7 +5762,7 @@ def n_reg_25_9 : Norm :=
 
     The announcement must state the date fixed for opening the envelopes. -/
 def n_reg_25_10 : Norm :=
-  { id := "reg-25.10", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.10", ix := 347, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the date fixed for opening the envelopes.",
     span := ⟨268, 0, 4⟩,
     conditions := [], logic := .all,
@@ -5779,14 +5779,14 @@ def n_reg_25_10 : Norm :=
 
     Note: Edges are functional (no referring word): the amount is the one fixed under reg-18.2, or per item under reg-18.5; the validity the one required by reg-19.2. Where the bond is waived under reg-18.4 the text does not say what the announcement states. -/
 def n_reg_25_11 : Norm :=
-  { id := "reg-25.11", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.11", ix := 348, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the amount of the tender bond and its validity period.",
     span := ⟨269, 0, 5⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 315, span := ⟨269, 0, 3⟩ } /- «مقدار التأمين المؤقت» -/, { kind := .refers, target := .norm 318, span := ⟨269, 0, 3⟩ } /- «مقدار التأمين المؤقت» -/, { kind := .refers, target := .norm 321, span := ⟨269, 3, 2⟩ } /- «ومدة سريانه.» -/] }
+    edges := [] }
 
 /-- **reg-25.12** · Reg Art. 25 ¶1.10 · duty · claude, first pass
 
@@ -5796,14 +5796,14 @@ def n_reg_25_11 : Norm :=
 
     Note: Functional edge: the period is the one fixed by reg-26.1 (90 days), or shortened under reg-26.2. Law Art. 11 and reg-30 ¶1 treat the period 'specified in the announcement' as the binding one. -/
 def n_reg_25_12 : Norm :=
-  { id := "reg-25.12", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.12", ix := 349, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the bid validity period.",
     span := ⟨270, 0, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 352, span := ⟨270, 0, 3⟩ } /- «مدة سريان العطاء.» -/] }
+    edges := [] }
 
 /-- **reg-25.13** · Reg Art. 25 ¶1.11 · duty · claude, first pass
 
@@ -5813,14 +5813,14 @@ def n_reg_25_12 : Norm :=
 
     Note: Functional edges: the bond's value is fixed under reg-21.1, its duration follows the retention rule of reg-21.5 (until final performance, warranty or maintenance included). «الواجب» (owed) is an adjective here, not a modal of this provision. -/
 def n_reg_25_13 : Norm :=
-  { id := "reg-25.13", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.13", ix := 350, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the performance bond to be lodged and its validity period.",
     span := ⟨271, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 325, span := ⟨271, 0, 4⟩ } /- «التأمين النهائي الواجب تقديمه،» -/, { kind := .refers, target := .norm 329, span := ⟨271, 4, 2⟩ } /- «ومدة سريانه.» -/] }
+    edges := [] }
 
 /-- **reg-25.14** · Reg Art. 25 ¶1.12 · duty · claude, first pass
 
@@ -5830,14 +5830,14 @@ def n_reg_25_13 : Norm :=
 
     Note: The right itself is set by the Law and the Regulation; this item only requires the announcement to state it. The text names the Law and the Regulation as a whole; the edges are functional, to the norms that make up the variation regime: law-18.1 (the Law's power), reg-81.1 (up to 20%), reg-81.4 (increase above 20% in urgent cases) and reg-81.5 (decrease above 20% by the Government Body). Second reading: reg-81.1 alone was too narrow and omitted the Law. The procedures differ: here the Government Body acts 'after the Committee's approval', while law-18.1 and reg-81.1 give the power to the Head on the Committee's recommendation. -/
 def n_reg_25_14 : Norm :=
-  { id := "reg-25.14", art := 75, kind := .duty, actor := .committee,
+  { id := "reg-25.14", ix := 351, art := 75, kind := .duty, actor := .committee,
     statement := "The announcement must state the Government Body's right, during the contract, after the Committee's approval, to increase or decrease the quantities of the items, works or services, in accordance with the Law and this Regulation.",
     span := ⟨272, 0, 22⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 105, span := ⟨272, 22, 5⟩ } /- «وفقاً لأحكام القانون وهذه اللائحة.» -/, { kind := .refers, target := .norm 640, span := ⟨272, 22, 5⟩ } /- «وفقاً لأحكام القانون وهذه اللائحة.» -/, { kind := .refers, target := .norm 643, span := ⟨272, 22, 5⟩ } /- «وفقاً لأحكام القانون وهذه اللائحة.» -/, { kind := .refers, target := .norm 644, span := ⟨272, 22, 5⟩ } /- «وفقاً لأحكام القانون وهذه اللائحة.» -/] }
+    edges := [] }
 
 /-- **reg-26.1** · Reg Art. 26 ¶1 · definition · claude, first pass
 
@@ -5847,7 +5847,7 @@ def n_reg_25_14 : Norm :=
 
     Note: Calendar days. The tender bond must run at least 120 days from the date fixed for delivery of bids (reg-19.2); the two start events are close to the same day. -/
 def n_reg_26_1 : Norm :=
-  { id := "reg-26.1", art := 76, kind := .definition, actor := .instrument,
+  { id := "reg-26.1", ix := 352, art := 76, kind := .definition, actor := .instrument,
     statement := "Bids are valid for ninety days from the end of the period fixed for their submission.",
     span := ⟨273, 0, 12⟩,
     conditions := [], logic := .all,
@@ -5864,14 +5864,14 @@ def n_reg_26_1 : Norm :=
 
     Note: No minimum is set for the shortened period, and no approval step. The exception edge is functional: no استثناء word. -/
 def n_reg_26_2 : Norm :=
-  { id := "reg-26.2", art := 76, kind := .power, actor := .competentDept,
+  { id := "reg-26.2", ix := 353, art := 76, kind := .power, actor := .competentDept,
     statement := "The Competent Department may shorten the bid validity period in tenders for the supply of items or materials traded on global exchanges.",
     span := ⟨273, 12, 6⟩,
     conditions := [⟨273, 18, 12⟩ /- «بالنسبة للمناقصات المتعلقة بتوريد الأصناف أو المواد الخاضعة للتداول في البورصات العالمية.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 352, span := ⟨273, 15, 3⟩ } /- «تخفيض هذه المدة» -/] }
+    edges := [] }
 
 /-- **reg-26.3** · Reg Art. 26 ¶2 · power · claude, first pass
 
@@ -5881,14 +5881,14 @@ def n_reg_26_2 : Norm :=
 
     Note: The power is to request; the text does not oblige bidders to agree, nor say what happens to a bidder who refuses, nor require the tender bond (reg-19.2) to be extended with the bid. Mixed units: the base period is in days, the extension in working days. The 'from' of the extension is not stated; read as added to the end of the validity period. -/
 def n_reg_26_3 : Norm :=
-  { id := "reg-26.3", art := 76, kind := .power, actor := .committee,
+  { id := "reg-26.3", ix := 354, art := 76, kind := .power, actor := .committee,
     statement := "For reasons of public interest, the Committee may ask bidders to extend the validity of their bids by no more than 10 working days.",
     span := ⟨274, 0, 16⟩,
     conditions := [⟨274, 2, 3⟩ /- «لاعتبارات المصلحة العامة،» -/], logic := .all,
     steps := [{ kind := .request, by_ := .committee, reasoned := false, span := ⟨274, 5, 5⟩ } /- «أن تطلب من مُقدمي العطاءات» -/],
     periods := [{ n := 10, unit := .workingDays, bound := .atMost, from_ := "the end of the bid validity period", span := ⟨274, 16, 6⟩ } /- «بما لا يتجاوز عشرة أيام عمل.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 352, span := ⟨274, 10, 4⟩ } /- «مدّ سريان صلاحية العطاءات» -/] }
+    edges := [] }
 
 /-- **reg-27.1** · Reg Art. 27 ¶1 · duty · claude, first pass
 
@@ -5898,7 +5898,7 @@ def n_reg_26_3 : Norm :=
 
     Note: Present-tense command (يكون تقديم), read as a duty on the bidder. This is the default system; ¶3 (reg-27.6) allows one envelope and ¶4 (reg-27.7) a technical envelope only. -/
 def n_reg_27_1 : Norm :=
-  { id := "reg-27.1", art := 77, kind := .duty, actor := .bidder,
+  { id := "reg-27.1", ix := 355, art := 77, kind := .duty, actor := .bidder,
     statement := "Bids are submitted in two sealed envelopes, one for the technical bid and the other for the financial bid.",
     span := ⟨275, 0, 12⟩,
     conditions := [], logic := .all,
@@ -5915,14 +5915,14 @@ def n_reg_27_1 : Norm :=
 
     Note: The copy of the classification certificate is required without qualification here, while reg-28 ¶1.1 (reg-28.2) asks for the certificate number only 'if any' (إن وجد). -/
 def n_reg_27_2 : Norm :=
-  { id := "reg-27.2", art := 77, kind := .duty, actor := .bidder,
+  { id := "reg-27.2", ix := 356, art := 77, kind := .duty, actor := .bidder,
     statement := "The technical envelope must contain the tender bond, a copy of the classification certificate, and the data and documents the Competent Department deems necessary.",
     span := ⟨275, 12, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 314, span := ⟨275, 18, 2⟩ } /- «التأمين المؤقت» -/, { kind := .refers, target := .norm 357, span := ⟨275, 25, 8⟩ } /- «البيانات والمستندات التي ترى الإدارة المختصة ضرورة توافرها» -/] }
+    edges := [] }
 
 /-- **reg-27.3** · Reg Art. 27 ¶1 · power · claude, first pass
 
@@ -5932,7 +5932,7 @@ def n_reg_27_2 : Norm :=
 
     Note: The purposes (verifying conformity, technical competence and financial capability, proportionate to the contract) limit the power; they are not conditions on its exercise, so they are kept in the quote and statement rather than as conditions. -/
 def n_reg_27_3 : Norm :=
-  { id := "reg-27.3", art := 77, kind := .power, actor := .competentDept,
+  { id := "reg-27.3", ix := 357, art := 77, kind := .power, actor := .competentDept,
     statement := "The Competent Department decides which data and documents the technical envelope must contain, as needed to verify that the technical bid conforms to the required conditions and specifications and that the bidders have technical competence and financial capability commensurate with the subject of the contract.",
     span := ⟨275, 28, 26⟩,
     conditions := [], logic := .all,
@@ -5947,7 +5947,7 @@ def n_reg_27_3 : Norm :=
 
     The financial bid must contain the prices offered for the items required in the bills of quantities. -/
 def n_reg_27_4 : Norm :=
-  { id := "reg-27.4", art := 77, kind := .duty, actor := .bidder,
+  { id := "reg-27.4", ix := 358, art := 77, kind := .duty, actor := .bidder,
     statement := "The financial bid must contain the prices offered for the items required in the bills of quantities.",
     span := ⟨275, 54, 14⟩,
     conditions := [], logic := .all,
@@ -5964,14 +5964,14 @@ def n_reg_27_4 : Norm :=
 
     Note: The text does not name who grants the grace period; the Competent Department is taken, with the Committee approving (as in reg-18.5). The period has no stated start; read as running from the bid submission deadline, but the text does not say so. The English says 'it shall ... give a period', a duty; the Arabic يجوز is a power. The exception is to the duty to put the bond in the technical envelope (reg-27.2); the text does not say how it relates to the exclusion of a bidder without a bond (reg-18.3). -/
 def n_reg_27_5 : Norm :=
-  { id := "reg-27.5", art := 77, kind := .power, actor := .competentDept,
+  { id := "reg-27.5", ix := 359, art := 77, kind := .power, actor := .competentDept,
     statement := "As an exception to ¶1, where tendering is by the two-envelope system, the bidder may, with the Committee's approval, be given a grace period of no more than five working days to submit the tender bond.",
     span := ⟨276, 5, 14⟩,
     conditions := [⟨276, 8, 5⟩ /- «في حالة الطرح بنظام المظروفين» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .committee, reasoned := false, span := ⟨276, 6, 2⟩ } /- «بموافقة اللجنة» -/],
     periods := [{ n := 5, unit := .workingDays, bound := .atMost, from_ := "", span := ⟨276, 19, 8⟩ } /- «على أن لا تتجاوز المهلة خمسة أيام عمل.» -/],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 356, span := ⟨276, 0, 5⟩ } /- «واستثناءً من حكم الفقرة السابقة،» -/] }
+    edges := [] }
 
 /-- **reg-27.6** · Reg Art. 27 ¶3 · power · claude, first pass
 
@@ -5981,14 +5981,14 @@ def n_reg_27_5 : Norm :=
 
     Note: Passive as to who inserts the clause; the Competent Department, which proposes it and drafts the tender conditions, is taken as actor. No criteria are given for choosing one envelope. The exception edge is functional: no استثناء word. -/
 def n_reg_27_6 : Norm :=
-  { id := "reg-27.6", art := 77, kind := .power, actor := .competentDept,
+  { id := "reg-27.6", ix := 360, art := 77, kind := .power, actor := .competentDept,
     statement := "With the Committee's approval, on the Competent Department's proposal, the tender conditions may provide for bids to be submitted in a single envelope.",
     span := ⟨277, 0, 18⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .competentDept, reasoned := false, span := ⟨277, 3, 5⟩ } /- «بناءً على اقتراح الإدارة المختصة،» -/, { kind := .approval, by_ := .committee, reasoned := false, span := ⟨277, 1, 2⟩ } /- «بموافقة اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 355, span := ⟨277, 13, 5⟩ } /- «تقديم العطاءات بنظام المظروف الواحد.» -/] }
+    edges := [] }
 
 /-- **reg-27.7** · Reg Art. 27 ¶4 · power · claude, first pass
 
@@ -5998,14 +5998,14 @@ def n_reg_27_6 : Norm :=
 
     Note: Passive; the Competent Department, which drafts the tender conditions, is taken as actor. Unlike ¶3, no approval or proposal step is stated. The text does not say which tenders 'do not require prices'. The exception edge is functional. -/
 def n_reg_27_7 : Norm :=
-  { id := "reg-27.7", art := 77, kind := .power, actor := .competentDept,
+  { id := "reg-27.7", ix := 361, art := 77, kind := .power, actor := .competentDept,
     statement := "In tenders that do not require prices to be submitted, bids may be submitted in a technical envelope only, provided the conditions include a points-based evaluation system.",
     span := ⟨278, 0, 18⟩,
     conditions := [⟨278, 2, 8⟩ /- «في حالات الطرح التي لا تتطلب تقديم أسعار» -/, ⟨278, 18, 7⟩ /- «بشرط أن تتضمن الشروط نظام التقييم بالنقاط» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 355, span := ⟨278, 14, 4⟩ } /- «بنظام المظروف الفني فقط،» -/] }
+    edges := [] }
 
 /-- **reg-27.8** · Reg Art. 27 ¶4 · duty · claude, first pass
 
@@ -6015,14 +6015,14 @@ def n_reg_27_7 : Norm :=
 
     Note: The Competent Department is taken as actor because it fixes the bond under reg-18.2. The 5% figure is not in this text: it is imported from reg-18 (¶1 and ¶4), which the text names as 'the rates' (plural). The base the rate applies to is unclear: reg-18 applies it to the estimated value, here the value is 'measured against' the feasibility study. The exception to reg-18.2 is functional: a different basis for the bond's value. -/
 def n_reg_27_8 : Norm :=
-  { id := "reg-27.8", art := 77, kind := .duty, actor := .competentDept,
+  { id := "reg-27.8", ix := 362, art := 77, kind := .duty, actor := .competentDept,
     statement := "In a technical-envelope-only tender, the tender bond's value is fixed by reference to the feasibility study of the project to be tendered, and may not exceed the rates set in Reg Art. 18.",
     span := ⟨278, 25, 14⟩,
     conditions := [⟨278, 30, 3⟩ /- «في هذه الحالة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 5, unit := .percent, bound := .atMost, of_ := "the measure taken from the project's feasibility study (the base is not stated)", span := ⟨278, 39, 15⟩ } /- «على أن لا تزيد قيمة التأمين المؤقت عن النسب المُحددة بالمادة (18) من هذه اللائحة.» -/],
-    edges := [{ kind := .refers, target := .norm 361, span := ⟨278, 30, 3⟩ } /- «في هذه الحالة» -/, { kind := .exception, target := .norm 315, span := ⟨278, 33, 6⟩ } /- «قياساً بدراسة جدوى المشروع المُزمع طرحه» -/, { kind := .refers, target := .norm 315, span := ⟨278, 47, 7⟩ } /- «النسب المُحددة بالمادة (18) من هذه اللائحة.» -/, { kind := .refers, target := .norm 318, span := ⟨278, 47, 7⟩ } /- «النسب المُحددة بالمادة (18) من هذه اللائحة.» -/] }
+    edges := [] }
 
 /-- **reg-27.9** · Reg Art. 27 ¶5 · duty · claude, first pass
 
@@ -6032,7 +6032,7 @@ def n_reg_27_8 : Norm :=
 
     Note: The English places ¶5 at the end of its ¶4; ¶5 has no English of its own. -/
 def n_reg_27_9 : Norm :=
-  { id := "reg-27.9", art := 77, kind := .duty, actor := .bidder,
+  { id := "reg-27.9", ix := 363, art := 77, kind := .duty, actor := .bidder,
     statement := "In all cases, a bid is submitted as an original and at least two copies, in one file.",
     span := ⟨279, 0, 14⟩,
     conditions := [], logic := .all,
@@ -6047,7 +6047,7 @@ def n_reg_27_9 : Norm :=
 
     Where the copies of a bid differ, the original prevails. -/
 def n_reg_27_10 : Norm :=
-  { id := "reg-27.10", art := 77, kind := .definition, actor := .instrument,
+  { id := "reg-27.10", ix := 364, art := 77, kind := .definition, actor := .instrument,
     statement := "Where the copies of a bid differ, the original prevails.",
     span := ⟨279, 14, 3⟩,
     conditions := [⟨279, 17, 5⟩ /- «عند حدوث اختلاف بين النسخ،» -/], logic := .all,
@@ -6064,7 +6064,7 @@ def n_reg_27_10 : Norm :=
 
     Note: Passive custody rule; the holder is taken as actor. The text says 'a copy' and 'the other copy', as if exactly two copies were lodged, though reg-27.9 allows more; the destination of further copies is not stated. -/
 def n_reg_27_11 : Norm :=
-  { id := "reg-27.11", art := 77, kind := .duty, actor := .requestingDept,
+  { id := "reg-27.11", ix := 365, art := 77, kind := .duty, actor := .requestingDept,
     statement := "One copy of the bid is kept with the Requesting Department.",
     span := ⟨279, 22, 9⟩,
     conditions := [], logic := .all,
@@ -6081,7 +6081,7 @@ def n_reg_27_11 : Norm :=
 
     Note: أمانة سرّ اللجنة is the Committee's secretariat; mapped to committeeSecretary, the nearest actor in the closed list. -/
 def n_reg_27_12 : Norm :=
-  { id := "reg-27.12", art := 77, kind := .duty, actor := .committeeSecretary,
+  { id := "reg-27.12", ix := 366, art := 77, kind := .duty, actor := .committeeSecretary,
     statement := "The other copy of the bid is kept with the Committee's secretariat.",
     span := ⟨279, 31, 6⟩,
     conditions := [], logic := .all,
@@ -6096,7 +6096,7 @@ def n_reg_27_12 : Norm :=
 
     The original of the bid is kept with the Competent Department. -/
 def n_reg_27_13 : Norm :=
-  { id := "reg-27.13", art := 77, kind := .duty, actor := .competentDept,
+  { id := "reg-27.13", ix := 367, art := 77, kind := .duty, actor := .competentDept,
     statement := "The original of the bid is kept with the Competent Department.",
     span := ⟨279, 37, 6⟩,
     conditions := [], logic := .all,
@@ -6113,14 +6113,14 @@ def n_reg_27_13 : Norm :=
 
     Note: The list items are required contents of the technical bid, not conditions, so each is encoded as its own duty and this norm is the chapeau that carries the modal. The edge links to the technical envelope's contents under reg-27 ¶1; the text has no referring word. -/
 def n_reg_28_1 : Norm :=
-  { id := "reg-28.1", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.1", ix := 368, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must include the particulars listed in ¶1.1 to ¶1.6 (reg-28.2 to reg-28.8).",
     span := ⟨280, 0, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 356, span := ⟨280, 3, 2⟩ } /- «العطاء الفني» -/] }
+    edges := [] }
 
 /-- **reg-28.2** · Reg Art. 28 ¶1.1 · duty · claude, first pass
 
@@ -6130,7 +6130,7 @@ def n_reg_28_1 : Norm :=
 
     Note: The three 'if any' (إن وجد) qualify single particulars (trade name, commercial register, classification number), not the duty, so they are not encoded as conditions. The classification certificate number is 'if any' here, while reg-27.2 requires a copy of the certificate in the technical envelope without qualification. The tax clearance is a certificate listed among the fields of a form. -/
 def n_reg_28_2 : Norm :=
-  { id := "reg-28.2", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.2", ix := 369, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must include the technical bid form, giving the company's name in Arabic or English, its trade name if any, its commercial register number and expiry date if any, its commercial activity, the number of its classification certificate issued by the Department if any, a tax-debt clearance certificate, the company's partners, its manager in charge, and its address and details.",
     span := ⟨281, 0, 46⟩,
     conditions := [], logic := .all,
@@ -6147,7 +6147,7 @@ def n_reg_28_2 : Norm :=
 
     Note: الرسوم here means drawings; the English 'fees' is a mistranslation. المهمات is supplies (equipment), not 'tasks' as in the English. -/
 def n_reg_28_3 : Norm :=
-  { id := "reg-28.3", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.3", ix := 370, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must include the catalogues, drawings, bills of quantities and data on the types of materials, supplies, equipment and devices to be supplied, the method of operating them or of carrying out the works, and the timetable for completion and delivery.",
     span := ⟨282, 0, 25⟩,
     conditions := [], logic := .all,
@@ -6164,7 +6164,7 @@ def n_reg_28_3 : Norm :=
 
     Note: Split from reg-28.3: the condition (عليها, feminine singular) is read as attaching to the warranty and maintenance period only, not to the whole item; the other reading, that the whole item applies only where the documents provide for it, is possible but less natural. -/
 def n_reg_28_4 : Norm :=
-  { id := "reg-28.4", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.4", ix := 371, art := 78, kind := .duty, actor := .bidder,
     statement := "If the tender documents provide for one, the technical bid must state the warranty and maintenance period.",
     span := ⟨282, 25, 3⟩,
     conditions := [⟨282, 28, 5⟩ /- «إذا نصت عليها وثائق المناقصة.» -/], logic := .all,
@@ -6179,7 +6179,7 @@ def n_reg_28_4 : Norm :=
 
     The technical bid must include a statement of the equipment and devices the bidder has available to carry out the required work. -/
 def n_reg_28_5 : Norm :=
-  { id := "reg-28.5", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.5", ix := 372, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must include a statement of the equipment and devices the bidder has available to carry out the required work.",
     span := ⟨283, 0, 10⟩,
     conditions := [], logic := .all,
@@ -6196,7 +6196,7 @@ def n_reg_28_5 : Norm :=
 
     Note: Unconditional in the text, though spare parts prices are required only where the tender documents say so (reg-32.10). -/
 def n_reg_28_6 : Norm :=
-  { id := "reg-28.6", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.6", ix := 373, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must include a list of spare parts and operating supplies, with their consumption rates.",
     span := ⟨284, 0, 9⟩,
     conditions := [], logic := .all,
@@ -6211,7 +6211,7 @@ def n_reg_28_6 : Norm :=
 
     The technical bid must include the names, positions and experience of the staff who will supervise the work, and the company's years of experience in its field. -/
 def n_reg_28_7 : Norm :=
-  { id := "reg-28.7", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.7", ix := 374, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must include the names, positions and experience of the staff who will supervise the work, and the company's years of experience in its field.",
     span := ⟨285, 0, 19⟩,
     conditions := [], logic := .all,
@@ -6228,7 +6228,7 @@ def n_reg_28_7 : Norm :=
 
     Note: Unconditional in the text, though it can apply only to tenders for items (supplies). -/
 def n_reg_28_8 : Norm :=
-  { id := "reg-28.8", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.8", ix := 375, art := 78, kind := .duty, actor := .bidder,
     statement := "The technical bid must state the name of the company that manufactures the items and their country of origin.",
     span := ⟨286, 0, 6⟩,
     conditions := [], logic := .all,
@@ -6245,7 +6245,7 @@ def n_reg_28_8 : Norm :=
 
     Note: The text names Reg Art. 32 as a whole («حكم المادة (32)»), so the edge targets the article key, not a selection of its norms (second reading: the first pass picked four norms and omitted others that bear on prices, such as reg-32.3, 32.6, 32.7, 32.8). -/
 def n_reg_28_9 : Norm :=
-  { id := "reg-28.9", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.9", ix := 376, art := 78, kind := .duty, actor := .bidder,
     statement := "Subject to Reg Art. 32, the financial bid must contain the financial bid form, giving the total price in figures and in words.",
     span := ⟨287, 8, 15⟩,
     conditions := [], logic := .all,
@@ -6262,7 +6262,7 @@ def n_reg_28_9 : Norm :=
 
     Note: Split from reg-28.9: one modal (يجب), two contents. 'Certificate or plan' presumably refers to the in-country value (local value) certificate or plan; no instrument is named and the text does not define them. «إن وُجدت» is read as 'if the bidder has one': the duty applies only then. 'As the case may be' (بحسب الأحوال) chooses between certificate and plan; it is a manner, not a condition. The 'subject to Art. 32' governs the whole sentence, so the same whole-article edge as reg-28.9 is kept here. -/
 def n_reg_28_10 : Norm :=
-  { id := "reg-28.10", art := 78, kind := .duty, actor := .bidder,
+  { id := "reg-28.10", ix := 377, art := 78, kind := .duty, actor := .bidder,
     statement := "The financial bid must also contain a copy of the certificate or the plan that fixes the local value, if there is one, as the case may be.",
     span := ⟨287, 23, 13⟩,
     conditions := [⟨287, 32, 2⟩ /- «إن وُجدت،» -/], logic := .all,
@@ -6279,7 +6279,7 @@ def n_reg_28_10 : Norm :=
 
     Note: Passive (يُراعى، المدة المحددة): the text names no one. The actor is taken to be the Competent Department, which fixes the announcement's conditions (cf. reg-18, reg-25); this is an inference. The sufficiency requirement and the 15-working-day floor are kept as one command: the floor is the measure the text gives of 'sufficient'. Limited to public tenders (المناقصات العامة). -/
 def n_reg_29_1 : Norm :=
-  { id := "reg-29.1", art := 79, kind := .duty, actor := .competentDept,
+  { id := "reg-29.1", ix := 378, art := 79, kind := .duty, actor := .competentDept,
     statement := "In public tenders, the period fixed for submitting bids must be sufficient to let bidders submit their bids, and not less than fifteen working days from the date of the announcement.",
     span := ⟨288, 0, 26⟩,
     conditions := [⟨288, 7, 3⟩ /- «في المناقصات العامة» -/], logic := .all,
@@ -6296,14 +6296,14 @@ def n_reg_29_1 : Norm :=
 
     Note: The shortening must happen before tendering (قبل الطرح). The text sets no floor for the shortened period, so it can go below 15 working days. No استثناء word: the exception edge is functional, quoting the words that shorten the period of reg-29.1. -/
 def n_reg_29_2 : Norm :=
-  { id := "reg-29.2", art := 79, kind := .power, actor := .committee,
+  { id := "reg-29.2", ix := 379, art := 79, kind := .power, actor := .committee,
     statement := "The Committee may shorten the bid submission period before tendering, if the public interest so requires.",
     span := ⟨288, 26, 7⟩,
     conditions := [⟨288, 33, 5⟩ /- «إذا اقتضت المصلحة العامة ذلك.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 378, span := ⟨288, 28, 3⟩ } /- «تقصير هذه المدة» -/] }
+    edges := [] }
 
 /-- **reg-29.3** · Reg Art. 29 ¶2 · duty · claude, first pass; fix cycle 2 after second reading
 
@@ -6313,14 +6313,14 @@ def n_reg_29_2 : Norm :=
 
     Note: The cross-reference is to Reg Art. 26 ¶2 (the Committee may ask bidders to extend bid validity by up to 10 working days); the edge targets that norm, reg-26.3. Days, not working days. The period is the first sixty days of the 90-day validity period of Reg Art. 26 ¶1, which runs from the end of the submission period. -/
 def n_reg_29_3 : Norm :=
-  { id := "reg-29.3", art := 79, kind := .duty, actor := .committee,
+  { id := "reg-29.3", ix := 380, art := 79, kind := .duty, actor := .committee,
     statement := "Subject to Reg Art. 26 ¶2, the Committee must decide on the tender within the first sixty days of the bid's validity.",
     span := ⟨289, 10, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 60, unit := .days, bound := .within, from_ := "the start of the bid's validity period", span := ⟨289, 20, 8⟩ } /- «خلال مدة الستين يوماً الأولى من سريان العطاء.» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 354, span := ⟨289, 0, 10⟩ } /- «ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة،» -/] }
+    edges := [] }
 
 /-- **reg-29.4** · Reg Art. 29 ¶2 · duty · claude, first pass; fix cycle 2 after second reading
 
@@ -6330,14 +6330,14 @@ def n_reg_29_3 : Norm :=
 
     Note: Split from reg-29.3: one sentence, one modal (يجب), two acts (decide; inform). The modal is quoted in reg-29.3 and governs this act too. المتناقص is singular in the Arabic (and 'the bidder' in the English); read as the bidder concerned. -/
 def n_reg_29_4 : Norm :=
-  { id := "reg-29.4", art := 79, kind := .duty, actor := .committee,
+  { id := "reg-29.4", ix := 381, art := 79, kind := .duty, actor := .committee,
     statement := "Within the same first sixty days of the bid's validity, the Committee must inform the Competent Department and the bidder of its decision on the tender.",
     span := ⟨289, 16, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 60, unit := .days, bound := .within, from_ := "the start of the bid's validity period", span := ⟨289, 20, 8⟩ } /- «خلال مدة الستين يوماً الأولى من سريان العطاء.» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 354, span := ⟨289, 0, 10⟩ } /- «ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة،» -/] }
+    edges := [] }
 
 /-- **reg-29.5** · Reg Art. 29 ¶3 · duty · claude, first pass; fix cycle 2 after second reading
 
@@ -6347,14 +6347,14 @@ def n_reg_29_4 : Norm :=
 
     Note: The remaining period has no figure of its own; it is the rest of the bid validity period (reg-26). The text says nothing about a lapse of the sixty days for reasons not related to the tender's nature. ¶3 does not repeat ¶2's duty to inform the Competent Department and the bidder. ¶2 says سريان العطاء (singular), ¶3 سريان العطاءات (plural). -/
 def n_reg_29_5 : Norm :=
-  { id := "reg-29.5", art := 79, kind := .duty, actor := .committee,
+  { id := "reg-29.5", ix := 382, art := 79, kind := .duty, actor := .committee,
     statement := "If the sixty days pass without a decision on the tender for reasons related to the tender's nature, the Committee must decide on it within the remaining validity period of the bids.",
     span := ⟨290, 16, 11⟩,
     conditions := [⟨290, 0, 13⟩ /- «فإذا انتهت مدة الستين يوماً المنصوص عليها بالفقرة السابقة دون البت في المناقصة» -/, ⟨290, 13, 3⟩ /- «لأسباب تتعلق بطبيعتها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 380, span := ⟨290, 2, 7⟩ } /- «مدة الستين يوماً المنصوص عليها بالفقرة السابقة» -/] }
+    edges := [] }
 
 /-- **reg-30.1** · Reg Art. 30 ¶1 · duty · claude, first pass
 
@@ -6362,7 +6362,7 @@ def n_reg_29_5 : Norm :=
 
     The bidder must comply with the conditions set out in the tender documents. -/
 def n_reg_30_1 : Norm :=
-  { id := "reg-30.1", art := 80, kind := .duty, actor := .bidder,
+  { id := "reg-30.1", ix := 383, art := 80, kind := .duty, actor := .bidder,
     statement := "The bidder must comply with the conditions set out in the tender documents.",
     span := ⟨291, 0, 10⟩,
     conditions := [], logic := .all,
@@ -6379,7 +6379,7 @@ def n_reg_30_1 : Norm :=
 
     Note: Reservations stated under ¶2 (reg-30.5) are not amendments to the documents; the text does not say how the two are told apart. -/
 def n_reg_30_2 : Norm :=
-  { id := "reg-30.2", art := 80, kind := .prohibition, actor := .bidder,
+  { id := "reg-30.2", ix := 384, art := 80, kind := .prohibition, actor := .bidder,
     statement := "The bidder may not make any amendment of any kind to the tender documents.",
     span := ⟨291, 10, 12⟩,
     conditions := [], logic := .all,
@@ -6396,14 +6396,14 @@ def n_reg_30_2 : Norm :=
 
     Note: Non-acceptance is the consequence of a bid without fixed total prices, so kind penalty, actor the bidder penalised. The first condition is negative: the tender is not for a framework contract (فيما عدا has no marker word; it is a carve-out, recorded as a condition). 'For the bid or for the items in divisible tenders' says what the prices must cover; it is part of the breach condition. The validity period is the one stated in the announcement (reg-25.12), by default 90 days (reg-26.1). -/
 def n_reg_30_3 : Norm :=
-  { id := "reg-30.3", art := 80, kind := .penalty, actor := .bidder,
+  { id := "reg-30.3", ix := 385, art := 80, kind := .penalty, actor := .bidder,
     statement := "Except for framework contracts, a bid is not accepted unless it contains fixed total prices, for the bid or, in divisible tenders, for the items, valid throughout the bid validity period fixed in the tender announcement.",
     span := ⟨291, 26, 3⟩,
     conditions := [⟨291, 22, 4⟩ /- «وفيما عدا العقود الإطارية،» -/, ⟨291, 29, 24⟩ /- «إذا لم تشتمل على أسعار إجمالية ثابتة سارية المفعول، للعطاء أو للبنود في المناقصات القابلة للتجزئة، خلال مدة سريان العطاء المحددة بالإعلان عن المناقصة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 394, span := ⟨291, 33, 3⟩ } /- «أسعار إجمالية ثابتة» -/, { kind := .refers, target := .norm 349, span := ⟨291, 46, 7⟩ } /- «مدة سريان العطاء المحددة بالإعلان عن المناقصة،» -/] }
+    edges := [] }
 
 /-- **reg-30.4** · Reg Art. 30 ¶1 · prohibition · claude, first pass
 
@@ -6413,14 +6413,14 @@ def n_reg_30_3 : Norm :=
 
     Note: «تلك المدة» refers back to the bid validity period fixed in the announcement, named earlier in the sentence. The same prohibition is in Law Art. 11 ¶1, which adds the consequence (the bidder is deemed withdrawn); this article states no consequence. The Regulation's text does not cite Law Art. 11. -/
 def n_reg_30_4 : Norm :=
-  { id := "reg-30.4", art := 80, kind := .prohibition, actor := .bidder,
+  { id := "reg-30.4", ix := 386, art := 80, kind := .prohibition, actor := .bidder,
     statement := "The bidder may not withdraw its bid during the bid validity period fixed in the announcement.",
     span := ⟨291, 53, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 349, span := ⟨291, 59, 3⟩ } /- «خلال تلك المدة.» -/] }
+    edges := [] }
 
 /-- **reg-30.5** · Reg Art. 30 ¶2 · duty · claude, first pass
 
@@ -6430,7 +6430,7 @@ def n_reg_30_4 : Norm :=
 
     Note: 'Clearly' and the marking «تحفظ» are the manner of the duty, not conditions. The text does not say what becomes of a reservation not so marked, nor whether a reserved bid can be excluded; nor how a reservation squares with the duty to comply with the conditions (reg-30.1). -/
 def n_reg_30_5 : Norm :=
-  { id := "reg-30.5", art := 80, kind := .duty, actor := .bidder,
+  { id := "reg-30.5", ix := 387, art := 80, kind := .duty, actor := .bidder,
     statement := "A bidder with any reservations or conditions must state them clearly in the bid, marking them with the word 'reservation'.",
     span := ⟨292, 8, 13⟩,
     conditions := [⟨292, 0, 8⟩ /- «وإذا كان لمقدم العطاء أية تحفظات أو اشتراطات،» -/], logic := .all,
@@ -6447,7 +6447,7 @@ def n_reg_30_5 : Norm :=
 
     Note: Read from a purpose clause (ليتم): whoever evaluates must take the stated reservations into account. Passive; the Committee is taken as actor, as the body that decides on bids; technical evaluation may be done by others under later articles. The text gives no method (for example, pricing a reservation). -/
 def n_reg_30_6 : Norm :=
-  { id := "reg-30.6", art := 80, kind := .duty, actor := .committee,
+  { id := "reg-30.6", ix := 388, art := 80, kind := .duty, actor := .committee,
     statement := "Reservations and conditions stated in a bid are taken into account in its evaluation.",
     span := ⟨292, 21, 6⟩,
     conditions := [], logic := .all,
@@ -6464,7 +6464,7 @@ def n_reg_30_6 : Norm :=
 
     Note: A deeming provision (يُعتبر): it fixes what submitting a bid means, so kind definition. Its effect is to bar the bidder from later pleading ignorance of these matters; the text states no consequence itself. The article is captioned 'Enquiries', though ¶1 is about this acknowledgement. -/
 def n_reg_31_1 : Norm :=
-  { id := "reg-31.1", art := 81, kind := .definition, actor := .instrument,
+  { id := "reg-31.1", ix := 389, art := 81, kind := .definition, actor := .instrument,
     statement := "Submitting a bid counts as the bidder's acknowledgement that it has read all the tender conditions, the project's drawings and specifications and the bills of quantities, and that it knows the nature and location of the site and all matters relating to performing, completing and delivering the contract under the contract, the conditions and the technical specifications.",
     span := ⟨293, 0, 31⟩,
     conditions := [], logic := .all,
@@ -6481,14 +6481,14 @@ def n_reg_31_1 : Norm :=
 
     Note: Passive (يجب تقديم): the enquirer is not named. Taken as the bidder; strictly anyone who has obtained the tender documents may enquire, as the notification duty (reg-31.4) implies. Both limits are dates fixed elsewhere (the enquiry period of the announcement, reg-25.9; the bid deadline, reg-25.8), so no figure: bound 'unstated', no start. -/
 def n_reg_31_2 : Norm :=
-  { id := "reg-31.2", art := 81, kind := .duty, actor := .bidder,
+  { id := "reg-31.2", ix := 390, art := 81, kind := .duty, actor := .bidder,
     statement := "Any enquiry about the tender must be submitted to the Competent Department within the period fixed in the tender for receiving enquiries, and before the deadline for submitting bids.",
     span := ⟨294, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨294, 9, 7⟩ } /- «خلال المدة المحددة في المناقصة لاستلام الاستفسارات» -/, { n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨294, 16, 6⟩ } /- «وقبل نهاية الموعد المحدد لتقديم العطاءات،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 346, span := ⟨294, 10, 6⟩ } /- «المدة المحددة في المناقصة لاستلام الاستفسارات» -/, { kind := .refers, target := .norm 345, span := ⟨294, 18, 4⟩ } /- «الموعد المحدد لتقديم العطاءات،» -/] }
+    edges := [] }
 
 /-- **reg-31.3** · Reg Art. 31 ¶2 · duty · claude, first pass
 
@@ -6498,14 +6498,14 @@ def n_reg_31_2 : Norm :=
 
     Note: «وعلى» + verbal noun is a duty form. 'This date' is the bid deadline. No lead time is set: a reply on the eve of the deadline complies, and the text does not provide for extending the deadline when a reply changes the tender. -/
 def n_reg_31_3 : Norm :=
-  { id := "reg-31.3", art := 81, kind := .duty, actor := .competentDept,
+  { id := "reg-31.3", ix := 391, art := 81, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must reply to the enquiries before the deadline for submitting bids.",
     span := ⟨294, 22, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨294, 29, 4⟩ } /- «قبل نهاية هذا الموعد،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 390, span := ⟨294, 27, 2⟩ } /- «تلك الاستفسارات» -/] }
+    edges := [] }
 
 /-- **reg-31.4** · Reg Art. 31 ¶2 · duty · claude, first pass
 
@@ -6515,14 +6515,14 @@ def n_reg_31_3 : Norm :=
 
     Note: Split from reg-31.3: one «وعلى», two acts. The deadline «قبل نهاية هذا الموعد» stands between the two acts; read as governing the notification too. The text does not say whether the enquirer's identity is to be withheld. -/
 def n_reg_31_4 : Norm :=
-  { id := "reg-31.4", art := 81, kind := .duty, actor := .competentDept,
+  { id := "reg-31.4", ix := 392, art := 81, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must notify the reply to everyone else who has received the tender documents.",
     span := ⟨294, 33, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨294, 29, 4⟩ } /- «قبل نهاية هذا الموعد،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 391, span := ⟨294, 39, 2⟩ } /- «بذلك الرد.» -/] }
+    edges := [] }
 
 /-- **reg-32.1** · Reg Art. 32 ¶1 · duty · claude, first pass
 
@@ -6532,7 +6532,7 @@ def n_reg_31_4 : Norm :=
 
     Note: Present-tense command, read as a duty. The 'unless' target is a clause of the tender documents, not a provision. ¶2.1 (reg-32.5) separately lets a non-Qatari company price in foreign currency, whatever the documents say. -/
 def n_reg_32_1 : Norm :=
-  { id := "reg-32.1", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.1", ix := 393, art := 82, kind := .duty, actor := .bidder,
     statement := "Prices are submitted in Qatari currency, unless the tender documents provide otherwise.",
     span := ⟨295, 0, 4⟩,
     conditions := [], logic := .all,
@@ -6549,7 +6549,7 @@ def n_reg_32_1 : Norm :=
 
     Note: Repeats reg-30 ¶1, which adds the sanction (non-acceptance, reg-30.3), the exception for framework contracts and the per-item case. This paragraph states neither the exception nor the sanction. -/
 def n_reg_32_2 : Norm :=
-  { id := "reg-32.2", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.2", ix := 394, art := 82, kind := .duty, actor := .bidder,
     statement := "The bid must contain fixed total prices.",
     span := ⟨295, 12, 8⟩,
     conditions := [], logic := .all,
@@ -6566,14 +6566,14 @@ def n_reg_32_2 : Norm :=
 
     Note: «وعلى» + أن is a duty form. «مع مراعاة ما يلي» here introduces the list of rules the pricing must observe rather than a rule of priority; the subjectTo edges point at the norms of the list (¶2.1 to ¶2.4), each encoded separately. -/
 def n_reg_32_3 : Norm :=
-  { id := "reg-32.3", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.3", ix := 395, art := 82, kind := .duty, actor := .bidder,
     statement := "The bidder must enter its prices in the bill of quantities (price list), observing the rules in ¶2.1 to ¶2.4.",
     span := ⟨296, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 396, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 397, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 398, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 399, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 400, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 401, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 402, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 403, span := ⟨296, 11, 4⟩ } /- «مع مراعاة ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-32.4** · Reg Art. 32 ¶2.1 · duty · claude, first pass
 
@@ -6583,7 +6583,7 @@ def n_reg_32_3 : Norm :=
 
     Note: 'Indelibly' is the manner of writing, not a condition. مفرداتها (their components, unit prices) is rendered 'units thereof' in the English. -/
 def n_reg_32_4 : Norm :=
-  { id := "reg-32.4", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.4", ix := 396, art := 82, kind := .duty, actor := .bidder,
     statement := "Prices and their components must be written in figures and in words, indelibly.",
     span := ⟨297, 0, 10⟩,
     conditions := [], logic := .all,
@@ -6600,14 +6600,14 @@ def n_reg_32_4 : Norm :=
 
     Note: Functional exception to the Qatari-currency rule of ¶1 (no استثناء word). The text does not say whether the permission holds when the tender documents require Qatari currency; ¶1's 'unless' clause points only the other way. 'Non-Qatari company' is not defined. -/
 def n_reg_32_5 : Norm :=
-  { id := "reg-32.5", art := 82, kind := .permission, actor := .bidder,
+  { id := "reg-32.5", ix := 397, art := 82, kind := .permission, actor := .bidder,
     statement := "A non-Qatari company submitting a bid may write its prices in a foreign currency.",
     span := ⟨297, 10, 14⟩,
     conditions := [⟨297, 11, 8⟩ /- «في حالة تقديم العطاء من شركة غير قطرية» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 393, span := ⟨297, 19, 5⟩ } /- «أن تُكتب الأسعار بالعملة الأجنبية،» -/] }
+    edges := [] }
 
 /-- **reg-32.6** · Reg Art. 32 ¶2.1 · duty · claude, first pass
 
@@ -6617,14 +6617,14 @@ def n_reg_32_5 : Norm :=
 
     Note: Passive (يتم معادلتها): the text names no one. Read as the Committee's duty when it opens and compares bids; the English 'provided that they are rated' could also be read as a duty on the bidder to state the equivalent, or as a condition of the permission in reg-32.5. The rate date is the opening of envelopes, not the submission date. The rates are Qatar Central Bank's published rates, an external source. Second reading: the conversion attaches to prices written in a foreign currency, not to every bid from a non-Qatari company; the condition «أن تُكتب الأسعار بالعملة الأجنبية» was added (logic all). -/
 def n_reg_32_6 : Norm :=
-  { id := "reg-32.6", art := 82, kind := .duty, actor := .committee,
+  { id := "reg-32.6", ix := 398, art := 82, kind := .duty, actor := .committee,
     statement := "Prices written in a foreign currency are converted into the local currency at the rates announced by Qatar Central Bank at the time the envelopes are opened.",
     span := ⟨297, 24, 6⟩,
     conditions := [⟨297, 11, 8⟩ /- «في حالة تقديم العطاء من شركة غير قطرية» -/, ⟨297, 19, 5⟩ /- «أن تُكتب الأسعار بالعملة الأجنبية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 397, span := ⟨297, 27, 1⟩ } /- «معادلتها» -/, { kind := .refers, target := .words, span := ⟨297, 30, 10⟩ } /- «وفقاً للأسعار المعلنة من مصرف قطر المركزي وقت فض المظاريف.» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨297, 30, 10⟩ } /- «وفقاً للأسعار المعلنة من مصرف قطر المركزي وقت فض المظاريف.» -/] }
 
 /-- **reg-32.7** · Reg Art. 32 ¶2.2 · duty · claude, first pass
 
@@ -6634,7 +6634,7 @@ def n_reg_32_6 : Norm :=
 
     Note: The text does not state the consequence of an unsigned correction. -/
 def n_reg_32_7 : Norm :=
-  { id := "reg-32.7", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.7", ix := 399, art := 82, kind := .duty, actor := .bidder,
     statement := "Every correction to the prices must be rewritten and signed by the bidder.",
     span := ⟨298, 0, 12⟩,
     conditions := [], logic := .all,
@@ -6651,7 +6651,7 @@ def n_reg_32_7 : Norm :=
 
     Note: Fixes what a quoted price means, so kind definition; its effect is that the bidder bears any cost not priced (a liability reading is possible). The Arabic has a stray space in «أيا ً». -/
 def n_reg_32_8 : Norm :=
-  { id := "reg-32.8", art := 82, kind := .definition, actor := .instrument,
+  { id := "reg-32.8", ix := 400, art := 82, kind := .definition, actor := .instrument,
     statement := "The prices the bidder enters in the price list cover all expenses and obligations of any kind, and the completion of all works, their delivery to the Government Body and their warranty under the contract conditions.",
     span := ⟨299, 0, 25⟩,
     conditions := [], logic := .all,
@@ -6668,7 +6668,7 @@ def n_reg_32_8 : Norm :=
 
     Note: Passive (لا يلتفت): read as a bar on the Committee, which receives the bids. Stands beside reg-49, under which the Committee itself corrects arithmetic errors (the lower total prevails; over 5% the bid is excluded unless the Committee unanimously accepts it): the bar is on the bidder's claims, not on the Committee's own audit. -/
 def n_reg_32_9 : Norm :=
-  { id := "reg-32.9", art := 82, kind := .prohibition, actor := .committee,
+  { id := "reg-32.9", ix := 401, art := 82, kind := .prohibition, actor := .committee,
     statement := "No claim by the bidder that its bid contains an error is entertained once the bid has been delivered to the Committee.",
     span := ⟨299, 28, 13⟩,
     conditions := [⟨299, 41, 3⟩ /- «بعد تسليمه للجنة.» -/], logic := .all,
@@ -6683,7 +6683,7 @@ def n_reg_32_9 : Norm :=
 
     If the tender documents so provide, the bidder must submit a price list for spare parts. -/
 def n_reg_32_10 : Norm :=
-  { id := "reg-32.10", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.10", ix := 402, art := 82, kind := .duty, actor := .bidder,
     statement := "If the tender documents so provide, the bidder must submit a price list for spare parts.",
     span := ⟨300, 0, 7⟩,
     conditions := [⟨300, 7, 6⟩ /- «إذا نصت وثائق المناقصة على ذلك،» -/], logic := .all,
@@ -6700,14 +6700,14 @@ def n_reg_32_10 : Norm :=
 
     Note: Split from reg-32.10: a further command in a proviso (على أن). The period is left to the tender documents; no figure and no start. The spare parts list of the technical bid (reg-28.6) is required unconditionally, the price list only where the documents say so. -/
 def n_reg_32_11 : Norm :=
-  { id := "reg-32.11", art := 82, kind := .duty, actor := .bidder,
+  { id := "reg-32.11", ix := 403, art := 82, kind := .duty, actor := .bidder,
     statement := "Spare parts prices so submitted must remain fixed for the period fixed in the tender documents.",
     span := ⟨300, 13, 5⟩,
     conditions := [⟨300, 7, 6⟩ /- «إذا نصت وثائق المناقصة على ذلك،» -/], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨300, 18, 6⟩ } /- «خلال المدة المحددة في وثائق المناقصة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 402, span := ⟨300, 16, 1⟩ } /- «أسعارها» -/] }
+    edges := [] }
 
 /-- **reg-33.1** · Reg Art. 33 ¶1 · duty · claude, first pass
 
@@ -6717,7 +6717,7 @@ def n_reg_32_11 : Norm :=
 
     Note: The grammatical subject is the tender conditions and draft contracts; the Competent Department, which sets the tender conditions (cf. reg-18.2, reg-21.1), is taken as actor. The quote starts at the without-prejudice clause because its تلتزم (the State is bound) is a modal the checker must see in a norm quote; the clause is the edge, not the command. The non-Qatari company's own obligation is contractual (the clause), not imposed directly by this paragraph; reg-34 ¶3 makes failure a contractual breach. The State's agreements and the contracted specifications are not provisions of this instrument, so both edges target 'words'. The Arabic has the typo الأسوق for الأسواق. -/
 def n_reg_33_1 : Norm :=
-  { id := "reg-33.1", art := 83, kind := .duty, actor := .competentDept,
+  { id := "reg-33.1", ix := 404, art := 83, kind := .duty, actor := .competentDept,
     statement := "Without prejudice to the agreements binding on the State, the tender conditions and draft contracts for non-Qatari companies executing works or providing services inside the State (consultancy services excepted) must contain a clause obliging those companies to rely on the local market for at least 30% of the total contract value, without prejudice to the conditions and specifications contracted on.",
     span := ⟨301, 0, 40⟩,
     conditions := [⟨301, 17, 4⟩ /- «مع الشركات غير القطرية» -/, ⟨301, 21, 7⟩ /- «لتنفيذ أعمال أو تقديم خدمات داخل الدولة،» -/, ⟨301, 28, 3⟩ /- «عدا الخدمات الاستشارية،» -/], logic := .all,
@@ -6734,14 +6734,14 @@ def n_reg_33_1 : Norm :=
 
     Note: The Arabic does not say whether raw materials must be sourced locally (only manufactured materials carry محلياً), nor what makes a company 'local' (Qatari-owned or merely registered in Qatar). -/
 def n_reg_33_2 : Norm :=
-  { id := "reg-33.2", art := 83, kind := .definition, actor := .instrument,
+  { id := "reg-33.2", ix := 405, art := 83, kind := .definition, actor := .instrument,
     statement := "The local-market percentage counts raw materials, locally manufactured materials, transport, security, guarding and catering services, and any other services provided by local companies to perform the contract with the non-Qatari company.",
     span := ⟨301, 62, 33⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨301, 63, 3⟩ } /- «النسبة المشار إليها» -/] }
+    edges := [] }
 
 /-- **reg-33.3** · Reg Art. 33 ¶2 · duty · claude, first pass
 
@@ -6751,14 +6751,14 @@ def n_reg_33_2 : Norm :=
 
     Note: Actor: the non-Qatari company once it has contracted (the contractor). 'Before payment of its dues' fixes the time of submission, not a figure, so the period is 'unstated' with no start. The text does not say that payment is withheld if the documents are not submitted, nor whether this applies to each instalment or only the final payment. The refers edge is functional (no reference word): the documents evidence the local-market share required by reg-33.1. -/
 def n_reg_33_3 : Norm :=
-  { id := "reg-33.3", art := 83, kind := .duty, actor := .contractor,
+  { id := "reg-33.3", ix := 406, art := 83, kind := .duty, actor := .contractor,
     statement := "Before being paid its dues, a non-Qatari contractor must submit the contracts or invoices for the items, services or works performed by local companies in connection with its contract.",
     span := ⟨302, 0, 32⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨302, 4, 3⟩ } /- «قبل صرف مستحقاتها،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨302, 18, 7⟩ } /- «التي تم تنفيذها من قبل شركات محلية،» -/] }
+    edges := [] }
 
 /-- **reg-33.4** · Reg Art. 33 ¶3 · duty · claude, first pass
 
@@ -6768,14 +6768,14 @@ def n_reg_33_3 : Norm :=
 
     Note: A nominal sentence with no addressee; the non-Qatari contractor, who chooses its local suppliers, is taken as actor. No measure of the priority is given, and 'environmentally friendly' enterprises are not defined. SMEs are treated in reg-108bis, but this paragraph does not refer to it. -/
 def n_reg_33_4 : Norm :=
-  { id := "reg-33.4", art := 83, kind := .duty, actor := .contractor,
+  { id := "reg-33.4", ix := 407, art := 83, kind := .duty, actor := .contractor,
     statement := "In relying on the local market, priority is given to small and medium-sized and environmentally friendly enterprises.",
     span := ⟨303, 0, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨303, 3, 4⟩ } /- «الاعتماد على الأسواق المحلية» -/] }
+    edges := [] }
 
 /-- **reg-33.5** · Reg Art. 33 ¶3 · power · claude, first pass
 
@@ -6785,14 +6785,14 @@ def n_reg_33_4 : Norm :=
 
     Note: Read the two grounds as applying to both the adjustment and the exemption (reg-33.6). The text does not say whether the adjustment is general or per contract, nor whether it may go up as well as down. The English 'privacy' renders خصوصية, which here means specificity. -/
 def n_reg_33_5 : Norm :=
-  { id := "reg-33.5", art := 83, kind := .power, actor := .primeMinister,
+  { id := "reg-33.5", ix := 408, art := 83, kind := .power, actor := .primeMinister,
     statement := "On a reasoned recommendation of the Minister, the Prime Minister may approve adjusting the local-market percentage, because of the nature and specificity of the items, works or services required, or for the public interest.",
     span := ⟨303, 12, 15⟩,
     conditions := [⟨303, 37, 10⟩ /- «نظراً لطبيعة وخصوصية الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة،» -/, ⟨303, 47, 4⟩ /- «أو لأغراض المصلحة العامة.» -/], logic := .any,
     steps := [{ kind := .recommendation, by_ := .minister, reasoned := true, span := ⟨303, 17, 6⟩ } /- «بناءً على توصية مسببة من الوزير،» -/, { kind := .approval, by_ := .primeMinister, reasoned := false, span := ⟨303, 13, 4⟩ } /- «بموافقة رئيس مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨303, 23, 4⟩ } /- «تعديل النسبة المشار إليها،» -/] }
+    edges := [] }
 
 /-- **reg-33.6** · Reg Art. 33 ¶3 · power · claude, first pass
 
@@ -6802,14 +6802,14 @@ def n_reg_33_5 : Norm :=
 
     Note: Shares the modal يجوز and the steps of reg-33.5 (same sentence, a second object). Here استثناء is the object of the power, not the override phrase استثناءً من, but the effect is an exception to reg-33.1. -/
 def n_reg_33_6 : Norm :=
-  { id := "reg-33.6", art := 83, kind := .power, actor := .primeMinister,
+  { id := "reg-33.6", ix := 409, art := 83, kind := .power, actor := .primeMinister,
     statement := "On a reasoned recommendation of the Minister, the Prime Minister may approve exempting any contract from the local-market percentage, wholly or in part, because of the nature and specificity of the items, works or services required, or for the public interest.",
     span := ⟨303, 27, 10⟩,
     conditions := [⟨303, 37, 10⟩ /- «نظراً لطبيعة وخصوصية الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة،» -/, ⟨303, 47, 4⟩ /- «أو لأغراض المصلحة العامة.» -/], logic := .any,
     steps := [{ kind := .recommendation, by_ := .minister, reasoned := true, span := ⟨303, 17, 6⟩ } /- «بناءً على توصية مسببة من الوزير،» -/, { kind := .approval, by_ := .primeMinister, reasoned := false, span := ⟨303, 13, 4⟩ } /- «بموافقة رئيس مجلس الوزراء،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 404, span := ⟨303, 28, 9⟩ } /- «استثناء أي عقد من الالتزام بها أو بجزء منها،» -/] }
+    edges := [] }
 
 /-- **reg-34.1** · Reg Art. 34 ¶1 · duty · claude, first pass
 
@@ -6819,14 +6819,14 @@ def n_reg_33_6 : Norm :=
 
     Note: The refers edge is functional (no reference word). Typo الأسوق for الأسواق, as in reg-33 ¶1. -/
 def n_reg_34_1 : Norm :=
-  { id := "reg-34.1", art := 84, kind := .duty, actor := .govBody,
+  { id := "reg-34.1", ix := 410, art := 84, kind := .duty, actor := .govBody,
     statement := "Payment requests issued by the competent Government Bodies must contain a dedicated item stating the share of the local market actually achieved by the non-Qatari companies they have contracted with.",
     span := ⟨304, 0, 26⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨304, 17, 9⟩ } /- «اعتماد الشركات غير القطرية المتعاقد معها على الأسوق المحلية.» -/] }
+    edges := [] }
 
 /-- **reg-34.2** · Reg Art. 34 ¶2 · duty · claude, first pass
 
@@ -6836,7 +6836,7 @@ def n_reg_34_1 : Norm :=
 
     Note: The text does not say what the Ministry checks when monitoring; in context it is the local-market share stated under reg-34.1, which the next clause makes explicit only for the Government Bodies. -/
 def n_reg_34_2 : Norm :=
-  { id := "reg-34.2", art := 84, kind := .duty, actor := .ministry,
+  { id := "reg-34.2", ix := 411, art := 84, kind := .duty, actor := .ministry,
     statement := "The Ministry monitors the disbursement of payment requests paid through it.",
     span := ⟨305, 0, 5⟩,
     conditions := [⟨305, 5, 4⟩ /- «التي تدفع عن طريقها،» -/], logic := .all,
@@ -6853,14 +6853,14 @@ def n_reg_34_2 : Norm :=
 
     Note: 'The prescribed percentage' is reg-33.1's 30%, or the figure as adjusted or exempted under reg-33.5/33.6. -/
 def n_reg_34_3 : Norm :=
-  { id := "reg-34.3", art := 84, kind := .duty, actor := .govBody,
+  { id := "reg-34.3", ix := 412, art := 84, kind := .duty, actor := .govBody,
     statement := "Government Bodies that pay companies' dues directly must verify that the non-Qatari companies meet the prescribed local-market percentage.",
     span := ⟨305, 9, 24⟩,
     conditions := [⟨305, 12, 8⟩ /- «التي تقوم بدفع مستحقات الشركات عن طريقها مباشرة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨305, 30, 3⟩ } /- «وفقاً للنسبة المقررة.» -/] }
+    edges := [] }
 
 /-- **reg-34.4** · Reg Art. 34 ¶3 · penalty · claude, first pass
 
@@ -6870,14 +6870,14 @@ def n_reg_34_3 : Norm :=
 
     Note: A deeming provision: it names no sanction of its own, but exposes the company to the contract's remedies for breach. Read as a penalty (the consequence of non-compliance); it could also be read as a definition of breach. -/
 def n_reg_34_4 : Norm :=
-  { id := "reg-34.4", art := 84, kind := .penalty, actor := .contractor,
+  { id := "reg-34.4", ix := 413, art := 84, kind := .penalty, actor := .contractor,
     statement := "A non-Qatari company's failure to achieve the local-market percentage is deemed a breach of its contractual obligations.",
     span := ⟨306, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 404, span := ⟨306, 8, 3⟩ } /- «النسبة المشار إليها،» -/] }
+    edges := [] }
 
 /-- **reg-35.1** · Reg Art. 35 ¶1 · duty · claude, first pass
 
@@ -6887,7 +6887,7 @@ def n_reg_34_4 : Norm :=
 
     Note: يتعهد (undertakes) is read as a duty. The text does not say who approves an insurer (معتمدة) or who decides which items' nature requires insurance; the tendering conditions are not a provision, so the edge targets 'words'. -/
 def n_reg_35_1 : Norm :=
-  { id := "reg-35.1", art := 85, kind := .duty, actor := .contractor,
+  { id := "reg-35.1", ix := 414, art := 85, kind := .duty, actor := .contractor,
     statement := "The contractor must take out the necessary insurance, with a national or approved insurance company, on the items, works and services in the contract whose nature requires insurance, according to the tendering conditions.",
     span := ⟨307, 0, 20⟩,
     conditions := [⟨307, 20, 5⟩ /- «والتي تستوجب طبيعتها التأمين عليها،» -/], logic := .all,
@@ -6904,7 +6904,7 @@ def n_reg_35_1 : Norm :=
 
     Note: The consortium then stands as the bidder. The article says nothing on joint liability of members, a lead member, whether a member may also bid alone or in another consortium, or which 'competent authorities' certify the document. -/
 def n_reg_36_1 : Norm :=
-  { id := "reg-36.1", art := 86, kind := .permission, actor := .other "consortium",
+  { id := "reg-36.1", ix := 415, art := 86, kind := .permission, actor := .other "consortium",
     statement := "A consortium of two or more companies may bid in a tender, under a consortium document certified by the competent authorities.",
     span := ⟨308, 0, 6⟩,
     conditions := [⟨308, 6, 5⟩ /- «مكون من شركتين أو أكثر» -/, ⟨308, 11, 7⟩ /- «بموجب وثيقة تحالف موثقة من الجهات المختصة.» -/], logic := .all,
@@ -6921,7 +6921,7 @@ def n_reg_36_1 : Norm :=
 
     Note: The time is set by the announcement, not by the text, so the period has no figure; its start is not stated either. -/
 def n_reg_37_1 : Norm :=
-  { id := "reg-37.1", art := 87, kind := .duty, actor := .bidder,
+  { id := "reg-37.1", ix := 416, art := 87, kind := .duty, actor := .bidder,
     statement := "Bids must be submitted within the time fixed in the tender announcement.",
     span := ⟨309, 0, 6⟩,
     conditions := [], logic := .all,
@@ -6938,7 +6938,7 @@ def n_reg_37_1 : Norm :=
 
     Note: A requirement of form, split from reg-37.1. It presupposes that the Government Body prepares the bid form and bills of quantities, but does not itself command it. -/
 def n_reg_37_2 : Norm :=
-  { id := "reg-37.2", art := 87, kind := .duty, actor := .bidder,
+  { id := "reg-37.2", ix := 417, art := 87, kind := .duty, actor := .bidder,
     statement := "A bid must be signed by the bidder, on the bid form prepared by the Government Body and the bills of quantities attached to it.",
     span := ⟨309, 6, 14⟩,
     conditions := [], logic := .all,
@@ -6955,7 +6955,7 @@ def n_reg_37_2 : Norm :=
 
     Note: The Arabic has the typo مرعد for موعد (deadline). Electronic submission under reg-38.3 displaces the envelope requirement in practice; this paragraph, though amended in 2022, does not say so. -/
 def n_reg_37_3 : Norm :=
-  { id := "reg-37.3", art := 87, kind := .duty, actor := .bidder,
+  { id := "reg-37.3", ix := 418, art := 87, kind := .duty, actor := .bidder,
     statement := "A bid must be placed in closed envelopes bearing the tender's subject, its number and the closing date for bids.",
     span := ⟨309, 20, 13⟩,
     conditions := [], logic := .all,
@@ -6972,7 +6972,7 @@ def n_reg_37_3 : Norm :=
 
     Note: عليها (on them) refers to the envelopes, so the anonymity is of the envelope's outside. The bidder hands the envelope in in person and the secretary records its delivery (¶2), so anonymity is only against identification at opening. -/
 def n_reg_37_4 : Norm :=
-  { id := "reg-37.4", art := 87, kind := .prohibition, actor := .bidder,
+  { id := "reg-37.4", ix := 419, art := 87, kind := .prohibition, actor := .bidder,
     statement := "The envelopes must bear no indication of who the bidder is.",
     span := ⟨309, 33, 6⟩,
     conditions := [], logic := .all,
@@ -6987,14 +6987,14 @@ def n_reg_37_4 : Norm :=
 
     The bidder or its representative places the envelopes in the place set aside for receiving bids, once the secretary has signed each envelope and recorded the date and time of delivery. -/
 def n_reg_37_5 : Norm :=
-  { id := "reg-37.5", art := 87, kind := .duty, actor := .bidder,
+  { id := "reg-37.5", ix := 420, art := 87, kind := .duty, actor := .bidder,
     statement := "The bidder or its representative places the envelopes in the place set aside for receiving bids, once the secretary has signed each envelope and recorded the date and time of delivery.",
     span := ⟨310, 0, 12⟩,
     conditions := [⟨310, 12, 11⟩ /- «بعد توقيع أمين السر على كل مظروف وتسجيل تاريخ التسليم ووقته.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 422, span := ⟨310, 7, 5⟩ } /- «في المكان المُعَد لهذا الغرض،» -/] }
+    edges := [] }
 
 /-- **reg-37.6** · Reg Art. 37 ¶2 · duty · claude, first pass
 
@@ -7004,7 +7004,7 @@ def n_reg_37_5 : Norm :=
 
     Note: أمين السر is unqualified; read as the Committee's secretary, who receives bids. The English 'secretary' is right. -/
 def n_reg_37_6 : Norm :=
-  { id := "reg-37.6", art := 87, kind := .duty, actor := .committeeSecretary,
+  { id := "reg-37.6", ix := 421, art := 87, kind := .duty, actor := .committeeSecretary,
     statement := "The secretary signs each envelope and records the date and time of its delivery.",
     span := ⟨310, 13, 10⟩,
     conditions := [], logic := .all,
@@ -7021,7 +7021,7 @@ def n_reg_37_6 : Norm :=
 
     Note: Passive (يُخصص); the Government Body, at whose headquarters the place is, is taken as actor. -/
 def n_reg_38_1 : Norm :=
-  { id := "reg-38.1", art := 88, kind := .duty, actor := .govBody,
+  { id := "reg-38.1", ix := 422, art := 88, kind := .duty, actor := .govBody,
     statement := "A suitable place must be set aside at the Government Body's headquarters for receiving bids.",
     span := ⟨311, 0, 9⟩,
     conditions := [], logic := .all,
@@ -7038,14 +7038,14 @@ def n_reg_38_1 : Norm :=
 
     Note: The standard the place must meet, split from reg-38.1 as its own duty rather than read as a condition. It amounts to a two-person rule for access to bids. -/
 def n_reg_38_2 : Norm :=
-  { id := "reg-38.2", art := 88, kind := .duty, actor := .govBody,
+  { id := "reg-38.2", ix := 423, art := 88, kind := .duty, actor := .govBody,
     statement := "The place for receiving bids must keep them confidential and ensure that no single employee can reach them alone.",
     span := ⟨311, 9, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 422, span := ⟨311, 9, 2⟩ } /- «بما يضمن» -/] }
+    edges := [] }
 
 /-- **reg-38.3** · Reg Art. 38 ¶2 · power · claude, first pass
 
@@ -7055,14 +7055,14 @@ def n_reg_38_2 : Norm :=
 
     Note: Impersonal (يجوز أن يكون); the Government Body, which receives bids, is taken as the one who may choose electronic means. The exception edge is functional (no استثناء word): electronic receipt replaces the physical place. It also displaces the envelope mechanics of reg-37 ¶1–¶2, which the text does not adjust. The confidentiality saved is the one stated in ¶1 (reg-38.2). -/
 def n_reg_38_3 : Norm :=
-  { id := "reg-38.3", art := 88, kind := .power, actor := .govBody,
+  { id := "reg-38.3", ix := 424, art := 88, kind := .power, actor := .govBody,
     statement := "Without prejudice to the confidentiality of bids, bids may be received and opened by modern electronic means, under the controls and procedures set by the Department.",
     span := ⟨312, 5, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .withoutPrejudice, target := .norm 423, span := ⟨312, 0, 5⟩ } /- «ومع عدم الإخلال بسرية العطاءات،» -/, { kind := .refers, target := .norm 425, span := ⟨312, 14, 6⟩ } /- «وفقاً للضوابط والإجراءات التي تحددها الإدارة.» -/, { kind := .exception, target := .norm 422, span := ⟨312, 11, 3⟩ } /- «بالوسائل الإلكترونية الحديثة،» -/] }
+    edges := [] }
 
 /-- **reg-38.4** · Reg Art. 38 ¶2 · duty · claude, first pass
 
@@ -7072,7 +7072,7 @@ def n_reg_38_3 : Norm :=
 
     Note: Implied by a relative clause, not a command: read as the Department's competence. No period is set for issuing them. Kind: duty, by the project-wide convention for «الضوابط التي تحددها/تضعها الإدارة»: the Department must set the controls; only their content is left to it (as reg-13.32, reg-53.4). -/
 def n_reg_38_4 : Norm :=
-  { id := "reg-38.4", art := 88, kind := .duty, actor := .department,
+  { id := "reg-38.4", ix := 425, art := 88, kind := .duty, actor := .department,
     statement := "The Department sets the controls and procedures for receiving and opening bids electronically.",
     span := ⟨312, 15, 5⟩,
     conditions := [], logic := .all,
@@ -7089,14 +7089,14 @@ def n_reg_38_4 : Norm :=
 
     Note: The day and hour are fixed elsewhere (the announcement), not by the text, and who fixes them is not said. 'In a single session' sits uneasily with reg-40 ¶1, under which technical envelopes are opened and studied before financial envelopes are opened. -/
 def n_reg_39_1 : Norm :=
-  { id := "reg-39.1", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.1", ix := 426, art := 89, kind := .duty, actor := .committee,
     statement := "Taking account of the nature of bids submitted electronically, the Committee opens the envelopes on the day and at the hour fixed for it, in a single session.",
     span := ⟨313, 6, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨313, 10, 5⟩ } /- «في اليوم والساعة المُحددين لذلك» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 424, span := ⟨313, 0, 6⟩ } /- «مع مراعاة طبيعة العطاءات المقدمة إلكترونياً،» -/] }
+    edges := [] }
 
 /-- **reg-39.2** · Reg Art. 39 ¶1 · duty · claude, first pass
 
@@ -7106,14 +7106,14 @@ def n_reg_39_1 : Norm :=
 
     Note: Each listed action is encoded as its own duty (reg-39.3 to reg-39.12); this norm carries the ordering. The e-bid proviso heads all of ¶1, so it governs the ordered list as well as the opening (reg-39.1). -/
 def n_reg_39_2 : Norm :=
-  { id := "reg-39.2", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.2", ix := 427, art := 89, kind := .duty, actor := .committee,
     statement := "At the opening, the Committee must take the actions listed in ¶1.1–¶1.9, in the order listed.",
     span := ⟨313, 18, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 424, span := ⟨313, 0, 6⟩ } /- «مع مراعاة طبيعة العطاءات المقدمة إلكترونياً،» -/] }
+    edges := [] }
 
 /-- **reg-39.3** · Reg Art. 39 ¶1.1 · duty · claude, first pass
 
@@ -7121,14 +7121,14 @@ def n_reg_39_2 : Norm :=
 
     The Committee verifies that the bids are intact and records the condition in which they arrived. -/
 def n_reg_39_3 : Norm :=
-  { id := "reg-39.3", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.3", ix := 428, art := 89, kind := .duty, actor := .committee,
     statement := "The Committee verifies that the bids are intact and records the condition in which they arrived.",
     span := ⟨314, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨314, 0, 2⟩ } /- «إثبات الحالة» -/] }
+    edges := [] }
 
 /-- **reg-39.4** · Reg Art. 39 ¶1.2 · duty · claude, first pass
 
@@ -7136,14 +7136,14 @@ def n_reg_39_3 : Norm :=
 
     The Committee counts the bids and records their number in the opening minutes. -/
 def n_reg_39_4 : Norm :=
-  { id := "reg-39.4", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.4", ix := 429, art := 89, kind := .duty, actor := .committee,
     statement := "The Committee counts the bids and records their number in the opening minutes.",
     span := ⟨315, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨315, 0, 3⟩ } /- «القيام بحصر العطاءات» -/] }
+    edges := [] }
 
 /-- **reg-39.5** · Reg Art. 39 ¶1.3 · duty · claude, first pass
 
@@ -7153,14 +7153,14 @@ def n_reg_39_4 : Norm :=
 
     Note: The text does not say what follows if a bid does not come in two envelopes. -/
 def n_reg_39_5 : Norm :=
-  { id := "reg-39.5", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.5", ix := 430, art := 89, kind := .duty, actor := .committee,
     statement := "Where the tender uses the two-envelope system, the Committee verifies that each bid comes in two separate envelopes, one technical and one financial, and records this in the opening minutes.",
     span := ⟨316, 0, 27⟩,
     conditions := [⟨316, 9, 6⟩ /- «في حالة طرح المناقصة بنظام المظروفين،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨316, 0, 5⟩ } /- «التحقق من وجود مظروفين منفصلين» -/] }
+    edges := [] }
 
 /-- **reg-39.6** · Reg Art. 39 ¶1.4 · duty · claude, first pass
 
@@ -7170,14 +7170,14 @@ def n_reg_39_5 : Norm :=
 
     Note: 'As the case may be' is read as pointing to reg-40, which fixes which envelopes are opened when. -/
 def n_reg_39_6 : Norm :=
-  { id := "reg-39.6", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.6", ix := 431, art := 89, kind := .duty, actor := .committee,
     statement := "The Committee opens the technical or the financial envelopes, as the case may be, one after another.",
     span := ⟨317, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨317, 0, 5⟩ } /- «فض المظاريف الفنية أو المالية،» -/, { kind := .refers, target := .norm 438, span := ⟨317, 5, 2⟩ } /- «بحسب الأحوال،» -/] }
+    edges := [] }
 
 /-- **reg-39.7** · Reg Art. 39 ¶1.4 · duty · claude, first pass
 
@@ -7187,14 +7187,14 @@ def n_reg_39_6 : Norm :=
 
     Note: Passive (يُثبت); the Committee, which opens the envelopes, is taken as actor. The Arabic has the typo مظررف for مظروف. -/
 def n_reg_39_7 : Norm :=
-  { id := "reg-39.7", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.7", ix := 432, art := 89, kind := .duty, actor := .committee,
     statement := "Each opened envelope is marked with the bid's number, written as a fraction whose numerator is the bid's number and whose denominator is the number of bids received.",
     span := ⟨317, 8, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨317, 8, 4⟩ } /- «ويُثبت على كل مظررف» -/] }
+    edges := [] }
 
 /-- **reg-39.8** · Reg Art. 39 ¶1.5 · duty · claude, first pass
 
@@ -7204,14 +7204,14 @@ def n_reg_39_7 : Norm :=
 
     Note: Not stated to be limited to the two-envelope system or to the session where technical envelopes are opened, though it only makes sense there; who signs the envelopes is not said. -/
 def n_reg_39_8 : Norm :=
-  { id := "reg-39.8", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.8", ix := 433, art := 89, kind := .duty, actor := .committee,
     statement := "The Committee keeps the financial envelopes closed, after signing them, in a securely locked place.",
     span := ⟨318, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨318, 0, 3⟩ } /- «الاحتفاظ بالمظاريف المالية» -/] }
+    edges := [] }
 
 /-- **reg-39.9** · Reg Art. 39 ¶1.6 · duty · claude, first pass
 
@@ -7221,14 +7221,14 @@ def n_reg_39_8 : Norm :=
 
     Note: رئيس الاجتماع (whoever chairs the meeting) need not be the Committee Chair, so the actor is the Committee as a whole. -/
 def n_reg_39_9 : Norm :=
-  { id := "reg-39.9", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.9", ix := 434, art := 89, kind := .duty, actor := .committee,
     statement := "The person chairing the meeting and the members present sign the technical or financial bids, and their contents are transcribed into the opening minutes.",
     span := ⟨319, 0, 16⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨319, 0, 5⟩ } /- «توقيع كل من رئيس الاجتماع» -/] }
+    edges := [] }
 
 /-- **reg-39.10** · Reg Art. 39 ¶1.7 · duty · claude, first pass
 
@@ -7236,14 +7236,14 @@ def n_reg_39_9 : Norm :=
 
     Every deletion, erasure or correction in the bid's data is circled, and one member of the Committee signs these marks. -/
 def n_reg_39_10 : Norm :=
-  { id := "reg-39.10", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.10", ix := 435, art := 89, kind := .duty, actor := .committee,
     statement := "Every deletion, erasure or correction in the bid's data is circled, and one member of the Committee signs these marks.",
     span := ⟨320, 0, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨320, 0, 2⟩ } /- «التأشير بدائرة» -/] }
+    edges := [] }
 
 /-- **reg-39.11** · Reg Art. 39 ¶1.8 · duty · claude, first pass
 
@@ -7253,14 +7253,14 @@ def n_reg_39_10 : Norm :=
 
     Note: ¶1.6 has 'the members present' sign the bids; ¶1.8 has 'the Committee's members' sign the minutes, which read literally includes absent members. -/
 def n_reg_39_11 : Norm :=
-  { id := "reg-39.11", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.11", ix := 436, art := 89, kind := .duty, actor := .committee,
     statement := "The person chairing the meeting and the Committee's members sign the opening minutes.",
     span := ⟨321, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨321, 0, 4⟩ } /- «التوقيع من رئيس الاجتماع» -/] }
+    edges := [] }
 
 /-- **reg-39.12** · Reg Art. 39 ¶1.9 · duty · claude, first pass
 
@@ -7270,14 +7270,14 @@ def n_reg_39_11 : Norm :=
 
     Note: The Committee, to which the tender bond is lodged (Reg Art. 19 ¶1), passes it to the Competent Department for safekeeping. 'The procedures prescribed in this Regulation' is read as the return rules of Reg Art. 20 (and reg-40.4). -/
 def n_reg_39_12 : Norm :=
-  { id := "reg-39.12", art := 89, kind := .duty, actor := .committee,
+  { id := "reg-39.12", ix := 437, art := 89, kind := .duty, actor := .committee,
     statement := "The tender bonds are kept with the Competent Department until they are returned under the procedures of this Regulation.",
     span := ⟨322, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 427, span := ⟨322, 0, 3⟩ } /- «حفظ التأمينات المؤقتة» -/, { kind := .refers, target := .norm 323, span := ⟨322, 8, 6⟩ } /- «وفقاً للإجراءات المُقررة في هذه اللائحة.» -/, { kind := .refers, target := .norm 324, span := ⟨322, 8, 6⟩ } /- «وفقاً للإجراءات المُقررة في هذه اللائحة.» -/, { kind := .refers, target := .norm 441, span := ⟨322, 8, 6⟩ } /- «وفقاً للإجراءات المُقررة في هذه اللائحة.» -/] }
+    edges := [] }
 
 /-- **reg-40.1** · Reg Art. 40 ¶1 · duty · claude, first pass
 
@@ -7287,7 +7287,7 @@ def n_reg_39_12 : Norm :=
 
     Note: Passive (يتم فض); the Committee, which opens envelopes (reg-39.1), is taken as actor. -/
 def n_reg_40_1 : Norm :=
-  { id := "reg-40.1", art := 90, kind := .duty, actor := .committee,
+  { id := "reg-40.1", ix := 438, art := 90, kind := .duty, actor := .committee,
     statement := "In a two-envelope tender, the technical envelopes are opened and studied first.",
     span := ⟨323, 6, 6⟩,
     conditions := [⟨323, 0, 6⟩ /- «في حال تقديم المناقصة بنظام المظروفين،» -/], logic := .all,
@@ -7304,7 +7304,7 @@ def n_reg_40_1 : Norm :=
 
     Note: Implies that the financial envelopes of technically rejected bids are not opened, save under ¶2 (reg-40.6) and ¶3 (reg-40.8). -/
 def n_reg_40_2 : Norm :=
-  { id := "reg-40.2", art := 90, kind := .duty, actor := .committee,
+  { id := "reg-40.2", ix := 439, art := 90, kind := .duty, actor := .committee,
     statement := "In a two-envelope tender, the financial envelopes of the technically accepted bids are opened.",
     span := ⟨323, 12, 6⟩,
     conditions := [⟨323, 0, 6⟩ /- «في حال تقديم المناقصة بنظام المظروفين،» -/], logic := .all,
@@ -7321,7 +7321,7 @@ def n_reg_40_2 : Norm :=
 
     Note: Passive (يخطر); the Committee, which excludes the bids, is taken as actor; the Competent Department, which notifies in Reg Art. 22, is an alternative reading. -/
 def n_reg_40_3 : Norm :=
-  { id := "reg-40.3", art := 90, kind := .duty, actor := .committee,
+  { id := "reg-40.3", ix := 440, art := 90, kind := .duty, actor := .committee,
     statement := "In a two-envelope tender, the bidders whose bids are not technically accepted are notified of the reasons for their exclusion.",
     span := ⟨323, 18, 7⟩,
     conditions := [⟨323, 0, 6⟩ /- «في حال تقديم المناقصة بنظام المظروفين،» -/], logic := .all,
@@ -7338,14 +7338,14 @@ def n_reg_40_3 : Norm :=
 
     Note: Read as the period in which the bond is returned (by the Government Body, in whose name it is held, as in reg-20.1). It can also be read as a period for the bidder to collect it. Reg Art. 20 ¶1 (reg-20.1) runs the same seven working days from the non-acceptance decision, not from notification. -/
 def n_reg_40_4 : Norm :=
-  { id := "reg-40.4", art := 90, kind := .duty, actor := .govBody,
+  { id := "reg-40.4", ix := 441, art := 90, kind := .duty, actor := .govBody,
     statement := "The excluded bidders are to receive their tender bond within at most seven working days from the date of notification.",
     span := ⟨323, 25, 12⟩,
     conditions := [⟨323, 0, 6⟩ /- «في حال تقديم المناقصة بنظام المظروفين،» -/], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .atMost, from_ := "the date of notification of the reasons for exclusion", span := ⟨323, 28, 9⟩ } /- «في مدة أقصاها سبعة أيام عمل من تاريخ الإخطار.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 440, span := ⟨323, 34, 3⟩ } /- «من تاريخ الإخطار.» -/] }
+    edges := [] }
 
 /-- **reg-40.5** · Reg Art. 40 ¶2 · power · claude, first pass
 
@@ -7355,14 +7355,14 @@ def n_reg_40_4 : Norm :=
 
     Note: Opening the financial envelope in the same session, before technical acceptance, departs from reg-40.2 as well as reg-40.1. -/
 def n_reg_40_5 : Norm :=
-  { id := "reg-40.5", art := 90, kind := .power, actor := .committee,
+  { id := "reg-40.5", ix := 442, art := 90, kind := .power, actor := .committee,
     statement := "As an exception, the Committee may, by unanimous decision of the members present, open the technical and financial envelopes in a single session if only one bid was submitted or if the public interest requires it.",
     span := ⟨324, 3, 9⟩,
     conditions := [⟨324, 12, 7⟩ /- «إذا لم يتقدم للمناقصة سوى عطاء وحيد،» -/, ⟨324, 19, 6⟩ /- «أو إذا اقتضت المصلحة العامة ذلك،» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [{ value := 1, unit := .count, bound := .exactly, of_ := "the bids submitted", span := ⟨324, 16, 3⟩ } /- «سوى عطاء وحيد،» -/],
-    edges := [{ kind := .exception, target := .norm 438, span := ⟨324, 0, 3⟩ } /- «واستثناءً من ذلك،» -/, { kind := .exception, target := .norm 439, span := ⟨324, 0, 3⟩ } /- «واستثناءً من ذلك،» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨324, 43, 11⟩ } /- «بشرط أن يصدر قرار اللجنة بإجماع آراء الأعضاء الحاضرين في الحالتين.» -/] }
 
 /-- **reg-40.6** · Reg Art. 40 ¶2 · power · claude, first pass
@@ -7373,14 +7373,14 @@ def n_reg_40_5 : Norm :=
 
     Note: 'In both cases' extends the unanimity rule to this power as well as reg-40.5. The opening sentence's 'as an exception' is read as governing both powers in ¶2. -/
 def n_reg_40_6 : Norm :=
-  { id := "reg-40.6", art := 90, kind := .power, actor := .committee,
+  { id := "reg-40.6", ix := 443, art := 90, kind := .power, actor := .committee,
     statement := "The Committee may also, by unanimous decision of the members present, open the financial bids of technically rejected bids for guidance.",
     span := ⟨324, 25, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 439, span := ⟨324, 0, 3⟩ } /- «واستثناءً من ذلك،» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨324, 43, 11⟩ } /- «بشرط أن يصدر قرار اللجنة بإجماع آراء الأعضاء الحاضرين في الحالتين.» -/] }
 
 /-- **reg-40.7** · Reg Art. 40 ¶2 · prohibition · claude, first pass
@@ -7391,14 +7391,14 @@ def n_reg_40_6 : Norm :=
 
     Note: A limit on the use of reg-40.6, encoded as its own prohibition rather than a condition of the power. Since the technical evaluation has already rejected these bids, 'not affecting' it presumably means it may not be reopened in the light of their prices. -/
 def n_reg_40_7 : Norm :=
-  { id := "reg-40.7", art := 90, kind := .prohibition, actor := .committee,
+  { id := "reg-40.7", ix := 444, art := 90, kind := .prohibition, actor := .committee,
     statement := "Financial bids of technically rejected bids opened for guidance must not affect the technical evaluation.",
     span := ⟨324, 37, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 443, span := ⟨324, 37, 3⟩ } /- «بما لا يؤثر» -/] }
+    edges := [] }
 
 /-- **reg-40.8** · Reg Art. 40 ¶3 · power · claude, first pass
 
@@ -7408,14 +7408,14 @@ def n_reg_40_7 : Norm :=
 
     Note: Impersonal (يجوز); the Committee, whose members vote, is taken as actor. Unlike reg-40.5 it needs no ground (single bid, public interest), so it largely absorbs that power. The exception edge is functional (no استثناء word in ¶3). أراء is spelt without hamza on the alif (آراء in ¶2). Opening the financial bids first, to rank by price, departs from reg-40.2 as well as reg-40.1. -/
 def n_reg_40_8 : Norm :=
-  { id := "reg-40.8", art := 90, kind := .power, actor := .committee,
+  { id := "reg-40.8", ix := 445, art := 90, kind := .power, actor := .committee,
     statement := "By unanimous decision of the members present, the Committee may open all the technical and financial bids together.",
     span := ⟨325, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 438, span := ⟨325, 6, 5⟩ } /- «فتح جميع العطاءات الفنية والمالية،» -/, { kind := .exception, target := .norm 439, span := ⟨325, 6, 5⟩ } /- «فتح جميع العطاءات الفنية والمالية،» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨325, 1, 5⟩ } /- «بإجماع أراء أعضاء اللجنة الحاضرين» -/] }
 
 /-- **reg-40.9** · Reg Art. 40 ¶3 · duty · claude, first pass
@@ -7424,14 +7424,14 @@ def n_reg_40_8 : Norm :=
 
     Where all bids are opened under reg-40.8, the financial bids are kept with the Committee. -/
 def n_reg_40_9 : Norm :=
-  { id := "reg-40.9", art := 90, kind := .duty, actor := .committee,
+  { id := "reg-40.9", ix := 446, art := 90, kind := .duty, actor := .committee,
     statement := "Where all bids are opened under reg-40.8, the financial bids are kept with the Committee.",
     span := ⟨325, 11, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 445, span := ⟨325, 11, 3⟩ } /- «على أن تحفظ» -/] }
+    edges := [] }
 
 /-- **reg-40.10** · Reg Art. 40 ¶3 · duty · claude, first pass
 
@@ -7441,14 +7441,14 @@ def n_reg_40_9 : Norm :=
 
     Note: The text does not say to whom the bids are referred for study. -/
 def n_reg_40_10 : Norm :=
-  { id := "reg-40.10", art := 90, kind := .duty, actor := .committee,
+  { id := "reg-40.10", ix := 447, art := 90, kind := .duty, actor := .committee,
     statement := "Where all bids are opened under reg-40.8, the technical bids of the five lowest-priced bidders are referred for technical study first, then the technically accepted ones for financial study.",
     span := ⟨325, 18, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 5, unit := .count, bound := .exactly, of_ := "the lowest-priced bids whose technical bids are referred for study", span := ⟨325, 21, 3⟩ } /- «للخمسة الأقل سعراً» -/],
-    edges := [{ kind := .refers, target := .norm 445, span := ⟨325, 18, 3⟩ } /- «وإحالة العطاءات الفنية» -/] }
+    edges := [] }
 
 /-- **reg-40.11** · Reg Art. 40 ¶3 · duty · claude, first pass
 
@@ -7458,14 +7458,14 @@ def n_reg_40_10 : Norm :=
 
     Note: Unclear whether 'in turn' (تباعاً) means the next five or one bid at a time, and whether 'non-acceptance of the first five' means all five or any of them. -/
 def n_reg_40_11 : Norm :=
-  { id := "reg-40.11", art := 90, kind := .duty, actor := .committee,
+  { id := "reg-40.11", ix := 448, art := 90, kind := .duty, actor := .committee,
     statement := "If the first five bids are not accepted, the referral continues in turn with the following bids until the tender is decided.",
     span := ⟨325, 33, 16⟩,
     conditions := [⟨325, 38, 7⟩ /- «في حال عدم قبول العطاءات الخمسة الأولى،» -/], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨325, 45, 4⟩ } /- «لحين البت في المناقصة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 447, span := ⟨325, 35, 3⟩ } /- «يتم ذلك تباعاً» -/] }
+    edges := [] }
 
 /-- **reg-41.1** · Reg Art. 41 ¶1 · duty · claude, first pass
 
@@ -7475,7 +7475,7 @@ def n_reg_40_11 : Norm :=
 
     Note: Passive (تُحال); the text names no one who refers. The Committee, which receives and opens the bids and to which the recommendation returns, is taken as actor; this is an inference. 'As the case may be' (بحسب الأحوال) covers the two-envelope system, where technical and financial bids are studied separately (cf. Reg Art. 42 ¶1.1). -/
 def n_reg_41_1 : Norm :=
-  { id := "reg-41.1", art := 91, kind := .duty, actor := .committee,
+  { id := "reg-41.1", ix := 449, art := 91, kind := .duty, actor := .committee,
     statement := "The technical or financial bids, as the case may be, must be referred to the Competent Department for study.",
     span := ⟨326, 0, 10⟩,
     conditions := [], logic := .all,
@@ -7492,14 +7492,14 @@ def n_reg_41_1 : Norm :=
 
     Note: Purpose clause (لتتولى) of the referral, read as the Competent Department's duty. The manner of the study is regulated by Reg Art. 42. -/
 def n_reg_41_2 : Norm :=
-  { id := "reg-41.2", art := 91, kind := .duty, actor := .competentDept,
+  { id := "reg-41.2", ix := 450, art := 91, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must study the bids referred to it, in coordination with the Requesting Department.",
     span := ⟨326, 10, 6⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .coordination, by_ := .requestingDept, reasoned := false, span := ⟨326, 12, 4⟩ } /- «بالتنسيق مع الإدارة الطالبة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 449, span := ⟨326, 10, 2⟩ } /- «لتتولى دراستها،» -/] }
+    edges := [] }
 
 /-- **reg-41.3** · Reg Art. 41 ¶1 · duty · claude, first pass
 
@@ -7509,14 +7509,14 @@ def n_reg_41_2 : Norm :=
 
     Note: The period has no figure of its own; it is the one the Committee fixes, capped by reg-41.4. The text names no event the period runs from (presumably the referral); `from` is left out. -/
 def n_reg_41_3 : Norm :=
-  { id := "reg-41.3", art := 91, kind := .duty, actor := .competentDept,
+  { id := "reg-41.3", ix := 451, art := 91, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must submit its recommendation on the bids to the Committee within the period the Committee fixes for it (at most 20 working days for technical bids and 10 for financial bids, reg-41.4).",
     span := ⟨326, 16, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨326, 20, 5⟩ } /- «خلال المدة التي تُحددها لها،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 452, span := ⟨326, 21, 4⟩ } /- «المدة التي تُحددها لها،» -/] }
+    edges := [] }
 
 /-- **reg-41.4** · Reg Art. 41 ¶1 · duty · claude, first pass
 
@@ -7526,7 +7526,7 @@ def n_reg_41_3 : Norm :=
 
     Note: The subject of تُحددها is the Committee (the period 'it fixes for her', the Department). Read as a duty: the Committee must fix a period, and only its length is left to it, within the caps. Working days, not days. The text names no start for either period (presumably the referral to the Department); `from` is left out. Reg Art. 43 gives the Committee's technical working group no period at all. -/
 def n_reg_41_4 : Norm :=
-  { id := "reg-41.4", art := 91, kind := .duty, actor := .committee,
+  { id := "reg-41.4", ix := 452, art := 91, kind := .duty, actor := .committee,
     statement := "The Committee fixes the period for the Competent Department's study and recommendation, which must not exceed twenty working days for technical bids and ten working days for financial bids.",
     span := ⟨326, 21, 20⟩,
     conditions := [], logic := .all,
@@ -7543,7 +7543,7 @@ def n_reg_41_4 : Norm :=
 
     Note: The chapeau, which carries the modal (يجب) for every item below. Each item is a separate command and is encoded as its own norm, not as a condition of this one. The rules apply 'when studying and evaluating bids', i.e. during the study referred to the Department by Reg Art. 41. -/
 def n_reg_42_1 : Norm :=
-  { id := "reg-42.1", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.1", ix := 453, art := 92, kind := .duty, actor := .competentDept,
     statement := "When studying and evaluating bids, the Competent Department must observe the rules listed in ¶1.1 to ¶1.6 (reg-42.2 to reg-42.12).",
     span := ⟨327, 0, 11⟩,
     conditions := [], logic := .all,
@@ -7560,7 +7560,7 @@ def n_reg_42_1 : Norm :=
 
     Note: The two-envelope condition sits after 'or employees of the Requesting Department'. It may govern the whole item (assignment only in two-envelope tenders) or only that alternative (Requesting Department staff may be used only in two-envelope tenders). Read as governing the whole item, since the item concerns the technical study, which is separate only in two-envelope tenders. The text does not say the two must be independent of each other or of the Requesting Department. -/
 def n_reg_42_2 : Norm :=
-  { id := "reg-42.2", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.2", ix := 454, art := 92, kind := .duty, actor := .competentDept,
     statement := "Where the tender is put out under the two-envelope system, the Competent Department must assign at least two of its own employees, or employees of the Requesting Department, to prepare the technical study of the bids, in coordination with the Requesting Department.",
     span := ⟨328, 0, 11⟩,
     conditions := [⟨328, 11, 6⟩ /- «في حالة طرح المناقصة بنظام المظروفين،» -/], logic := .all,
@@ -7577,7 +7577,7 @@ def n_reg_42_2 : Norm :=
 
     Note: No lexical modal: the item is a verbal noun (عدم الاتصال) governed by the chapeau's يجب (reg-42.1). Contact through the Committee is the allowed channel; the purpose (clarifications and confirmations) is the object of the contact, not a condition. -/
 def n_reg_42_3 : Norm :=
-  { id := "reg-42.3", art := 92, kind := .prohibition, actor := .competentDept,
+  { id := "reg-42.3", ix := 455, art := 92, kind := .prohibition, actor := .competentDept,
     statement := "The Competent Department must not contact bidders, to obtain the clarifications and confirmations it needs on their bids, except through the Committee.",
     span := ⟨329, 0, 16⟩,
     conditions := [], logic := .all,
@@ -7592,14 +7592,14 @@ def n_reg_42_3 : Norm :=
 
     The Competent Department must attach to its study all the correspondence and replies it received in seeking clarifications from bidders. -/
 def n_reg_42_4 : Norm :=
-  { id := "reg-42.4", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.4", ix := 456, art := 92, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must attach to its study all the correspondence and replies it received in seeking clarifications from bidders.",
     span := ⟨329, 16, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 455, span := ⟨329, 24, 3⟩ } /- «في هذا الشأن،» -/] }
+    edges := [] }
 
 /-- **reg-42.5** · Reg Art. 42 ¶1.2 · prohibition · claude, first pass
 
@@ -7609,14 +7609,14 @@ def n_reg_42_4 : Norm :=
 
     Note: No lexical modal (دون أن). The limit binds the clarification exchange as a whole, so in effect the bidder too; the Competent Department, which seeks the clarifications, is taken as actor. -/
 def n_reg_42_5 : Norm :=
-  { id := "reg-42.5", art := 92, kind := .prohibition, actor := .competentDept,
+  { id := "reg-42.5", ix := 457, art := 92, kind := .prohibition, actor := .competentDept,
     statement := "Clarifications sought from bidders must not amend or change the submitted bids, the prices in them, or the conditions and specifications on which the tender was put out.",
     span := ⟨329, 27, 22⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 455, span := ⟨329, 30, 1⟩ } /- «ذلك» -/] }
+    edges := [] }
 
 /-- **reg-42.6** · Reg Art. 42 ¶1.3 · duty · claude, first pass
 
@@ -7624,7 +7624,7 @@ def n_reg_42_5 : Norm :=
 
     The Competent Department must state, in its study, any reservations or conditions a bidder has included in its bid. -/
 def n_reg_42_6 : Norm :=
-  { id := "reg-42.6", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.6", ix := 458, art := 92, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must state, in its study, any reservations or conditions a bidder has included in its bid.",
     span := ⟨330, 0, 10⟩,
     conditions := [], logic := .all,
@@ -7641,14 +7641,14 @@ def n_reg_42_6 : Norm :=
 
     Note: The text does not say what effect a reservation has on the bid (exclusion, pricing or acceptance); it only requires an opinion. -/
 def n_reg_42_7 : Norm :=
-  { id := "reg-42.7", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.7", ix := 459, art := 92, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must give its opinion on each reservation or condition so stated.",
     span := ⟨330, 10, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 458, span := ⟨330, 12, 1⟩ } /- «بشأنها.» -/] }
+    edges := [] }
 
 /-- **reg-42.8** · Reg Art. 42 ¶1.4 · duty · claude, first pass
 
@@ -7656,7 +7656,7 @@ def n_reg_42_7 : Norm :=
 
     The study of the bids must be clear and cover all the required technical elements. -/
 def n_reg_42_8 : Norm :=
-  { id := "reg-42.8", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.8", ix := 460, art := 92, kind := .duty, actor := .competentDept,
     statement := "The study of the bids must be clear and cover all the required technical elements.",
     span := ⟨331, 0, 10⟩,
     conditions := [], logic := .all,
@@ -7673,7 +7673,7 @@ def n_reg_42_8 : Norm :=
 
     Note: The ban on general expressions is kept with the duty to give detailed reasons: it is the measure of 'detailed'. The examples (مثل) are illustrative, not a closed list. The English 'Rejected' glosses غير مقبول (unacceptable). -/
 def n_reg_42_9 : Norm :=
-  { id := "reg-42.9", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.9", ix := 461, art := 92, kind := .duty, actor := .competentDept,
     statement := "The study must include a detailed statement of the reasons on which the Competent Department based its recommendation, and must not rest on general expressions such as 'non-conformity', 'unacceptable' or 'in breach'.",
     span := ⟨331, 10, 23⟩,
     conditions := [], logic := .all,
@@ -7690,7 +7690,7 @@ def n_reg_42_9 : Norm :=
 
     Note: Impersonal (يتعين بيان); the Competent Department is taken from the chapeau. The text does not say where or when the bases are stated: in the study, or in the tender documents before bidding. Nothing here requires the bases to be disclosed to bidders in advance. -/
 def n_reg_42_10 : Norm :=
-  { id := "reg-42.10", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.10", ix := 462, art := 92, kind := .duty, actor := .competentDept,
     statement := "Where bids are evaluated by points and percentages, the Competent Department must state the bases on which that method is applied.",
     span := ⟨332, 10, 6⟩,
     conditions := [⟨332, 0, 10⟩ /- «في حالة اتباع أسلوب تقييم العطاءات باستخدام النقاط والنسب المئوية،» -/], logic := .all,
@@ -7705,14 +7705,14 @@ def n_reg_42_10 : Norm :=
 
     Where bids are evaluated by points and percentages, the Competent Department must observe those bases and percentages fully and apply them to all bidders when preparing its study. -/
 def n_reg_42_11 : Norm :=
-  { id := "reg-42.11", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.11", ix := 463, art := 92, kind := .duty, actor := .competentDept,
     statement := "Where bids are evaluated by points and percentages, the Competent Department must observe those bases and percentages fully and apply them to all bidders when preparing its study.",
     span := ⟨332, 16, 13⟩,
     conditions := [⟨332, 0, 10⟩ /- «في حالة اتباع أسلوب تقييم العطاءات باستخدام النقاط والنسب المئوية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 462, span := ⟨332, 17, 3⟩ } /- «هذه الأسس والنسب» -/] }
+    edges := [] }
 
 /-- **reg-42.12** · Reg Art. 42 ¶1.6 · duty · claude, first pass
 
@@ -7722,7 +7722,7 @@ def n_reg_42_11 : Norm :=
 
     Note: The preference rules are in other legislation, not named; the edge targets 'words'. Reg Art. 47 ¶5 sets the award rule for local-value tenders. -/
 def n_reg_42_12 : Norm :=
-  { id := "reg-42.12", art := 92, kind := .duty, actor := .competentDept,
+  { id := "reg-42.12", ix := 464, art := 92, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must abide by the preference rules for national products and local value laid down in the legislation on the matter.",
     span := ⟨333, 0, 8⟩,
     conditions := [], logic := .all,
@@ -7739,14 +7739,14 @@ def n_reg_42_12 : Norm :=
 
     Note: The text sets no reasons requirement for the Committee's dissatisfaction, no size for the group and no period for its work (contrast the 20/10 working-day caps of reg-41.4). 'Or from others' (أو من غيرهم) allows outsiders, with no rule on their selection or engagement. -/
 def n_reg_43_1 : Norm :=
-  { id := "reg-43.1", art := 93, kind := .power, actor := .committee,
+  { id := "reg-43.1", ix := 465, art := 93, kind := .power, actor := .committee,
     statement := "If the Committee is not satisfied with the Competent Department's recommendation, it may form a technical working group of experts, technicians or consultants, from the Government Body's employees or from outside it, to study the submitted bids.",
     span := ⟨334, 0, 26⟩,
     conditions := [⟨334, 2, 7⟩ /- «في حالة عدم اقتناعها بتوصية الإدارة المختصة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 451, span := ⟨334, 6, 3⟩ } /- «بتوصية الإدارة المختصة،» -/] }
+    edges := [] }
 
 /-- **reg-43.2** · Reg Art. 43 ¶1 · duty · claude, first pass
 
@@ -7756,14 +7756,14 @@ def n_reg_43_1 : Norm :=
 
     Note: Purpose clause of the formation (لدراسة … وتقديم), read as the group's task. Its recommendation does not bind the Committee (Reg Art. 44). -/
 def n_reg_43_2 : Norm :=
-  { id := "reg-43.2", art := 93, kind := .duty, actor := .other "technical working group",
+  { id := "reg-43.2", ix := 466, art := 93, kind := .duty, actor := .other "technical working group",
     statement := "A technical working group so formed must study the submitted bids and submit its recommendation to the Committee.",
     span := ⟨334, 26, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 465, span := ⟨334, 30, 1⟩ } /- «توصيته» -/] }
+    edges := [] }
 
 /-- **reg-44.1** · Reg Art. 44 ¶1 · power · claude, first pass
 
@@ -7773,14 +7773,14 @@ def n_reg_43_2 : Norm :=
 
     Note: Read as a power: the Committee may depart from the recommendations. 'The three preceding articles' are Arts. 41 to 43; Art. 42 sets rules for the Competent Department's study and adds no recommending body of its own (its ¶1.1 employees prepare the Department's study), so the edges point to the two recommendations, of the Competent Department (reg-41.3) and of the working group (reg-43.2). -/
 def n_reg_44_1 : Norm :=
-  { id := "reg-44.1", art := 94, kind := .power, actor := .committee,
+  { id := "reg-44.1", ix := 467, art := 94, kind := .power, actor := .committee,
     statement := "The recommendations of the Competent Department and of a technical working group under Reg Arts. 41 to 43 do not bind the Committee, which may decide otherwise, by a unanimous decision of the members present (reg-44.2).",
     span := ⟨335, 0, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 451, span := ⟨335, 2, 8⟩ } /- «توصيات الجهات المنصوص عليها في المواد الثلاث السابقة،» -/, { kind := .refers, target := .norm 466, span := ⟨335, 2, 8⟩ } /- «توصيات الجهات المنصوص عليها في المواد الثلاث السابقة،» -/] }
+    edges := [] }
 
 /-- **reg-44.2** · Reg Art. 44 ¶1 · gate · claude, first pass
 
@@ -7790,14 +7790,14 @@ def n_reg_44_1 : Norm :=
 
     Note: A gate on reg-44.1: the departure operates only by unanimity of members present. A decision that follows the recommendations needs only the ordinary decision rule. -/
 def n_reg_44_2 : Norm :=
-  { id := "reg-44.2", art := 94, kind := .gate, actor := .committee,
+  { id := "reg-44.2", ix := 468, art := 94, kind := .gate, actor := .committee,
     statement := "A Committee decision contrary to those recommendations is valid only if issued by unanimity of the members present.",
     span := ⟨335, 12, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 467, span := ⟨335, 18, 2⟩ } /- «لهذه التوصيات» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨335, 20, 4⟩ } /- «بإجماع آراء الأعضاء الحاضرين،» -/] }
 
 /-- **reg-44.3** · Reg Art. 44 ¶1 · duty · claude, first pass
@@ -7808,14 +7808,14 @@ def n_reg_44_2 : Norm :=
 
     Note: Passive (وجب عرض الأمر); the Committee, whose failure triggers the referral, is taken as actor. The seven working days are a deadline whose lapse triggers referral; the text does not separately command the Committee to decide within them. The 'unanimity' failing is the one for a contrary decision (reg-44.2); read literally, it is the Committee wanting to depart without unanimity. -/
 def n_reg_44_3 : Norm :=
-  { id := "reg-44.3", art := 94, kind := .duty, actor := .committee,
+  { id := "reg-44.3", ix := 469, art := 94, kind := .duty, actor := .committee,
     statement := "If the unanimity is not reached, or the Committee does not issue its decision within at most seven working days of the recommendations being presented to it, the matter must be put to the Head.",
     span := ⟨335, 45, 5⟩,
     conditions := [⟨335, 24, 5⟩ /- «فإذا لم يتوفر هذا الإجماع» -/, ⟨335, 29, 16⟩ /- «أو لم تصدر اللجنة قرارها خلال مدة أقصاها سبعة أيام عمل من تاريخ عرض التوصيات عليها،» -/], logic := .any,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .atMost, from_ := "the date the recommendations are presented to the Committee", span := ⟨335, 34, 11⟩ } /- «خلال مدة أقصاها سبعة أيام عمل من تاريخ عرض التوصيات عليها،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 468, span := ⟨335, 27, 2⟩ } /- «هذا الإجماع» -/] }
+    edges := [] }
 
 /-- **reg-44.4** · Reg Art. 44 ¶1 · power · claude, first pass
 
@@ -7825,14 +7825,14 @@ def n_reg_44_3 : Norm :=
 
     Note: Final within the administrative process; the text does not say whether it bars a grievance by bidders under the Law. The Head is not bound by the recommendations or by any vote. -/
 def n_reg_44_4 : Norm :=
-  { id := "reg-44.4", art := 94, kind := .power, actor := .head,
+  { id := "reg-44.4", ix := 470, art := 94, kind := .power, actor := .head,
     statement := "When the matter is put to the Head, the Head decides it, and the Head's decision on it is final.",
     span := ⟨335, 50, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 469, span := ⟨335, 52, 3⟩ } /- «في هذا الشأن» -/] }
+    edges := [] }
 
 /-- **reg-45.1** · Reg Art. 45 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -7842,7 +7842,7 @@ def n_reg_44_4 : Norm :=
 
     Note: Passive (تُعلن); Reg 45 names no one for the announcement (the Committee is named only for the notice to excluded bidders in the next clause). The Government Body is taken from Law Art. 35 ¶1 (law-35, as amended by Law 17/2024), which makes it the one that must announce these final decisions on the same website, within two working days of the decision's approval by the Committee or the Head. Reg 45 sets no period and does not list exclusion decisions, which Law 35 adds. Second reading said the actor was wrong (first pass had the Committee); corrected. Reg Art. 46 still gives the Committee the announcing of the awarded prices. -/
 def n_reg_45_1 : Norm :=
-  { id := "reg-45.1", art := 95, kind := .duty, actor := .govBody,
+  { id := "reg-45.1", ix := 471, art := 95, kind := .duty, actor := .govBody,
     statement := "Decisions accepting or awarding bids, or cancelling the tender, must be announced on the unified State procurement website.",
     span := ⟨336, 0, 16⟩,
     conditions := [], logic := .all,
@@ -7859,7 +7859,7 @@ def n_reg_45_1 : Norm :=
 
     Note: No period for the notification is set. The bidders' addresses in their bids are the place of notice; the text does not say whether notice there counts as received. -/
 def n_reg_45_2 : Norm :=
-  { id := "reg-45.2", art := 95, kind := .duty, actor := .committee,
+  { id := "reg-45.2", ix := 472, art := 95, kind := .duty, actor := .committee,
     statement := "The Committee must notify the bidders whose bids were excluded of the reasons for the exclusion, at the addresses given in their bids.",
     span := ⟨336, 16, 12⟩,
     conditions := [], logic := .all,
@@ -7876,14 +7876,14 @@ def n_reg_45_2 : Norm :=
 
     Note: The text does not name who approves (اعتماد) the award recommendation, so no approval step is recorded. No period for the announcement is set. Only the awarded bidder's prices are announced, not the other bidders'. -/
 def n_reg_46_1 : Norm :=
-  { id := "reg-46.1", art := 96, kind := .duty, actor := .committee,
+  { id := "reg-46.1", ix := 473, art := 96, kind := .duty, actor := .committee,
     statement := "Once its award recommendation is approved, the Committee must announce the prices submitted by the awarded bidder on the unified State procurement website.",
     span := ⟨337, 0, 21⟩,
     conditions := [⟨337, 2, 4⟩ /- «بعد اعتماد توصيتها بالترسية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 475, span := ⟨337, 4, 2⟩ } /- «توصيتها بالترسية،» -/] }
+    edges := [] }
 
 /-- **reg-47.1** · Reg Art. 47 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -7893,14 +7893,14 @@ def n_reg_46_1 : Norm :=
 
     Note: A present-tense command (تجتمع). 'Sufficient time' has no figure. Reg Art. 29 ¶2 (reg-29.3) separately requires a decision within the first sixty days of validity, a tighter limit than this one. -/
 def n_reg_47_1 : Norm :=
-  { id := "reg-47.1", art := 97, kind := .duty, actor := .committee,
+  { id := "reg-47.1", ix := 474, art := 97, kind := .duty, actor := .committee,
     statement := "The Committee must meet sufficiently ahead of the expiry of the bids' validity to make its recommendation on the tender.",
     span := ⟨338, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "before the expiry of the bid validity period", span := ⟨338, 2, 8⟩ } /- «قبل انتهاء الموعد المحدد لسريان العطاءات بوقت كاف» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 352, span := ⟨338, 4, 4⟩ } /- «الموعد المحدد لسريان العطاءات» -/] }
+    edges := [] }
 
 /-- **reg-47.2** · Reg Art. 47 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -7910,7 +7910,7 @@ def n_reg_47_1 : Norm :=
 
     Note: A present-tense command (توصي). 'Best' is fixed by reg-47.3 (by default) and reg-47.7 (local-value tenders). -/
 def n_reg_47_2 : Norm :=
-  { id := "reg-47.2", art := 97, kind := .duty, actor := .committee,
+  { id := "reg-47.2", ix := 475, art := 97, kind := .duty, actor := .committee,
     statement := "The Committee must recommend awarding the tender to the best bid.",
     span := ⟨338, 14, 7⟩,
     conditions := [], logic := .all,
@@ -7927,14 +7927,14 @@ def n_reg_47_2 : Norm :=
 
     Note: 'As the default rule' (بحسب الأصل) signals the exceptions in ¶2 (reg-47.4) and ¶5 (reg-47.7). Unifying the bases of comparison is the manner of the comparison, not a condition of the bid, so it is kept in the quote and statement but not as a condition. The total price is the one Reg Art. 49 fixes (form total, lower total on arithmetic error, words over figures). -/
 def n_reg_47_3 : Norm :=
-  { id := "reg-47.3", art := 97, kind := .definition, actor := .instrument,
+  { id := "reg-47.3", ix := 476, art := 97, kind := .definition, actor := .instrument,
     statement := "As the default rule, the best bid is the one with the lowest total price, provided it meets all the conditions and conforms to the required technical specifications, the comparison being made after the bases of comparison between the bids have been unified in every technical and financial respect.",
     span := ⟨338, 21, 31⟩,
     conditions := [⟨338, 31, 5⟩ /- «إذا كان مستوفياً لجميع الشروط» -/, ⟨338, 36, 4⟩ /- «ومطابقاً للمواصفات الفنية المطلوبة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 475, span := ⟨338, 21, 2⟩ } /- «وتكون الأفضلية،» -/, { kind := .refers, target := .norm 484, span := ⟨338, 28, 3⟩ } /- «أقل سعر إجمالي،» -/] }
+    edges := [] }
 
 /-- **reg-47.4** · Reg Art. 47 ¶2 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -7944,14 +7944,14 @@ def n_reg_47_3 : Norm :=
 
     Note: Two cases, either enough (في الحالتين التاليتين). Case ¶2.2 has two limbs that must both hold (quality levels differ, and the price gap is small against the quality gap); it is kept as one condition. مباشرة follows and qualifies الأعلى في السعر: 'the bid immediately higher in price', the next one up (as in الوظيفة الأدنى مباشرة, Law Art. 32). The other reading, 'directly' qualifying the recommendation (award to any higher bid without first exhausting the lower ones), would need توصي مباشرة; second reading preferred the first and the statement follows it. Whether, if the next-higher bid also falls under ¶2.1, the Committee may go further up is not said. 'Small' has no figure. The exception edge is functional: no استثناء word. -/
 def n_reg_47_4 : Norm :=
-  { id := "reg-47.4", art := 97, kind := .power, actor := .committee,
+  { id := "reg-47.4", ix := 477, art := 97, kind := .power, actor := .committee,
     statement := "By unanimity of the members present and by a reasoned recommendation, the Committee may recommend awarding the tender to the bid immediately higher in price (the next one up from the lowest bid or bids), where the lowest bids are unrealistically low and give no reassurance, or where the bids' quality levels differ and the price difference is small relative to the quality difference.",
     span := ⟨339, 0, 19⟩,
     conditions := [⟨340, 0, 12⟩ /- «إذا كانت أسعار أقل العطاءات منخفضة بصورة غير واقعية ولا تدعو للاطمئنان.» -/, ⟨341, 0, 20⟩ /- «إذا كانت مستويات الجودة المقدمة من العطاءات متباينة، وكان الفرق بين السعر الأقل والسعر الأعلى ضئيلاً بالقياس إلى فارق الجودة.» -/], logic := .any,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := true, span := ⟨339, 16, 3⟩ } /- «بموجب توصية مسببة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 476, span := ⟨339, 6, 10⟩ } /- «أن توصي بإرساء المناقصة على العطاء الأعلى في السعر مباشرة،» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨339, 2, 4⟩ } /- «بإجماع آراء أعضائها الحاضرين،» -/] }
 
 /-- **reg-47.5** · Reg Art. 47 ¶3 · power · claude, first pass; fix cycle 1 after second reading
@@ -7962,7 +7962,7 @@ def n_reg_47_4 : Norm :=
 
     Note: The Arabic says the Committee may award (الترسية), where ¶1 and ¶2 say it recommends award (توصي بإرساء) and Reg Art. 46 speaks of approval of its award recommendation. No ceiling on the excess over the estimate is set. ¶4 (reg-47.6) applies 'in all cases', so the financial allocation must still be confirmed. -/
 def n_reg_47_5 : Norm :=
-  { id := "reg-47.5", art := 97, kind := .power, actor := .committee,
+  { id := "reg-47.5", ix := 478, art := 97, kind := .power, actor := .committee,
     statement := "Where the value of the best bid is higher than the estimated value, the Committee may award the tender to that bidder.",
     span := ⟨342, 12, 5⟩,
     conditions := [⟨342, 0, 12⟩ /- «وفي الحالات التي تكون فيها قيمة العطاء الأفضل أعلى من القيمة التقديرية،» -/], logic := .all,
@@ -7979,7 +7979,7 @@ def n_reg_47_5 : Norm :=
 
     Note: 'Before recommending' is the time of the duty, not a condition. The text does not say from whom the Committee confirms the allocation (the Government Body's finance function) or what follows if it is not available. -/
 def n_reg_47_6 : Norm :=
-  { id := "reg-47.6", art := 97, kind := .duty, actor := .committee,
+  { id := "reg-47.6", ix := 479, art := 97, kind := .duty, actor := .committee,
     statement := "In every case, before recommending award of the tender, the Committee must make sure that the necessary financial allocations are available.",
     span := ⟨343, 0, 18⟩,
     conditions := [], logic := .all,
@@ -7996,14 +7996,14 @@ def n_reg_47_6 : Norm :=
 
     Note: 'The foregoing' (مما تقدم) is all of ¶1 to ¶4; the rule it displaces is the lowest-total-price default (reg-47.3), so the edge targets that norm. Whether the higher-price power of ¶2 (reg-47.4) and the over-estimate power of ¶3 (reg-47.5) still apply to local-value tenders is not said. The text does not say how the local-value percentage enters the 'financial result' (the formula). The Arabic has a typo: لجميع لشروط for لجميع الشروط. -/
 def n_reg_47_7 : Norm :=
-  { id := "reg-47.7", art := 97, kind := .definition, actor := .instrument,
+  { id := "reg-47.7", ix := 480, art := 97, kind := .definition, actor := .instrument,
     statement := "By exception, in tenders where local value applies, award is to the best bid, and the best bid is the one with the lowest financial result after applying the local-value percentage offered by the bidders, provided it meets all the conditions and conforms to the required technical specifications, after the bases of comparison have been unified in every technical and financial respect.",
     span := ⟨344, 3, 49⟩,
     conditions := [⟨344, 5, 7⟩ /- «في المناقصات التي تُطبق فيها القيمة المحلية،» -/, ⟨344, 31, 5⟩ /- «إذا كان مستوفياً لجميع لشروط» -/, ⟨344, 36, 4⟩ /- «ومطابقاً للمواصفات الفنية المطلوبة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 476, span := ⟨344, 0, 3⟩ } /- «واستثناءً مما تقدم،» -/, { kind := .refers, target := .norm 481, span := ⟨344, 5, 7⟩ } /- «في المناقصات التي تُطبق فيها القيمة المحلية،» -/] }
+    edges := [] }
 
 /-- **reg-47.8** · Reg Art. 47 ¶5 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -8013,7 +8013,7 @@ def n_reg_47_7 : Norm :=
 
     Note: الإدارة here is the Ministry's procurement department (defined term), not the Competent Department. The English 'specifies the bids' mistranslates المناقصات (the tenders). -/
 def n_reg_47_8 : Norm :=
-  { id := "reg-47.8", art := 97, kind := .duty, actor := .department,
+  { id := "reg-47.8", ix := 481, art := 97, kind := .duty, actor := .department,
     statement := "The Department, after the Minister's approval, must specify the tenders to which local value applies and the controls needed for it.",
     span := ⟨344, 52, 11⟩,
     conditions := [], logic := .all,
@@ -8030,7 +8030,7 @@ def n_reg_47_8 : Norm :=
 
     Note: The specifications and delivery dates are those of the tender, not provisions, so the edge targets 'words'. The text does not say the equal bids must be the lowest, nor how quantities are shared; nor does it give any other tie-break. -/
 def n_reg_48_1 : Norm :=
-  { id := "reg-48.1", art := 98, kind := .power, actor := .committee,
+  { id := "reg-48.1", ix := 482, art := 98, kind := .power, actor := .committee,
     statement := "In tenders for the purchase of items, where two or more bids are equal in price, the Committee may divide the required quantities among those bids, without prejudice to the specifications and the dates fixed for delivering the items.",
     span := ⟨345, 8, 19⟩,
     conditions := [⟨345, 10, 7⟩ /- «إذا تساوت الأسعار بين عطاءين أو أكثر» -/, ⟨345, 17, 4⟩ /- «في مناقصات شراء الأصناف،» -/], logic := .all,
@@ -8047,7 +8047,7 @@ def n_reg_48_1 : Norm :=
 
     Note: Impersonal (يجوز تجزئة); the Committee, which recommends award and holds the power in ¶1, is taken as actor. 'Purchase and hire … and provision' (واو) read as any of these tender types. 'In all cases' (وفي جميع الأحوال) makes the power independent of a price tie, which leaves ¶1 with little work. The doubled override (مع مراعاة عدم الإخلال) states one limit, recorded as two edges to 'words' so both markers are accounted for. 'According to the lowest prices' is read as per item or lot. -/
 def n_reg_48_2 : Norm :=
-  { id := "reg-48.2", art := 98, kind := .power, actor := .committee,
+  { id := "reg-48.2", ix := 483, art := 98, kind := .power, actor := .committee,
     statement := "In every case, a tender for the purchase or hire of items or the provision of services may be divided and awarded to more than one bidder according to the lowest prices, provided the specifications and the coherence of the tender's components are not prejudiced.",
     span := ⟨346, 3, 16⟩,
     conditions := [], logic := .all,
@@ -8064,7 +8064,7 @@ def n_reg_48_2 : Norm :=
 
     Note: Read with ¶2 (reg-49.3), which makes the lower of the form total and the correct total count after an arithmetic audit: ¶1 disregards the bidder's calculation errors, ¶2 corrects them. The two are hard to reconcile; ¶2 is read as an exception to ¶1. -/
 def n_reg_49_1 : Norm :=
-  { id := "reg-49.1", art := 99, kind := .definition, actor := .instrument,
+  { id := "reg-49.1", ix := 484, art := 99, kind := .definition, actor := .instrument,
     statement := "The total price stated in the bid form is the one that counts; other figures, and any error the bidder makes in calculating its bid's total price, are disregarded.",
     span := ⟨347, 0, 23⟩,
     conditions := [], logic := .all,
@@ -8081,14 +8081,14 @@ def n_reg_49_1 : Norm :=
 
     Note: Passive (لا يسمح له), with no lexical modal; read as a prohibition on the bidder. -/
 def n_reg_49_2 : Norm :=
-  { id := "reg-49.2", art := 99, kind := .prohibition, actor := .bidder,
+  { id := "reg-49.2", ix := 485, art := 99, kind := .prohibition, actor := .bidder,
     statement := "After submitting its bid, the bidder is not allowed to make any change to the total price.",
     span := ⟨347, 23, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 484, span := ⟨347, 30, 2⟩ } /- «هذا السعر» -/] }
+    edges := [] }
 
 /-- **reg-49.3** · Reg Art. 49 ¶2 · definition · claude, first pass
 
@@ -8098,14 +8098,14 @@ def n_reg_49_2 : Norm :=
 
     Note: The exception edge is functional: no استثناء word. The lower total counts whichever way the error runs, so a bidder cannot gain from its own arithmetic error. -/
 def n_reg_49_3 : Norm :=
-  { id := "reg-49.3", art := 99, kind := .definition, actor := .instrument,
+  { id := "reg-49.3", ix := 486, art := 99, kind := .definition, actor := .instrument,
     statement := "If, after examination of the bid and an arithmetic check of the price items, the total price in the bid form does not match the correct total price, the lower of the two totals counts.",
     span := ⟨348, 20, 8⟩,
     conditions := [⟨348, 0, 20⟩ /- «وإذا تبين بعد فحص العطاء والتدقيق الحسابي لمفردات السعر، عدم تطابق السعر الإجمالي الوارد بنموذج العطاء، مع السعر الإجمالي الصحيح،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 484, span := ⟨348, 20, 8⟩ } /- «يكون الاعتداد في هذه الحالة بالسعر الإجمالي الأقل.» -/] }
+    edges := [] }
 
 /-- **reg-49.4** · Reg Art. 49 ¶2 · penalty · claude, first pass
 
@@ -8115,7 +8115,7 @@ def n_reg_49_3 : Norm :=
 
     Note: The base of the 5% is the form total, not the correct total. The text does not say whether the error is measured in absolute terms (over- or under-statement). -/
 def n_reg_49_4 : Norm :=
-  { id := "reg-49.4", art := 99, kind := .penalty, actor := .bidder,
+  { id := "reg-49.4", ix := 487, art := 99, kind := .penalty, actor := .bidder,
     statement := "If the arithmetic error exceeds 5% of the total price stated in the bid form, the bid must be excluded, unless the Committee accepts it under reg-49.5.",
     span := ⟨348, 43, 3⟩,
     conditions := [⟨348, 28, 15⟩ /- «فإذا تجاوز الخطأ الحسابي (5%) خمسة في المائة من قيمة السعر الإجمالي الوارد بنموذج العطاء،» -/], logic := .all,
@@ -8132,14 +8132,14 @@ def n_reg_49_4 : Norm :=
 
     Note: 'Unless' here is إلا إذا, not ما لم; recorded as an exception to the exclusion. The text does not say at which price the bid is accepted (presumably the lower total of reg-49.3) or what the bidder consents to. Its members present (أعضائها الحاضرين), not all members. -/
 def n_reg_49_5 : Norm :=
-  { id := "reg-49.5", art := 99, kind := .power, actor := .committee,
+  { id := "reg-49.5", ix := 488, art := 99, kind := .power, actor := .committee,
     statement := "The Committee may, by unanimity of the members present and with the bidder's consent, accept a bid whose arithmetic error exceeds 5%.",
     span := ⟨348, 46, 9⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .consent, by_ := .bidder, reasoned := false, span := ⟨348, 55, 7⟩ } /- «على أن يكون ذلك بموافقة مقدم العطاء.» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 487, span := ⟨348, 46, 4⟩ } /- «إلا إذا رأت اللجنة» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨348, 50, 4⟩ } /- «بإجماع آراء أعضائها الحاضرين» -/] }
 
 /-- **reg-49.6** · Reg Art. 49 ¶3 · definition · claude, first pass
@@ -8150,7 +8150,7 @@ def n_reg_49_5 : Norm :=
 
     Note: The text does not say how ¶3 relates to ¶2 (reg-49.3): if the total in words is the higher, ¶3 picks words, while ¶2's lower-total rule is about the form total against the correct total. Read as ¶3 fixing which form total counts before ¶2's comparison. -/
 def n_reg_49_6 : Norm :=
-  { id := "reg-49.6", art := 99, kind := .definition, actor := .instrument,
+  { id := "reg-49.6", ix := 489, art := 99, kind := .definition, actor := .instrument,
     statement := "Where the total price written in words differs from the total price written in figures, the total in words prevails.",
     span := ⟨349, 0, 6⟩,
     conditions := [⟨349, 6, 9⟩ /- «عند حدوث اختلاف بينه وبين السعر الإجمالي المكتوب بالأرقام.» -/], logic := .all,
@@ -8167,7 +8167,7 @@ def n_reg_49_6 : Norm :=
 
     Note: A deeming rule (اعتُبر): the text fixes the legal meaning of the silence, with no one deciding, so a definition with actor instrument. The bid stands for the other items; the article does not say whether a partial bid can still be compared with complete bids, nor whether this applies where the conditions forbid bids on part of the items. -/
 def n_reg_50_1 : Norm :=
-  { id := "reg-50.1", art := 100, kind := .definition, actor := .instrument,
+  { id := "reg-50.1", ix := 490, art := 100, kind := .definition, actor := .instrument,
     statement := "In tenders for the purchase of items, a bidder who leaves the price of an item in the bills of quantities blank is deemed to have declined to bid for that item.",
     span := ⟨350, 17, 11⟩,
     conditions := [⟨350, 4, 4⟩ /- «في مناقصات شراء الأصناف» -/, ⟨350, 0, 4⟩ /- «إذا سكت مقدم العطاء» -/, ⟨350, 8, 9⟩ /- «عن تحديد سعر صنف من الأصناف الواردة بجداول الكميات،» -/], logic := .all,
@@ -8184,7 +8184,7 @@ def n_reg_50_1 : Norm :=
 
     Note: فللجنة: a discretion, not a duty to exclude, unlike items tenders (¶1), where the silence is deemed a refusal of that item only. Here the whole bid is at stake. The 'included' carve-out is encoded as reg-50.3, which is an exception to this norm. -/
 def n_reg_50_2 : Norm :=
-  { id := "reg-50.2", art := 100, kind := .power, actor := .committee,
+  { id := "reg-50.2", ix := 491, art := 100, kind := .power, actor := .committee,
     statement := "In works contracts, if a bidder leaves the price of an item of the works blank, the Committee may exclude the bid, unless the item is marked 'included'.",
     span := ⟨351, 15, 3⟩,
     conditions := [⟨351, 4, 3⟩ /- «في مقاولات الأعمال» -/, ⟨351, 0, 4⟩ /- «وإذا سكت مقدم العطاء» -/, ⟨351, 7, 8⟩ /- «عن تحديد سعر لأحد البنود في أعمال المقاولة،» -/], logic := .all,
@@ -8201,14 +8201,14 @@ def n_reg_50_2 : Norm :=
 
     Note: إلا إذا is not a listed override phrase; the exception edge records that an item marked 'included' takes the bid out of reg-50.2's exclusion power. The text does not say what follows if the bidder does not give the breakdown, nor whether 'included' means the price is folded into another item. -/
 def n_reg_50_3 : Norm :=
-  { id := "reg-50.3", art := 100, kind := .power, actor := .committee,
+  { id := "reg-50.3", ix := 492, art := 100, kind := .power, actor := .committee,
     statement := "In works contracts, where a bidder leaves the price of an item of the works blank but the item has the word 'included' written against it, the Committee may, instead of excluding the bid, ask for the breakdown of that item's unit price.",
     span := ⟨351, 28, 9⟩,
     conditions := [⟨351, 4, 3⟩ /- «في مقاولات الأعمال» -/, ⟨351, 0, 4⟩ /- «وإذا سكت مقدم العطاء» -/, ⟨351, 7, 8⟩ /- «عن تحديد سعر لأحد البنود في أعمال المقاولة،» -/, ⟨351, 18, 10⟩ /- «إلا إذا كان هذا البند قد كتب أمامه كلمة «متضمناً»،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 491, span := ⟨351, 18, 10⟩ } /- «إلا إذا كان هذا البند قد كتب أمامه كلمة «متضمناً»،» -/] }
+    edges := [] }
 
 /-- **reg-50.4** · Reg Art. 50 ¶3 · prohibition · claude, first pass; fix cycle 1 after second reading
 
@@ -8218,14 +8218,14 @@ def n_reg_50_3 : Norm :=
 
     Note: Impersonal (لا يجوز تعديل). It binds whoever could change the total: chiefly the Committee when it evaluates the bid or receives the unit-price breakdown (reg-50.3), and equally the bidder giving that breakdown. The Committee is taken as actor. Only increases are barred; a decrease is not addressed here (cf. Reg Art. 49 ¶2, which takes the lower total on an arithmetic mismatch). Overlaps Reg Art. 49 ¶1 (no change to the total price after submission). 'In all cases' spans ¶1 and ¶2, so the refers edges point at reg-50.1, reg-50.2 and reg-50.3 (fix cycle 1). -/
 def n_reg_50_4 : Norm :=
-  { id := "reg-50.4", art := 100, kind := .prohibition, actor := .committee,
+  { id := "reg-50.4", ix := 493, art := 100, kind := .prohibition, actor := .committee,
     statement := "In all cases (items and works tenders alike), the total price may not be increased above the total stated in the bid form.",
     span := ⟨352, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 490, span := ⟨352, 0, 3⟩ } /- «وفي جميع الأحوال،» -/, { kind := .refers, target := .norm 491, span := ⟨352, 0, 3⟩ } /- «وفي جميع الأحوال،» -/, { kind := .refers, target := .norm 492, span := ⟨352, 0, 3⟩ } /- «وفي جميع الأحوال،» -/] }
+    edges := [] }
 
 /-- **reg-51.1** · Reg Art. 51 ¶1 · duty · claude, first pass
 
@@ -8235,7 +8235,7 @@ def n_reg_50_4 : Norm :=
 
     Note: No period for the refund is set. The duty runs whatever the ground of cancellation, since reg-51.3 (no refund for non-conforming bids or high prices) can only arise after bids are opened. -/
 def n_reg_51_1 : Norm :=
-  { id := "reg-51.1", art := 101, kind := .duty, actor := .competentDept,
+  { id := "reg-51.1", ix := 494, art := 101, kind := .duty, actor := .competentDept,
     statement := "If the tender is cancelled before the date set for opening bids, the Competent Department must refund the price of the tender documents and their attachments to everyone who bought them.",
     span := ⟨353, 9, 10⟩,
     conditions := [⟨353, 0, 9⟩ /- «إذا تم إلغاء المناقصة قبل الموعد المحدد لفض العطاءات،» -/], logic := .all,
@@ -8252,14 +8252,14 @@ def n_reg_51_1 : Norm :=
 
     Note: The Arabic is a prohibition with a carve-out (no refund except to bidders); it does not expressly command a refund to bidders. The English ('such price shall be refunded only to those who applied') reads as a duty to refund bidders. Following the Arabic, encoded as a prohibition on refunding non-bidders; whether bidders are entitled to a refund is left open. Actor taken from the preceding sentence (the Competent Department refunds). -/
 def n_reg_51_2 : Norm :=
-  { id := "reg-51.2", art := 101, kind := .prohibition, actor := .competentDept,
+  { id := "reg-51.2", ix := 495, art := 101, kind := .prohibition, actor := .competentDept,
     statement := "If the tender is cancelled after the date set for opening bids, the price of the documents may be refunded only to those who submitted a bid.",
     span := ⟨353, 26, 7⟩,
     conditions := [⟨353, 19, 7⟩ /- «أما إذا كان الإلغاء بعد الموعد المذكور،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 494, span := ⟨353, 23, 3⟩ } /- «بعد الموعد المذكور،» -/] }
+    edges := [] }
 
 /-- **reg-51.3** · Reg Art. 51 ¶2 · prohibition · claude, first pass
 
@@ -8269,14 +8269,14 @@ def n_reg_51_2 : Norm :=
 
     Note: Functional exception (no استثناء word): both grounds presuppose opened bids, so this narrows reg-51.2's carve-out for bidders. 'High prices' is not qualified (e.g. above the estimated value); the grounds of cancellation themselves are in the Law, not cited here. -/
 def n_reg_51_3 : Norm :=
-  { id := "reg-51.3", art := 101, kind := .prohibition, actor := .competentDept,
+  { id := "reg-51.3", ix := 496, art := 101, kind := .prohibition, actor := .competentDept,
     statement := "The price of the documents may not be refunded, even to bidders, if the tender is cancelled because the bids do not conform to the specifications or conditions, or because prices are high.",
     span := ⟨354, 0, 6⟩,
     conditions := [⟨354, 6, 11⟩ /- «في حالة إلغاء المناقصة بسبب عدم مطابقة العطاءات للمواصفات أو الشروط» -/, ⟨354, 17, 3⟩ /- «أو لارتفاع الأسعار.» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 495, span := ⟨354, 0, 14⟩ } /- «كما لا يجوز رد ثمن المستندات في حالة إلغاء المناقصة بسبب عدم مطابقة العطاءات» -/] }
+    edges := [] }
 
 /-- **reg-52.1** · Reg Art. 52 ¶1 · permission · claude, first pass; fix cycle 1 after second reading
 
@@ -8286,14 +8286,14 @@ def n_reg_51_3 : Norm :=
 
     Note: Implements Law Art. 12 ¶3 (grievance to the Head, under controls the Regulation sets). The Law gives the grievance to صاحب الشأن against 'the decisions referred to', which also covers Law Art. 12 ¶2 (cancelling and re-tendering, or awarding to the next bidder); this article provides only for the sanctions, and only for the withdrawing bidder. The sanctions are law-12.2 to law-12.4 (forfeiture of either bond, suspension of dealings), imposed under law-12.1; this article supplies the controls that law-12.7 leaves to the Regulation. -/
 def n_reg_52_1 : Norm :=
-  { id := "reg-52.1", art := 102, kind := .permission, actor := .bidder,
+  { id := "reg-52.1", ix := 497, art := 102, kind := .permission, actor := .bidder,
     statement := "A withdrawing bidder on whom any of the sanctions in Law Art. 12 has been imposed may file a grievance against that decision with the Head within seven working days of being notified of it.",
     span := ⟨355, 0, 23⟩,
     conditions := [⟨355, 1, 15⟩ /- «العطاء المنسحب الذي وقع عليه أي من الجزاءات المنصوص عليها في المادة (12) من القانون،» -/], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .within, from_ := "the date the bidder is notified of the sanction decision", span := ⟨355, 23, 8⟩ } /- «خلال سبعة أيام عمل من تاريخ إبلاغه به.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 74, span := ⟨355, 8, 8⟩ } /- «الجزاءات المنصوص عليها في المادة (12) من القانون،» -/, { kind := .refers, target := .norm 75, span := ⟨355, 8, 8⟩ } /- «الجزاءات المنصوص عليها في المادة (12) من القانون،» -/, { kind := .refers, target := .norm 76, span := ⟨355, 8, 8⟩ } /- «الجزاءات المنصوص عليها في المادة (12) من القانون،» -/] }
+    edges := [] }
 
 /-- **reg-52.2** · Reg Art. 52 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -8301,14 +8301,14 @@ def n_reg_52_1 : Norm :=
 
     The Head must decide the grievance within seven working days of its submission. -/
 def n_reg_52_2 : Norm :=
-  { id := "reg-52.2", art := 102, kind := .duty, actor := .head,
+  { id := "reg-52.2", ix := 498, art := 102, kind := .duty, actor := .head,
     statement := "The Head must decide the grievance within seven working days of its submission.",
     span := ⟨355, 31, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .within, from_ := "the date the grievance is submitted", span := ⟨355, 36, 7⟩ } /- «خلال سبعة أيام عمل من تاريخ تقديمه،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 497, span := ⟨355, 35, 1⟩ } /- «التظلم» -/] }
+    edges := [] }
 
 /-- **reg-52.3** · Reg Art. 52 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -8318,14 +8318,14 @@ def n_reg_52_2 : Norm :=
 
     Note: 'At the address stated in the bid, by any means that proves knowledge' (على عنوانه الثابت في العطاء بأي وسيلة تفيد العلم) is the manner of notification, not a condition; it is in the statement. No period for the notification is set. -/
 def n_reg_52_3 : Norm :=
-  { id := "reg-52.3", art := 102, kind := .duty, actor := .competentDept,
+  { id := "reg-52.3", ix := 499, art := 102, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must notify the grievant of the decision on the grievance, at the address stated in the bid, by any means that proves receipt.",
     span := ⟨355, 43, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 498, span := ⟨355, 48, 4⟩ } /- «بقرار البت في التظلم،» -/] }
+    edges := [] }
 
 /-- **reg-52.4** · Reg Art. 52 ¶1 · definition · claude, first pass; fix cycle 1 after second reading
 
@@ -8335,14 +8335,14 @@ def n_reg_52_3 : Norm :=
 
     Note: The figure is not repeated; 'this period' is read as the Head's seven working days in reg-52.2, the nearest period, which comes from submission. 'No reply' (عدم الرد) is ambiguous: no decision by the Head, or no notification by the Competent Department, for which no period is set (reg-52.3). -/
 def n_reg_52_4 : Norm :=
-  { id := "reg-52.4", art := 102, kind := .definition, actor := .instrument,
+  { id := "reg-52.4", ix := 500, art := 102, kind := .definition, actor := .instrument,
     statement := "No reply within the seven working days is deemed an implicit rejection of the grievance.",
     span := ⟨355, 61, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .within, from_ := "the date the grievance is submitted", span := ⟨355, 64, 3⟩ } /- «خلال هذه المدة» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 498, span := ⟨355, 64, 3⟩ } /- «خلال هذه المدة» -/] }
+    edges := [] }
 
 /-- **reg-52.5** · Reg Art. 52 ¶1 · definition · claude, first pass; fix cycle 1 after second reading
 
@@ -8352,14 +8352,14 @@ def n_reg_52_4 : Norm :=
 
     Note: Final administratively; the text does not say whether an implicit rejection (reg-52.4) is equally final, nor what finality means for recourse to the courts. -/
 def n_reg_52_5 : Norm :=
-  { id := "reg-52.5", art := 102, kind := .definition, actor := .instrument,
+  { id := "reg-52.5", ix := 501, art := 102, kind := .definition, actor := .instrument,
     statement := "The Head's decision on the grievance is final.",
     span := ⟨355, 71, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 498, span := ⟨355, 72, 5⟩ } /- «قرار الرئيس بالبت في التظلم» -/] }
+    edges := [] }
 
 /-- **reg-53.1** · Reg Art. 53 ¶1 · power · claude, first pass
 
@@ -8369,7 +8369,7 @@ def n_reg_52_5 : Norm :=
 
     Note: The Department's opinion is sought (استطلاع رأي), not its approval; it does not bind the Government Body. -/
 def n_reg_53_1 : Norm :=
-  { id := "reg-53.1", art := 103, kind := .power, actor := .govBody,
+  { id := "reg-53.1", ix := 502, art := 103, kind := .power, actor := .govBody,
     statement := "Where items, works or services are purchased repeatedly, or their quantity or volume cannot be fixed in advance, the Government Body may, after seeking the Department's opinion, contract for them through framework contracts.",
     span := ⟨356, 27, 13⟩,
     conditions := [⟨356, 0, 10⟩ /- «في حالات الشراء المتكرر للأصناف أو مقاولات الأعمال أو الخدمات،» -/, ⟨356, 10, 17⟩ /- «أو في حالة عدم إمكانية تحديد كمية أو حجم الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة مسبقاً،» -/], logic := .any,
@@ -8386,14 +8386,14 @@ def n_reg_53_1 : Norm :=
 
     Note: Present-tense command (تُبرم), passive; the Government Body, which contracts under ¶1, is taken as actor. The text does not say whether a practice or direct agreement still needs its own grounds under the Law (Law Art. 2) or is available for framework contracts as such. Auctions, limited tenders and two-stage tenders are not listed. -/
 def n_reg_53_2 : Norm :=
-  { id := "reg-53.2", art := 103, kind := .duty, actor := .govBody,
+  { id := "reg-53.2", ix := 503, art := 103, kind := .duty, actor := .govBody,
     statement := "Framework contracts must be concluded through a tender, a practice or a direct agreement, under the controls the Department sets.",
     span := ⟨357, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 505, span := ⟨357, 24, 6⟩ } /- «وذلك وفقاً للضوابط التي تحددها الإدارة.» -/] }
+    edges := [] }
 
 /-- **reg-53.3** · Reg Art. 53 ¶2 · duty · claude, first pass
 
@@ -8403,14 +8403,14 @@ def n_reg_53_2 : Norm :=
 
     Note: The price period is set by the contract, not by the text: no figure, no unit, no start. Cf. Reg Art. 30, which exempts framework contracts from the fixed total price requirement. -/
 def n_reg_53_3 : Norm :=
-  { id := "reg-53.3", art := 103, kind := .duty, actor := .govBody,
+  { id := "reg-53.3", ix := 504, art := 103, kind := .duty, actor := .govBody,
     statement := "A framework contract must fix the prices of the items, works or services for a specified period of time, under the controls the Department sets.",
     span := ⟨357, 11, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨357, 20, 4⟩ } /- «خلال مدة زمنية معينة،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 505, span := ⟨357, 24, 6⟩ } /- «وذلك وفقاً للضوابط التي تحددها الإدارة.» -/] }
+    edges := [] }
 
 /-- **reg-53.4** · Reg Art. 53 ¶2 · duty · claude, first pass
 
@@ -8420,7 +8420,7 @@ def n_reg_53_3 : Norm :=
 
     Note: Implied by the reference 'in accordance with the controls specified by the Department' (relative clause, present tense), read as a duty as in reg-81.11. No Minister's approval is required here, unlike the Department's controls in Reg Arts. 55 ¶5 and 81 ¶6. -/
 def n_reg_53_4 : Norm :=
-  { id := "reg-53.4", art := 103, kind := .duty, actor := .department,
+  { id := "reg-53.4", ix := 505, art := 103, kind := .duty, actor := .department,
     statement := "The Department sets the controls for concluding framework contracts and fixing their prices.",
     span := ⟨357, 26, 4⟩,
     conditions := [], logic := .all,
@@ -8437,14 +8437,14 @@ def n_reg_53_4 : Norm :=
 
     Note: The listed items are required contents, all of them (logic all), recorded as conditions per the convention for list items. The grammatical subject is the contract; the Government Body, which concludes it (Reg Art. 53), is taken as actor. 'Minimum and maximum, as the case may be' (¶1.4) leaves open when a minimum or maximum may be omitted, yet ¶3 computes the bonds from the maximum. -/
 def n_reg_54_1 : Norm :=
-  { id := "reg-54.1", art := 104, kind := .duty, actor := .govBody,
+  { id := "reg-54.1", ix := 506, art := 104, kind := .duty, actor := .govBody,
     statement := "A framework contract must state: the parties; the term; the prices during the term; the items, works or services required, with their minimum and maximum as the case may be; the implementation mechanisms; and how the performance bond is paid and returned.",
     span := ⟨358, 0, 7⟩,
     conditions := [⟨359, 0, 2⟩ /- «أطراف العقد.» -/, ⟨360, 0, 2⟩ /- «مدة العقد.» -/, ⟨361, 0, 4⟩ /- «الأسعار خلال مدة العقد.» -/, ⟨362, 0, 12⟩ /- «الأصناف أو الأعمال أو الخدمات المطلوبة، والحد الأدنى والأقصى منها، بحسب الأحوال.» -/, ⟨363, 0, 2⟩ /- «آليات التنفيذ.» -/, ⟨364, 0, 6⟩ /- «طريقة أداء ورد قيمة التأمين النهائي،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 507, span := ⟨364, 6, 4⟩ } /- «وفقاً لما تحدده الإدارة.» -/] }
+    edges := [] }
 
 /-- **reg-54.2** · Reg Art. 54 ¶1.6 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -8454,7 +8454,7 @@ def n_reg_54_1 : Norm :=
 
     Note: Implied by the reference (relative clause, present tense), read as a duty as in reg-81.11. It displaces, for framework contracts, the general manner of lodging and returning the performance bond (Reg Arts. 21 to 23) only as far as the Department so specifies; the text does not say so expressly. -/
 def n_reg_54_2 : Norm :=
-  { id := "reg-54.2", art := 104, kind := .duty, actor := .department,
+  { id := "reg-54.2", ix := 507, art := 104, kind := .duty, actor := .department,
     statement := "The Department specifies the method of paying and returning the performance bond under a framework contract.",
     span := ⟨364, 6, 4⟩,
     conditions := [], logic := .all,
@@ -8471,7 +8471,7 @@ def n_reg_54_2 : Norm :=
 
     Note: دون الإخلال is the same override as مع عدم الإخلال. Its target is the Regulation generally and the terms of the framework contract, so 'words'. Tension: contracting outside the framework contract while leaving its terms unaffected; if the contract guarantees a minimum quantity (¶1.4) or exclusivity, buying outside may breach it. 'Better value' (قيمة أفضل) is not defined (price only, or value for money). 'Outside the scope' (خارج نطاق) could also be read as items the framework contract does not cover, but the condition 'for the same contracted item' shows the same items bought elsewhere. -/
 def n_reg_54_3 : Norm :=
-  { id := "reg-54.3", art := 104, kind := .power, actor := .govBody,
+  { id := "reg-54.3", ix := 508, art := 104, kind := .power, actor := .govBody,
     statement := "In all cases, and without prejudice to the Regulation's provisions and procedures and the framework contract's terms, Government Bodies may, with the Committee's approval, contract for items, works or services outside the framework contract if they can obtain better value for the same contracted item, service or works.",
     span := ⟨365, 15, 18⟩,
     conditions := [⟨365, 33, 16⟩ /- «إذا تمكنت من الحصول على قيمة أفضل لذات الصنف أو الخدمة أو مقاولات الأعمال المتعاقد عليها.» -/], logic := .all,
@@ -8488,7 +8488,7 @@ def n_reg_54_3 : Norm :=
 
     Note: 'Computed on the basis of the prices … during the period specified in it' (تحسب على أساس أسعار … خلال المدة المُحددة فيه) is the method, kept in the statement, not a condition. The text does not say which quantities the prices are multiplied by (minimum, maximum or expected). -/
 def n_reg_54_4 : Norm :=
-  { id := "reg-54.4", art := 104, kind := .duty, actor := .requestingDept,
+  { id := "reg-54.4", ix := 509, art := 104, kind := .duty, actor := .requestingDept,
     statement := "The Requesting Department, in coordination with the Competent Department, must fix an estimated value for the framework contract, computed from the prices of the contracted items, works or services over the period the contract specifies.",
     span := ⟨366, 0, 11⟩,
     conditions := [], logic := .all,
@@ -8505,14 +8505,14 @@ def n_reg_54_4 : Norm :=
 
     Note: The Arabic says خُمس (one fifth), recorded as 20 percent. Read as fixing the base: the bonds are computed from (من) one fifth of the maximum value, so the ordinary rates (up to 5% for the tender bond, reg-18.2; at least 10% for the performance bond, reg-21.1) apply to that base, not to the estimated value or contract value. A reading in which each bond equals one fifth is grammatically possible but unlikely. Functional exceptions (no استثناء word) to the bases in reg-18.2 and reg-21.1. The base (maximum value) differs from the estimated value fixed in reg-54.4. -/
 def n_reg_54_5 : Norm :=
-  { id := "reg-54.5", art := 104, kind := .definition, actor := .instrument,
+  { id := "reg-54.5", ix := 510, art := 104, kind := .definition, actor := .instrument,
     statement := "For a framework contract, the tender bond and the performance bond are computed on one fifth of the value of the maximum quantity of the items, works or services.",
     span := ⟨366, 27, 17⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 20, unit := .percent, bound := .exactly, of_ := "the value of the maximum quantity of the items, works or services under the framework contract (the base on which the bonds are computed)", span := ⟨366, 33, 11⟩ } /- «خُمس قيمة الحد الأقصى من الأصناف أو مقاولات الأعمال أو الخدمات.» -/],
-    edges := [{ kind := .exception, target := .norm 315, span := ⟨366, 28, 3⟩ } /- «حساب التأمين المؤقت» -/, { kind := .exception, target := .norm 325, span := ⟨366, 31, 1⟩ } /- «والنهائي» -/] }
+    edges := [] }
 
 /-- **reg-54.6** · Reg Art. 54 ¶4 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -8522,14 +8522,14 @@ def n_reg_54_5 : Norm :=
 
     Note: Impersonal (يجوز أن تكون الأفضلية); the Committee, which recommends award on the best bid under Reg Art. 47, is taken as actor. The exception is to Art. 47 ¶1's default preference for the lowest total price (reg-47.3), the norm the text displaces although it names Art. 47 as a whole. 'Lowest profit margin or highest discount, depending on the nature of the tender' is the criterion, in the statement. مصدرها ('its source') is read as the manufacturer or supplier that sets the price; the English 'or its source' is equally unclear. -/
 def n_reg_54_6 : Norm :=
-  { id := "reg-54.6", art := 104, kind := .power, actor := .committee,
+  { id := "reg-54.6", ix := 511, art := 104, kind := .power, actor := .committee,
     statement := "As an exception to Reg Art. 47, in framework contracts for the supply of items or services whose price is fixed by the State or by their source, preference in award may go to the bidder offering the lowest profit margin on the fixed amount or the highest discount rate, depending on the nature of the tender.",
     span := ⟨367, 8, 8⟩,
     conditions := [⟨367, 16, 11⟩ /- «المتعلقة بتوريد أصناف أو خدمات مُحدد سعرها من الدولة أو مصدرها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 476, span := ⟨367, 0, 8⟩ } /- «واستثناءً من حكم المادة (47) من هذه اللائحة،» -/] }
+    edges := [] }
 
 /-- **reg-55.1** · Reg Art. 55 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -8539,7 +8539,7 @@ def n_reg_54_6 : Norm :=
 
     Note: Present-tense command (تقوم), so a duty. 'The concerned Government Body' (الجهة الحكومية المعنية) is not identified; it may mean the body leading the collective purchase or each body for its own needs. Law Art. 31 lets government bodies contract among themselves outside the Law's procedures and act for one another with each Head's approval. The subjectTo edge keeps the article key law-31: the text names «حكم المادة (31) من القانون» as a whole. -/
 def n_reg_55_1 : Norm :=
-  { id := "reg-55.1", art := 105, kind := .duty, actor := .govBody,
+  { id := "reg-55.1", ix := 512, art := 105, kind := .duty, actor := .govBody,
     statement := "Subject to Law Art. 31, the concerned Government Body, on the Department's proposal, collects information on the standard and commonly used goods and services of Government Bodies.",
     span := ⟨368, 7, 19⟩,
     conditions := [], logic := .all,
@@ -8556,14 +8556,14 @@ def n_reg_55_1 : Norm :=
 
     Note: Split from reg-55.1: same command (تقوم … بـ), a second act. The subjectTo edge keeps the article key law-31: the text names «حكم المادة (31) من القانون» as a whole. -/
 def n_reg_55_2 : Norm :=
-  { id := "reg-55.2", art := 105, kind := .duty, actor := .govBody,
+  { id := "reg-55.2", ix := 513, art := 105, kind := .duty, actor := .govBody,
     statement := "Subject to Law Art. 31, the concerned Government Body, on the Department's proposal, standardises the specifications of those goods and services.",
     span := ⟨368, 26, 5⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .department, reasoned := false, span := ⟨368, 11, 4⟩ } /- «بناء على اقتراح الإدارة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .article 37, span := ⟨368, 0, 7⟩ } /- «مع مراعاة حكم المادة (31) من القانون،» -/, { kind := .refers, target := .norm 512, span := ⟨368, 28, 3⟩ } /- «تلك السلع والخدمات.» -/] }
+    edges := [{ kind := .subjectTo, target := .article 37, span := ⟨368, 0, 7⟩ } /- «مع مراعاة حكم المادة (31) من القانون،» -/] }
 
 /-- **reg-55.3** · Reg Art. 55 ¶2 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -8573,14 +8573,14 @@ def n_reg_55_2 : Norm :=
 
     Note: 'In each body' requires the Head of every participating body to approve, as in Law Art. 31 ¶2, which this paragraph applies; the refers edge is functional (the text cites Art. 31 only in ¶1). 'From one or more sources' and 'to obtain the best prices' are the manner and purpose, in the statement. Collective purchase is limited to items and services; works are not mentioned, though ¶1 and Art. 53 cover works elsewhere. -/
 def n_reg_55_3 : Norm :=
-  { id := "reg-55.3", art := 105, kind := .power, actor := .govBody,
+  { id := "reg-55.3", ix := 514, art := 105, kind := .power, actor := .govBody,
     statement := "With the approval of the Head of each body concerned and on the Department's proposal, one Government Body may act for other Government Bodies in concluding a collective purchase contract for the supply of items or services from one or more sources, to obtain the best prices.",
     span := ⟨369, 0, 24⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .proposal, by_ := .department, reasoned := false, span := ⟨369, 15, 4⟩ } /- «بناءً على اقتراح الإدارة،» -/, { kind := .approval, by_ := .head, reasoned := false, span := ⟨369, 1, 5⟩ } /- «بموافقة الرئيس في كل جهة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 149, span := ⟨369, 6, 9⟩ } /- «أن تنوب إحدى الجهات الحكومية عن جهات حكومية أخرى،» -/] }
+    edges := [] }
 
 /-- **reg-55.4** · Reg Art. 55 ¶3 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -8590,7 +8590,7 @@ def n_reg_55_3 : Norm :=
 
     Note: Impersonal (يجوز … إبرام); no party is named as concluding the contract. The Ministry, whose Department proposes and whose Minister approves, is taken as actor; it could also be a Government Body. Unlike ¶2, no Head's approval of the bodies served is required. -/
 def n_reg_55_4 : Norm :=
-  { id := "reg-55.4", art := 105, kind := .power, actor := .ministry,
+  { id := "reg-55.4", ix := 515, art := 105, kind := .power, actor := .ministry,
     statement := "With the Minister's approval and on the Department's proposal, a collective purchase contract may be concluded for the supply of items or services to more than one Government Body.",
     span := ⟨370, 0, 22⟩,
     conditions := [], logic := .all,
@@ -8607,14 +8607,14 @@ def n_reg_55_4 : Norm :=
 
     Note: يكون للإدارة: a power. Functional exception (no استثناء word) to the Committee's competence to conduct contracting (Reg Art. 11 ¶1.1, reg-11.2), which includes direct agreements. No value ceiling is set for these direct purchases. -/
 def n_reg_55_5 : Norm :=
-  { id := "reg-55.5", art := 105, kind := .power, actor := .competentDept,
+  { id := "reg-55.5", ix := 516, art := 105, kind := .power, actor := .competentDept,
     statement := "The Competent Department of each body, in coordination with its Requesting Department, may buy directly from sources contracted through collective purchase, without referring to the Committee, provided the body has the funds available at the contract prices.",
     span := ⟨371, 0, 26⟩,
     conditions := [⟨371, 26, 10⟩ /- «بشرط توفر الاعتماد المالي لدى تلك الجهة وفقاً لأسعار العقد.» -/], logic := .all,
     steps := [{ kind := .coordination, by_ := .requestingDept, reasoned := false, span := ⟨371, 3, 7⟩ } /- «بالتنسيق مع الإدارة الطالبة في كل جهة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 514, span := ⟨371, 14, 8⟩ } /- «المصادر التي تم التعاقد معها بطريق الشراء الجماعي،» -/, { kind := .refers, target := .norm 515, span := ⟨371, 14, 8⟩ } /- «المصادر التي تم التعاقد معها بطريق الشراء الجماعي،» -/, { kind := .exception, target := .norm 250, span := ⟨371, 22, 4⟩ } /- «دون العرض على اللجنة،» -/] }
+    edges := [] }
 
 /-- **reg-55.6** · Reg Art. 55 ¶5 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -8624,7 +8624,7 @@ def n_reg_55_5 : Norm :=
 
     Note: Present-tense command (تُحدد), so a duty, as in reg-81.11. -/
 def n_reg_55_6 : Norm :=
-  { id := "reg-55.6", art := 105, kind := .duty, actor := .department,
+  { id := "reg-55.6", ix := 517, art := 105, kind := .duty, actor := .department,
     statement := "The Department, after the Minister's approval, sets the controls and procedures for collective purchase.",
     span := ⟨372, 0, 9⟩,
     conditions := [], logic := .all,
@@ -8641,7 +8641,7 @@ def n_reg_55_6 : Norm :=
 
     Note: The article sets no grounds; Law Art. 4 confines the two-stage tender to cases where the Government Body cannot prepare detailed technical specifications, and Law Art. 2 ¶1 already requires the Head's decision on a reasoned Committee recommendation for any method other than the public tender. This paragraph restates that requirement; no reference to either is made, so no edge. -/
 def n_reg_56_1 : Norm :=
-  { id := "reg-56.1", art := 106, kind := .power, actor := .head,
+  { id := "reg-56.1", ix := 518, art := 106, kind := .power, actor := .head,
     statement := "Contracting by two-stage tender is made by decision of the Head, on a reasoned recommendation of the Committee.",
     span := ⟨373, 0, 15⟩,
     conditions := [], logic := .all,
@@ -8658,7 +8658,7 @@ def n_reg_56_1 : Norm :=
 
     Note: The contents of the initial bids (technical proposals, contract and supply terms, bidders' qualifications) describe what is requested, not conditions; they are in the statement. The Arabic has a typo, تتضن for تتضمن. Consistent with Reg Art. 11 ¶1.2 (the Committee announces two-stage tenders). -/
 def n_reg_56_2 : Norm :=
-  { id := "reg-56.2", art := 106, kind := .duty, actor := .committee,
+  { id := "reg-56.2", ix := 519, art := 106, kind := .duty, actor := .committee,
     statement := "In the first stage, the Committee announces a request for initial bids without prices, containing technical proposals for the items, works or services to be contracted, proposals on the terms of contract and supply, and information on the bidders' competence and qualifications.",
     span := ⟨374, 0, 15⟩,
     conditions := [], logic := .all,
@@ -8675,14 +8675,14 @@ def n_reg_56_2 : Norm :=
 
     Note: The grammatical subject is the announcement; the Committee, which issues it (reg-56.2), is taken as actor. -/
 def n_reg_56_3 : Norm :=
-  { id := "reg-56.3", art := 106, kind := .duty, actor := .committee,
+  { id := "reg-56.3", ix := 520, art := 106, kind := .duty, actor := .committee,
     statement := "The first-stage announcement must include the criteria for evaluating the initial bids.",
     span := ⟨374, 39, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 519, span := ⟨374, 5, 1⟩ } /- «الإعلان» -/] }
+    edges := [] }
 
 /-- **reg-56.4** · Reg Art. 56 ¶3 · duty · claude, first pass
 
@@ -8692,7 +8692,7 @@ def n_reg_56_3 : Norm :=
 
     Note: Passive (تُسلم); no one is named. The Competent Department, which handles the tender documents and refunds their price (Reg Art. 51), is taken as actor; it could also be the Committee, which announces the stage. Silent on whether the second-stage documents (Reg Art. 58 ¶1) carry a price. -/
 def n_reg_56_4 : Norm :=
-  { id := "reg-56.4", art := 106, kind := .duty, actor := .competentDept,
+  { id := "reg-56.4", ix := 521, art := 106, kind := .duty, actor := .competentDept,
     statement := "In the first stage, the tender documents are issued free of charge.",
     span := ⟨375, 0, 9⟩,
     conditions := [], logic := .all,
@@ -8709,7 +8709,7 @@ def n_reg_56_4 : Norm :=
 
     Note: The holder is 'whoever received them' (لمن تسلمها), a prospective bidder, taken as bidder. The period is fixed by the tender documents, not by the text: no figure, no unit, and no start named. -/
 def n_reg_56_5 : Norm :=
-  { id := "reg-56.5", art := 106, kind := .permission, actor := .bidder,
+  { id := "reg-56.5", ix := 522, art := 106, kind := .permission, actor := .bidder,
     statement := "Whoever has received the first-stage tender documents may ask questions or request information about their subject, within the period fixed in the tender documents.",
     span := ⟨375, 9, 10⟩,
     conditions := [], logic := .all,
@@ -8726,14 +8726,14 @@ def n_reg_56_5 : Norm :=
 
     Note: The text does not say who answers the questions, nor by when. 'All bidders' is read as everyone who received the documents, not only those who asked. -/
 def n_reg_56_6 : Norm :=
-  { id := "reg-56.6", art := 106, kind := .duty, actor := .competentDept,
+  { id := "reg-56.6", ix := 523, art := 106, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must notify the Committee and all bidders of the answers to those questions as soon as the answers are complete.",
     span := ⟨376, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "completion of the answers", span := ⟨376, 13, 3⟩ } /- «فور الانتهاء منها.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 522, span := ⟨376, 10, 3⟩ } /- «الاستفسارات المُشار إليها،» -/] }
+    edges := [] }
 
 /-- **reg-57.1** · Reg Art. 57 ¶1 · duty · claude, first pass
 
@@ -8743,14 +8743,14 @@ def n_reg_56_6 : Norm :=
 
     Note: The evaluation here is the Competent Department's, though Reg Art. 11 ¶1.3 gives the Committee the study and evaluation of bids. The text says 'criteria and bases' while reg-56.3 requires only criteria in the announcement. -/
 def n_reg_57_1 : Norm :=
-  { id := "reg-57.1", art := 107, kind := .duty, actor := .competentDept,
+  { id := "reg-57.1", ix := 524, art := 107, kind := .duty, actor := .competentDept,
     statement := "The Competent Department, in coordination with the Requesting Department, must study the initial bids received and evaluate them against the announced criteria and bases.",
     span := ⟨377, 0, 20⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .coordination, by_ := .requestingDept, reasoned := false, span := ⟨377, 3, 4⟩ } /- «بالتنسيق مع الإدارة الطالبة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 520, span := ⟨377, 13, 5⟩ } /- «وفقاً للمعايير والأسس المُعلن عنها،» -/] }
+    edges := [] }
 
 /-- **reg-57.2** · Reg Art. 57 ¶1 · power · claude, first pass
 
@@ -8760,7 +8760,7 @@ def n_reg_57_1 : Norm :=
 
     Note: Grammatically governed by تتولى (like the evaluation), but 'any' (أية) information leaves whether to ask to the Department, so read as a power. 'After the Committee's approval' is read as attaching to the request only; the English places it at the end of the evaluation clause and could be read as attaching to both. -/
 def n_reg_57_2 : Norm :=
-  { id := "reg-57.2", art := 107, kind := .power, actor := .competentDept,
+  { id := "reg-57.2", ix := 525, art := 107, kind := .power, actor := .competentDept,
     statement := "With the Committee's approval, the Competent Department may ask bidders for additional information or clarifications on their initial bids.",
     span := ⟨377, 20, 12⟩,
     conditions := [], logic := .all,
@@ -8777,14 +8777,14 @@ def n_reg_57_2 : Norm :=
 
     Note: Mandatory (على أن يتم), as in reg-18.3. Passive; the bidder whose initial bid is excluded is the actor, per the guide for penalties. The text does not say who decides the exclusion (the Competent Department evaluating, or the Committee). -/
 def n_reg_57_3 : Norm :=
-  { id := "reg-57.3", art := 107, kind := .penalty, actor := .bidder,
+  { id := "reg-57.3", ix := 526, art := 107, kind := .penalty, actor := .bidder,
     statement := "Initial bids that do not meet the announced criteria are excluded.",
     span := ⟨377, 32, 6⟩,
     conditions := [⟨377, 38, 5⟩ /- «غير المتفقة مع المعايير المذكورة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 520, span := ⟨377, 41, 2⟩ } /- «المعايير المذكورة.» -/] }
+    edges := [] }
 
 /-- **reg-58.1** · Reg Art. 58 ¶1 · duty · claude, first pass
 
@@ -8794,7 +8794,7 @@ def n_reg_57_3 : Norm :=
 
     Note: 'Including the technical specifications on which the invitation will be based' (مشتملة على المواصفات الفنية …) is the required content, in the statement. The article does not say that the specifications must draw on the first-stage proposals, nor whether the evaluation criteria may change. -/
 def n_reg_58_1 : Norm :=
-  { id := "reg-58.1", art := 108, kind := .duty, actor := .competentDept,
+  { id := "reg-58.1", ix := 527, art := 108, kind := .duty, actor := .competentDept,
     statement := "In the second stage, the Competent Department, in coordination with the Requesting Department, prepares the final tender documents, including the technical specifications on which the invitation will be issued.",
     span := ⟨378, 0, 14⟩,
     conditions := [], logic := .all,
@@ -8809,7 +8809,7 @@ def n_reg_58_1 : Norm :=
 
     The Committee issues the invitation to the second stage. -/
 def n_reg_58_2 : Norm :=
-  { id := "reg-58.2", art := 108, kind := .duty, actor := .committee,
+  { id := "reg-58.2", ix := 528, art := 108, kind := .duty, actor := .committee,
     statement := "The Committee issues the invitation to the second stage.",
     span := ⟨379, 0, 5⟩,
     conditions := [], logic := .all,
@@ -8826,14 +8826,14 @@ def n_reg_58_2 : Norm :=
 
     Note: A limit on the Committee's invitation (reg-58.2): no one else may be invited. 'Accepted' initial bids are those not excluded under reg-57.3. The text does not say whether the final bids are submitted in separate technical and financial envelopes, nor whether a bidder may withdraw from the second stage. -/
 def n_reg_58_3 : Norm :=
-  { id := "reg-58.3", art := 108, kind := .duty, actor := .committee,
+  { id := "reg-58.3", ix := 529, art := 108, kind := .duty, actor := .committee,
     statement := "The second-stage invitation is limited to the holders of accepted initial bids, who are invited to submit their final technical and financial bids to the Committee.",
     span := ⟨379, 5, 18⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 528, span := ⟨379, 5, 5⟩ } /- «وتقتصر الدعوة في هذه المرحلة» -/, { kind := .refers, target := .norm 526, span := ⟨379, 12, 3⟩ } /- «العطاءات الأولية المقبولة،» -/] }
+    edges := [] }
 
 /-- **reg-59.1** · Reg Art. 59 ¶1 · power · claude, first pass
 
@@ -8843,7 +8843,7 @@ def n_reg_58_3 : Norm :=
 
     Note: Read as the Head's power to choose the limited-tender method (يكون التعاقد ... بقرار من الرئيس). Implements Law Art. 5 ¶1 (law-5), which the text does not cite, so no edge; the Regulation adds the Head's decision, the Committee's reasoned recommendation, 'a limited number' and classification with the Department, none of which is in law-5. Law-5 also admits those 'previously qualified'; this paragraph names only the lists, the qualified route being ¶2. 'تعدها الجهة الحكومية ... وتعتمدها اللجنة' is a relative clause describing the lists, read as part of the condition, not as a separate command; the English renders it as 'the Committee shall adopt it'. English 'self-designated technicians' mistranslates المعينين بذواتهم (individually designated), which qualifies the whole list of participants; 'designated by the Department' renders المصنفين بالإدارة (classified with the Department). No exception edge to the public-tender rule: the text has no override word. -/
 def n_reg_59_1 : Norm :=
-  { id := "reg-59.1", art := 109, kind := .power, actor := .head,
+  { id := "reg-59.1", ix := 530, art := 109, kind := .power, actor := .head,
     statement := "The Head may decide, on a reasoned recommendation of the Committee, to contract by limited tender where the nature of the case requires participation to be confined to a limited number of individually designated suppliers, contractors, service providers, consultants or technicians, drawn from those classified with the Department and entered in the lists the Government Body prepares for the purpose and the Committee approves, and provided they have technical and financial competence and a good reputation.",
     span := ⟨380, 0, 14⟩,
     conditions := [⟨380, 15, 24⟩ /- «في الحالات التي تتطلب طبيعتها قصر الاشتراك فيها على عدد محدود من الموردين أو المقاولين أو مقدمي الخدمات أو الاستشاريين أو الفنيين المعينين بذواتهم،» -/, ⟨380, 39, 14⟩ /- «من المصنفين بالإدارة والمقيدين في القوائم التي تعدها الجهة الحكومية لهذا الغرض، وتعتمدها اللجنة،» -/, ⟨380, 53, 9⟩ /- «بشرط أن تتوفر فيهم الكفاءة الفنية والمالية وحسن السمعة.» -/], logic := .all,
@@ -8860,7 +8860,7 @@ def n_reg_59_1 : Norm :=
 
     Note: The qualification procedure is in Reg Art. 60 (reg-60), which this paragraph does not cite, so no edge. Reg Art. 60 assigns the steps to the Competent Department and the Committee, organs of the Government Body. -/
 def n_reg_59_2 : Norm :=
-  { id := "reg-59.2", art := 109, kind := .duty, actor := .govBody,
+  { id := "reg-59.2", ix := 531, art := 109, kind := .duty, actor := .govBody,
     statement := "Where there are no lists of companies qualified for the subject of the limited tender to be issued, the Government Body must, as a first stage, qualify the available companies.",
     span := ⟨381, 11, 10⟩,
     conditions := [⟨381, 0, 11⟩ /- «وفي حالة عدم توفر قوائم لشركات مؤهلة لموضوع المناقصة المزمع طرحها،» -/], logic := .all,
@@ -8877,14 +8877,14 @@ def n_reg_59_2 : Norm :=
 
     Note: The modal يجب in the same sentence governs both stages (القيام بتأهيل ... ودعوة); split into two norms. Reg Art. 62 (reg-62) gives the invitation to the Committee. -/
 def n_reg_59_3 : Norm :=
-  { id := "reg-59.3", art := 109, kind := .duty, actor := .govBody,
+  { id := "reg-59.3", ix := 532, art := 109, kind := .duty, actor := .govBody,
     statement := "In that case the Government Body must, as a second stage, invite the companies accepted in the qualification.",
     span := ⟨381, 21, 5⟩,
     conditions := [⟨381, 0, 11⟩ /- «وفي حالة عدم توفر قوائم لشركات مؤهلة لموضوع المناقصة المزمع طرحها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 531, span := ⟨381, 22, 2⟩ } /- «الشركات المقبولة،» -/] }
+    edges := [] }
 
 /-- **reg-60.1** · Reg Art. 60 ¶1 · duty · claude, first pass
 
@@ -8894,7 +8894,7 @@ def n_reg_59_3 : Norm :=
 
     Note: Chapeau. Actor taken from Reg Art. 59 ¶2 (reg-59.2), which puts the qualification on the Government Body. The procedures are the items of this paragraph (reg-60.2 to reg-60.13); no edge, as for an internal chapeau (cf. reg-25.1). -/
 def n_reg_60_1 : Norm :=
-  { id := "reg-60.1", art := 110, kind := .duty, actor := .govBody,
+  { id := "reg-60.1", ix := 533, art := 110, kind := .duty, actor := .govBody,
     statement := "Companies are qualified for a limited tender only by the procedures in ¶1.1 to ¶1.4.",
     span := ⟨382, 0, 9⟩,
     conditions := [], logic := .all,
@@ -8911,7 +8911,7 @@ def n_reg_60_1 : Norm :=
 
     Note: Present-tense command; the qualification starts with the Competent Department's request. -/
 def n_reg_60_2 : Norm :=
-  { id := "reg-60.2", art := 110, kind := .duty, actor := .competentDept,
+  { id := "reg-60.2", ix := 534, art := 110, kind := .duty, actor := .competentDept,
     statement := "A Competent Department that wishes to qualify companies for a tender must submit a request to the Committee.",
     span := ⟨383, 0, 10⟩,
     conditions := [], logic := .all,
@@ -8926,14 +8926,14 @@ def n_reg_60_2 : Norm :=
 
     The request must state the conditions, rules and bases on which the qualification will be carried out. -/
 def n_reg_60_3 : Norm :=
-  { id := "reg-60.3", art := 110, kind := .duty, actor := .competentDept,
+  { id := "reg-60.3", ix := 535, art := 110, kind := .duty, actor := .competentDept,
     statement := "The request must state the conditions, rules and bases on which the qualification will be carried out.",
     span := ⟨383, 10, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 534, span := ⟨383, 13, 2⟩ } /- «في طلبها» -/] }
+    edges := [] }
 
 /-- **reg-60.4** · Reg Art. 60 ¶1.1 · duty · claude, first pass
 
@@ -8943,14 +8943,14 @@ def n_reg_60_3 : Norm :=
 
     Note: Passive (يتم الإعلان); the Committee is taken as actor because ¶1.2 gives it the announcement (reg-60.6). The Committee's approval is not required to be reasoned, and nothing says what follows a refusal. إقرارها (feminine) refers to the conditions, rules and bases of reg-60.3; the English 'if adopted' leaves the object open. -/
 def n_reg_60_4 : Norm :=
-  { id := "reg-60.4", art := 110, kind := .duty, actor := .committee,
+  { id := "reg-60.4", ix := 536, art := 110, kind := .duty, actor := .committee,
     statement := "If the Committee approves the request's conditions, rules and bases, the qualification is announced.",
     span := ⟨383, 30, 4⟩,
     conditions := [⟨383, 24, 6⟩ /- «فإذا تم إقرارها من قبل اللجنة،» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .committee, reasoned := false, span := ⟨383, 26, 4⟩ } /- «إقرارها من قبل اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 535, span := ⟨383, 26, 1⟩ } /- «إقرارها» -/] }
+    edges := [] }
 
 /-- **reg-60.5** · Reg Art. 60 ¶1.1 · power · claude, first pass
 
@@ -8960,7 +8960,7 @@ def n_reg_60_4 : Norm :=
 
     Note: Impersonal (يجوز تسليم); no one is named. The Competent Department, which runs the qualification and answers enquiries on it (reg-60.9), is taken as actor; by analogy with Reg Art. 8 ¶3, where the Committee waives the price of tender documents on the Competent Department's recommendation, the Committee is a possible reading. No price for qualification documents is fixed anywhere in Arts. 59 to 62. -/
 def n_reg_60_5 : Norm :=
-  { id := "reg-60.5", art := 110, kind := .power, actor := .competentDept,
+  { id := "reg-60.5", ix := 537, art := 110, kind := .power, actor := .competentDept,
     statement := "The qualification documents may be delivered free of charge.",
     span := ⟨383, 34, 7⟩,
     conditions := [], logic := .all,
@@ -8977,14 +8977,14 @@ def n_reg_60_5 : Norm :=
 
     Note: Says who makes the announcement of reg-60.4 and where. English 'integrated website' renders المُوحد (unified). -/
 def n_reg_60_6 : Norm :=
-  { id := "reg-60.6", art := 110, kind := .duty, actor := .committee,
+  { id := "reg-60.6", ix := 538, art := 110, kind := .duty, actor := .committee,
     statement := "The Committee announces on the unified State procurement website that it wishes to qualify companies specialised in the works, items or services required.",
     span := ⟨384, 0, 23⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 536, span := ⟨384, 2, 1⟩ } /- «الإعلان» -/] }
+    edges := [] }
 
 /-- **reg-60.7** · Reg Art. 60 ¶1.2 · duty · claude, first pass
 
@@ -8994,14 +8994,14 @@ def n_reg_60_6 : Norm :=
 
     Note: The deadline is to be fixed in the announcement; the text gives no figure. The listed contents are what the announcement must hold (a manner), not conditions. -/
 def n_reg_60_7 : Norm :=
-  { id := "reg-60.7", art := 110, kind := .duty, actor := .committee,
+  { id := "reg-60.7", ix := 539, art := 110, kind := .duty, actor := .committee,
     statement := "The announcement must include a detailed description of the tender's subject, the address where the qualification documents can be obtained, the deadline for submitting them and the body to which they are delivered.",
     span := ⟨384, 23, 25⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨384, 39, 5⟩ } /- «وآخر موعد لتقديم تلك الوثائق» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 538, span := ⟨384, 2, 1⟩ } /- «الإعلان» -/] }
+    edges := [] }
 
 /-- **reg-60.8** · Reg Art. 60 ¶1.2 · duty · claude, first pass
 
@@ -9011,7 +9011,7 @@ def n_reg_60_7 : Norm :=
 
     Note: ضرورة (necessity) is a command without a listed modal. No minimum period is given ('suitable' is left to the Committee), and no start point; it presumably runs from the announcement, but the text does not say. -/
 def n_reg_60_8 : Norm :=
-  { id := "reg-60.8", art := 110, kind := .duty, actor := .committee,
+  { id := "reg-60.8", ix := 540, art := 110, kind := .duty, actor := .committee,
     statement := "The announcement must allow the companies a suitable period to prepare their qualification documents.",
     span := ⟨384, 48, 12⟩,
     conditions := [], logic := .all,
@@ -9028,7 +9028,7 @@ def n_reg_60_8 : Norm :=
 
     Note: No deadline is set for companies to submit enquiries, so an enquiry made close to the submission deadline may be answered after it. -/
 def n_reg_60_9 : Norm :=
-  { id := "reg-60.9", art := 110, kind := .duty, actor := .competentDept,
+  { id := "reg-60.9", ix := 541, art := 110, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must answer every enquiry about the qualification within three working days of the date the enquiry is submitted.",
     span := ⟨384, 60, 9⟩,
     conditions := [], logic := .all,
@@ -9045,14 +9045,14 @@ def n_reg_60_9 : Norm :=
 
     Note: Passive (يتم إخطار); the Competent Department, which gives the answers, is taken as actor. No time is set for the notification. Whether the answers must also go to the other companies is not said. -/
 def n_reg_60_10 : Norm :=
-  { id := "reg-60.10", art := 110, kind := .duty, actor := .competentDept,
+  { id := "reg-60.10", ix := 542, art := 110, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must notify the Committee of its answers to the enquiries.",
     span := ⟨384, 77, 6⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .notification, by_ := .competentDept, reasoned := false, span := ⟨384, 80, 2⟩ } /- «إخطار اللجنة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 541, span := ⟨384, 82, 1⟩ } /- «بذلك» -/] }
+    edges := [] }
 
 /-- **reg-60.11** · Reg Art. 60 ¶1.3 · duty · claude, first pass
 
@@ -9062,7 +9062,7 @@ def n_reg_60_10 : Norm :=
 
     Note: Passive (يجب أن يُراعى); the Competent Department, which states the conditions, rules and bases of qualification in its request (reg-60.3), is taken as actor. The text does not say where they are specified (request, announcement or documents) or when; nor whether a non-points evaluation is allowed, and what governs it. No minimum percentage is fixed. -/
 def n_reg_60_11 : Norm :=
-  { id := "reg-60.11", art := 110, kind := .duty, actor := .competentDept,
+  { id := "reg-60.11", ix := 543, art := 110, kind := .duty, actor := .competentDept,
     statement := "If the evaluation is by points, the criteria, bases, point weights and minimum pass percentage on which the applicants are finally qualified must be specified.",
     span := ⟨385, 6, 21⟩,
     conditions := [⟨385, 0, 6⟩ /- «إذا كان التقييم على أساس النقاط،» -/], logic := .all,
@@ -9079,7 +9079,7 @@ def n_reg_60_11 : Norm :=
 
     Note: The reasons are a manner of the submission (required only where some companies were not qualified, إن وجدت), not a condition. No approval of the list by the Committee is stated, and no grievance route for a refused company. -/
 def n_reg_60_12 : Norm :=
-  { id := "reg-60.12", art := 110, kind := .duty, actor := .competentDept,
+  { id := "reg-60.12", ix := 544, art := 110, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must present the final list of qualified companies to the Committee, stating the reasons and justifications for not qualifying any company.",
     span := ⟨386, 0, 21⟩,
     conditions := [], logic := .all,
@@ -9096,14 +9096,14 @@ def n_reg_60_12 : Norm :=
 
     Note: The invitation itself is governed by Reg Art. 62 (reg-62), which the text does not cite, so no edge to it. -/
 def n_reg_60_13 : Norm :=
-  { id := "reg-60.13", art := 110, kind := .duty, actor := .committee,
+  { id := "reg-60.13", ix := 545, art := 110, kind := .duty, actor := .committee,
     statement := "The Committee then takes the steps needed to invite the qualified companies.",
     span := ⟨386, 21, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 544, span := ⟨386, 6, 2⟩ } /- «للشركات المؤهلة» -/] }
+    edges := [] }
 
 /-- **reg-60.14** · Reg Art. 60 ¶2 · power · claude, first pass
 
@@ -9113,14 +9113,14 @@ def n_reg_60_13 : Norm :=
 
     Note: Impersonal; the Committee, which announces under ¶1.2, is taken as actor. The other means supplement the website and cannot replace it. The Department's controls are not a provision ('words'); setting them is implied, not commanded. -/
 def n_reg_60_14 : Norm :=
-  { id := "reg-60.14", art := 110, kind := .power, actor := .committee,
+  { id := "reg-60.14", ix := 546, art := 110, kind := .power, actor := .committee,
     statement := "In addition to the website announcement, the qualification may be announced by any other means, under the controls the Department sets.",
     span := ⟨387, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 538, span := ⟨387, 1, 6⟩ } /- «بالإضافة إلى الإعلان على الموقع الإلكتروني،» -/, { kind := .refers, target := .words, span := ⟨387, 13, 5⟩ } /- «وفقاً للضوابط التي تحددها الإدارة.» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨387, 13, 5⟩ } /- «وفقاً للضوابط التي تحددها الإدارة.» -/] }
 
 /-- **reg-61.1** · Reg Art. 61 ¶1 · duty · claude, first pass
 
@@ -9130,7 +9130,7 @@ def n_reg_60_14 : Norm :=
 
     Note: Chapeau; each listed item is its own norm (reg-61.3 to reg-61.7 for ¶1.1 to ¶1.5; ¶1.6 is the Government Body's power, reg-61.2). Actor: the companies wishing to qualify, whose data the documents carry; they are not yet bidders. The reading is not certain: وثائق التأهيل are also the documents obtained from the Government Body (Reg Art. 60 ¶1.2), so the duty could fall on the Government Body to call for these data in its forms. -/
 def n_reg_61_1 : Norm :=
-  { id := "reg-61.1", art := 111, kind := .duty, actor := .other "qualification applicant",
+  { id := "reg-61.1", ix := 547, art := 111, kind := .duty, actor := .other "qualification applicant",
     statement := "The qualification documents must contain the data and information on the companies wishing to qualify listed in ¶1.1 to ¶1.6.",
     span := ⟨388, 0, 13⟩,
     conditions := [], logic := .all,
@@ -9147,7 +9147,7 @@ def n_reg_61_1 : Norm :=
 
     Note: The open item of the list also confers a discretion on the Government Body; split out so the power has its own norm. -/
 def n_reg_61_2 : Norm :=
-  { id := "reg-61.2", art := 111, kind := .power, actor := .govBody,
+  { id := "reg-61.2", ix := 548, art := 111, kind := .power, actor := .govBody,
     statement := "The Government Body may require, in the qualification documents, any further data or information it sees fit.",
     span := ⟨394, 0, 8⟩,
     conditions := [], logic := .all,
@@ -9162,14 +9162,14 @@ def n_reg_61_2 : Norm :=
 
     The qualification documents must contain their technical experience in the works that are the subject of the tender. -/
 def n_reg_61_3 : Norm :=
-  { id := "reg-61.3", art := 111, kind := .duty, actor := .other "qualification applicant",
+  { id := "reg-61.3", ix := 549, art := 111, kind := .duty, actor := .other "qualification applicant",
     statement := "The qualification documents must contain their technical experience in the works that are the subject of the tender.",
     span := ⟨389, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 547, span := ⟨388, 0, 5⟩ } /- «يجب أن تشتمل وثائق التأهيل» -/] }
+    edges := [] }
 
 /-- **reg-61.4** · Reg Art. 61 ¶1.2 · duty · claude, first pass
 
@@ -9177,14 +9177,14 @@ def n_reg_61_3 : Norm :=
 
     The qualification documents must contain their technical and administrative staff. -/
 def n_reg_61_4 : Norm :=
-  { id := "reg-61.4", art := 111, kind := .duty, actor := .other "qualification applicant",
+  { id := "reg-61.4", ix := 550, art := 111, kind := .duty, actor := .other "qualification applicant",
     statement := "The qualification documents must contain their technical and administrative staff.",
     span := ⟨390, 0, 3⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 547, span := ⟨388, 0, 5⟩ } /- «يجب أن تشتمل وثائق التأهيل» -/] }
+    edges := [] }
 
 /-- **reg-61.5** · Reg Art. 61 ¶1.3 · duty · claude, first pass
 
@@ -9194,14 +9194,14 @@ def n_reg_61_4 : Norm :=
 
     Note: No period (e.g. the last three years) is fixed. -/
 def n_reg_61_5 : Norm :=
-  { id := "reg-61.5", art := 111, kind := .duty, actor := .other "qualification applicant",
+  { id := "reg-61.5", ix := 551, art := 111, kind := .duty, actor := .other "qualification applicant",
     statement := "The qualification documents must contain the value of the projects the company has previously carried out.",
     span := ⟨391, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 547, span := ⟨388, 0, 5⟩ } /- «يجب أن تشتمل وثائق التأهيل» -/] }
+    edges := [] }
 
 /-- **reg-61.6** · Reg Art. 61 ¶1.4 · duty · claude, first pass
 
@@ -9209,14 +9209,14 @@ def n_reg_61_5 : Norm :=
 
     The qualification documents must contain their licences to practise technical work of a specialised nature. -/
 def n_reg_61_6 : Norm :=
-  { id := "reg-61.6", art := 111, kind := .duty, actor := .other "qualification applicant",
+  { id := "reg-61.6", ix := 552, art := 111, kind := .duty, actor := .other "qualification applicant",
     statement := "The qualification documents must contain their licences to practise technical work of a specialised nature.",
     span := ⟨392, 0, 7⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 547, span := ⟨388, 0, 5⟩ } /- «يجب أن تشتمل وثائق التأهيل» -/] }
+    edges := [] }
 
 /-- **reg-61.7** · Reg Art. 61 ¶1.5 · duty · claude, first pass
 
@@ -9226,14 +9226,14 @@ def n_reg_61_6 : Norm :=
 
     Note: ميزانية مدققة is an audited balance sheet; the English 'audited budget' is a literal mistranslation. No financial year or number of years is fixed. -/
 def n_reg_61_7 : Norm :=
-  { id := "reg-61.7", art := 111, kind := .duty, actor := .other "qualification applicant",
+  { id := "reg-61.7", ix := 553, art := 111, kind := .duty, actor := .other "qualification applicant",
     statement := "The qualification documents must contain their financial capacity, shown by an audited balance sheet.",
     span := ⟨393, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 547, span := ⟨388, 0, 5⟩ } /- «يجب أن تشتمل وثائق التأهيل» -/] }
+    edges := [] }
 
 /-- **reg-62.1** · Reg Art. 62 ¶1 · duty · claude, first pass
 
@@ -9243,14 +9243,14 @@ def n_reg_61_7 : Norm :=
 
     Note: The means are a manner (any one that ensures delivery), not conditions. 'Companies that have been qualified' are those on the final list of Reg Art. 60 ¶1.4 (reg-60.12); the article says nothing of inviting companies taken from the approved lists of Reg Art. 59 ¶1. No minimum number of invitees and no period for bids are set for the limited tender. -/
 def n_reg_62_1 : Norm :=
-  { id := "reg-62.1", art := 112, kind := .duty, actor := .committee,
+  { id := "reg-62.1", ix := 554, art := 112, kind := .duty, actor := .committee,
     statement := "The Committee invites the qualified companies by letters sent by post, by fax, by electronic means of communication, or by any other means that ensures the invitation arrives.",
     span := ⟨395, 0, 29⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 544, span := ⟨395, 4, 4⟩ } /- «للشركات التي تم تأهيلها» -/] }
+    edges := [] }
 
 /-- **reg-62.2** · Reg Art. 62 ¶1 · duty · claude, first pass
 
@@ -9260,7 +9260,7 @@ def n_reg_62_1 : Norm :=
 
     Note: The invitation may go by electronic means, but the bids must be in sealed envelopes handed to the Committee, which sits uneasily with electronic submission (the article was amended in 2022; what the amendment changed is not recorded here). The bidders here are the invited qualified companies. -/
 def n_reg_62_2 : Norm :=
-  { id := "reg-62.2", art := 112, kind := .duty, actor := .bidder,
+  { id := "reg-62.2", ix := 555, art := 112, kind := .duty, actor := .bidder,
     statement := "Bids in a limited tender must be submitted in sealed envelopes delivered to the Committee.",
     span := ⟨395, 29, 10⟩,
     conditions := [], logic := .all,
@@ -9277,14 +9277,14 @@ def n_reg_62_2 : Norm :=
 
     Note: The data of a public-tender announcement are listed in Reg Art. 25 (reg-25.1 and its items), which the text does not name by number. -/
 def n_reg_62_3 : Norm :=
-  { id := "reg-62.3", art := 112, kind := .duty, actor := .committee,
+  { id := "reg-62.3", ix := 556, art := 112, kind := .duty, actor := .committee,
     statement := "The invitation must contain all the data that must be stated in the announcement of a public tender.",
     span := ⟨395, 39, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 338, span := ⟨395, 43, 8⟩ } /- «البيانات الواجب ذكرها في الإعلان عن المناقصة العامة.» -/] }
+    edges := [] }
 
 /-- **reg-63.1** · Reg Art. 63 ¶1 · power · claude, first pass
 
@@ -9294,7 +9294,7 @@ def n_reg_62_3 : Norm :=
 
     Note: Two alternative cases (logic any). In the second, the urgent need that rules out retendering is read as attaching to both failed-tender limbs (no bids; unacceptable prices); the Arabic can also be read as attaching it to the unacceptable-prices limb only. Law Art. 6 (law-6), not cited, allows practice only 'in urgent cases that do not bear a tender' (الحالات العاجلة التي لا تحتمل إجراء المناقصة); the first case here drops 'that do not bear a tender', so read literally it is wider than the Law. 'Unacceptable prices' is not defined. -/
 def n_reg_63_1 : Norm :=
-  { id := "reg-63.1", art := 113, kind := .power, actor := .head,
+  { id := "reg-63.1", ix := 557, art := 113, kind := .power, actor := .head,
     statement := "The Head may decide, on a reasoned recommendation of the Committee, to contract by practice to buy items, carry out works or obtain services required in urgent cases, or items, works or services that were put out to tender and drew no bids or only bids at unacceptable prices, where an urgent need does not allow them to be retendered.",
     span := ⟨396, 0, 13⟩,
     conditions := [⟨396, 24, 4⟩ /- «المطلوبة في الحالات العاجلة،» -/, ⟨396, 35, 29⟩ /- «التي تم طرحها في مناقصات ولم تقدم عنها عطاءات، أو التي قدمت عنها عطاءات بأسعار غير مقبولة، وكانت هناك حاجة عاجلة إليها لا تسمح بإعادة طرحها في مناقصة أخرى.» -/], logic := .any,
@@ -9311,7 +9311,7 @@ def n_reg_63_1 : Norm :=
 
     Note: Impersonal (يجوز ... استكمال); the Competent Department, which must obtain the approvals before tendering under Reg Art. 8 ¶1 and submits them under the next sentence, is taken as actor. The exception edge is functional (no استثناء word): it relaxes the timing of Reg Art. 8 ¶1 (before tendering) for practice. The same text cites Art. 8 as the rule to follow ('طبقاً لنص المادة (8)'), read as taking from it which approvals are needed. The English 'may be completed by the competent authorities' misreads من الجهات المختصة: the approvals are obtained from those bodies, not completed by them. -/
 def n_reg_63_2 : Norm :=
-  { id := "reg-63.2", art := 113, kind := .power, actor := .competentDept,
+  { id := "reg-63.2", ix := 558, art := 113, kind := .power, actor := .competentDept,
     statement := "In a practice, the necessary approvals and licences from the competent State bodies under Reg Art. 8 may be completed during the tendering and before the award, rather than before tendering.",
     span := ⟨397, 0, 16⟩,
     conditions := [], logic := .all,
@@ -9328,14 +9328,14 @@ def n_reg_63_2 : Norm :=
 
     Note: The time is a moment, not a period: when (عند) the Competent Department presents its financial study, so no period is recorded. 'Its financial study' is not defined in the practice articles; it is presumably the Competent Department's financial study of the bids. 'Approvals' only: the licences of reg-63.2 are not repeated. -/
 def n_reg_63_3 : Norm :=
-  { id := "reg-63.3", art := 113, kind := .duty, actor := .competentDept,
+  { id := "reg-63.3", ix := 559, art := 113, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must submit all those approvals to the Committee when it presents its financial study.",
     span := ⟨397, 23, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 558, span := ⟨397, 26, 3⟩ } /- «كافة تلك الموافقات» -/] }
+    edges := [] }
 
 /-- **reg-64.1** · Reg Art. 64 ¶1 · duty · claude, first pass
 
@@ -9345,7 +9345,7 @@ def n_reg_63_3 : Norm :=
 
     Note: The means are a manner, not conditions. 'The largest number' has no figure; the floor of three is in ¶2 (reg-64.3). Unlike Reg Art. 62 for the limited tender, nothing requires sealed envelopes in a practice. -/
 def n_reg_64_1 : Norm :=
-  { id := "reg-64.1", art := 114, kind := .duty, actor := .committee,
+  { id := "reg-64.1", ix := 560, art := 114, kind := .duty, actor := .committee,
     statement := "The Committee invites the largest possible number of those working in the activity that is the subject of the practice to submit bids, by letters sent by post, by fax, by electronic means of communication, or by any other means that ensures the invitation arrives.",
     span := ⟨398, 0, 38⟩,
     conditions := [], logic := .all,
@@ -9362,14 +9362,14 @@ def n_reg_64_1 : Norm :=
 
     Note: Present-tense command. The data of a public-tender announcement are listed in Reg Art. 25 (reg-25.1 and its items), not named by number. -/
 def n_reg_64_2 : Norm :=
-  { id := "reg-64.2", art := 114, kind := .duty, actor := .committee,
+  { id := "reg-64.2", ix := 561, art := 114, kind := .duty, actor := .committee,
     statement := "The invitation must contain all the data that must be stated in the announcement of a public tender.",
     span := ⟨398, 38, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 338, span := ⟨398, 41, 8⟩ } /- «البيانات الواجب ذكرها في الإعلان عن المناقصة العامة» -/] }
+    edges := [] }
 
 /-- **reg-64.3** · Reg Art. 64 ¶2 · prohibition · claude, first pass
 
@@ -9379,7 +9379,7 @@ def n_reg_64_2 : Norm :=
 
     Note: Law Art. 6 (law-6) requires the choice to be made 'from among at least three' suppliers, contractors or service providers who can supply; the Regulation turns this into at least three invitees, so a practice with fewer than three bids received is not addressed. 'Companies' (شركات) is narrower than the Law's suppliers, contractors and service providers. 'In all cases' admits no exception, including urgent ones. Kind: «يجب ألا» (must not) is a prohibition (fix after the checker learned يجب ألا). -/
 def n_reg_64_3 : Norm :=
-  { id := "reg-64.3", art := 114, kind := .prohibition, actor := .committee,
+  { id := "reg-64.3", ix := 562, art := 114, kind := .prohibition, actor := .committee,
     statement := "In all cases, the number of companies invited to a practice must not be fewer than three.",
     span := ⟨399, 0, 12⟩,
     conditions := [], logic := .all,
@@ -9396,7 +9396,7 @@ def n_reg_64_3 : Norm :=
 
     Note: A competence rule (يكون … بقرار من الرئيس): the Head decides whether to contract by competition; read as a power. The Regulation does not restate the purposes for which competition may be used; Law Art. 7 ¶1 gives them (studies, designs, drawings, models and other technical work for a given project). No cross-reference in the text, so no edge. -/
 def n_reg_65_1 : Norm :=
-  { id := "reg-65.1", art := 115, kind := .power, actor := .head,
+  { id := "reg-65.1", ix := 563, art := 115, kind := .power, actor := .head,
     statement := "Contracting by competition is decided by the Head, on a reasoned recommendation of the Committee.",
     span := ⟨400, 0, 13⟩,
     conditions := [], logic := .all,
@@ -9413,14 +9413,14 @@ def n_reg_65_1 : Norm :=
 
     Note: تتولى (undertakes) read as a duty. The announcement follows the Head's decision in reg-65.1; the text does not say so in terms, hence only a refers edge on the words naming the competition. -/
 def n_reg_65_2 : Norm :=
-  { id := "reg-65.2", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.2", ix := 564, art := 115, kind := .duty, actor := .committee,
     statement := "The Committee must announce the competition.",
     span := ⟨401, 0, 5⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 563, span := ⟨401, 2, 3⟩ } /- «الإعلان عن المسابقة،» -/] }
+    edges := [] }
 
 /-- **reg-65.3** · Reg Art. 65 ¶2 · duty · claude, first pass
 
@@ -9430,14 +9430,14 @@ def n_reg_65_2 : Norm :=
 
     Note: The lead-in to the list of required contents. Each item is encoded as its own norm (reg-65.4 to reg-65.8): the items are contents that must all be included, not conditions on this norm. Law Art. 7 ¶1 requires the purposes, scope and specifications to be fixed before the announcement; item 1 puts them in it. -/
 def n_reg_65_3 : Norm :=
-  { id := "reg-65.3", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.3", ix := 565, art := 115, kind := .duty, actor := .committee,
     statement := "The competition announcement must include the five matters listed in ¶2 items 1–5 (purposes, scope and specifications; prizes and compensation; evaluation criteria; ownership of entries; date and place of submission).",
     span := ⟨401, 5, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 564, span := ⟨401, 2, 1⟩ } /- «الإعلان» -/] }
+    edges := [] }
 
 /-- **reg-65.4** · Reg Art. 65 ¶2.1 · duty · claude, first pass
 
@@ -9445,14 +9445,14 @@ def n_reg_65_3 : Norm :=
 
     The competition announcement must state the project's purposes, scope and detailed specifications. -/
 def n_reg_65_4 : Norm :=
-  { id := "reg-65.4", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.4", ix := 566, art := 115, kind := .duty, actor := .committee,
     statement := "The competition announcement must state the project's purposes, scope and detailed specifications.",
     span := ⟨402, 0, 5⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 565, span := ⟨401, 5, 6⟩ } /- «على أن يتضمن الإعلان ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-65.5** · Reg Art. 65 ¶2.2 · duty · claude, first pass
 
@@ -9462,14 +9462,14 @@ def n_reg_65_4 : Norm :=
 
     Note: The Regulation fixes no figure; the announcement does. No currency is named, so no unit is recorded. Compensation for non-winners is optional (يمكن منحها), and the Arabic joins prizes and compensation with أو, so on its face the announcement may state either; read as: state the prizes, and any compensation that may be granted. Neither text says the Regulation's own rules on prize money elsewhere apply. -/
 def n_reg_65_5 : Norm :=
-  { id := "reg-65.5", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.5", ix := 567, art := 115, kind := .duty, actor := .committee,
     statement := "The competition announcement must state the value of the prizes or rewards to be granted to the winners, or of the compensation that may be granted to the other participants.",
     span := ⟨403, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the prizes or rewards granted to the winners", span := ⟨403, 0, 7⟩ } /- «قيمة الجوائز أو المكافآت التي تُمنح للفائزين،» -/, { value := 0, unit := .unstated, bound := .unstated, of_ := "the compensation that may be granted to the other participants", span := ⟨403, 8, 6⟩ } /- «التعويضات التي يمكن منحها لبـاقي المشاركين.» -/],
-    edges := [{ kind := .refers, target := .norm 565, span := ⟨401, 5, 6⟩ } /- «على أن يتضمن الإعلان ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-65.6** · Reg Art. 65 ¶2.3 · duty · claude, first pass
 
@@ -9479,14 +9479,14 @@ def n_reg_65_5 : Norm :=
 
     Note: تم اعتمادها (that have been adopted): the criteria are adopted before the announcement; the text does not say by whom. -/
 def n_reg_65_6 : Norm :=
-  { id := "reg-65.6", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.6", ix := 568, art := 115, kind := .duty, actor := .committee,
     statement := "The competition announcement must state the criteria and bases adopted for comparing the entries.",
     span := ⟨404, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 565, span := ⟨401, 5, 6⟩ } /- «على أن يتضمن الإعلان ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-65.7** · Reg Art. 65 ¶2.4 · duty · claude, first pass
 
@@ -9496,14 +9496,14 @@ def n_reg_65_6 : Norm :=
 
     Note: المجسمات is 'models'; the English gloss says 'prototypes'. -/
 def n_reg_65_7 : Norm :=
-  { id := "reg-65.7", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.7", ix := 569, art := 115, kind := .duty, actor := .committee,
     statement := "The competition announcement must state who will own the winning and non-winning studies, designs, drawings or models.",
     span := ⟨405, 0, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 565, span := ⟨401, 5, 6⟩ } /- «على أن يتضمن الإعلان ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-65.8** · Reg Art. 65 ¶2.5 · duty · claude, first pass
 
@@ -9513,14 +9513,14 @@ def n_reg_65_7 : Norm :=
 
     Note: No minimum period between announcement and submission is set for competitions (cf. reg-29 ¶1, fifteen working days for public tenders, which may apply residually through Law Art. 2). The date is left to the announcement; no period is recorded. -/
 def n_reg_65_8 : Norm :=
-  { id := "reg-65.8", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.8", ix := 570, art := 115, kind := .duty, actor := .committee,
     statement := "The competition announcement must state the date and place for submitting the entries.",
     span := ⟨406, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 565, span := ⟨401, 5, 6⟩ } /- «على أن يتضمن الإعلان ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-65.9** · Reg Art. 65 ¶3 · duty · claude, first pass
 
@@ -9530,14 +9530,14 @@ def n_reg_65_8 : Norm :=
 
     Note: 'According to the announced criteria' is the manner of selection, recorded as a refers edge to the criteria item (reg-65.6), not as a condition. The text does not say whether the selection needs the Head's approval. -/
 def n_reg_65_9 : Norm :=
-  { id := "reg-65.9", art := 115, kind := .duty, actor := .committee,
+  { id := "reg-65.9", ix := 571, art := 115, kind := .duty, actor := .committee,
     statement := "The Committee, in coordination with the Competent Department, must select and rank the winning entries according to the announced criteria and bases.",
     span := ⟨407, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .coordination, by_ := .competentDept, reasoned := false, span := ⟨407, 2, 4⟩ } /- «بالتنسيق مع الإدارة المختصة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 568, span := ⟨407, 10, 5⟩ } /- «وفقاً للمعايير والأسس المعلن عنها.» -/] }
+    edges := [] }
 
 /-- **reg-65.10** · Reg Art. 65 ¶4 · power · claude, first pass
 
@@ -9547,14 +9547,14 @@ def n_reg_65_9 : Norm :=
 
     Note: Must be granted before release (قبل الطرح), now a condition. The recommendation is not required to be reasoned. No استثناء word: the exception edge is functional, against reg-8.3 (documents delivered after payment of the fee fixed in the announcement, reg-8 ¶2), which applies to competitions through Law Art. 2. Reg-8 ¶3 (reg-8.4) gives the Committee the same waiver for tenders without the words 'before release'. No currency is named for the documents' price, so no unit is recorded. -/
 def n_reg_65_10 : Norm :=
-  { id := "reg-65.10", art := 115, kind := .power, actor := .committee,
+  { id := "reg-65.10", ix := 572, art := 115, kind := .power, actor := .committee,
     statement := "The Committee may, on the Competent Department's recommendation and before release, exempt contestants from paying the price of the competition documents.",
     span := ⟨408, 0, 14⟩,
     conditions := [⟨408, 12, 2⟩ /- «قبل الطرح.» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .competentDept, reasoned := false, span := ⟨408, 2, 5⟩ } /- «بناءً على توصية الإدارة المختصة،» -/],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the price of the competition documents", span := ⟨408, 10, 2⟩ } /- «قيمة الوثائق» -/],
-    edges := [{ kind := .exception, target := .norm 228, span := ⟨408, 7, 5⟩ } /- «إعفاء المتسابقين من قيمة الوثائق» -/] }
+    edges := [] }
 
 /-- **reg-66.1** · Reg Art. 66 ¶1 · power · claude, first pass
 
@@ -9564,7 +9564,7 @@ def n_reg_65_10 : Norm :=
 
     Note: Competence rule (يكون … بقرار من الرئيس) read as a power. Case 8 is itself compound (a construction, infrastructure or related consultancy contract; works or services outside the current contract made necessary; performance by the same contractor essential to the safety of the works) and is quoted as one condition; its further requirement of the Minister's approval is reg-66.2. Further limits: unanimity in urgent cases (reg-66.3) and the Government Body not having caused the urgency (reg-66.4). Law Art. 8 allows direct agreement in emergency or urgent cases 'that cannot bear the tender or practice procedures' or because of the nature and specificity of what is required; the Regulation drops that qualifier from cases 1 and 2. 'Emergency' and 'urgent' are not defined here. -/
 def n_reg_66_1 : Norm :=
-  { id := "reg-66.1", art := 116, kind := .power, actor := .head,
+  { id := "reg-66.1", ix := 573, art := 116, kind := .power, actor := .head,
     statement := "The Head may decide, on a reasoned recommendation of the Committee, to contract by direct agreement in any of the following cases: an emergency; an urgent case; a single source; a trial; items that must be tested and bought at their place of production because of a distinctive or monopolistic nature with no substitute; advertising, publishing and subscriptions in the media and the purchase of books and references needed by the Government Body; technical, cultural, training, creative or marketing works or services; or additional works or services under a construction or infrastructure contract (or a related consultancy contract) that the same contractor must perform to keep the contracted works safe.",
     span := ⟨409, 0, 17⟩,
     conditions := [⟨410, 0, 2⟩ /- «الحالات الطارئة.» -/, ⟨411, 0, 2⟩ /- «الحالات العاجلة.» -/, ⟨412, 0, 15⟩ /- «إذا لم تكن الأصناف أو مقاولات الأعمال أو الخدمات المطلوبة متوفرة إلا لدى مصدر وحيد.» -/, ⟨413, 0, 12⟩ /- «إذا كانت مقاولات الأعمال أو الأصناف أو الخدمات مطلوبة على سبيل التجربة.» -/, ⟨414, 0, 19⟩ /- «إذا اقتضى الأمر اختبار الأصناف المطلوبة وشراءها من أماكن إنتاجها، بسبب طبيعتها المتميزة أو الاحتكارية التي ليس لها بديل.» -/, ⟨415, 0, 20⟩ /- «عند الإعلان والنشر والاشتراك في الصحف والمجلات والدوريات وغيرها من وسائل الإعلان، وشراء الكتب والمراجع العلمية والثقافية اللازمة للجهة الحكومية.» -/, ⟨416, 0, 16⟩ /- «الأعمال أو الخدمات ذات الطبيعة الفنية أو الثقافية أو التدريبية أو الإبداعية، أو المتعلقة بالخدمات التسويقية.» -/, ⟨417, 0, 42⟩ /- «في عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها والتي تقتضي فيها الضرورة تنفيذ أعمال أو خدمات لم تكن ضمن العقد الساري، إذا كان تنفيذ الأعمال الجديدة من قبل ذات المتعاقد أمراً جوهرياً لضمان سلامة الأعمال المُنفذة محل العقد،» -/], logic := .any,
@@ -9581,14 +9581,14 @@ def n_reg_66_1 : Norm :=
 
     Note: Read as the Minister's power to approve or withhold approval, which conditions the Head's power in reg-66.1 for case 8 only. The text does not place the Minister's approval in order relative to the Committee's recommendation and the Head's decision. Reg-81 ¶2 gives a related route (variation of construction contracts in urgent or emergency cases). -/
 def n_reg_66_2 : Norm :=
-  { id := "reg-66.2", art := 116, kind := .power, actor := .minister,
+  { id := "reg-66.2", ix := 574, art := 116, kind := .power, actor := .minister,
     statement := "In case 8 (additional works or services by the same contractor under a construction, infrastructure or related consultancy contract), contracting by direct agreement also requires the Minister's approval.",
     span := ⟨417, 42, 6⟩,
     conditions := [⟨417, 0, 42⟩ /- «في عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها والتي تقتضي فيها الضرورة تنفيذ أعمال أو خدمات لم تكن ضمن العقد الساري، إذا كان تنفيذ الأعمال الجديدة من قبل ذات المتعاقد أمراً جوهرياً لضمان سلامة الأعمال المُنفذة محل العقد،» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .minister, reasoned := false, span := ⟨417, 42, 3⟩ } /- «بشرط موافقة الوزير» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 573, span := ⟨417, 45, 3⟩ } /- «في هذه الحالة.» -/] }
+    edges := [] }
 
 /-- **reg-66.3** · Reg Art. 66 ¶2 · duty · claude, first pass
 
@@ -9598,14 +9598,14 @@ def n_reg_66_2 : Norm :=
 
     Note: Urgent cases (¶1.2) only; emergency cases (¶1.1) keep the Committee's ordinary decision rule. The English 'consensus' renders إجماع, unanimity. -/
 def n_reg_66_3 : Norm :=
-  { id := "reg-66.3", art := 116, kind := .duty, actor := .committee,
+  { id := "reg-66.3", ix := 575, art := 116, kind := .duty, actor := .committee,
     statement := "When contracting by direct agreement in an urgent case, the Committee must issue its recommendation by unanimity of its members present.",
     span := ⟨418, 0, 16⟩,
     conditions := [⟨418, 1, 7⟩ /- «عند التعاقد بالاتفاق المباشر في الحالات العاجلة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 573, span := ⟨418, 5, 3⟩ } /- «في الحالات العاجلة،» -/],
+    edges := [],
     votes := [{ what := .decision, rule := .unanimity, of_ := .present, chairCasts := false, span := ⟨418, 12, 4⟩ } /- «بإجماع آراء أعضائها الحاضرين.» -/] }
 
 /-- **reg-66.4** · Reg Art. 66 ¶3 · gate · claude, first pass
@@ -9616,14 +9616,14 @@ def n_reg_66_3 : Norm :=
 
     Note: A condition on whether reg-66.1 operates for case 2 (urgency). 'In all cases' (في جميع الأحوال) sits oddly with a condition that names only the urgent case: it may mean 'whatever the Committee's vote', or it may be meant to reach emergencies (¶1.1) too; read narrowly, as written. Actor is the Government Body, whose conduct the condition tests. -/
 def n_reg_66_4 : Norm :=
-  { id := "reg-66.4", art := 116, kind := .gate, actor := .govBody,
+  { id := "reg-66.4", ix := 576, art := 116, kind := .gate, actor := .govBody,
     statement := "In all cases, direct agreement on the ground of urgency is available only if the Government Body did not itself cause the urgent situation.",
     span := ⟨419, 0, 14⟩,
     conditions := [⟨419, 4, 10⟩ /- «ألا تكون الجهة الحكومية قد تسببت في توفر الحالة العاجلة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 573, span := ⟨419, 12, 2⟩ } /- «الحالة العاجلة.» -/] }
+    edges := [] }
 
 /-- **reg-67.1** · Reg Art. 67 ¶1 · duty · claude, first pass
 
@@ -9633,14 +9633,14 @@ def n_reg_66_4 : Norm :=
 
     Note: The lead-in to a list of required contents; each item is its own norm (reg-67.2 to reg-67.9), and items 4, 5 and 6 carry their own conditions. The file feeds the Committee's reasoned recommendation under reg-66.1. The text sets no time for providing it. Contracts made without the Committee under reg-68 fall outside this duty, since there is no Committee to inform. -/
 def n_reg_67_1 : Norm :=
-  { id := "reg-67.1", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.1", ix := 577, art := 117, kind := .duty, actor := .competentDept,
     statement := "In cases of contracting by direct agreement, the Competent Department must provide the Committee with the documents and statements listed in ¶1 items 1–7.",
     span := ⟨420, 0, 13⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 573, span := ⟨420, 4, 5⟩ } /- «في حالات التعاقد بالاتفاق المباشر،» -/] }
+    edges := [] }
 
 /-- **reg-67.2** · Reg Art. 67 ¶1.1 · duty · claude, first pass
 
@@ -9648,14 +9648,14 @@ def n_reg_67_1 : Norm :=
 
     The Competent Department must give the Committee a statement of the reasons and justifications for requesting approval to contract by direct agreement. -/
 def n_reg_67_2 : Norm :=
-  { id := "reg-67.2", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.2", ix := 578, art := 117, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must give the Committee a statement of the reasons and justifications for requesting approval to contract by direct agreement.",
     span := ⟨421, 0, 11⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-67.3** · Reg Art. 67 ¶1.2 · duty · claude, first pass
 
@@ -9665,14 +9665,14 @@ def n_reg_67_2 : Norm :=
 
     Note: The Arabic says الأعمال (works) only, though direct agreement also covers items and services (reg-66 ¶1.3); read as the subject of the contract, whatever it is. The contract duration and the performance bond's value are stated in the file, not fixed by the text (so no period is recorded for the duration); the bond's floor is reg-21 ¶1 (10% of the contract value). -/
 def n_reg_67_3 : Norm :=
-  { id := "reg-67.3", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.3", ix := 579, art := 117, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must give the Committee a specific and precise statement of the required works, with the specifications and conditions of performance, the duration, the form of the contract to be concluded and the value of the performance bond.",
     span := ⟨422, 0, 18⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the performance bond", span := ⟨422, 15, 3⟩ } /- «وقيمة التأمين النهائي.» -/],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-67.4** · Reg Art. 67 ¶1.3 · duty · claude, first pass
 
@@ -9680,14 +9680,14 @@ def n_reg_67_3 : Norm :=
 
     The Competent Department must give the Committee the technical offer and the price offer on which the contract is to be based. -/
 def n_reg_67_4 : Norm :=
-  { id := "reg-67.4", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.4", ix := 580, art := 117, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must give the Committee the technical offer and the price offer on which the contract is to be based.",
     span := ⟨423, 0, 8⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-67.5** · Reg Art. 67 ¶1.4 · duty · claude, first pass
 
@@ -9695,14 +9695,14 @@ def n_reg_67_4 : Norm :=
 
     The Competent Department must give the Committee a technical and financial study of the offer, confirming that the offered prices are in line with market prices and stating how this was verified. -/
 def n_reg_67_5 : Norm :=
-  { id := "reg-67.5", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.5", ix := 581, art := 117, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must give the Committee a technical and financial study of the offer, confirming that the offered prices are in line with market prices and stating how this was verified.",
     span := ⟨424, 0, 18⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-67.6** · Reg Art. 67 ¶1.4 · duty · claude, first pass
 
@@ -9712,14 +9712,14 @@ def n_reg_67_5 : Norm :=
 
     Note: Split from reg-67.5: the second sentence of item 4 has its own modal (فيجب) and condition. The text does not say performed for whom (this Government Body or any). -/
 def n_reg_67_6 : Norm :=
-  { id := "reg-67.6", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.6", ix := 582, art := 117, kind := .duty, actor := .competentDept,
     statement := "If the subject of the contract has been performed before, the Competent Department must state the previous price and the date of performance.",
     span := ⟨424, 25, 6⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/, ⟨424, 18, 7⟩ /- «وإذا كان موضوع التعاقد قد سبق تنفيذه،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-67.7** · Reg Art. 67 ¶1.5 · duty · claude, first pass
 
@@ -9729,14 +9729,14 @@ def n_reg_67_6 : Norm :=
 
     Note: إن وُجدت (if any) qualifies the stock held, not the duty as a whole, so it is kept in the statement rather than as a condition: with no stock, the file still states the consumption rate and a nil stock. -/
 def n_reg_67_7 : Norm :=
-  { id := "reg-67.7", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.7", ix := 583, art := 117, kind := .duty, actor := .competentDept,
     statement := "Where items are to be supplied, the Competent Department must state the annual consumption rate of the items to be bought by direct agreement and the quantity of them held in stores, if any.",
     span := ⟨425, 0, 16⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/, ⟨425, 16, 5⟩ /- «وذلك في حال توريد الأصناف.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-67.8** · Reg Art. 67 ¶1.6 · duty · claude, first pass
 
@@ -9746,14 +9746,14 @@ def n_reg_67_7 : Norm :=
 
     Note: Ties to case 3 of reg-66 ¶1 (single source). A single source need not be an agent (it may be the maker or the sole provider of a service); the text names only an exclusive agent's certificate. -/
 def n_reg_67_8 : Norm :=
-  { id := "reg-67.8", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.8", ix := 584, art := 117, kind := .duty, actor := .competentDept,
     statement := "If the items, works or services to be contracted are available from a single source only, the Competent Department must provide the exclusive agent's certificate.",
     span := ⟨426, 0, 3⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/, ⟨426, 3, 17⟩ /- «إذا كانت الأصناف أو مقاولات الأعمال أو الخدمات المطلوب التعاقد عليها لا تتوفر إلا لدى مصدر وحيد.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/, { kind := .refers, target := .norm 573, span := ⟨426, 14, 6⟩ } /- «لا تتوفر إلا لدى مصدر وحيد.» -/] }
+    edges := [] }
 
 /-- **reg-67.9** · Reg Art. 67 ¶1.7 · duty · claude, first pass
 
@@ -9761,14 +9761,14 @@ def n_reg_67_8 : Norm :=
 
     The Competent Department must confirm to the Committee that the financial appropriation is available. -/
 def n_reg_67_9 : Norm :=
-  { id := "reg-67.9", art := 117, kind := .duty, actor := .competentDept,
+  { id := "reg-67.9", ix := 585, art := 117, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must confirm to the Committee that the financial appropriation is available.",
     span := ⟨427, 0, 5⟩,
     conditions := [⟨420, 4, 5⟩ /- «في حالات التعاقد بالاتفاق المباشر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 577, span := ⟨420, 9, 4⟩ } /- «موافاة اللجنة بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-68.1** · Reg Art. 68 ¶1 · power · claude, first pass
 
@@ -9778,14 +9778,14 @@ def n_reg_67_9 : Norm :=
 
     Note: The figure is a ceiling (لا تتجاوز, at most), but the Regulation gives no number: it is fixed by an external Prime Minister's decision, so the bound is 'unstated' and the ceiling direction lives in the statement and the condition. The text does not require any of the cases of Arts. 63 or 66 to exist: below the ceiling, practice or direct agreement is open on value alone. Exception to Art. 63 (practice cases, Head's decision on the Committee's recommendation) and Art. 66 (direct-agreement cases and procedure); Art. 66's other norms (reg-66.2 to reg-66.4) are not named separately. Reg-67 presupposes the Committee and so does not apply. The text names whole articles (أحكام المادتين (63) و(66)); the edges point at the operative norm of each, reg-63.1 (practice cases, Head's decision on the Committee's reasoned recommendation) and reg-66.1, on which the other norms of those articles hang (reg-63.3's submission of approvals to the Committee, reg-66.2 to reg-66.4). No currency is named for the ceiling, so no unit is recorded. -/
 def n_reg_68_1 : Norm :=
-  { id := "reg-68.1", art := 118, kind := .power, actor := .competentDept,
+  { id := "reg-68.1", ix := 586, art := 118, kind := .power, actor := .competentDept,
     statement := "As an exception to Reg Arts. 63 and 66, the Competent Department may contract by practice or direct agreement, without referring the matter to the Committee, to buy items, carry out works or provide services whose value does not exceed the ceiling fixed for its body by decision of the Prime Minister.",
     span := ⟨428, 9, 13⟩,
     conditions := [⟨428, 22, 27⟩ /- «لشراء الأصناف أو تنفيذ مقاولات الأعمال أو تقديم الخدمات التي لا تتجاوز قيمتها الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء لكل جهة على حدة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the value of the items, works or services (ceiling fixed by Prime Minister's decision, per body)", span := ⟨428, 31, 6⟩ } /- «التي لا تتجاوز قيمتها الحد الأقصى» -/],
-    edges := [{ kind := .exception, target := .norm 557, span := ⟨428, 0, 9⟩ } /- «استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة،» -/, { kind := .exception, target := .norm 573, span := ⟨428, 0, 9⟩ } /- «استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة،» -/, { kind := .refers, target := .norm 587, span := ⟨428, 35, 10⟩ } /- «الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء» -/] }
+    edges := [] }
 
 /-- **reg-68.2** · Reg Art. 68 ¶1 · duty · claude, first pass
 
@@ -9795,7 +9795,7 @@ def n_reg_68_1 : Norm :=
 
     Note: Implied by the relative clause (الذي يصدر به قرار): read as a duty, since reg-68.1 cannot operate without the ceiling, as reg-18.2 reads تُحدد. The English 'Head of the Council of Ministers' is the Prime Minister. No currency is named, so the amount has no unit. -/
 def n_reg_68_2 : Norm :=
-  { id := "reg-68.2", art := 118, kind := .duty, actor := .primeMinister,
+  { id := "reg-68.2", ix := 587, art := 118, kind := .duty, actor := .primeMinister,
     statement := "The Prime Minister fixes by decision, for each Government Body separately and on the Minister's proposal, the ceiling up to which the Competent Department may contract without the Committee.",
     span := ⟨428, 35, 18⟩,
     conditions := [], logic := .all,
@@ -9812,14 +9812,14 @@ def n_reg_68_2 : Norm :=
 
     Note: 'According to the controls set by the Department' is the manner of the group's work, recorded as a refers edge to reg-68.4, not as a condition. الإدارة (the Department) is the Ministry's procurement department, distinct from الإدارة المختصة (the Competent Department). -/
 def n_reg_68_3 : Norm :=
-  { id := "reg-68.3", art := 118, kind := .duty, actor := .competentDept,
+  { id := "reg-68.3", ix := 588, art := 118, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must form a working group of at least three members to carry out the contracts made under this Article, according to the controls set by the Department.",
     span := ⟨429, 0, 16⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 3, unit := .count, bound := .atLeast, of_ := "the members of the working group", span := ⟨429, 5, 5⟩ } /- «من ثلاثة أعضاء على الأقل» -/],
-    edges := [{ kind := .refers, target := .norm 586, span := ⟨429, 12, 4⟩ } /- «وفقاً لحكم هذه المادة» -/, { kind := .refers, target := .norm 589, span := ⟨429, 16, 5⟩ } /- «وفقاً للضوابط التي تحددها الإدارة،» -/] }
+    edges := [] }
 
 /-- **reg-68.4** · Reg Art. 68 ¶2 · duty · claude, first pass
 
@@ -9829,7 +9829,7 @@ def n_reg_68_3 : Norm :=
 
     Note: Implied by the relative clause (التي تحددها الإدارة); read as a duty, as reg-68.2. No time is set for issuing the controls. -/
 def n_reg_68_4 : Norm :=
-  { id := "reg-68.4", art := 118, kind := .duty, actor := .department,
+  { id := "reg-68.4", ix := 589, art := 118, kind := .duty, actor := .department,
     statement := "The Department sets the controls under which the working group carries out contracts under this Article.",
     span := ⟨429, 16, 5⟩,
     conditions := [], logic := .all,
@@ -9846,14 +9846,14 @@ def n_reg_68_4 : Norm :=
 
     Note: The approver is the director or the Head's designee (reg-68.6), chosen according to the Government Body's financial powers; the text does not say which applies when. 'حسب الصلاحيات المالية' qualifies the designation, or the whole approval; read as qualifying both. -/
 def n_reg_68_5 : Norm :=
-  { id := "reg-68.5", art := 118, kind := .power, actor := .other "director of the Competent Department",
+  { id := "reg-68.5", ix := 590, art := 118, kind := .power, actor := .other "director of the Competent Department",
     statement := "The working group's recommendations are approved by the director of the Competent Department, or by whoever the Head designates, according to the financial powers in the Government Body.",
     span := ⟨429, 21, 8⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .other "working group", reasoned := false, span := ⟨429, 22, 3⟩ } /- «توصيات فريق العمل» -/, { kind := .approval, by_ := .other "director of the Competent Department", reasoned := false, span := ⟨429, 21, 12⟩ } /- «وتعتمد توصيات فريق العمل من مدير الإدارة المختصة أو من يحدده الرئيس» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 591, span := ⟨429, 29, 4⟩ } /- «أو من يحدده الرئيس» -/] }
+    edges := [] }
 
 /-- **reg-68.6** · Reg Art. 68 ¶2 · power · claude, first pass
 
@@ -9863,7 +9863,7 @@ def n_reg_68_5 : Norm :=
 
     Note: The financial powers are the body's internal delegation of financial authority, not a provision of the Regulation, so the edge targets 'words'. Read as a condition on the designation: the designee must hold the matching financial authority. -/
 def n_reg_68_6 : Norm :=
-  { id := "reg-68.6", art := 118, kind := .power, actor := .head,
+  { id := "reg-68.6", ix := 591, art := 118, kind := .power, actor := .head,
     statement := "The Head may designate, according to the financial powers in the Government Body, the person who approves the working group's recommendations instead of the director of the Competent Department.",
     span := ⟨429, 29, 9⟩,
     conditions := [⟨429, 33, 5⟩ /- «حسب الصلاحيات المالية بالجهة الحكومية.» -/], logic := .all,
@@ -9880,14 +9880,14 @@ def n_reg_68_6 : Norm :=
 
     Note: Impersonal (يجوز أن يكون السداد); the paying Government Body is taken as actor, and as an authority the norm is a power. -/
 def n_reg_68_7 : Norm :=
-  { id := "reg-68.7", art := 118, kind := .power, actor := .govBody,
+  { id := "reg-68.7", ix := 592, art := 118, kind := .power, actor := .govBody,
     statement := "For contracts made under this Article, payment may be made by ordinary means of payment or by electronic credit card.",
     span := ⟨430, 0, 16⟩,
     conditions := [⟨430, 4, 3⟩ /- «في هذه الحالة» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 586, span := ⟨430, 4, 3⟩ } /- «في هذه الحالة» -/] }
+    edges := [] }
 
 /-- **reg-68.8** · Reg Art. 68 ¶3 · prohibition · claude, first pass
 
@@ -9897,14 +9897,14 @@ def n_reg_68_7 : Norm :=
 
     Note: Impersonal; the Competent Department, which contracts under reg-68.1, is taken as actor. The purpose clause (بحيث …) is read as part of the prohibited act (splitting to come under the ceiling), not as a separate condition. The text gives no test of what is 'a single transaction' and no consequence of a breach. The ceiling is the amount 'referred to', fixed under reg-68.2. المبلغ names no currency, so no unit is recorded. -/
 def n_reg_68_8 : Norm :=
-  { id := "reg-68.8", art := 118, kind := .prohibition, actor := .competentDept,
+  { id := "reg-68.8", ix := 593, art := 118, kind := .prohibition, actor := .competentDept,
     statement := "A single transaction must not be split into several transactions so that each falls within the ceiling fixed for contracting without the Committee.",
     span := ⟨430, 16, 17⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the value of each part of a split transaction (the ceiling of ¶1)", span := ⟨430, 28, 5⟩ } /- «في حدود المبلغ المشار إليه.» -/],
-    edges := [{ kind := .refers, target := .norm 587, span := ⟨430, 30, 3⟩ } /- «المبلغ المشار إليه.» -/] }
+    edges := [] }
 
 /-- **reg-68.9** · Reg Art. 68 ¶3 · duty · claude, first pass
 
@@ -9914,14 +9914,14 @@ def n_reg_68_8 : Norm :=
 
     Note: A recurring period: every three months. The text names no start (calendar quarter, or the date of the first contract), so 'from' is left out. 'Using the forms' is the manner of reporting, recorded as a refers edge. The English 'after complying with the forms' renders وفقاً للنماذج, 'according to the forms'. -/
 def n_reg_68_9 : Norm :=
-  { id := "reg-68.9", art := 118, kind := .duty, actor := .govBody,
+  { id := "reg-68.9", ix := 594, art := 118, kind := .duty, actor := .govBody,
     statement := "Every three months, the Government Body must report to the Department all contracts made under this Article, using the forms prepared by the Department.",
     span := ⟨430, 33, 19⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 3, unit := .months, bound := .exactly, from_ := "", span := ⟨430, 40, 3⟩ } /- «كل ثلاثة أشهر» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 586, span := ⟨430, 48, 4⟩ } /- «وفقاً لحكم هذه المادة،» -/, { kind := .refers, target := .norm 595, span := ⟨430, 53, 5⟩ } /- «وفقاً للنماذج التي تعدها الإدارة.» -/] }
+    edges := [] }
 
 /-- **reg-68.10** · Reg Art. 68 ¶3 · duty · claude, first pass
 
@@ -9931,7 +9931,7 @@ def n_reg_68_9 : Norm :=
 
     Note: Implied by the relative clause (التي تعدها الإدارة), read as a duty as in reg-68.4. -/
 def n_reg_68_10 : Norm :=
-  { id := "reg-68.10", art := 118, kind := .duty, actor := .department,
+  { id := "reg-68.10", ix := 595, art := 118, kind := .duty, actor := .department,
     statement := "The Department prepares the forms for the quarterly report of contracts made under this Article.",
     span := ⟨430, 53, 5⟩,
     conditions := [], logic := .all,
@@ -9948,14 +9948,14 @@ def n_reg_68_10 : Norm :=
 
     Note: Present-tense passive (تحدد) read as a duty, as reg-18.2. The English 'As an exemption of' renders استثناءً من, an exception. -/
 def n_reg_68_11 : Norm :=
-  { id := "reg-68.11", art := 118, kind := .duty, actor := .minister,
+  { id := "reg-68.11", ix := 596, art := 118, kind := .duty, actor := .minister,
     statement := "The Minister fixes by decision, for each Government Body separately, the value of expenses that do not require the submission of bids, which may not exceed 5% of the ceiling fixed under ¶1.",
     span := ⟨431, 9, 15⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .decision, by_ := .minister, reasoned := false, span := ⟨431, 10, 3⟩ } /- «بقرار من الوزير،» -/],
     periods := [],
     amounts := [{ value := 5, unit := .percent, bound := .atMost, of_ := "the ceiling fixed under ¶1 (reg-68.2) for the body", span := ⟨431, 24, 21⟩ } /- «على ألا تتجاوز هذه القيمة نسبة (5%) خمسة في المائة من الحد الأقصى المنصوص عليه في الفقرة الأولى من هذه المادة.» -/],
-    edges := [{ kind := .refers, target := .norm 587, span := ⟨431, 35, 10⟩ } /- «الحد الأقصى المنصوص عليه في الفقرة الأولى من هذه المادة.» -/] }
+    edges := [] }
 
 /-- **reg-68.12** · Reg Art. 68 ¶4 · exemption · claude, first pass
 
@@ -9965,14 +9965,14 @@ def n_reg_68_11 : Norm :=
 
     Note: The relief follows from the text once the Minister has fixed the value, so it is an exemption, not a power. What exactly is relieved is unclear: ¶1 already allows practice or direct agreement, and direct agreement needs no bids; read as relieving such expenses of the ¶1 methods and the ¶2 working group and approval. Whether the ¶3 rules (no splitting, quarterly report) apply to these expenses is not said: the exception names ¶1 and ¶2 only, so they are read as still applying. The exception edges name the operative norms of ¶1 and ¶2 (reg-68.1, reg-68.3, reg-68.5). -/
 def n_reg_68_12 : Norm :=
-  { id := "reg-68.12", art := 118, kind := .exemption, actor := .competentDept,
+  { id := "reg-68.12", ix := 597, art := 118, kind := .exemption, actor := .competentDept,
     statement := "As an exception to ¶1 and ¶2 of this Article, expenses up to the value fixed by the Minister for the body do not require the submission of bids, and so need neither practice or direct agreement nor the working group.",
     span := ⟨431, 18, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 586, span := ⟨431, 0, 9⟩ } /- «واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة،» -/, { kind := .exception, target := .norm 588, span := ⟨431, 0, 9⟩ } /- «واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة،» -/, { kind := .exception, target := .norm 590, span := ⟨431, 0, 9⟩ } /- «واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة،» -/, { kind := .refers, target := .norm 596, span := ⟨431, 17, 2⟩ } /- «قيمة المصروفات» -/] }
+    edges := [] }
 
 /-- **reg-69.1** · Reg Art. 69 ¶1 · duty · claude, first pass; fix cycle 3 after re-read
 
@@ -9982,14 +9982,14 @@ def n_reg_68_12 : Norm :=
 
     Note: The subjectTo edge targets the bid's validity period, a state of affairs fixed by reg-26 rather than a provision named in the text, so its target is 'words'. The Arabic names a person, أمين سر اللجنة (the Committee Secretary); the English says 'the secretariat of the Committee'. The text does not say who approves (اعتماد) the award recommendation; that approval is the trigger of the period, not a step this norm requires, so it is not listed as a step. The validity-period edge targets reg-26.1, as reg-17.1 does for the same phrase. -/
 def n_reg_69_1 : Norm :=
-  { id := "reg-69.1", art := 119, kind := .duty, actor := .committeeSecretary,
+  { id := "reg-69.1", ix := 598, art := 119, kind := .duty, actor := .committeeSecretary,
     statement := "Having regard to the bid's validity period, the Committee Secretary must notify the Competent Department and the bidder of the award of the tender within two working days from the date the award recommendation is approved.",
     span := ⟨432, 5, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 2, unit := .workingDays, bound := .within, from_ := "the date the award recommendation is approved", span := ⟨432, 14, 8⟩ } /- «خلال يومي عمل من تاريخ اعتماد توصية ترسيتها.» -/],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 352, span := ⟨432, 0, 5⟩ } /- «مع مراعاة مدة سريان العطاء» -/] }
+    edges := [] }
 
 /-- **reg-70.1** · Reg Art. 70 ¶1 · definition · claude, first pass
 
@@ -9999,7 +9999,7 @@ def n_reg_69_1 : Norm :=
 
     Note: The default start of the performance period. ¶2 gives works and services contracts a different start (reg-70.3); reg-70.2 lets the parties agree another start. -/
 def n_reg_70_1 : Norm :=
-  { id := "reg-70.1", art := 120, kind := .definition, actor := .instrument,
+  { id := "reg-70.1", ix := 599, art := 120, kind := .definition, actor := .instrument,
     statement := "By default, the period fixed for performing the contract runs from the date the contract is signed.",
     span := ⟨433, 0, 8⟩,
     conditions := [], logic := .all,
@@ -10016,14 +10016,14 @@ def n_reg_70_1 : Norm :=
 
     Note: The agreement is between the Government Body and the contractor, so the actor is both parties; kind permission because the contractor's agreement is needed, though the Government Body also agrees. The exception edge is functional (إلا إذا). Reading of the proviso: the subject of يجاوز is the agreed start, which may be deferred by at most 90 working days after signing. The English 'provided that it shall not exceed 90 working days' can be read as capping the whole performance period at 90 working days, which cannot be meant for long works contracts. The Arabic is equally elliptic (ألا يجاوز has no explicit subject); ¶2's 'within the period provided for in ¶1' supports the start-deferral reading. -/
 def n_reg_70_2 : Norm :=
-  { id := "reg-70.2", art := 120, kind := .permission, actor := .other "the contracting parties",
+  { id := "reg-70.2", ix := 600, art := 120, kind := .permission, actor := .other "the contracting parties",
     statement := "The parties may agree that the performance period starts at another time, provided the start is no later than ninety working days from the date the contract is signed.",
     span := ⟨433, 8, 6⟩,
     conditions := [⟨433, 14, 10⟩ /- «بشرط ألا يجاوز تسعين يوم عمل من تاريخ توقيع العقد.» -/], logic := .all,
     steps := [],
     periods := [{ n := 90, unit := .workingDays, bound := .atMost, from_ := "the date the contract is signed", span := ⟨433, 15, 9⟩ } /- «ألا يجاوز تسعين يوم عمل من تاريخ توقيع العقد.» -/],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 599, span := ⟨433, 8, 6⟩ } /- «إلا إذا اتفق على خلاف ذلـك،» -/] }
+    edges := [] }
 
 /-- **reg-70.3** · Reg Art. 70 ¶2 · definition · claude, first pass
 
@@ -10033,14 +10033,14 @@ def n_reg_70_2 : Norm :=
 
     Note: The exception edge is functional: for works and services contracts the start is site handover, not signature. The figure (90 working days from signing) is taken from ¶1 by reference; the quote names the period without the number. This norm fixes when the period starts; the time limit the same words put on the handover itself is encoded as the Government Body's duty, reg-70.8. Whether ¶1's 90 working days bind here only when the parties agree a later start (as in ¶1) or always is not said; the reference reads as always. -/
 def n_reg_70_3 : Norm :=
-  { id := "reg-70.3", art := 120, kind := .definition, actor := .instrument,
+  { id := "reg-70.3", ix := 601, art := 120, kind := .definition, actor := .instrument,
     statement := "In works or services contracts, the performance period runs from the date the site is handed over to the contractor free of obstacles, which must fall within the ninety-working-day period of ¶1.",
     span := ⟨434, 6, 14⟩,
     conditions := [⟨434, 0, 6⟩ /- «وفي عقود مقاولات الأعمال أو الخدمات،» -/], logic := .all,
     steps := [],
     periods := [{ n := 90, unit := .workingDays, bound := .atMost, from_ := "the date the contract is signed", span := ⟨434, 20, 10⟩ } /- «خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة،» -/],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 599, span := ⟨434, 0, 6⟩ } /- «وفي عقود مقاولات الأعمال أو الخدمات،» -/, { kind := .refers, target := .norm 600, span := ⟨434, 20, 10⟩ } /- «خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة،» -/] }
+    edges := [] }
 
 /-- **reg-70.4** · Reg Art. 70 ¶2 · power · claude, first pass
 
@@ -10050,14 +10050,14 @@ def n_reg_70_3 : Norm :=
 
     Note: Impersonal (يجوز تمديدها); no one is named. The Government Body, the contracting authority, is taken as actor. The pronoun ها is ambiguous: it can refer to the ninety-working-day period of ¶1 within which the site must be handed over (the nearer antecedent, so the exception edge to the handover duty reg-70.8), or to مدة تنفيذ العقد, the performance period itself (the subject of the sentence). Read as the handover period; on the other reading this would be a power to extend the performance period. The text sets no limit on the extension and requires no recommendation or approval. Fix cycle: statement now names the period; edge moved from reg-70.3 to reg-70.8. -/
 def n_reg_70_4 : Norm :=
-  { id := "reg-70.4", art := 120, kind := .power, actor := .govBody,
+  { id := "reg-70.4", ix := 602, art := 120, kind := .power, actor := .govBody,
     statement := "In works or services contracts, the ninety-working-day period of ¶1 within which the site must be handed over to the contractor may be extended for reasons beyond the control of one or both parties.",
     span := ⟨434, 30, 2⟩,
     conditions := [⟨434, 32, 8⟩ /- «لأسباب خارجة عن إرادة أحد الأطراف أو كليهما.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 606, span := ⟨434, 30, 2⟩ } /- «ويجوز تمديدها» -/] }
+    edges := [] }
 
 /-- **reg-70.5** · Reg Art. 70 ¶3 · duty · claude, first pass
 
@@ -10067,7 +10067,7 @@ def n_reg_70_4 : Norm :=
 
     Note: Restates reg-80.1 (perform within the specified dates); reg-80 attaches the consequences of delay. -/
 def n_reg_70_5 : Norm :=
-  { id := "reg-70.5", art := 120, kind := .duty, actor := .contractor,
+  { id := "reg-70.5", ix := 603, art := 120, kind := .duty, actor := .contractor,
     statement := "The contractor awarded the tender must complete the works, supply the items or perform the services within the dates fixed in the contract.",
     span := ⟨435, 0, 20⟩,
     conditions := [], logic := .all,
@@ -10084,7 +10084,7 @@ def n_reg_70_5 : Norm :=
 
     Note: Duty (تتولى): the Government Body must appoint a supervisor; the choice of whom is left to it. -/
 def n_reg_70_6 : Norm :=
-  { id := "reg-70.6", art := 120, kind := .duty, actor := .govBody,
+  { id := "reg-70.6", ix := 604, art := 120, kind := .duty, actor := .govBody,
     statement := "The Government Body appoints whomever it chooses to supervise the completion of the required works.",
     span := ⟨436, 0, 10⟩,
     conditions := [], logic := .all,
@@ -10101,14 +10101,14 @@ def n_reg_70_6 : Norm :=
 
     Note: The text does not say who gives the instructions (the Government Body or its appointee, from context) and sets no limit on them (e.g. within the contract). -/
 def n_reg_70_7 : Norm :=
-  { id := "reg-70.7", art := 120, kind := .duty, actor := .contractor,
+  { id := "reg-70.7", ix := 605, art := 120, kind := .duty, actor := .contractor,
     statement := "The contractor must follow all instructions given to it in respect of the supervision of the works.",
     span := ⟨436, 10, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 604, span := ⟨436, 18, 3⟩ } /- «في هذا الشأن.» -/] }
+    edges := [] }
 
 /-- **reg-70.8** · Reg Art. 70 ¶2 · duty · claude, first pass
 
@@ -10118,14 +10118,14 @@ def n_reg_70_7 : Norm :=
 
     Note: Added in the fix cycle (second reading, missing). Passive (يسلم فيه الموقع); the Government Body, which holds the site, is taken as actor. 'Free of obstacles' (خالياً من الموانع) is part of what must be handed over, not a condition. The figure is taken from ¶1 by reference. reg-70.4 lets this period be extended. The text attaches no consequence to late handover. -/
 def n_reg_70_8 : Norm :=
-  { id := "reg-70.8", art := 120, kind := .duty, actor := .govBody,
+  { id := "reg-70.8", ix := 606, art := 120, kind := .duty, actor := .govBody,
     statement := "In works or services contracts, the Government Body must hand over the site to the contractor free of obstacles within the period of ¶1, that is, within ninety working days from the date the contract is signed.",
     span := ⟨434, 13, 17⟩,
     conditions := [⟨434, 0, 6⟩ /- «وفي عقود مقاولات الأعمال أو الخدمات،» -/], logic := .all,
     steps := [],
     periods := [{ n := 90, unit := .workingDays, bound := .atMost, from_ := "the date the contract is signed", span := ⟨434, 20, 10⟩ } /- «خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 600, span := ⟨434, 20, 10⟩ } /- «خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة،» -/] }
+    edges := [] }
 
 /-- **reg-71.1** · Reg Art. 71 ¶1 · duty · claude, first pass
 
@@ -10135,7 +10135,7 @@ def n_reg_70_8 : Norm :=
 
     Note: The legislation in force is external to the Law and Regulation, so the edge target is 'words'. مراعاة (observe, comply with) is stronger than the English 'take into account'. The actor is the awarded non-Qatari company in its role as contractor. Supply contracts are not covered. -/
 def n_reg_71_1 : Norm :=
-  { id := "reg-71.1", art := 121, kind := .duty, actor := .contractor,
+  { id := "reg-71.1", ix := 607, art := 121, kind := .duty, actor := .contractor,
     statement := "A non-Qatari company awarded a tender to perform a works or services contract within the State must observe the legislation in force in the State.",
     span := ⟨437, 17, 8⟩,
     conditions := [⟨437, 0, 8⟩ /- «إذا تمت ترسية المناقصة على شركة غير قطرية،» -/, ⟨437, 8, 9⟩ /- «بغرض تنفيذ عقد مقاولات أعمال أو خدمات داخل الدولة،» -/], logic := .all,
@@ -10152,14 +10152,14 @@ def n_reg_71_1 : Norm :=
 
     Note: Passive (يكون تسليم الأصناف); the contractor, who delivers, is taken as actor. The items that follow are not conditions of this duty but the delivery terms under which the price is computed; each is its own norm. -/
 def n_reg_72_1 : Norm :=
-  { id := "reg-72.1", art := 122, kind := .duty, actor := .contractor,
+  { id := "reg-72.1", ix := 608, art := 122, kind := .duty, actor := .contractor,
     statement := "Items must be delivered on the dates and at the places shown in the bill of quantities (price list), on the delivery terms set out in ¶1.1 to ¶1.5.",
     span := ⟨438, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 609, span := ⟨438, 11, 3⟩ } /- «وفقاً لما يلي:» -/, { kind := .refers, target := .norm 610, span := ⟨438, 11, 3⟩ } /- «وفقاً لما يلي:» -/, { kind := .refers, target := .norm 611, span := ⟨438, 11, 3⟩ } /- «وفقاً لما يلي:» -/, { kind := .refers, target := .norm 612, span := ⟨438, 11, 3⟩ } /- «وفقاً لما يلي:» -/, { kind := .refers, target := .norm 613, span := ⟨438, 11, 3⟩ } /- «وفقاً لما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-72.2** · Reg Art. 72 ¶1.1 · duty · claude, first pass
 
@@ -10167,7 +10167,7 @@ def n_reg_72_1 : Norm :=
 
     Where items are delivered free on board at the port of shipment (FOB), the price stated in the bid must include the cost of carriage onto the ship. -/
 def n_reg_72_2 : Norm :=
-  { id := "reg-72.2", art := 122, kind := .duty, actor := .bidder,
+  { id := "reg-72.2", ix := 609, art := 122, kind := .duty, actor := .bidder,
     statement := "Where items are delivered free on board at the port of shipment (FOB), the price stated in the bid must include the cost of carriage onto the ship.",
     span := ⟨439, 10, 11⟩,
     conditions := [⟨439, 0, 10⟩ /- «إذا كان تسليم الأصناف بميناء الشحن على ظهر المركب (FOB)،» -/], logic := .all,
@@ -10184,7 +10184,7 @@ def n_reg_72_2 : Norm :=
 
     Note: The Arabic labels the term (F&C); the English has (C&F), the usual abbreviation of cost and freight (Incoterms CFR). The Arabic label is inverted. The price is 'السعر', read as the bid price as in ¶1.1. -/
 def n_reg_72_3 : Norm :=
-  { id := "reg-72.3", art := 122, kind := .duty, actor := .bidder,
+  { id := "reg-72.3", ix := 610, art := 122, kind := .duty, actor := .bidder,
     statement := "Where items are delivered to the port of arrival (cost and freight), the price must include the freight charges.",
     span := ⟨440, 8, 6⟩,
     conditions := [⟨440, 0, 8⟩ /- «إذا كان تسليم الأصناف إلى ميناء الوصول (F&C)،» -/], logic := .all,
@@ -10199,7 +10199,7 @@ def n_reg_72_3 : Norm :=
 
     Where delivery includes freight and insurance (CIF), the price must include, besides carriage onto the ship and freight, the cost of insurance. -/
 def n_reg_72_4 : Norm :=
-  { id := "reg-72.4", art := 122, kind := .duty, actor := .bidder,
+  { id := "reg-72.4", ix := 611, art := 122, kind := .duty, actor := .bidder,
     statement := "Where delivery includes freight and insurance (CIF), the price must include, besides carriage onto the ship and freight, the cost of insurance.",
     span := ⟨441, 8, 15⟩,
     conditions := [⟨441, 0, 8⟩ /- «إذا كان تسليم الأصناف يشمل الشحن والتأمين (CIF)،» -/], logic := .all,
@@ -10214,7 +10214,7 @@ def n_reg_72_4 : Norm :=
 
     Where delivery is at the Government Body's stores (DDP), the price must include all costs up to the delivery site fixed in the contract, including carriage, insurance, customs duties, taxes, stowage and other costs. -/
 def n_reg_72_5 : Norm :=
-  { id := "reg-72.5", art := 122, kind := .duty, actor := .bidder,
+  { id := "reg-72.5", ix := 612, art := 122, kind := .duty, actor := .bidder,
     statement := "Where delivery is at the Government Body's stores (DDP), the price must include all costs up to the delivery site fixed in the contract, including carriage, insurance, customs duties, taxes, stowage and other costs.",
     span := ⟨442, 7, 25⟩,
     conditions := [⟨442, 0, 7⟩ /- «إذا كان التسليم بمخازن الجهة الحكومية (DDP)،» -/], logic := .all,
@@ -10231,7 +10231,7 @@ def n_reg_72_5 : Norm :=
 
     Note: Impersonal (يجوز أن يكون); no one is named. The delivery term is fixed in the bill of quantities and the tender conditions, which the Competent Department sets (cf. reg-18.2, reg-21.1), so it is taken as actor. INCOTERMS are an external instrument, hence 'words'. Unlike ¶1.1 to ¶1.4, this item says nothing about what the price must include under the other term. -/
 def n_reg_72_6 : Norm :=
-  { id := "reg-72.6", art := 122, kind := .power, actor := .competentDept,
+  { id := "reg-72.6", ix := 613, art := 122, kind := .power, actor := .competentDept,
     statement := "Items may be supplied on any other delivery term, in accordance with the international rules for the interpretation of trade terms (INCOTERMS).",
     span := ⟨443, 0, 9⟩,
     conditions := [], logic := .all,
@@ -10248,7 +10248,7 @@ def n_reg_72_6 : Norm :=
 
     Note: A negative liability: it fixes who does not bear delivery costs beyond the contract price, so whatever ¶1.1 to ¶1.5 leave out of the price falls on the contractor. The Arabic names the Competent Department, though the contracting and paying party elsewhere in this Part is the Government Body (reg-79). -/
 def n_reg_72_7 : Norm :=
-  { id := "reg-72.7", art := 122, kind := .liability, actor := .competentDept,
+  { id := "reg-72.7", ix := 614, art := 122, kind := .liability, actor := .competentDept,
     statement := "In all cases, the Competent Department bears no additional amount of any kind beyond the total value agreed in the contract.",
     span := ⟨444, 0, 20⟩,
     conditions := [], logic := .all,
@@ -10265,7 +10265,7 @@ def n_reg_72_7 : Norm :=
 
     Note: The text says 'the provision of the previous article' as a whole, so the edge targets the article key reg-72 (fix cycle: replaced a selection of reg-72 norms). In practice it bites where Art. 72 departs from delivery to the stores: the places in the bill of quantities (reg-72.1) and the FOB, C&F, CIF and other delivery terms (reg-72.2, .3, .4, .6). أي جهة أخرى is any other place or entity; the English 'the ones of any other Authority' adds 'stores' and reads جهة as a public authority. -/
 def n_reg_73_1 : Norm :=
-  { id := "reg-73.1", art := 123, kind := .duty, actor := .contractor,
+  { id := "reg-73.1", ix := 615, art := 123, kind := .duty, actor := .contractor,
     statement := "Subject to Reg Art. 72, the contractor must supply the contracted items on the fixed date or dates to the Government Body's stores or to any other place the Government Body designates.",
     span := ⟨445, 5, 21⟩,
     conditions := [], logic := .all,
@@ -10282,7 +10282,7 @@ def n_reg_73_1 : Norm :=
 
     Note: Split from reg-73.1: the duty to deliver, and who bears the costs of delivery. As a default this is DDP; under FOB, C&F or CIF (reg-72.2 to .4) the price covers less, and Art. 72 prevails by the opening مع مراعاة, which names the whole article (edge to reg-72; fix cycle: replaced a selection of reg-72 norms). -/
 def n_reg_73_2 : Norm :=
-  { id := "reg-73.2", art := 123, kind := .liability, actor := .contractor,
+  { id := "reg-73.2", ix := 616, art := 123, kind := .liability, actor := .contractor,
     statement := "Subject to Reg Art. 72, the items are supplied inclusive of all customs duties, port fees, taxes, and carriage, unloading, stowage and other costs, which the contractor bears.",
     span := ⟨445, 26, 12⟩,
     conditions := [], logic := .all,
@@ -10297,7 +10297,7 @@ def n_reg_73_2 : Norm :=
 
     The quantities and weights in the bills of quantities are approximate and may rise or fall according to the nature of the works. -/
 def n_reg_74_1 : Norm :=
-  { id := "reg-74.1", art := 124, kind := .definition, actor := .instrument,
+  { id := "reg-74.1", ix := 617, art := 124, kind := .definition, actor := .instrument,
     statement := "The quantities and weights in the bills of quantities are approximate and may rise or fall according to the nature of the works.",
     span := ⟨446, 0, 14⟩,
     conditions := [], logic := .all,
@@ -10314,14 +10314,14 @@ def n_reg_74_1 : Norm :=
 
     Note: Passive (تسدد الدفعات); the Government Body, which pays (reg-79), is taken as actor. The سواء clauses widen the rule (it holds whatever the cause of the difference); they are not conditions. The text does not cross-refer to the variation limits of Reg Art. 81 (reg-81), though 'changes made later under the contract' are variations; it does not say whether a difference from an estimating error counts towards the 20% band. -/
 def n_reg_74_2 : Norm :=
-  { id := "reg-74.2", art := 124, kind := .duty, actor := .govBody,
+  { id := "reg-74.2", ix := 618, art := 124, kind := .duty, actor := .govBody,
     statement := "Payments are made on the basis of the works actually performed, whether more or less than those in the estimate or drawings, and whether the difference comes from an error in the initial estimate or from later changes made under the contract.",
     span := ⟨446, 14, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 617, span := ⟨446, 14, 4⟩ } /- «على أن تسدد الدفعات» -/, { kind := .refers, target := .words, span := ⟨446, 54, 3⟩ } /- «طبقاً لأحكام العقد،» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨446, 54, 3⟩ } /- «طبقاً لأحكام العقد،» -/] }
 
 /-- **reg-74.3** · Reg Art. 74 ¶1 · duty · claude, first pass
 
@@ -10331,14 +10331,14 @@ def n_reg_74_2 : Norm :=
 
     Note: The exception edge is functional: in lump-sum contracts the re-measurement rule of reg-74.2 gives way to the contract terms. العقود المقطوعية is lump-sum contracts; the English says 'package contracts'. The Arabic uses المقاول (the works contractor) here rather than المتعاقد. -/
 def n_reg_74_3 : Norm :=
-  { id := "reg-74.3", art := 124, kind := .duty, actor := .govBody,
+  { id := "reg-74.3", ix := 619, art := 124, kind := .duty, actor := .govBody,
     statement := "In lump-sum contracts, where the price is fixed for the contract as a whole, for each element or for each output, payments are made according to the contract.",
     span := ⟨446, 84, 5⟩,
     conditions := [⟨446, 57, 27⟩ /- «وفي العقود المقطوعية التي يكون التعاقد فيها مع المقاول على سعر محدد للعقد ككل أو على سعر محدد لكل عنصر فيه أو لكل مخرج من مخرجات التنفيذ،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 618, span := ⟨446, 57, 3⟩ } /- «وفي العقود المقطوعية» -/, { kind := .refers, target := .words, span := ⟨446, 86, 3⟩ } /- «وفقاً لأحكام العقد.» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨446, 86, 3⟩ } /- «وفقاً لأحكام العقد.» -/] }
 
 /-- **reg-75.1** · Reg Art. 75 ¶1 · duty · claude, first pass
 
@@ -10348,7 +10348,7 @@ def n_reg_74_3 : Norm :=
 
     Note: بمعرفة means 'by' (through) the Government Body; the English 'with knowledge of' mistranslates it, as in Reg Art. 78 ¶2. The text sets no period between provisional and final receipt. -/
 def n_reg_75_1 : Norm :=
-  { id := "reg-75.1", art := 125, kind := .duty, actor := .govBody,
+  { id := "reg-75.1", ix := 620, art := 125, kind := .duty, actor := .govBody,
     statement := "Supplied items are received provisionally by the Government Body.",
     span := ⟨447, 0, 9⟩,
     conditions := [], logic := .all,
@@ -10365,14 +10365,14 @@ def n_reg_75_1 : Norm :=
 
     Note: The text does not say what the responsibility covers (risk of loss, conformity, defects). After final receipt, liability continues only as Reg Art. 77 provides (reg-77.1). -/
 def n_reg_75_2 : Norm :=
-  { id := "reg-75.2", art := 125, kind := .liability, actor := .contractor,
+  { id := "reg-75.2", ix := 621, art := 125, kind := .liability, actor := .contractor,
     statement := "Provisional receipt does not affect the contractor's responsibility for the supplied items; that responsibility continues until final receipt.",
     span := ⟨447, 9, 18⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 620, span := ⟨447, 12, 2⟩ } /- «الاستلام المؤقت» -/, { kind := .refers, target := .norm 626, span := ⟨447, 22, 5⟩ } /- «إلى أن يتم الاستلام النهائي.» -/] }
+    edges := [] }
 
 /-- **reg-76.1** · Reg Art. 76 ¶1 · duty · claude, first pass
 
@@ -10382,7 +10382,7 @@ def n_reg_75_2 : Norm :=
 
     Note: The purpose of inspection (لمعرفة مدى مطابقتها للمواصفات المطلوبة أو العينات المقدمة من المتعاقد) is its subject matter, not a condition. The notification must come before the inspection; the text sets no minimum notice period. -/
 def n_reg_76_1 : Norm :=
-  { id := "reg-76.1", art := 126, kind := .duty, actor := .govBody,
+  { id := "reg-76.1", ix := 622, art := 126, kind := .duty, actor := .govBody,
     statement := "The Government Body inspects the completed items, works or services for conformity with the required specifications or the contractor's samples, after notifying the contractor of the inspection date.",
     span := ⟨448, 0, 11⟩,
     conditions := [], logic := .all,
@@ -10399,14 +10399,14 @@ def n_reg_76_1 : Norm :=
 
     Note: Stated as the purpose of the notice (ليتمكن), read as a right to attend. -/
 def n_reg_76_2 : Norm :=
-  { id := "reg-76.2", art := 126, kind := .permission, actor := .contractor,
+  { id := "reg-76.2", ix := 623, art := 126, kind := .permission, actor := .contractor,
     statement := "The contractor, or its representative, may attend the inspection.",
     span := ⟨448, 26, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 622, span := ⟨448, 34, 2⟩ } /- «عملية الفحص.» -/] }
+    edges := [] }
 
 /-- **reg-76.3** · Reg Art. 76 ¶2 · duty · claude, first pass
 
@@ -10416,7 +10416,7 @@ def n_reg_76_2 : Norm :=
 
     Note: Present-tense command. reg-76.4 makes the result binding even if the contractor refuses to sign, so the duty has no sanction of its own. -/
 def n_reg_76_3 : Norm :=
-  { id := "reg-76.3", art := 126, kind := .duty, actor := .contractor,
+  { id := "reg-76.3", ix := 624, art := 126, kind := .duty, actor := .contractor,
     statement := "The contractor or its representative signs the inspection minutes.",
     span := ⟨449, 0, 9⟩,
     conditions := [], logic := .all,
@@ -10433,14 +10433,14 @@ def n_reg_76_3 : Norm :=
 
     Note: Fixes the legal effect of the decision. The 'even if' limbs (did not attend, refused to sign) widen the rule and are not conditions. The one condition is prior notice: an absent contractor is bound only if it was notified (رغم إخطاره). The text gives no route to contest the result. -/
 def n_reg_76_4 : Norm :=
-  { id := "reg-76.4", art := 126, kind := .definition, actor := .instrument,
+  { id := "reg-76.4", ix := 625, art := 126, kind := .definition, actor := .instrument,
     statement := "The Government Body's decision on the result of the inspection binds the contractor, even if, having been notified, it did not attend the inspection, or if it refused to sign the minutes.",
     span := ⟨449, 9, 23⟩,
     conditions := [⟨449, 23, 2⟩ /- «رغم إخطاره،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 622, span := ⟨449, 13, 2⟩ } /- «بنتيجة الفحص» -/, { kind := .refers, target := .norm 624, span := ⟨449, 27, 5⟩ } /- «امتنع عن التوقيع على المحضر،» -/] }
+    edges := [] }
 
 /-- **reg-76.5** · Reg Art. 76 ¶2 · duty · claude, first pass
 
@@ -10450,7 +10450,7 @@ def n_reg_76_4 : Norm :=
 
     Note: Passive (يتم الاستلام); the Government Body, which receives, is taken as actor. The sentence covers supplied items only; it is silent on final receipt of works and services, though Reg Arts. 77 and 79 refer to it. No period for acceptance is set. -/
 def n_reg_76_5 : Norm :=
-  { id := "reg-76.5", art := 126, kind := .duty, actor := .govBody,
+  { id := "reg-76.5", ix := 626, art := 126, kind := .duty, actor := .govBody,
     statement := "Final receipt of supplied items takes place after the Government Body accepts them.",
     span := ⟨449, 32, 5⟩,
     conditions := [⟨449, 37, 5⟩ /- «بعد قبولها من الجهة الحكومية.» -/], logic := .all,
@@ -10467,14 +10467,14 @@ def n_reg_76_5 : Norm :=
 
     Note: The condition is nested: the Government Body must find (all) that non-detection was due to one of three causes (any). The schema has only flat all/any, so the three causes are the 'any' conditions and the Government Body's finding (تبين للجهة الحكومية) is recorded as a decision step. The text sets no period after final receipt within which the defect must appear or be claimed, and does not say what the liability entails (repair, replacement, compensation). 'Manufacturing defect' fits items more than works or services. -/
 def n_reg_77_1 : Norm :=
-  { id := "reg-77.1", art := 127, kind := .liability, actor := .contractor,
+  { id := "reg-77.1", ix := 627, art := 127, kind := .liability, actor := .contractor,
     statement := "The contractor is liable for any defect that appears in the contracted items, works or services after final receipt, if the Government Body finds that the defect went undetected at receipt because of the contractor's fraud, because it was a hidden defect, or because of a manufacturing defect.",
     span := ⟨450, 0, 20⟩,
     conditions := [⟨450, 31, 5⟩ /- «كان نتيجة لغش من المتعاقد،» -/, ⟨450, 36, 4⟩ /- «أو لكونها عيوباً خفية،» -/, ⟨450, 40, 4⟩ /- «أو لعيب في التصنيع.» -/], logic := .any,
     steps := [{ kind := .decision, by_ := .govBody, reasoned := false, span := ⟨450, 20, 11⟩ } /- «إذا تبين للجهة الحكومية أن عدم اكتشاف هذه العيوب عند الاستلام» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 626, span := ⟨450, 17, 3⟩ } /- «بعد الاستلام النهائي،» -/] }
+    edges := [] }
 
 /-- **reg-78.1** · Reg Art. 78 ¶1 · duty · claude, first pass
 
@@ -10484,7 +10484,7 @@ def n_reg_77_1 : Norm :=
 
     Note: Days, not working days. -/
 def n_reg_78_1 : Norm :=
-  { id := "reg-78.1", art := 128, kind := .duty, actor := .contractor,
+  { id := "reg-78.1", ix := 628, art := 128, kind := .duty, actor := .contractor,
     statement := "The contractor must withdraw rejected items within at most fifteen days from the date it is notified of the rejection.",
     span := ⟨451, 0, 6⟩,
     conditions := [], logic := .all,
@@ -10501,14 +10501,14 @@ def n_reg_78_1 : Norm :=
 
     Note: The thirty-day cap limits the number of days charged, so the charge reaches at most 30% of the items' value. The text says قيمة الأصناف (the items' value); read as the rejected items from context. 'From' is inferred: the delay starts when the fifteen days of reg-78.1 end. The refers edge is functional (delay means delay against reg-78.1). -/
 def n_reg_78_2 : Norm :=
-  { id := "reg-78.2", art := 128, kind := .penalty, actor := .contractor,
+  { id := "reg-78.2", ix := 629, art := 128, kind := .penalty, actor := .contractor,
     statement := "If the contractor is late in withdrawing rejected items, it must pay storage charges of 1% of the items' value for each day of delay, for at most thirty days.",
     span := ⟨451, 19, 16⟩,
     conditions := [⟨451, 16, 3⟩ /- «وفي حالة تأخره» -/], logic := .all,
     steps := [],
     periods := [{ n := 30, unit := .days, bound := .atMost, from_ := "the end of the fifteen-day withdrawal period", span := ⟨451, 35, 4⟩ } /- «وبحد أقصى ثلاثين يوماً.» -/],
     amounts := [{ value := 1, unit := .percent, bound := .exactly, of_ := "the value of the rejected items, per day of delay", span := ⟨451, 23, 8⟩ } /- «بواقع (1%) واحد في المائة من قيمة الأصناف» -/],
-    edges := [{ kind := .refers, target := .norm 628, span := ⟨451, 16, 3⟩ } /- «وفي حالة تأخره» -/] }
+    edges := [] }
 
 /-- **reg-78.3** · Reg Art. 78 ¶2 · power · claude, first pass
 
@@ -10518,14 +10518,14 @@ def n_reg_78_2 : Norm :=
 
     Note: The right arises once the fifteen days have run out (bound moreThan). The text does not expressly require that the items are still unwithdrawn; that is implied. The power to sell is not tied to the end of the thirty-day storage-charge cap of reg-78.2. -/
 def n_reg_78_3 : Norm :=
-  { id := "reg-78.3", art := 128, kind := .power, actor := .govBody,
+  { id := "reg-78.3", ix := 630, art := 128, kind := .power, actor := .govBody,
     statement := "After the fifteen-day withdrawal period has passed, the Government Body may sell the rejected items by auction at the contractor's expense.",
     span := ⟨452, 0, 19⟩,
     conditions := [⟨452, 2, 8⟩ /- «بعد انقضاء مدة الخمسة عشر يوماً المشار إليها،» -/], logic := .all,
     steps := [],
     periods := [{ n := 15, unit := .days, bound := .moreThan, from_ := "the date the contractor is notified of the rejection", span := ⟨452, 2, 8⟩ } /- «بعد انقضاء مدة الخمسة عشر يوماً المشار إليها،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 628, span := ⟨452, 4, 6⟩ } /- «مدة الخمسة عشر يوماً المشار إليها،» -/] }
+    edges := [] }
 
 /-- **reg-78.4** · Reg Art. 78 ¶2 · duty · claude, first pass
 
@@ -10535,14 +10535,14 @@ def n_reg_78_3 : Norm :=
 
     Note: Passive proviso (على أن يُخصم); the Government Body, which sells, is taken as the actor. Kind duty because the proviso is mandatory in form, though it works as a set-off in the Government Body's favour. The Arabic is clear on direction: sums owed BY the contractor TO the Government Body (مستحقاً على المتعاقد للجهة الحكومية); the English 'the possible dues of the contractor to the Government Body' can be misread as sums owed to the contractor. The text does not say what happens to any balance of the sale price. -/
 def n_reg_78_4 : Norm :=
-  { id := "reg-78.4", art := 128, kind := .duty, actor := .govBody,
+  { id := "reg-78.4", ix := 631, art := 128, kind := .duty, actor := .govBody,
     statement := "Where the Government Body sells the rejected items, any fines or expenses the contractor owes the Government Body are deducted from the sale price.",
     span := ⟨452, 19, 18⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 630, span := ⟨452, 23, 2⟩ } /- «ثمن البيع» -/] }
+    edges := [] }
 
 /-- **reg-78.5** · Reg Art. 78 ¶2 · exemption · claude, first pass
 
@@ -10552,7 +10552,7 @@ def n_reg_78_4 : Norm :=
 
     Note: A liability exclusion granted by the text itself; encoded as an exemption (the schema has no liability kind). The text does not say from when the exclusion runs (from rejection, or from the end of the fifteen days). بمعرفتها means 'by it' (sold through the Government Body); the English 'with its knowledge' mistranslates it. -/
 def n_reg_78_5 : Norm :=
-  { id := "reg-78.5", art := 128, kind := .exemption, actor := .govBody,
+  { id := "reg-78.5", ix := 632, art := 128, kind := .exemption, actor := .govBody,
     statement := "The Government Body is not liable for any damage to the rejected items, for any cause, until the date it sells them or the contractor withdraws them.",
     span := ⟨452, 37, 23⟩,
     conditions := [], logic := .all,
@@ -10569,14 +10569,14 @@ def n_reg_78_5 : Norm :=
 
     Note: ¶1.2 to ¶1.4 are each required only in their own case (imported items; items from abroad or works needing insurance; supplies), stated inside each condition. No period for payment is set. The text ties payment of the price to final receipt, while Reg Art. 74 speaks of payments (الدفعات) on works performed; the two are not reconciled. ¶1.4 reads شهادة منشأة (an establishment's certificate) where شهادة منشأ (certificate of origin) is meant; the English has 'country of origin certificate'. -/
 def n_reg_79_1 : Norm :=
-  { id := "reg-79.1", art := 129, kind := .duty, actor := .govBody,
+  { id := "reg-79.1", ix := 633, art := 129, kind := .duty, actor := .govBody,
     statement := "The Government Body pays the price of the contracted items, works or services after final receipt and once the following documents are complete: the invoices with a detailed list and the notice of receipt or final completion; for imported items, the duly signed and approved bill of lading; the insurance policy where items come from abroad or the works by their nature require insurance; and, for supplies, a certificate of origin approved by the exporting country.",
     span := ⟨453, 0, 13⟩,
     conditions := [⟨453, 13, 3⟩ /- «بعد استلامها نهائياً،» -/, ⟨453, 16, 5⟩ /- «وذلك بعد استيفاء المستندات التالية:» -/, ⟨454, 0, 32⟩ /- «الفواتير المتعلقة بالأصناف الموردة، أو مقاولات الأعمال أو الخدمات المنجزة وتفاصيل أسعارها، مشتملة على قائمة تفصيلية توضح البنود الموردة، أو مقاولات الأعمال والخدمات التي تم إنجازها، مصحوبة بإشعار الاستلام أو الإنجاز النهائي.» -/, ⟨455, 0, 13⟩ /- «بوليصة الشحن موقعة ومعتمدة حسب الأصول المتعارف عليها، وذلك فيما يتعلق بالأصناف المستوردة.» -/, ⟨456, 0, 17⟩ /- «بوليصة التأمين إذا كانت الأصناف موردة من خارج الدولة، أو كانت الأعمال المنفذة تستوجب بطبيعتها التأمين عليها.» -/, ⟨457, 0, 10⟩ /- «شهادة منشأة معتمدة من بلد المصدر للمواد في حالة التوريد.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 626, span := ⟨453, 13, 3⟩ } /- «بعد استلامها نهائياً،» -/] }
+    edges := [] }
 
 /-- **reg-80.1** · Reg Art. 80 ¶1 · duty · claude, first pass; fix cycle 2 after second reading
 
@@ -10584,7 +10584,7 @@ def n_reg_79_1 : Norm :=
 
     The contractor must perform the contract within the specified dates. -/
 def n_reg_80_1 : Norm :=
-  { id := "reg-80.1", art := 130, kind := .duty, actor := .contractor,
+  { id := "reg-80.1", ix := 634, art := 130, kind := .duty, actor := .contractor,
     statement := "The contractor must perform the contract within the specified dates.",
     span := ⟨458, 0, 7⟩,
     conditions := [], logic := .all,
@@ -10601,7 +10601,7 @@ def n_reg_80_1 : Norm :=
 
     Note: The text sets no limit on the length of the additional period. The recommendation is not required to be reasoned. -/
 def n_reg_80_2 : Norm :=
-  { id := "reg-80.2", art := 130, kind := .power, actor := .govBody,
+  { id := "reg-80.2", ix := 635, art := 130, kind := .power, actor := .govBody,
     statement := "If the contractor is late in performing the contract or part of it, the Government Body may, if it sees an interest in doing so and on the Committee's recommendation, give the contractor an additional period to complete performance.",
     span := ⟨458, 18, 18⟩,
     conditions := [⟨458, 7, 11⟩ /- «فإذا تأخر في تنفيذ العقد أو جزء منه عن الميعاد المحدد،» -/, ⟨458, 21, 5⟩ /- «إذا رأت مصلحة في ذلك،» -/], logic := .all,
@@ -10618,14 +10618,14 @@ def n_reg_80_2 : Norm :=
 
     Note: The fine is a proviso (على أن) of the extension in reg-80.2, so it is conditioned on the extension being given; the English renders it as a free-standing command ('and it shall impose a fine'). Passive (توقع عليه): the Government Body imposes it, the contractor is penalised. ¶1.1 (the general scale) is folded into this norm; the refers edge points to ¶1.2, the other scale, encoded as reg-80.4. Neither item states the daily rate of the fine, only the cap. ¶1.1 counts each day or part of a day. 'For each day or part of a day' is how the fine is counted, not a condition; ¶1.1 stays covered by the amount quote. -/
 def n_reg_80_3 : Norm :=
-  { id := "reg-80.3", art := 130, kind := .penalty, actor := .contractor,
+  { id := "reg-80.3", ix := 636, art := 130, kind := .penalty, actor := .contractor,
     statement := "Where an additional period is given for late performance, a fine is imposed on the contractor for the periods of delay, for each day or part of a day, up to 10% of the total contract value.",
     span := ⟨458, 36, 8⟩,
     conditions := [⟨458, 7, 11⟩ /- «فإذا تأخر في تنفيذ العقد أو جزء منه عن الميعاد المحدد،» -/, ⟨458, 30, 6⟩ /- «إعطاء المتعاقد مهلة إضافية لإتمام التنفيذ،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 10, unit := .percent, bound := .atMost, of_ := "the total value of the contract", span := ⟨459, 8, 11⟩ } /- «بما لا يجاوز (10%) عشرة في المائة من القيمة الإجمالية للعقد.» -/],
-    edges := [{ kind := .refers, target := .norm 637, span := ⟨458, 45, 4⟩ } /- «وفقاً للنسب والمدد التالية:» -/] }
+    edges := [] }
 
 /-- **reg-80.4** · Reg Art. 80 ¶1.2 · penalty · claude, first pass; fix cycle 2 after second reading
 
@@ -10635,14 +10635,14 @@ def n_reg_80_3 : Norm :=
 
     Note: Both conditions rest on the Government Body's assessment (قدرت). The exception edge is functional: where the conditions hold, the cap is computed on the late part instead of the total contract value (reg-80.3). The daily rate is not stated. Unlike ¶1.1, ¶1.2 says 'each day of delay' with no 'or part of a day'. -/
 def n_reg_80_4 : Norm :=
-  { id := "reg-80.4", art := 130, kind := .penalty, actor := .contractor,
+  { id := "reg-80.4", ix := 637, art := 130, kind := .penalty, actor := .contractor,
     statement := "Where the Government Body judges that the contracted items, works or services are not linked and that the late part does not prevent use of the rest, the delay fine is per day of delay, up to 10% of the value of the items, works or services that are late.",
     span := ⟨460, 0, 26⟩,
     conditions := [⟨460, 27, 14⟩ /- «إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها،» -/, ⟨460, 41, 19⟩ /- «وأن الجزء المتأخر في تنفيذه أو توريده لا يمنع الانتفاع بباقي الأصناف أو مقاولات الأعمال أو الخدمات محل العقد.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 10, unit := .percent, bound := .atMost, of_ := "the value of the items, works or services whose supply or performance is late", span := ⟨460, 5, 21⟩ } /- «وبحد أقصى (10%) عشرة في المائة من قيمة الأصناف أو مقاولات الأعمال أو الخدمات التي تأخر المتعاقد في توريدها أو تنفيذها،» -/],
-    edges := [{ kind := .exception, target := .norm 636, span := ⟨460, 27, 14⟩ } /- «إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها،» -/] }
+    edges := [] }
 
 /-- **reg-80.5** · Reg Art. 80 ¶2 · definition · claude, first pass; fix cycle 2 after second reading
 
@@ -10652,14 +10652,14 @@ def n_reg_80_4 : Norm :=
 
     Note: Fixes the method of imposing the fine; encoded as a definition. It could also be read as an exemption relieving the Government Body of any duty to warn or prove damage. -/
 def n_reg_80_5 : Norm :=
-  { id := "reg-80.5", art := 130, kind := .definition, actor := .instrument,
+  { id := "reg-80.5", ix := 638, art := 130, kind := .definition, actor := .instrument,
     statement := "In all cases, the delay fine is imposed without warning, notice or proof of damage.",
     span := ⟨461, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 636, span := ⟨461, 4, 2⟩ } /- «توقيع الغرامة» -/, { kind := .refers, target := .norm 637, span := ⟨461, 4, 2⟩ } /- «توقيع الغرامة» -/] }
+    edges := [] }
 
 /-- **reg-80.6** · Reg Art. 80 ¶3 · definition · claude, first pass; fix cycle 2 after second reading
 
@@ -10667,14 +10667,14 @@ def n_reg_80_5 : Norm :=
 
     The contract is deemed in force throughout the additional period given under ¶1. -/
 def n_reg_80_6 : Norm :=
-  { id := "reg-80.6", art := 130, kind := .definition, actor := .instrument,
+  { id := "reg-80.6", ix := 639, art := 130, kind := .definition, actor := .instrument,
     statement := "The contract is deemed in force throughout the additional period given under ¶1.",
     span := ⟨462, 0, 15⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 635, span := ⟨462, 5, 10⟩ } /- «المهلة الإضافية المنصوص عليها في الفقرة الأولى من هذه المادة.» -/] }
+    edges := [] }
 
 /-- **reg-81.1** · Reg Art. 81 ¶1 · power · claude, first pass
 
@@ -10684,7 +10684,7 @@ def n_reg_80_6 : Norm :=
 
     Note: The controls are introduced by الضوابط التالية, so all apply (logic all); ¶1.1 applies only to increases (إذا كان التغيير بالزيادة). 'وفقاً لأحكام القانون وهذه اللائحة' may qualify المبرمة (contracts concluded under the Law and this Regulation) or the adjustment; the English is equally ambiguous; the refers edge targets the Law and Regulation generally ('words'). The 20% cap applies to value or duration; ¶5 requires increases and decreases to be counted separately (reg-81.9, reg-81.10). The Committee's recommendation is not required to be reasoned here, unlike ¶1.3, ¶2 and ¶3. -/
 def n_reg_81_1 : Norm :=
-  { id := "reg-81.1", art := 131, kind := .power, actor := .head,
+  { id := "reg-81.1", ix := 640, art := 131, kind := .power, actor := .head,
     statement := "On the Committee's recommendation and as the public interest requires, the Head may increase or decrease the quantities or volume of a concluded contract on the same terms and prices, by up to 20% of the contract's value or duration, provided the controls in ¶1.1 to ¶1.5 are met.",
     span := ⟨463, 0, 26⟩,
     conditions := [⟨463, 5, 4⟩ /- «ووفقاً لمقتضيات المصلحة العامة،» -/, ⟨464, 0, 12⟩ /- «أن تقتضي المصلحة العامة عدم طرح مناقصة جديدة، إذا كان التغيير بالزيادة.» -/, ⟨465, 0, 5⟩ /- «أن تتوافر الاعتمادات المالية اللازمة.» -/, ⟨466, 0, 13⟩ /- «أن يكون التعديل أثناء مدة تنفيذ الأعمال وقبل بدء فترة الصيانة أو الضمان،» -/, ⟨467, 0, 12⟩ /- «أن يكون التعديل ضرورياً وغير متوقع عند إعداد شروط ومواصفات المناقصة الأصلية.» -/, ⟨468, 0, 14⟩ /- «أن يتم تقديم تفاصيل وكميات الطلب، وبيان أسس وقواعد التسعير وإرفاق عقد المناقصة الأصلي.» -/], logic := .all,
@@ -10701,7 +10701,7 @@ def n_reg_81_1 : Norm :=
 
     Note: Arabic مجموع التعديل بالزيادة is the total UPWARD adjustment; the English says 'the total amount of the adjustment', which would also count decreases. Following the Arabic, only increases count towards QAR 50m, consistent with ¶5 (no netting). مجموع (total) is read as cumulative across the contract's upward adjustments. Passive (وجب الحصول): the Head, who makes the adjustment, is taken as the actor who must obtain the approval. 'وذلك كله وفقاً للضوابط التالية' attaches the ¶1.1-¶1.5 controls to this case too. -/
 def n_reg_81_2 : Norm :=
-  { id := "reg-81.2", art := 131, kind := .duty, actor := .head,
+  { id := "reg-81.2", ix := 641, art := 131, kind := .duty, actor := .head,
     statement := "If the total upward adjustment exceeds QAR 50,000,000, the Minister's approval must be obtained.",
     span := ⟨463, 49, 5⟩,
     conditions := [⟨463, 39, 10⟩ /- «فإذا تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) خمسين مليون ريال» -/], logic := .all,
@@ -10718,14 +10718,14 @@ def n_reg_81_2 : Norm :=
 
     Note: The exception is to the ¶1.3 control (timing) of reg-81.1 only; the other controls still apply. The English of the exception says 'maintenance and warranty'; the Arabic says أو (or). -/
 def n_reg_81_3 : Norm :=
-  { id := "reg-81.3", art := 131, kind := .power, actor := .head,
+  { id := "reg-81.3", ix := 642, art := 131, kind := .power, actor := .head,
     statement := "As an exception to the rule that adjustments be made during performance and before the maintenance or warranty period, the Head may, on a reasoned recommendation of the Committee and with the contractor's consent, make the adjustment during the maintenance or warranty period.",
     span := ⟨466, 16, 16⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := true, span := ⟨466, 18, 6⟩ } /- «بناءً على توصية مسببة من اللجنة» -/, { kind := .consent, by_ := .contractor, reasoned := false, span := ⟨466, 24, 2⟩ } /- «وبموافقة المتعاقد» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 640, span := ⟨466, 13, 3⟩ } /- «واستثناءً من ذلك» -/] }
+    edges := [] }
 
 /-- **reg-81.4** · Reg Art. 81 ¶2 · power · claude, first pass
 
@@ -10735,14 +10735,14 @@ def n_reg_81_3 : Norm :=
 
     Note: Increases only (بالزيادة). No upper limit is set. The exception is from the percentage only; the text does not say whether the other ¶1 controls (¶1.1-¶1.5) still apply. Step order is inferred: the text lists the Minister's approval and the contractor's consent as conditions (بشرط) of the Head's decision, so they are placed before it. The Minister's approval here is required at any amount, not only above QAR 50m. -/
 def n_reg_81_4 : Norm :=
-  { id := "reg-81.4", art := 131, kind := .power, actor := .head,
+  { id := "reg-81.4", ix := 643, art := 131, kind := .power, actor := .head,
     statement := "As an exception to the 20% cap, in urgent or emergency cases the Head may, by decision on a reasoned recommendation of the Committee, increase the quantities or volume of construction, building and infrastructure contracts and their related consultancy contracts by more than 20% of the contract's value or duration, provided the Minister and the contractor approve and the funds are available.",
     span := ⟨469, 6, 31⟩,
     conditions := [⟨469, 16, 5⟩ /- «في الحالات العاجلة أو الطارئة،» -/, ⟨469, 25, 11⟩ /- «عقود أعمال البناء والتشييد والبنية التحتية وعقود الخدمات الاستشارية المرتبطة بها،» -/, ⟨469, 53, 3⟩ /- «وتوفر الاعتماد المالي.» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := true, span := ⟨469, 10, 6⟩ } /- «بناء على توصية مسببة من اللجنة،» -/, { kind := .approval, by_ := .minister, reasoned := false, span := ⟨469, 49, 3⟩ } /- «بشرط موافقة الوزير،» -/, { kind := .consent, by_ := .contractor, reasoned := false, span := ⟨469, 52, 1⟩ } /- «والمتعاقد،» -/, { kind := .decision, by_ := .head, reasoned := false, span := ⟨469, 7, 3⟩ } /- «بقرار من الرئيس،» -/],
     periods := [],
     amounts := [{ value := 20, unit := .percent, bound := .moreThan, of_ := "the contract's value or its duration", span := ⟨469, 37, 12⟩ } /- «بنسبة تزيد على (20%) عشرين في المائة من قيمة العقد أو مدته،» -/],
-    edges := [{ kind := .exception, target := .norm 640, span := ⟨469, 0, 6⟩ } /- «واستثناءً من نسبة التعديل المُشار إليها،» -/] }
+    edges := [] }
 
 /-- **reg-81.5** · Reg Art. 81 ¶3 · power · claude, first pass
 
@@ -10752,14 +10752,14 @@ def n_reg_81_4 : Norm :=
 
     Note: Drafting oddity: the power above 20% for decreases is given to the Government Body, while decreases up to 20% (¶1) and increases above 20% (¶2) are the Head's. No Minister's approval and no upper limit. The exception edge is functional (no استثناء word): it lifts the 20% cap of reg-81.1 for decreases. -/
 def n_reg_81_5 : Norm :=
-  { id := "reg-81.5", art := 131, kind := .power, actor := .govBody,
+  { id := "reg-81.5", ix := 644, art := 131, kind := .power, actor := .govBody,
     statement := "The Government Body may, on a reasoned recommendation of the Committee and with the contractor's consent, decrease the quantities or volume of a concluded contract by more than 20% of the contract's value or duration.",
     span := ⟨470, 0, 19⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := true, span := ⟨470, 4, 6⟩ } /- «بناء على توصية مسببة من اللجنة،» -/, { kind := .consent, by_ := .contractor, reasoned := false, span := ⟨470, 10, 2⟩ } /- «وبموافقة المتعاقد،» -/],
     periods := [],
     amounts := [{ value := 20, unit := .percent, bound := .moreThan, of_ := "the contract's value or its duration", span := ⟨470, 19, 12⟩ } /- «بنسبة تزيد على (20) عشرين في المائة من قيمة العقـد أو مدته.» -/],
-    edges := [{ kind := .exception, target := .norm 640, span := ⟨470, 18, 8⟩ } /- «بالتخفيض بنسبة تزيد على (20) عشرين في المائة» -/] }
+    edges := [] }
 
 /-- **reg-81.6** · Reg Art. 81 ¶3 · duty · claude, first pass
 
@@ -10769,7 +10769,7 @@ def n_reg_81_5 : Norm :=
 
     Note: 'In all cases' is read as covering every adjustment request under the article (¶1 to ¶4), not only ¶3 decreases. -/
 def n_reg_81_6 : Norm :=
-  { id := "reg-81.6", art := 131, kind := .duty, actor := .competentDept,
+  { id := "reg-81.6", ix := 645, art := 131, kind := .duty, actor := .competentDept,
     statement := "In all cases, the Competent Department must study and evaluate each adjustment request and give its reasoned recommendation on it.",
     span := ⟨470, 31, 14⟩,
     conditions := [], logic := .all,
@@ -10786,7 +10786,7 @@ def n_reg_81_6 : Norm :=
 
     Note: Split from reg-81.6: same modal (يجب) and actor, a second act. Arabic مجموع التغييرات السابقة is the total (sum) of earlier changes; the English says 'the total number of the previous changes', a count. -/
 def n_reg_81_7 : Norm :=
-  { id := "reg-81.7", art := 131, kind := .duty, actor := .competentDept,
+  { id := "reg-81.7", ix := 646, art := 131, kind := .duty, actor := .competentDept,
     statement := "The Competent Department must also state the request's serial number, its value and its percentage of the total contract value, and the sum of the earlier changes to the contract with their values and percentages.",
     span := ⟨470, 45, 19⟩,
     conditions := [], logic := .all,
@@ -10803,14 +10803,14 @@ def n_reg_81_7 : Norm :=
 
     Note: The text does not name who may make the adjustment; the Head is taken from ¶1, which gives the adjustment power. Here the Committee approves, unanimously of members present, rather than merely recommending as in ¶1. The 20% figure is not repeated in ¶4; it comes from the reference to ¶1. Adding parts from outside the contract sits awkwardly with ¶1's 'same terms and prices', and the text does not say how those parts are priced. -/
 def n_reg_81_8 : Norm :=
-  { id := "reg-81.8", art := 131, kind := .power, actor := .head,
+  { id := "reg-81.8", ix := 647, art := 131, kind := .power, actor := .head,
     statement := "In spare-parts supply contracts, where the public interest requires, within the 20% cap of ¶1 and with the Committee's approval by unanimous vote of the members present, the adjustment may include adding spare parts from outside the contract, provided the items relate to the subject of the original contract and the spare parts are available from a single source.",
     span := ⟨471, 0, 37⟩,
     conditions := [⟨471, 1, 5⟩ /- «في عقود توريد قطع الغيار،» -/, ⟨471, 6, 4⟩ /- «إذا اقتضت المصلحة العامة،» -/, ⟨471, 24, 4⟩ /- «بإجماع آراء أعضائها الحاضرين،» -/, ⟨471, 38, 5⟩ /- «ارتباط الأصناف بموضوع العقد الأصلي،» -/, ⟨471, 43, 7⟩ /- «وأن تكون قطع الغيار لدى مصدر وحيد.» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .committee, reasoned := false, span := ⟨471, 22, 6⟩ } /- «وبموافقة اللجنة بإجماع آراء أعضائها الحاضرين،» -/],
     periods := [],
     amounts := [{ value := 20, unit := .percent, bound := .atMost, of_ := "the contract's value or its duration (the ¶1 cap)", span := ⟨471, 10, 12⟩ } /- «وبما لا يجاوز نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة،» -/],
-    edges := [{ kind := .refers, target := .norm 640, span := ⟨471, 13, 9⟩ } /- «نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة،» -/] }
+    edges := [] }
 
 /-- **reg-81.9** · Reg Art. 81 ¶5 · definition · claude, first pass
 
@@ -10820,7 +10820,7 @@ def n_reg_81_8 : Norm :=
 
     Note: Fixes the method for the percentages and totals of ¶1 to ¶4 (20% cap, QAR 50m upward total). -/
 def n_reg_81_9 : Norm :=
-  { id := "reg-81.9", art := 131, kind := .definition, actor := .instrument,
+  { id := "reg-81.9", ix := 648, art := 131, kind := .definition, actor := .instrument,
     statement := "Upward adjustments of a contract's quantities or volume are computed separately from downward adjustments.",
     span := ⟨472, 0, 12⟩,
     conditions := [], logic := .all,
@@ -10837,14 +10837,14 @@ def n_reg_81_9 : Norm :=
 
     Note: Impersonal prohibition; it binds whoever computes the percentages (the Competent Department under ¶3, the Committee, the Head, the Government Body). It restates reg-81.9 negatively: no netting. -/
 def n_reg_81_10 : Norm :=
-  { id := "reg-81.10", art := 131, kind := .prohibition, actor := .other "any authority computing adjustment percentages",
+  { id := "reg-81.10", ix := 649, art := 131, kind := .prohibition, actor := .other "any authority computing adjustment percentages",
     statement := "The percentage of net change orders may not be computed, and decreases may not be deducted from increases.",
     span := ⟨472, 12, 17⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 648, span := ⟨472, 20, 9⟩ } /- «خصم التعديلات التي تمت بالتخفيض من التي تمت بالزيادة.» -/] }
+    edges := [] }
 
 /-- **reg-81.11** · Reg Art. 81 ¶6 · duty · claude, first pass
 
@@ -10854,14 +10854,14 @@ def n_reg_81_10 : Norm :=
 
     Note: Present-tense command (تُحدد), so a duty. الإدارة is the Ministry's procurement department. The exception edge is functional: below the fixed percentages, change orders need no Committee recommendation (reg-81.1). The text does not say whether such change orders count towards the 20% cap. -/
 def n_reg_81_11 : Norm :=
-  { id := "reg-81.11", art := 131, kind := .duty, actor := .department,
+  { id := "reg-81.11", ix := 650, art := 131, kind := .duty, actor := .department,
     statement := "The Department, after the Minister's approval, fixes the change-order percentages that government bodies may carry out without referring them to the Committee.",
     span := ⟨473, 0, 17⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .approval, by_ := .minister, reasoned := false, span := ⟨473, 2, 3⟩ } /- «بعد موافقة الوزير،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 640, span := ⟨473, 13, 4⟩ } /- «دون العرض على اللجنة.» -/] }
+    edges := [] }
 
 /-- **reg-82.1** · Reg Art. 82 ¶1 · prohibition · claude, first pass
 
@@ -10871,7 +10871,7 @@ def n_reg_81_11 : Norm :=
 
     Note: Impersonal prohibition: it binds whoever adjusts under Art. 81, the Head (reg-81.1, 81.3, 81.4, 81.8) and, for decreases above 20%, the Government Body (reg-81.5); the Head is recorded as the principal actor. It adds a cumulative gate to the Art. 81 powers: public interest and justifications the Committee accepts. The Committee's acceptance of the justifications is recorded as an approval step. It largely repeats reg-81.1's own public-interest condition; for change orders below the reg-81.11 thresholds (no referral to the Committee) it is unclear how the Committee accepts the justifications. Second reading: the edge now targets the whole of Art. 81, since the text names it (المادة السابقة); it covers every adjustment there (reg-81.1, 81.3, 81.4, 81.5, 81.8). -/
 def n_reg_82_1 : Norm :=
-  { id := "reg-82.1", art := 132, kind := .prohibition, actor := .head,
+  { id := "reg-82.1", ix := 651, art := 132, kind := .prohibition, actor := .head,
     statement := "The quantities or volume of the contracts covered by Art. 81 may not be adjusted unless the public interest requires it and on justifications that the Committee accepts.",
     span := ⟨474, 0, 12⟩,
     conditions := [⟨474, 12, 6⟩ /- «إلا إذا اقتضت المصلحة العامة ذلك» -/, ⟨474, 18, 3⟩ /- «وبمُبررات تقبلها اللجنة.» -/], logic := .all,
@@ -10888,14 +10888,14 @@ def n_reg_82_1 : Norm :=
 
     Note: Passive, no addressee: the contractor, who executes the works, is taken as the actor; the prohibition also binds the Government Body not to order the works (see reg-82.3). The two decision steps are alternatives: the Head's decision, or the Minister's where Art. 81 requires it (above QAR 50m, reg-81.2; urgent increases above 20%, reg-81.4). Art. 81 speaks of the Minister's approval (موافقة), not a decision (قرار). The text names no decision for decreases above 20% made by the Government Body (reg-81.5) or for change orders below the reg-81.11 thresholds. Second reading: reg-81.3 and reg-81.8 added (other Head approvals of an adjustment). -/
 def n_reg_82_2 : Norm :=
-  { id := "reg-82.2", art := 132, kind := .prohibition, actor := .contractor,
+  { id := "reg-82.2", ix := 652, art := 132, kind := .prohibition, actor := .contractor,
     statement := "Adjustment works may not start until a copy of the decision of the Head or of the Minister, as the case may be, approving the adjustment has been obtained.",
     span := ⟨475, 0, 7⟩,
     conditions := [⟨475, 7, 15⟩ /- «إلا بعد الحصول على نسخة من قرار الرئيس أو الوزير، بحسب الأحوال، بالموافقة على التعديل،» -/], logic := .all,
     steps := [{ kind := .decision, by_ := .head, reasoned := false, span := ⟨475, 13, 2⟩ } /- «قرار الرئيس» -/, { kind := .decision, by_ := .minister, reasoned := false, span := ⟨475, 15, 2⟩ } /- «أو الوزير،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 640, span := ⟨475, 17, 2⟩ } /- «بحسب الأحوال،» -/, { kind := .refers, target := .norm 641, span := ⟨475, 17, 2⟩ } /- «بحسب الأحوال،» -/, { kind := .refers, target := .norm 643, span := ⟨475, 17, 2⟩ } /- «بحسب الأحوال،» -/, { kind := .refers, target := .norm 642, span := ⟨475, 17, 2⟩ } /- «بحسب الأحوال،» -/, { kind := .refers, target := .norm 647, span := ⟨475, 17, 2⟩ } /- «بحسب الأحوال،» -/] }
+    edges := [] }
 
 /-- **reg-82.3** · Reg Art. 82 ¶2 · liability · claude, first pass
 
@@ -10905,14 +10905,14 @@ def n_reg_82_2 : Norm :=
 
     Note: Recorded as liability: the contractor bears the cost of unapproved works. It could also be read as a penalty for breaching reg-82.2 (loss of the right to compensation). 'Even if on orders to execute in breach of these provisions' extends the rule to works ordered by the Government Body; the text sets no consequence for whoever gave such orders. -/
 def n_reg_82_3 : Norm :=
-  { id := "reg-82.3", art := 132, kind := .liability, actor := .contractor,
+  { id := "reg-82.3", ix := 653, art := 132, kind := .liability, actor := .contractor,
     statement := "A contractor who carries out adjustment works before the approval has been obtained has no right to claim any compensation, even if he did so on orders to execute given in breach of these provisions.",
     span := ⟨475, 22, 6⟩,
     conditions := [⟨475, 28, 9⟩ /- «إذا قام بالتنفيذ قبل الحصول على الموافقة المُشار إليها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 652, span := ⟨475, 34, 3⟩ } /- «الموافقة المُشار إليها،» -/, { kind := .refers, target := .norm 652, span := ⟨475, 37, 10⟩ } /- «ولو كان تنفيذه بناء على أوامر بالتنفيذ بالمخالفة لهذه الأحكام.» -/] }
+    edges := [] }
 
 /-- **reg-83.1** · Reg Art. 83 ¶1 · power · claude, first pass
 
@@ -10922,7 +10922,7 @@ def n_reg_82_3 : Norm :=
 
     Note: The Arabic and English say advance payments to 'bidders' (للمناقصين); an advance is paid under a contract, so the payee is the contractor. The guarantee must equal the payment (بقيمة الدفعة). -/
 def n_reg_83_1 : Norm :=
-  { id := "reg-83.1", art := 133, kind := .power, actor := .head,
+  { id := "reg-83.1", ix := 654, art := 133, kind := .power, actor := .head,
     statement := "With the Head's approval, on the Competent Department's request, advance payments of up to 20% of the total contract value may be paid, provided an unconditional bank guarantee letter for the value of the payment is lodged from a local or approved bank in the State.",
     span := ⟨476, 0, 12⟩,
     conditions := [⟨476, 22, 17⟩ /- «بشرط تقديم خطاب ضمان بنكي غير مشروط من أحد البنوك المحلية أو المعتمدة في الدولة بقيمة الدفعة،» -/], logic := .all,
@@ -10939,14 +10939,14 @@ def n_reg_83_1 : Norm :=
 
     Note: Passive: the contractor, who lodges the guarantee, is taken as the one who must keep it valid. The period has no figure: it runs until full repayment, and the text names no start. The text does not provide for reducing the guarantee as the advance is recovered. -/
 def n_reg_83_2 : Norm :=
-  { id := "reg-83.2", art := 133, kind := .duty, actor := .contractor,
+  { id := "reg-83.2", ix := 655, art := 133, kind := .duty, actor := .contractor,
     statement := "The advance-payment guarantee must remain valid until the advance has been repaid in full.",
     span := ⟨476, 39, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨476, 46, 5⟩ } /- «لحين سداد كامل قيمة الدفعة» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 654, span := ⟨476, 42, 2⟩ } /- «هذا الضمان» -/] }
+    edges := [] }
 
 /-- **reg-83.3** · Reg Art. 83 ¶1 · definition · claude, first pass
 
@@ -10956,7 +10956,7 @@ def n_reg_83_2 : Norm :=
 
     Note: The method of recovery is fixed by the text; it gives no rate or schedule of deduction. -/
 def n_reg_83_3 : Norm :=
-  { id := "reg-83.3", art := 133, kind := .definition, actor := .instrument,
+  { id := "reg-83.3", ix := 656, art := 133, kind := .definition, actor := .instrument,
     statement := "The advance is repaid by deduction from the contractor's dues or against the works completed.",
     span := ⟨476, 51, 9⟩,
     conditions := [], logic := .all,
@@ -10973,14 +10973,14 @@ def n_reg_83_3 : Norm :=
 
     Note: The 20% figure comes from the reference to ¶1. No upper limit. The exception edge is functional (no استثناء word). The text does not say whether the ¶1 guarantee condition still applies, though nothing lifts it. -/
 def n_reg_83_4 : Norm :=
-  { id := "reg-83.4", art := 133, kind := .power, actor := .minister,
+  { id := "reg-83.4", ix := 657, art := 133, kind := .power, actor := .minister,
     statement := "With the Minister's approval, on the Head's request, the 20% cap on advance payments may be exceeded.",
     span := ⟨477, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .request, by_ := .head, reasoned := false, span := ⟨477, 3, 4⟩ } /- «بناءً على طلب الرئيس،» -/, { kind := .approval, by_ := .minister, reasoned := false, span := ⟨477, 1, 2⟩ } /- «بموافقة الوزير،» -/],
     periods := [],
     amounts := [{ value := 20, unit := .percent, bound := .moreThan, of_ := "the total value of the contract (the ¶1 cap)", span := ⟨477, 7, 4⟩ } /- «تجاوز النسبة المشار إليها.» -/],
-    edges := [{ kind := .exception, target := .norm 654, span := ⟨477, 7, 2⟩ } /- «تجاوز النسبة» -/, { kind := .refers, target := .norm 654, span := ⟨477, 8, 3⟩ } /- «النسبة المشار إليها.» -/] }
+    edges := [] }
 
 /-- **reg-83.5** · Reg Art. 83 ¶3 · duty · claude, first pass
 
@@ -10990,14 +10990,14 @@ def n_reg_83_4 : Norm :=
 
     Note: Present-tense command, so a duty; read as applying where an advance is offered. 'According to the nature and importance of the project' (طبقاً لطبيعة المشروع وأهميته) is the manner of fixing, not a condition. The rate is fixed by the Government Body in the tender conditions, before any contract, while ¶1 makes payment depend on the Head's approval on the Competent Department's request; the text does not reconcile the two. -/
 def n_reg_83_5 : Norm :=
-  { id := "reg-83.5", art := 133, kind := .duty, actor := .govBody,
+  { id := "reg-83.5", ix := 658, art := 133, kind := .duty, actor := .govBody,
     statement := "The Government Body fixes the advance-payment percentage in the tender conditions, according to the nature and importance of the project.",
     span := ⟨478, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 654, span := ⟨478, 3, 3⟩ } /- «نسبة الدفعة المقدمة،» -/] }
+    edges := [] }
 
 /-- **reg-83.6** · Reg Art. 83 ¶3 · prohibition · claude, first pass
 
@@ -11007,7 +11007,7 @@ def n_reg_83_5 : Norm :=
 
     Note: فيراعى ألا (care is to be taken that … not) read as a prohibition on paying early. Passive: the Government Body, subject of ¶3 and the paying party, is taken as the actor. -/
 def n_reg_83_6 : Norm :=
-  { id := "reg-83.6", art := 133, kind := .prohibition, actor := .govBody,
+  { id := "reg-83.6", ix := 659, art := 133, kind := .prohibition, actor := .govBody,
     statement := "Where the start of performance depends on more than one event, one of which is payment of the advance, the advance may be paid only after all the other events have occurred.",
     span := ⟨478, 34, 10⟩,
     conditions := [⟨478, 15, 19⟩ /- «في الحالات التي يكون فيها بدء تنفيذ العقد معلقاً على تحقيق أكثر من واقعة من بينها صرف الدفعة المقدمة،» -/], logic := .all,
@@ -11024,7 +11024,7 @@ def n_reg_83_6 : Norm :=
 
     Note: 'Himself and accurately' (بنفسه وبدقة) is the manner of the duty, not a condition. The text sets no consequence for failing to investigate (for example, whether the contractor then bears defects in the approved designs). The English merges ¶1 and ¶2 into one paragraph. -/
 def n_reg_84_1 : Norm :=
-  { id := "reg-84.1", art := 134, kind := .duty, actor := .contractor,
+  { id := "reg-84.1", ix := 660, art := 134, kind := .duty, actor := .contractor,
     statement := "The contractor must himself, and accurately, investigate whether the approved specifications, drawings and designs are fit and consistent with the works to be carried out.",
     span := ⟨479, 0, 18⟩,
     conditions := [], logic := .all,
@@ -11041,7 +11041,7 @@ def n_reg_84_1 : Norm :=
 
     Note: 'In good time' (في الوقت المناسب) sets a time with no figure and no start. The text sets no duty on the Government Body to answer the comments. -/
 def n_reg_84_2 : Norm :=
-  { id := "reg-84.2", art := 134, kind := .duty, actor := .contractor,
+  { id := "reg-84.2", ix := 661, art := 134, kind := .duty, actor := .contractor,
     statement := "The contractor must notify the Government Body in good time of his comments on the specifications, drawings and designs.",
     span := ⟨479, 18, 9⟩,
     conditions := [], logic := .all,
@@ -11056,7 +11056,7 @@ def n_reg_84_2 : Norm :=
 
     The contractor must also follow the laws and regulations relevant to the subject of the contract. -/
 def n_reg_84_3 : Norm :=
-  { id := "reg-84.3", art := 134, kind := .duty, actor := .contractor,
+  { id := "reg-84.3", ix := 662, art := 134, kind := .duty, actor := .contractor,
     statement := "The contractor must also follow the laws and regulations relevant to the subject of the contract.",
     span := ⟨480, 0, 10⟩,
     conditions := [], logic := .all,
@@ -11073,7 +11073,7 @@ def n_reg_84_3 : Norm :=
 
     Note: Recorded as a duty, not a liability: يكون مسؤولاً here assigns a task (keeping order), not a loss. It may also imply that the contractor answers for disorder on site; the text does not say so. -/
 def n_reg_84_4 : Norm :=
-  { id := "reg-84.4", art := 134, kind := .duty, actor := .contractor,
+  { id := "reg-84.4", ix := 663, art := 134, kind := .duty, actor := .contractor,
     statement := "The contractor is responsible for keeping order at the work site.",
     span := ⟨480, 10, 7⟩,
     conditions := [], logic := .all,
@@ -11090,14 +11090,14 @@ def n_reg_84_4 : Norm :=
 
     Note: Governed by the same يكون مسؤولاً … و (responsible for … and carrying out), read as a duty. الغش is fraud or cheating; the English says 'tries to deceive'. -/
 def n_reg_84_5 : Norm :=
-  { id := "reg-84.5", art := 134, kind := .duty, actor := .contractor,
+  { id := "reg-84.5", ix := 664, art := 134, kind := .duty, actor := .contractor,
     statement := "The contractor must carry out the Government Body's orders to remove from the site anyone who neglects or refuses to carry out instructions, attempts fraud, or breaches the contract's provisions and conditions.",
     span := ⟨480, 17, 7⟩,
     conditions := [⟨480, 24, 5⟩ /- «يهمل أو يرفض تنفيذ التعليمات» -/, ⟨480, 29, 3⟩ /- «أو يحاول الغش» -/, ⟨480, 32, 5⟩ /- «أو يخالف أحكام العقد وشروطه.» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 665, span := ⟨480, 18, 3⟩ } /- «أوامر الجهة الحكومية» -/] }
+    edges := [] }
 
 /-- **reg-84.6** · Reg Art. 84 ¶2 · power · claude, first pass
 
@@ -11107,7 +11107,7 @@ def n_reg_84_5 : Norm :=
 
     Note: Implied power: the text states it only through the contractor's duty to obey such orders (reg-84.5). 'Anyone' (كل من) is not limited to the contractor's staff. -/
 def n_reg_84_6 : Norm :=
-  { id := "reg-84.6", art := 134, kind := .power, actor := .govBody,
+  { id := "reg-84.6", ix := 665, art := 134, kind := .power, actor := .govBody,
     statement := "The Government Body may order the contractor to remove anyone who neglects or refuses to carry out instructions, attempts fraud, or breaches the contract's provisions and conditions.",
     span := ⟨480, 18, 19⟩,
     conditions := [⟨480, 24, 5⟩ /- «يهمل أو يرفض تنفيذ التعليمات» -/, ⟨480, 29, 3⟩ /- «أو يحاول الغش» -/, ⟨480, 32, 5⟩ /- «أو يخالف أحكام العقد وشروطه.» -/], logic := .any,
@@ -11124,7 +11124,7 @@ def n_reg_84_6 : Norm :=
 
     Note: Announcement in the tender conditions is read as a condition: a percentage not announced cannot be retained. 'As security for its performance' (ضماناً لتنفيذه) is the purpose. The text does not say how retention relates to the performance bond of Art. 21 (at least 10%, reg-21.1), so both may apply to the same contract. -/
 def n_reg_85_1 : Norm :=
-  { id := "reg-85.1", art := 135, kind := .power, actor := .competentDept,
+  { id := "reg-85.1", ix := 666, art := 135, kind := .power, actor := .competentDept,
     statement := "In contracting (works) contracts, the Competent Department may retain, as security for performance, a percentage of up to 10% of the total contract value, announced in the tender conditions.",
     span := ⟨481, 0, 17⟩,
     conditions := [⟨481, 2, 3⟩ /- «في عقود المقاولات،» -/, ⟨481, 17, 6⟩ /- «يتم الإعلان عنها ضمن شروط المناقصة،» -/], logic := .all,
@@ -11139,14 +11139,14 @@ def n_reg_85_1 : Norm :=
 
     Retention is made by deducting, from each payment request, an amount equal to the percentage fixed for retention. -/
 def n_reg_85_2 : Norm :=
-  { id := "reg-85.2", art := 135, kind := .definition, actor := .instrument,
+  { id := "reg-85.2", ix := 667, art := 135, kind := .definition, actor := .instrument,
     statement := "Retention is made by deducting, from each payment request, an amount equal to the percentage fixed for retention.",
     span := ⟨481, 25, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 666, span := ⟨481, 31, 4⟩ } /- «ذات النسبة المقرر حجزها» -/] }
+    edges := [] }
 
 /-- **reg-85.3** · Reg Art. 85 ¶1 · duty · claude, first pass
 
@@ -11156,7 +11156,7 @@ def n_reg_85_2 : Norm :=
 
     Note: Passive: the Government Body, which holds the amount, is taken as the actor. -/
 def n_reg_85_3 : Norm :=
-  { id := "reg-85.3", art := 135, kind := .duty, actor := .govBody,
+  { id := "reg-85.3", ix := 668, art := 135, kind := .duty, actor := .govBody,
     statement := "The retained amount must be held by the Government Body.",
     span := ⟨481, 39, 9⟩,
     conditions := [], logic := .all,
@@ -11173,14 +11173,14 @@ def n_reg_85_3 : Norm :=
 
     Note: 'Without a request from the contractor' (دون طلب من المتعاقد) is the manner: the return is automatic. The English calls the certificate the 'primary accomplishment certificate'. -/
 def n_reg_85_4 : Norm :=
-  { id := "reg-85.4", art := 135, kind := .duty, actor := .competentDept,
+  { id := "reg-85.4", ix := 669, art := 135, kind := .duty, actor := .competentDept,
     statement := "After the required works are completed, the Competent Department must return half of the retained amount, without any request from the contractor, within 7 working days from the date the preliminary completion certificate is issued.",
     span := ⟨482, 0, 8⟩,
     conditions := [⟨482, 8, 8⟩ /- «بعد الانتهاء من إنجاز الأعمال المطلوب القيام بها» -/], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .within, from_ := "the date of issue of the preliminary completion certificate", span := ⟨482, 16, 10⟩ } /- «خلال سبعة أيام عمل من تاريخ إصدار شهادة الإنجاز المبدئية» -/],
     amounts := [{ value := 50, unit := .percent, bound := .exactly, of_ := "the retained amount", span := ⟨482, 4, 4⟩ } /- «نصف قيمة المبلغ المحجوز،» -/],
-    edges := [{ kind := .refers, target := .norm 666, span := ⟨482, 6, 2⟩ } /- «المبلغ المحجوز،» -/] }
+    edges := [] }
 
 /-- **reg-85.5** · Reg Art. 85 ¶2 · duty · claude, first pass
 
@@ -11190,7 +11190,7 @@ def n_reg_85_4 : Norm :=
 
     Note: Passive: the Competent Department, subject of the sentence before, is taken as the actor. The period's length comes from the contract conditions; the text names no start. Unlike the first half (7 working days), the text sets no time for returning the second half once the period ends, and does not say expressly that it is returned. -/
 def n_reg_85_5 : Norm :=
-  { id := "reg-85.5", art := 135, kind := .duty, actor := .competentDept,
+  { id := "reg-85.5", ix := 670, art := 135, kind := .duty, actor := .competentDept,
     statement := "The other half of the retained amount is kept until the maintenance or warranty period under the contract conditions ends.",
     span := ⟨482, 30, 10⟩,
     conditions := [], logic := .all,
@@ -11207,14 +11207,14 @@ def n_reg_85_5 : Norm :=
 
     Note: The exception edge is functional (no استثناء word): it allows early release of part of the half that reg-85.5 keeps until the period ends. At most 25% of the total retained amount can be released this way. -/
 def n_reg_85_6 : Norm :=
-  { id := "reg-85.6", art := 135, kind := .power, actor := .competentDept,
+  { id := "reg-85.6", ix := 671, art := 135, kind := .power, actor := .competentDept,
     statement := "On the contractor's request, the Competent Department may return up to 50% of the kept half before the maintenance or warranty period ends, provided the contractor lodges an unconditional bank guarantee letter of the same value from a local or approved bank in the State.",
     span := ⟨483, 0, 25⟩,
     conditions := [⟨483, 25, 17⟩ /- «بشرط تقديمه خطاب ضمان بنكي بذات القيمة غير مشروط من أحد البنوك المحلية أو المعتمدة في الدولة.» -/], logic := .all,
     steps := [{ kind := .request, by_ := .contractor, reasoned := false, span := ⟨483, 2, 4⟩ } /- «بناءً على طلب المتعاقد،» -/],
     periods := [],
     amounts := [{ value := 50, unit := .percent, bound := .atMost, of_ := "the kept half of the retained amount", span := ⟨483, 7, 12⟩ } /- «ما لا يجاوز (50%) خمسين في المائة من قيمة النصف المحتفظ به» -/, { value := 100, unit := .percent, bound := .exactly, of_ := "the amount returned early (value of the bank guarantee)", span := ⟨483, 30, 2⟩ } /- «بذات القيمة» -/],
-    edges := [{ kind := .exception, target := .norm 670, span := ⟨483, 19, 6⟩ } /- «قبل انتهاء فترة الصيانة أو الضمان،» -/] }
+    edges := [] }
 
 /-- **reg-86.1** · Reg Art. 86 ¶1 · duty · claude, first pass
 
@@ -11224,14 +11224,14 @@ def n_reg_85_6 : Norm :=
 
     Note: تتولى (undertakes) read as a duty. Items may be sold or leased; real property only leased, as in Law Art. 26 ¶1. The Head's approval mirrors Law Art. 26 ¶1 (بعد موافقة الرئيس). Second reading: edge retargeted from law-26 to law-26.5 (the Inspection and Valuation Committee formed in the Ministry). -/
 def n_reg_86_1 : Norm :=
-  { id := "reg-86.1", art := 136, kind := .duty, actor := .competentDept,
+  { id := "reg-86.1", ix := 672, art := 136, kind := .duty, actor := .competentDept,
     statement := "After the Head's approval, the Competent Department provides the Inspection and Valuation Committee with the list of items to be sold or leased, or real property to be leased.",
     span := ⟨484, 0, 20⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .approval, by_ := .head, reasoned := false, span := ⟨484, 3, 3⟩ } /- «بعد موافقة الرئيس،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 135, span := ⟨484, 7, 3⟩ } /- «لجنة المعاينة والتثمين» -/] }
+    edges := [] }
 
 /-- **reg-86.2** · Reg Art. 86 ¶2 · duty · claude, first pass
 
@@ -11241,14 +11241,14 @@ def n_reg_86_1 : Norm :=
 
     Note: اللجنة is the Tenders and Auctions Committee (Reg Art. 1). The Competent Department chooses the method, on the Inspection and Valuation Committee's recommendation (reg-87.3, reg-87.7). 'Before the announcement' is the timing, with no figure. The basic value is sent sealed to the Committee Chair (reg-87.6), so the Competent Department may know only that it has been fixed. Practice and direct agreement (Law Art. 26 ¶2) are not mentioned. -/
 def n_reg_86_2 : Norm :=
-  { id := "reg-86.2", art := 136, kind := .duty, actor := .competentDept,
+  { id := "reg-86.2", ix := 673, art := 136, kind := .duty, actor := .competentDept,
     statement := "After the basic value has been fixed and before the sale or lease auction is announced, the Competent Department must notify the Committee to follow one of two methods: public auction (¶2.1) or sealed-envelope auction (¶2.2).",
     span := ⟨485, 4, 16⟩,
     conditions := [⟨485, 0, 4⟩ /- «وبعد تحديد القيمة الأساسية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 681, span := ⟨485, 2, 2⟩ } /- «القيمة الأساسية،» -/, { kind := .refers, target := .norm 674, span := ⟨485, 17, 3⟩ } /- «إحدى الطريقتين التاليتين:» -/, { kind := .refers, target := .norm 675, span := ⟨485, 17, 3⟩ } /- «إحدى الطريقتين التاليتين:» -/] }
+    edges := [] }
 
 /-- **reg-86.3** · Reg Art. 86 ¶2.1 · duty · claude, first pass
 
@@ -11258,7 +11258,7 @@ def n_reg_86_2 : Norm :=
 
     Note: Passive: the Committee (Tenders and Auctions Committee) is taken as the announcing body. Under ¶2 the Competent Department only notifies it of the method before the announcement, and public tenders are announced by the Committee (reg-24.1). Second reading: actor changed from competentDept. -/
 def n_reg_86_3 : Norm :=
-  { id := "reg-86.3", art := 136, kind := .duty, actor := .committee,
+  { id := "reg-86.3", ix := 674, art := 136, kind := .duty, actor := .committee,
     statement := "In a public auction, the announcement must state the items to be sold or leased or the real property to be leased, the time and place fixed for the auction, and the method and conditions of delivery.",
     span := ⟨486, 2, 23⟩,
     conditions := [⟨486, 0, 2⟩ /- «المزايدة العلنية،» -/], logic := .all,
@@ -11275,14 +11275,14 @@ def n_reg_86_3 : Norm :=
 
     Note: Passive: the Committee (Tenders and Auctions Committee) is taken as the announcing body. Under ¶2 the Competent Department only notifies it of the method before the announcement, and public tenders are announced by the Committee (reg-24.1). Second reading: actor changed from competentDept. Edges point at reg-24.1 (announcement by the Committee) and reg-24.2 (the Department's announcement controls). Not reg-25.1: طريقة (manner) is the method of announcing, and the contents are set by reg-86.5 itself. -/
 def n_reg_86_4 : Norm :=
-  { id := "reg-86.4", art := 136, kind := .duty, actor := .committee,
+  { id := "reg-86.4", ix := 675, art := 136, kind := .duty, actor := .committee,
     statement := "A sealed-envelope auction is announced in the same way as a public tender.",
     span := ⟨487, 3, 8⟩,
     conditions := [⟨487, 0, 3⟩ /- «المزايدة بالمظاريف المغلقة،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 336, span := ⟨487, 5, 6⟩ } /- «بذات طريقة الإعلان عن المناقصة العامة،» -/, { kind := .refers, target := .norm 337, span := ⟨487, 5, 6⟩ } /- «بذات طريقة الإعلان عن المناقصة العامة،» -/] }
+    edges := [] }
 
 /-- **reg-86.5** · Reg Art. 86 ¶2.2 · duty · claude, first pass
 
@@ -11292,7 +11292,7 @@ def n_reg_86_4 : Norm :=
 
     Note: Passive: the Committee (Tenders and Auctions Committee) is taken as the announcing body. Under ¶2 the Competent Department only notifies it of the method before the announcement, and public tenders are announced by the Committee (reg-24.1). Second reading: actor changed from competentDept. Unlike ¶2.1, the text does not require time, place or delivery terms in this announcement; they may come through the public-tender announcement rules (reg-86.4). -/
 def n_reg_86_5 : Norm :=
-  { id := "reg-86.5", art := 136, kind := .duty, actor := .committee,
+  { id := "reg-86.5", ix := 676, art := 136, kind := .duty, actor := .committee,
     statement := "The sealed-envelope auction announcement must state the items to be sold or leased or the real property to be leased.",
     span := ⟨487, 11, 12⟩,
     conditions := [⟨487, 0, 3⟩ /- «المزايدة بالمظاريف المغلقة،» -/], logic := .all,
@@ -11309,14 +11309,14 @@ def n_reg_86_5 : Norm :=
 
     Note: تتولى (undertakes) read as a duty: the tasks are assigned to the committee, which must carry them out. 'Before they are offered' is timing, with no figure. The text names Art. 26 of the Law, but the committee is provided for in its ¶4 and ¶5: edges point at law-26.5 (the committee fixes the basic value) and law-26.6 (its formation by the Minister). -/
 def n_reg_87_1 : Norm :=
-  { id := "reg-87.1", art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "reg-87.1", ix := 677, art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "The Inspection and Valuation Committee of Law Art. 26 inspects and values the items, and fixes the rental value of real property and movables, before they are offered for sale or lease.",
     span := ⟨488, 0, 24⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 135, span := ⟨488, 4, 7⟩ } /- «المنصوص عليها في المادة (26) من القانون،» -/, { kind := .refers, target := .norm 136, span := ⟨488, 4, 7⟩ } /- «المنصوص عليها في المادة (26) من القانون،» -/] }
+    edges := [] }
 
 /-- **reg-87.2** · Reg Art. 87 ¶1 · duty · claude, first pass
 
@@ -11326,14 +11326,14 @@ def n_reg_87_1 : Norm :=
 
     Note: Split from reg-87.1 (same تتولى, a second task). In tenders the Competent Department fixes the tender bond's value (reg-18.2); for auctions it is this committee, yet reg-88.1 applies the public-tender bond rules. The text gives no ceiling on the value. -/
 def n_reg_87_2 : Norm :=
-  { id := "reg-87.2", art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "reg-87.2", ix := 678, art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "The Inspection and Valuation Committee fixes the value of the tender bond for the auction.",
     span := ⟨488, 24, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 684, span := ⟨488, 26, 2⟩ } /- «التأمين المؤقت،» -/] }
+    edges := [] }
 
 /-- **reg-87.3** · Reg Art. 87 ¶1 · duty · claude, first pass
 
@@ -11343,14 +11343,14 @@ def n_reg_87_2 : Norm :=
 
     Note: Split from reg-87.1 (same تتولى, a third task). The method recommended feeds the Competent Department's choice of method (reg-86.2). -/
 def n_reg_87_3 : Norm :=
-  { id := "reg-87.3", art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "reg-87.3", ix := 679, art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "The Inspection and Valuation Committee gives its recommendations on whether offering the auction is worthwhile and on the method of offering it.",
     span := ⟨488, 28, 8⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .recommendation, by_ := .other "Inspection and Valuation Committee", reasoned := false, span := ⟨488, 28, 1⟩ } /- «وتوصياتها» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 673, span := ⟨488, 34, 2⟩ } /- «وطريقة الطرح.» -/] }
+    edges := [] }
 
 /-- **reg-87.4** · Reg Art. 87 ¶2 · duty · claude, first pass
 
@@ -11360,14 +11360,14 @@ def n_reg_87_3 : Norm :=
 
     Note: اللجنة المذكورة is the Inspection and Valuation Committee, not the Tenders and Auctions Committee. The factors are guidance (تسترشد), listed as alternatives with an open end; they are the manner of valuation, not conditions. -/
 def n_reg_87_4 : Norm :=
-  { id := "reg-87.4", art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "reg-87.4", ix := 680, art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "In valuing items or fixing the rental value of real property and movables to be sold or leased, the Inspection and Valuation Committee is guided by the market price, the previous sale or lease price, and other relevant factors.",
     span := ⟨489, 0, 29⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 677, span := ⟨489, 3, 7⟩ } /- «في تثمين الأصناف أو تحديد القيمة الإيجارية» -/] }
+    edges := [] }
 
 /-- **reg-87.5** · Reg Art. 87 ¶2 · definition · claude, first pass
 
@@ -11377,14 +11377,14 @@ def n_reg_87_4 : Norm :=
 
     Note: This is the basic value (القيمة الأساسية) of Law Art. 26 ¶4, used in reg-86.2 and reg-90.1. Art. 87 says ثمن أساسي here and القيمة الأساسية in ¶3: the same thing. Second reading: edge retargeted from law-26 to law-26.4 (sale or rental at the basic value) and law-26.5 (the committee fixes it). -/
 def n_reg_87_5 : Norm :=
-  { id := "reg-87.5", art := 137, kind := .definition, actor := .instrument,
+  { id := "reg-87.5", ix := 681, art := 137, kind := .definition, actor := .instrument,
     statement := "The Inspection and Valuation Committee's valuation is the basic price for the sale or lease.",
     span := ⟨489, 29, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 134, span := ⟨489, 32, 2⟩ } /- «ثمناً أساسياً» -/, { kind := .refers, target := .norm 135, span := ⟨489, 32, 2⟩ } /- «ثمناً أساسياً» -/] }
+    edges := [] }
 
 /-- **reg-87.6** · Reg Art. 87 ¶3 · duty · claude, first pass
 
@@ -11394,14 +11394,14 @@ def n_reg_87_5 : Norm :=
 
     Note: رئيس اللجنة is read as the Chair of the Tenders and Auctions Committee (اللجنة, Reg Art. 1), which awards the auction against the basic value (reg-90.1); the English 'Head of the Committee' is equally ambiguous and could be misread as the Head (الرئيس). The sealed envelope or other confidential means is the manner. 'Before the auction is offered' is timing, with no figure. -/
 def n_reg_87_6 : Norm :=
-  { id := "reg-87.6", art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "reg-87.6", ix := 682, art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "Before the auction is offered, the Inspection and Valuation Committee sends the basic value to the Committee Chair in a sealed, confidential envelope, or by any other means that keeps it confidential.",
     span := ⟨490, 0, 22⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 681, span := ⟨490, 4, 2⟩ } /- «القيمة الأساسية» -/] }
+    edges := [] }
 
 /-- **reg-87.7** · Reg Art. 87 ¶3 · duty · claude, first pass
 
@@ -11411,14 +11411,14 @@ def n_reg_87_6 : Norm :=
 
     Note: Unlike the basic value, these go to the Competent Department openly. -/
 def n_reg_87_7 : Norm :=
-  { id := "reg-87.7", art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
+  { id := "reg-87.7", ix := 683, art := 137, kind := .duty, actor := .other "Inspection and Valuation Committee",
     statement := "The Inspection and Valuation Committee also notifies the Competent Department of the tender bond's value and of its recommendations on whether the auction is worthwhile and on the method of offering it.",
     span := ⟨490, 22, 15⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .notification, by_ := .other "Inspection and Valuation Committee", reasoned := false, span := ⟨490, 22, 4⟩ } /- «كما تُخطر الإدارة المختصة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 678, span := ⟨490, 26, 3⟩ } /- «بقيمة التأمين المؤقت» -/, { kind := .refers, target := .norm 679, span := ⟨490, 29, 8⟩ } /- «وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح.» -/] }
+    edges := [] }
 
 /-- **reg-88.1** · Reg Art. 88 ¶1 · duty · claude, first pass
 
@@ -11428,14 +11428,14 @@ def n_reg_87_7 : Norm :=
 
     Note: مزايد (auction bidder) mapped to bidder. The reference imports the tender-bond regime: lodging (reg-18.1), exclusion for no bond (reg-18.3), form and validity (reg-19.1, 19.2), return (reg-20.1, 20.2). Its value is fixed by the Inspection and Valuation Committee (reg-87.2), not by the Competent Department as in reg-18.2. Whether the reg-18.4 exemptions carry over is not said. -/
 def n_reg_88_1 : Norm :=
-  { id := "reg-88.1", art := 138, kind := .duty, actor := .bidder,
+  { id := "reg-88.1", ix := 684, art := 138, kind := .duty, actor := .bidder,
     statement := "Every auction bidder must pay a tender bond, under the tender-bond provisions and procedures that apply to public tenders.",
     span := ⟨491, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 314, span := ⟨491, 8, 10⟩ } /- «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 316, span := ⟨491, 8, 10⟩ } /- «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 320, span := ⟨491, 8, 10⟩ } /- «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 321, span := ⟨491, 8, 10⟩ } /- «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 323, span := ⟨491, 8, 10⟩ } /- «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 324, span := ⟨491, 8, 10⟩ } /- «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/] }
+    edges := [] }
 
 /-- **reg-88.2** · Reg Art. 88 ¶2 · duty · claude, first pass
 
@@ -11445,7 +11445,7 @@ def n_reg_88_1 : Norm :=
 
     Note: The advance has no figure in the text: it is the one fixed in the announcement. The text does not say when it is due (presumably at the award). Non-payment falls under Law Art. 29 ¶2.3. Second reading: unit dropped, since the text does not say whether the advance is a sum or a percentage. -/
 def n_reg_88_2 : Norm :=
-  { id := "reg-88.2", art := 138, kind := .duty, actor := .bidder,
+  { id := "reg-88.2", ix := 685, art := 138, kind := .duty, actor := .bidder,
     statement := "In a public auction, the bidder awarded the auction or part of it must pay in cash the advance on the price fixed in the announcement.",
     span := ⟨492, 3, 17⟩,
     conditions := [⟨492, 0, 3⟩ /- «وبالنسبة للمزايدة العلنية،» -/, ⟨492, 5, 7⟩ /- «الذي رست عليه المزايدة أو جزء منها» -/], logic := .all,
@@ -11462,14 +11462,14 @@ def n_reg_88_2 : Norm :=
 
     Note: Split from reg-88.2: a second payment duty. 'Sale value' (قيمة البيع) fits sale auctions only; the text does not say how the price is paid in public lease auctions or in sealed-envelope auctions. Non-payment lets the Committee cancel and re-offer, or award to the next bidder (Law Art. 29 ¶2.3, ¶3); forfeiture of the bond is not stated here. -/
 def n_reg_88_3 : Norm :=
-  { id := "reg-88.3", art := 138, kind := .duty, actor := .bidder,
+  { id := "reg-88.3", ix := 686, art := 138, kind := .duty, actor := .bidder,
     statement := "The awarded bidder must pay the rest of the sale value within at most 2 working days from the date of award.",
     span := ⟨492, 20, 7⟩,
     conditions := [⟨492, 0, 3⟩ /- «وبالنسبة للمزايدة العلنية،» -/], logic := .all,
     steps := [],
     periods := [{ n := 2, unit := .workingDays, bound := .atMost, from_ := "the date of award", span := ⟨492, 27, 10⟩ } /- «خلال مدة لا تزيد على يومي عمل من تاريخ الترسية.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 685, span := ⟨492, 24, 3⟩ } /- «باقي قيمة البيع» -/] }
+    edges := [] }
 
 /-- **reg-88.4** · Reg Art. 88 ¶3 · duty · claude, first pass
 
@@ -11479,14 +11479,14 @@ def n_reg_88_3 : Norm :=
 
     Note: Read as binding the bidder awarded the lease, though the text says only المزايد. The 10% floor matches the public-tender performance bond (reg-21.1); the reference also imports its form (reg-21.2), retention (reg-21.5) and the period for lodging it (reg-22.1). -/
 def n_reg_88_4 : Norm :=
-  { id := "reg-88.4", art := 138, kind := .duty, actor := .bidder,
+  { id := "reg-88.4", ix := 687, art := 138, kind := .duty, actor := .bidder,
     statement := "In lease auctions, the bidder must pay a performance bond of at least 10% of the total contract value, under the conditions and provisions that apply to public tenders.",
     span := ⟨493, 0, 8⟩,
     conditions := [⟨493, 2, 3⟩ /- «في مزايدات التأجير» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 10, unit := .percent, bound := .atLeast, of_ := "the total value of the contract", span := ⟨493, 8, 12⟩ } /- «بما لا يقل عن (10%) عشرة في المائة من القيمة الإجمالية للعقد،» -/],
-    edges := [{ kind := .refers, target := .norm 325, span := ⟨493, 20, 7⟩ } /- «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 326, span := ⟨493, 20, 7⟩ } /- «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 329, span := ⟨493, 20, 7⟩ } /- «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/, { kind := .refers, target := .norm 331, span := ⟨493, 20, 7⟩ } /- «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/] }
+    edges := [] }
 
 /-- **reg-88.5** · Reg Art. 88 ¶4 · definition · claude, first pass
 
@@ -11496,14 +11496,14 @@ def n_reg_88_4 : Norm :=
 
     Note: Fixes the base of the bond, not its rate: the text gives no percentage. It presupposes a performance bond in sale contracts, which ¶3 requires only in lease auctions; the text does not say who fixes the rate. -/
 def n_reg_88_5 : Norm :=
-  { id := "reg-88.5", art := 138, kind := .definition, actor := .instrument,
+  { id := "reg-88.5", ix := 688, art := 138, kind := .definition, actor := .instrument,
     statement := "In contracts for the sale of items paid for by weight, where the full quantity sold cannot be fixed in advance, the performance bond is fixed as a percentage of the total value of the quantities expected to be collected during the contract term, at the prices the bidder offered.",
     span := ⟨494, 17, 20⟩,
     conditions := [⟨494, 0, 9⟩ /- «وفي عقود بيع الأصناف التي تسدد قيمتها وفقاً لوزنها،» -/, ⟨494, 9, 8⟩ /- «ولا يمكن مسبقاً تحديد كامل الكمية المباعة منها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .percent, bound := .unstated, of_ := "the total value of the quantities expected to be collected during the contract term, at the bidder's prices", span := ⟨494, 22, 7⟩ } /- «كنسبة من القيمة الإجمالية للكميات المتوقع استلامها» -/],
-    edges := [{ kind := .refers, target := .norm 325, span := ⟨494, 19, 3⟩ } /- «قيمة التأمين النهائي» -/] }
+    edges := [] }
 
 /-- **reg-89.1** · Reg Art. 89 ¶1 · prohibition · claude, first pass
 
@@ -11513,7 +11513,7 @@ def n_reg_88_5 : Norm :=
 
     Note: Impersonal; the Committee is taken as the actor, since ¶2 gives it the power to exceed the term. 'At a time' (في المرة الواحدة) caps each lease, not successive leases. The period runs over the lease term; the text names no start. It covers leases of movables and real property alike. -/
 def n_reg_89_1 : Norm :=
-  { id := "reg-89.1", art := 139, kind := .prohibition, actor := .committee,
+  { id := "reg-89.1", ix := 689, art := 139, kind := .prohibition, actor := .committee,
     statement := "A lease may not run for more than three years at a time.",
     span := ⟨495, 0, 12⟩,
     conditions := [], logic := .all,
@@ -11530,14 +11530,14 @@ def n_reg_89_1 : Norm :=
 
     Note: No ceiling on the extended term, no approval by the Head, and 'large sums' has no figure. The first ground names real property (العقار) only; the second applies to any lease. -/
 def n_reg_89_2 : Norm :=
-  { id := "reg-89.2", art := 139, kind := .power, actor := .committee,
+  { id := "reg-89.2", ix := 690, art := 139, kind := .power, actor := .committee,
     statement := "As an exception, the Committee may exceed the three-year term if using the leased real property requires the bidder to spend large sums, or if a longer term yields a better financial return for the State.",
     span := ⟨496, 3, 5⟩,
     conditions := [⟨496, 8, 12⟩ /- «إذا كان الانتفاع بالعقار المؤجر يتطلب إنفاق مبالغ مالية كبيرة من المزايد،» -/, ⟨496, 20, 8⟩ /- «أو كان ذلك يحقق عائداً مالياً أفضل للدولة.» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the sums the bidder must spend to use the leased property", span := ⟨496, 15, 3⟩ } /- «مبالغ مالية كبيرة» -/],
-    edges := [{ kind := .exception, target := .norm 689, span := ⟨496, 0, 3⟩ } /- «واستثناءً من ذلك،» -/] }
+    edges := [] }
 
 /-- **reg-89.3** · Reg Art. 89 ¶3 · duty · claude, first pass
 
@@ -11547,14 +11547,14 @@ def n_reg_89_2 : Norm :=
 
     Note: Passive: the Competent Department, which starts sale and lease auctions (reg-86.1, reg-86.2), is taken as the actor. Calendar days. 'In all cases' covers leases within three years and those extended under ¶2. The text assumes the property is to be leased again; it does not say what happens if it is not. Second reading: «وفي جميع الأحوال» moved from conditions to refers edges (reg-89.1, reg-89.2); it extends the rule, it does not condition it. -/
 def n_reg_89_3 : Norm :=
-  { id := "reg-89.3", art := 139, kind := .duty, actor := .competentDept,
+  { id := "reg-89.3", ix := 691, art := 139, kind := .duty, actor := .competentDept,
     statement := "In all cases, whether the lease runs within three years or beyond under ¶2, the procedures for offering it again must be taken at least 90 days before the contract term ends.",
     span := ⟨497, 3, 18⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 90, unit := .days, bound := .atLeast, from_ := "the end of the contract term (counted back)", span := ⟨497, 4, 10⟩ } /- «قبل انتهاء مدة العقد بـ (90) تسعين يوماً على الأقل» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 689, span := ⟨497, 0, 3⟩ } /- «وفي جميع الأحوال،» -/, { kind := .refers, target := .norm 690, span := ⟨497, 0, 3⟩ } /- «وفي جميع الأحوال،» -/] }
+    edges := [] }
 
 /-- **reg-90.1** · Reg Art. 90 ¶1 · duty · claude, first pass
 
@@ -11564,14 +11564,14 @@ def n_reg_89_3 : Norm :=
 
     Note: If no compliant price reaches the basic value, Law Art. 29 ¶2.2 lets the Committee cancel the auction and offer it again (see reg-90.4). Law Art. 26 ¶4 fixes sale or lease at the basic value. تتولى read as a duty. -/
 def n_reg_90_1 : Norm :=
-  { id := "reg-90.1", art := 140, kind := .duty, actor := .committee,
+  { id := "reg-90.1", ix := 692, art := 140, kind := .duty, actor := .committee,
     statement := "The Committee awards the auction to the bidder offering the highest price who meets the conditions, provided the price is not less than the basic value.",
     span := ⟨498, 0, 10⟩,
     conditions := [⟨498, 10, 6⟩ /- «بشرط ألا يقل عن القيمة الأساسية،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 681, span := ⟨498, 14, 2⟩ } /- «القيمة الأساسية،» -/] }
+    edges := [] }
 
 /-- **reg-90.2** · Reg Art. 90 ¶1 · definition · claude, first pass
 
@@ -11581,7 +11581,7 @@ def n_reg_90_1 : Norm :=
 
     Note: A deeming rule: it bars a later claim that the bidder did not know the condition of what he bought or leased. نافية للجهالة (excluding ignorance) is a term of Islamic sale law; the English 'with due diligence' weakens it. The English puts the next paragraph's first sentence (splitting the auction) at the end of ¶1. -/
 def n_reg_90_2 : Norm :=
-  { id := "reg-90.2", art := 140, kind := .definition, actor := .instrument,
+  { id := "reg-90.2", ix := 693, art := 140, kind := .definition, actor := .instrument,
     statement := "By entering the auction, a bidder is deemed to acknowledge that he has fully inspected the items or real property offered, an inspection that excludes any claim of ignorance.",
     span := ⟨498, 16, 16⟩,
     conditions := [], logic := .all,
@@ -11598,14 +11598,14 @@ def n_reg_90_2 : Norm :=
 
     Note: The exception edge is functional: a split departs from award of the whole to the single highest bidder. 'According to the highest prices' is the manner. The text does not say whether each part must also reach its share of the basic value. -/
 def n_reg_90_3 : Norm :=
-  { id := "reg-90.3", art := 140, kind := .power, actor := .committee,
+  { id := "reg-90.3", ix := 694, art := 140, kind := .power, actor := .committee,
     statement := "If the public interest requires, the Committee may split the auction among more than one bidder, according to the highest prices.",
     span := ⟨499, 0, 11⟩,
     conditions := [⟨499, 11, 5⟩ /- «إذا اقتضت المصلحة العامة ذلك.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 692, span := ⟨499, 2, 6⟩ } /- «تجزئة المزايدة على أكثر من مزايد» -/] }
+    edges := [] }
 
 /-- **reg-90.4** · Reg Art. 90 ¶2 · power · claude, first pass
 
@@ -11615,14 +11615,14 @@ def n_reg_90_3 : Norm :=
 
     Note: The reduction must be agreed with the Inspection and Valuation Committee, recorded as its approval. No floor on the reduction. 'Any of the reasons in Law Art. 29' takes in ¶1 (the Head cancels because the auction is no longer needed at all, استغني عنها نهائياً), where re-offering makes little sense, as well as ¶2 (the Committee cancels and re-offers: a single compliant bid, below the basic value, or the winner withdraws or fails to pay or sign). Law Art. 29 ¶2 already gives the Committee the re-offer; this norm adds the reduced basic value. The text names Art. 29, but its reasons sit in two norms: law-29.1 (Head's cancellation) and law-29.2 (Committee's cancellation grounds); edges point at both. -/
 def n_reg_90_4 : Norm :=
-  { id := "reg-90.4", art := 140, kind := .power, actor := .committee,
+  { id := "reg-90.4", ix := 695, art := 140, kind := .power, actor := .committee,
     statement := "If the auction is cancelled for any of the reasons in Law Art. 29, the Committee may offer it again after reducing its basic value, as agreed with the Inspection and Valuation Committee.",
     span := ⟨499, 30, 9⟩,
     conditions := [⟨499, 16, 14⟩ /- «وإذا ألغيت المزايدة لأي سبب من الأسباب المنصوص عليها في المادة (29) من القانون،» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .other "Inspection and Valuation Committee", reasoned := false, span := ⟨499, 39, 9⟩ } /- «وفقاً لما يتم الاتفاق عليه مع لجنة المعاينة والتثمين.» -/],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the reduction of the basic value", span := ⟨499, 36, 3⟩ } /- «تخفيض قيمتها الأساسية،» -/],
-    edges := [{ kind := .refers, target := .norm 144, span := ⟨499, 22, 8⟩ } /- «الأسباب المنصوص عليها في المادة (29) من القانون،» -/, { kind := .refers, target := .norm 145, span := ⟨499, 22, 8⟩ } /- «الأسباب المنصوص عليها في المادة (29) من القانون،» -/, { kind := .exception, target := .norm 681, span := ⟨499, 35, 4⟩ } /- «بعد تخفيض قيمتها الأساسية،» -/] }
+    edges := [] }
 
 /-- **reg-91.1** · Reg Art. 91 ¶1 · power · claude, first pass
 
@@ -11632,7 +11632,7 @@ def n_reg_90_4 : Norm :=
 
     Note: This article sets the controls that Law Art. 26 ¶2 delegates to the Regulation (law-26: practice or direct agreement by a reasoned decision of the Head on the Committee's recommendation, as an exception to the auction rule of law-26 ¶1); the text names no article, so no edge is drawn. The ¶1.3 reasons are alternatives (سواءً … أو). The Committee's recommendation is not required to be reasoned; the Head's decision is. ¶1 names no object, so ¶1.1 and ¶1.2 cover leases of real property too; only ¶1.3 is limited to items (الأصناف). -/
 def n_reg_91_1 : Norm :=
-  { id := "reg-91.1", art := 141, kind := .power, actor := .head,
+  { id := "reg-91.1", ix := 696, art := 141, kind := .power, actor := .head,
     statement := "By a reasoned decision, on the Committee's recommendation, the Head may have a sale or lease (of items or real property) made by practice (negotiation) or direct agreement instead of auction, in any of these cases: urgent or emergency cases that cannot bear the auction procedure; no offer was made at the auction; or the items cannot be put to a competitive auction because of their low value, quick perishability, high storage cost, or a basic value below the cost of announcing them.",
     span := ⟨500, 0, 17⟩,
     conditions := [⟨501, 0, 10⟩ /- «الحالات العاجلة أو الطارئة التي لا تحتمل اتباع إجراءات المزايدة.» -/, ⟨502, 0, 6⟩ /- «إذا لم يتقدم أي عرض للمزايدة.» -/, ⟨503, 0, 26⟩ /- «إذا تعذر طرح الأصناف في مزايدة تنافسية سواءً لضآلة قيمتها أو سرعة تلفها أو ارتفاع قيمة تخزينها أو كانت قيمتها الأساسية أقل من تكلفة الإعلان عنها.» -/], logic := .any,
@@ -11649,14 +11649,14 @@ def n_reg_91_1 : Norm :=
 
     Note: Must-not (يجب ألا), so kind prohibition. Passive (يجب ألا تقل قيمة): the Head, who decides the sale or lease under reg-91.1, is taken as the actor. The floor has no figure: it is the basic value set by the Inspection and Valuation Committee (law-26 ¶4); the schema cannot record an 'at least' bound without a number, so the amount is 'unstated' (no unit) and the floor is in 'of'. The citation of Art. (26) locates the Inspection and Valuation Committee, so the edge points at law-26.5 (the Committee fixes the basic value). 'In all cases' is read as covering the three cases of ¶1. It conflicts with Law Art. 28 ¶1, which lets the Government Body sell without regard to the basic value when the items could not be sold despite an auction or when the basic value is below the cost of tendering: the same situations as ¶1.2 and ¶1.3 here. -/
 def n_reg_91_2 : Norm :=
-  { id := "reg-91.2", art := 141, kind := .prohibition, actor := .head,
+  { id := "reg-91.2", ix := 697, art := 141, kind := .prohibition, actor := .head,
     statement := "In all cases, the sale or rental price must not be less than the basic value estimated by the Inspection and Valuation Committee provided for in Law Art. 26.",
     span := ⟨504, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the sale or rental price, which may not fall below the basic value estimated by the Inspection and Valuation Committee", span := ⟨504, 11, 7⟩ } /- «القيمة الأساسية التي قدرتها لجنة المعاينة والتثمين» -/],
-    edges := [{ kind := .refers, target := .norm 135, span := ⟨504, 18, 7⟩ } /- «المنصوص عليها في المادة (26) من القانون.» -/, { kind := .refers, target := .norm 696, span := ⟨504, 0, 3⟩ } /- «وفي جميع الأحوال،» -/] }
+    edges := [] }
 
 /-- **reg-92.1** · Reg Art. 92 ¶1 · duty · claude, first pass
 
@@ -11666,7 +11666,7 @@ def n_reg_91_2 : Norm :=
 
     Note: Actor: the auction winner (من ترسو عليه المزايدة), the closest closed-list actor being 'bidder'. The duty is stated only for sealed-envelope auctions; the deadline for a public (open) auction is in reg-88 ¶2. Implements Law Art. 27 (law-27), which leaves the procedure to the Regulation; the text cites no article. -/
 def n_reg_92_1 : Norm :=
-  { id := "reg-92.1", art := 142, kind := .duty, actor := .bidder,
+  { id := "reg-92.1", ix := 698, art := 142, kind := .duty, actor := .bidder,
     statement := "The winner of a sealed-envelope auction must pay the full value of the items, or the instalment of rent then due, within seven working days of being notified of the award.",
     span := ⟨505, 0, 20⟩,
     conditions := [⟨505, 6, 2⟩ /- «بالمظاريف المغلقة،» -/], logic := .all,
@@ -11683,7 +11683,7 @@ def n_reg_92_1 : Norm :=
 
     Note: Fixes the payment schedule for leases. The text names no start for the six-month cycle; the first instalment is the one due within seven working days under reg-92.1. -/
 def n_reg_92_2 : Norm :=
-  { id := "reg-92.2", art := 142, kind := .definition, actor := .instrument,
+  { id := "reg-92.2", ix := 699, art := 142, kind := .definition, actor := .instrument,
     statement := "Rent is payable in periodic instalments, each six months in advance.",
     span := ⟨505, 29, 11⟩,
     conditions := [], logic := .all,
@@ -11700,14 +11700,14 @@ def n_reg_92_2 : Norm :=
 
     Note: Discretionary (جاز), so encoded as the Head's power rather than as a penalty on the winner. Restates Law Art. 27. -/
 def n_reg_92_3 : Norm :=
-  { id := "reg-92.3", art := 142, kind := .power, actor := .head,
+  { id := "reg-92.3", ix := 700, art := 142, kind := .power, actor := .head,
     statement := "If the auction winner is late in paying without an acceptable excuse, the Head may, on the Committee's recommendation, cancel the award.",
     span := ⟨506, 7, 8⟩,
     conditions := [⟨506, 0, 7⟩ /- «فإذا تأخر عن السداد دون عذر مقبول،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨506, 9, 4⟩ } /- «بناءً على توصية اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 698, span := ⟨506, 1, 3⟩ } /- «تأخر عن السداد» -/] }
+    edges := [] }
 
 /-- **reg-92.4** · Reg Art. 92 ¶2 · penalty · claude, first pass
 
@@ -11717,14 +11717,14 @@ def n_reg_92_3 : Norm :=
 
     Note: Split from reg-92.3: a second act under the same جاز. Forfeiture is a sanction for breach, so kind penalty with the defaulting winner as actor (as law-27.3); the Head decides it on the Committee's recommendation. The text joins it to cancellation (و); it does not say whether the bond may be forfeited without cancelling the award. Which bond depends on whether a performance bond has been lodged (required for leases, reg-88 ¶3). -/
 def n_reg_92_4 : Norm :=
-  { id := "reg-92.4", art := 142, kind := .penalty, actor := .bidder,
+  { id := "reg-92.4", ix := 701, art := 142, kind := .penalty, actor := .bidder,
     statement := "In the same case, the Head may, on the Committee's recommendation, forfeit the defaulting winner's tender bond or performance bond, as the case may be.",
     span := ⟨506, 15, 7⟩,
     conditions := [⟨506, 0, 7⟩ /- «فإذا تأخر عن السداد دون عذر مقبول،» -/], logic := .all,
     steps := [{ kind := .recommendation, by_ := .committee, reasoned := false, span := ⟨506, 9, 4⟩ } /- «بناءً على توصية اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 698, span := ⟨506, 1, 3⟩ } /- «تأخر عن السداد» -/] }
+    edges := [] }
 
 /-- **reg-92.5** · Reg Art. 92 ¶2 · saving · claude, first pass
 
@@ -11734,7 +11734,7 @@ def n_reg_92_4 : Norm :=
 
     Note: The Regulation says دون الإخلال where Law Art. 27 says مع عدم الإخلال; same meaning. The right saved is a general claim, not a provision, so the target is 'words'. -/
 def n_reg_92_5 : Norm :=
-  { id := "reg-92.5", art := 142, kind := .saving, actor := .govBody,
+  { id := "reg-92.5", ix := 702, art := 142, kind := .saving, actor := .govBody,
     statement := "Cancelling the award and forfeiting the bond leave unaffected the Government Body's right to claim any further compensation from the defaulting winner.",
     span := ⟨506, 22, 10⟩,
     conditions := [], logic := .all,
@@ -11751,14 +11751,14 @@ def n_reg_92_5 : Norm :=
 
     Note: Present-tense command (تتولى). No period is set for delivery. ¶3 covers any winner, while ¶1's payment duty speaks only of sealed-envelope auctions. -/
 def n_reg_92_6 : Norm :=
-  { id := "reg-92.6", art := 142, kind := .duty, actor := .competentDept,
+  { id := "reg-92.6", ix := 703, art := 142, kind := .duty, actor := .competentDept,
     statement := "The Competent Department, in coordination with the Requesting Department, delivers the sold items, or the leased real property or items, to the winning bidder, after making sure that their total value or the rent instalment due has been paid.",
     span := ⟨507, 0, 21⟩,
     conditions := [⟨507, 21, 12⟩ /- «بعد التأكد من سداد قيمتها الإجمالية أو القسط المستحق من القيمة الإيجارية.» -/], logic := .all,
     steps := [{ kind := .coordination, by_ := .requestingDept, reasoned := false, span := ⟨507, 3, 4⟩ } /- «بالتنسيق مع الإدارة الطالبة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 698, span := ⟨507, 24, 9⟩ } /- «سداد قيمتها الإجمالية أو القسط المستحق من القيمة الإيجارية.» -/] }
+    edges := [] }
 
 /-- **reg-93.1** · Reg Art. 93 ¶1 · definition · claude, first pass
 
@@ -11766,7 +11766,7 @@ def n_reg_92_6 : Norm :=
 
     In contracts selling items whose value is estimated by weight and whose weight cannot be fixed in advance, the quantities and weights offered for sale are taken as subject to shortfall or excess. -/
 def n_reg_93_1 : Norm :=
-  { id := "reg-93.1", art := 143, kind := .definition, actor := .instrument,
+  { id := "reg-93.1", ix := 704, art := 143, kind := .definition, actor := .instrument,
     statement := "In contracts selling items whose value is estimated by weight and whose weight cannot be fixed in advance, the quantities and weights offered for sale are taken as subject to shortfall or excess.",
     span := ⟨508, 14, 8⟩,
     conditions := [⟨508, 0, 9⟩ /- «في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها،» -/, ⟨508, 9, 5⟩ /- «ولا يمكن تحديد وزنها مسبقاً،» -/], logic := .all,
@@ -11783,7 +11783,7 @@ def n_reg_93_1 : Norm :=
 
     Note: العبرة means 'what counts' (the deciding measure); the English 'the essential is' obscures this. -/
 def n_reg_93_2 : Norm :=
-  { id := "reg-93.2", art := 143, kind := .definition, actor := .instrument,
+  { id := "reg-93.2", ix := 705, art := 143, kind := .definition, actor := .instrument,
     statement := "In such contracts, the final quantities sold are those that the actual delivery yields.",
     span := ⟨508, 22, 13⟩,
     conditions := [⟨508, 0, 9⟩ /- «في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها،» -/, ⟨508, 9, 5⟩ /- «ولا يمكن تحديد وزنها مسبقاً،» -/], logic := .all,
@@ -11800,14 +11800,14 @@ def n_reg_93_2 : Norm :=
 
     Note: Present-tense passive command (تُسدد); the actor is the buyer, i.e. the auction winner ('bidder'). الأسعار الخاصة (the English 'special prices') is read as the prices, presumably per unit of weight, on which the auction was awarded. -/
 def n_reg_93_3 : Norm :=
-  { id := "reg-93.3", art := 143, kind := .duty, actor := .bidder,
+  { id := "reg-93.3", ix := 706, art := 143, kind := .duty, actor := .bidder,
     statement := "In such contracts, the buyer pays the value of the items according to the quantities actually delivered and at the particular prices on which the award was made.",
     span := ⟨508, 35, 14⟩,
     conditions := [⟨508, 0, 9⟩ /- «في عقود بيع الأصناف التي تقدر قيمتها وفقاً لوزنها،» -/, ⟨508, 9, 5⟩ /- «ولا يمكن تحديد وزنها مسبقاً،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 705, span := ⟨508, 38, 4⟩ } /- «وفقاً للكميات المسلمة فعلياً،» -/, { kind := .refers, target := .words, span := ⟨508, 42, 7⟩ } /- «ووفقاً للأسعار الخاصة التي تمت الترسية بموجبها.» -/] }
+    edges := [{ kind := .refers, target := .words, span := ⟨508, 42, 7⟩ } /- «ووفقاً للأسعار الخاصة التي تمت الترسية بموجبها.» -/] }
 
 /-- **reg-94.1** · Reg Art. 94 ¶1 · power · claude, first pass
 
@@ -11817,14 +11817,14 @@ def n_reg_93_3 : Norm :=
 
     Note: The exception edge is functional (no استثناء word): direct-agreement sale or lease to the Body's own contractors needs neither a reasoned decision of the Head nor one of the cases in reg-91.1. Law Art. 26 ¶2 (law-26) requires a reasoned decision of the Head on the Committee's recommendation for any practice or direct agreement; here the Competent Department acts with the Committee's approval only. Covers items and equipment, not real property. The text does not say whether the basic-value floor (reg-91.2, law-26 ¶4) applies. -/
 def n_reg_94_1 : Norm :=
-  { id := "reg-94.1", art := 144, kind := .power, actor := .competentDept,
+  { id := "reg-94.1", ix := 707, art := 144, kind := .power, actor := .competentDept,
     statement := "After the Committee's approval, the Competent Department may sell items or lease equipment by direct agreement to the Government Body's contractors, if the contracting (works) contract provides for it and the purpose is their use in carrying out the Body's projects, in a way that serves its interests.",
     span := ⟨509, 0, 18⟩,
     conditions := [⟨509, 18, 6⟩ /- «إذا نص عقد المقاولة على ذلك،» -/, ⟨509, 24, 11⟩ /- «وكان الغرض من بيعها أو تأجيرها استعمالها في تنفيذ مشروعات الجهة» -/, ⟨509, 35, 3⟩ /- «وبما يحقق مصالحها.» -/], logic := .all,
     steps := [{ kind := .approval, by_ := .committee, reasoned := false, span := ⟨509, 3, 3⟩ } /- «بعد موافقة اللجنة،» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 696, span := ⟨509, 11, 7⟩ } /- «بطريق الاتفاق المباشر، إلى مقاولي الجهة الحكومية،» -/] }
+    edges := [] }
 
 /-- **reg-95.1** · Reg Art. 95 ¶1 · duty · claude, first pass
 
@@ -11834,7 +11834,7 @@ def n_reg_94_1 : Norm :=
 
     Note: The period is left to the auction documents; the text gives no figure and no start. Actor: the auction winner ('bidder'). -/
 def n_reg_95_1 : Norm :=
-  { id := "reg-95.1", art := 145, kind := .duty, actor := .bidder,
+  { id := "reg-95.1", ix := 708, art := 145, kind := .duty, actor := .bidder,
     statement := "The auction winner must take delivery of all the items sold within the period set in the auction documents.",
     span := ⟨510, 0, 10⟩,
     conditions := [], logic := .all,
@@ -11851,14 +11851,14 @@ def n_reg_95_1 : Norm :=
 
     Note: Called storage charges (مصروفات تخزين) but fixed at a flat rate regardless of actual cost, and triggered by breach: encoded as a penalty (it could be read as liability). Fifteen calendar days (يوماً), so at most 15% in all. 'From' is the end of the delivery period, since delay is counted from it. The text does not say who collects the charge. -/
 def n_reg_95_2 : Norm :=
-  { id := "reg-95.2", art := 145, kind := .penalty, actor := .bidder,
+  { id := "reg-95.2", ix := 709, art := 145, kind := .penalty, actor := .bidder,
     statement := "If the winner is late in taking delivery without an acceptable excuse, it must pay storage charges of 1% of the value of the items not yet taken for each day of delay, for at most fifteen days.",
     span := ⟨510, 21, 21⟩,
     conditions := [⟨510, 16, 5⟩ /- «فإذا تأخر دون عذر مقبول،» -/], logic := .all,
     steps := [],
     periods := [{ n := 15, unit := .days, bound := .atMost, from_ := "the end of the delivery period set in the auction documents", span := ⟨510, 42, 5⟩ } /- «وبحد أقصى خمسة عشر يوماً،» -/],
     amounts := [{ value := 1, unit := .percent, bound := .exactly, of_ := "the value of the items not taken, for each day of delay", span := ⟨510, 27, 11⟩ } /- «بنسبة (1%) واحد في المائة من قيمة الأصناف التي لم يتسلمها» -/],
-    edges := [{ kind := .refers, target := .norm 708, span := ⟨510, 17, 1⟩ } /- «تأخر» -/] }
+    edges := [] }
 
 /-- **reg-95.3** · Reg Art. 95 ¶1 · penalty · claude, first pass
 
@@ -11868,14 +11868,14 @@ def n_reg_95_2 : Norm :=
 
     Note: Passive (يتم بيع): the resale is mandatory as worded and the text does not name who conducts it; the winner, who bears the consequence, is the actor. The text does not say whether the resale is subject to the basic value (law-26 ¶4). -/
 def n_reg_95_3 : Norm :=
-  { id := "reg-95.3", art := 145, kind := .penalty, actor := .bidder,
+  { id := "reg-95.3", ix := 710, art := 145, kind := .penalty, actor := .bidder,
     statement := "After the fifteen days, the items are sold by auction at the defaulting winner's expense.",
     span := ⟨510, 47, 7⟩,
     conditions := [⟨510, 16, 5⟩ /- «فإذا تأخر دون عذر مقبول،» -/], logic := .all,
     steps := [],
     periods := [{ n := 15, unit := .days, bound := .moreThan, from_ := "the end of the delivery period set in the auction documents", span := ⟨510, 44, 5⟩ } /- «خمسة عشر يوماً، يتم بعدها» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 709, span := ⟨510, 48, 1⟩ } /- «بعدها» -/] }
+    edges := [] }
 
 /-- **reg-95.4** · Reg Art. 95 ¶2 · liability · claude, first pass
 
@@ -11885,14 +11885,14 @@ def n_reg_95_3 : Norm :=
 
     Note: The 10% is read as fixing the administrative charges only (بواقع follows المصروفات الإدارية). Storage charges are those of reg-95.2. -/
 def n_reg_95_4 : Norm :=
-  { id := "reg-95.4", art := 145, kind := .liability, actor := .bidder,
+  { id := "reg-95.4", ix := 711, art := 145, kind := .liability, actor := .bidder,
     statement := "On such a resale, the defaulting winner bears the shortfall in price, the storage charges, and administrative charges of 10% of the new sale price.",
     span := ⟨511, 3, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the shortfall of the new sale price below the price awarded to the defaulting winner", span := ⟨511, 5, 4⟩ } /- «قيمة النقص في الثمن،» -/, { value := 10, unit := .percent, bound := .exactly, of_ := "the new sale price (administrative charges)", span := ⟨511, 13, 10⟩ } /- «بواقع (10%) عشرة في المائة من قيمة ثمن البيع الجديد،» -/],
-    edges := [{ kind := .refers, target := .norm 710, span := ⟨511, 0, 3⟩ } /- «وفي هذه الحالة» -/, { kind := .refers, target := .norm 709, span := ⟨511, 9, 2⟩ } /- «ومصروفات التخزين،» -/] }
+    edges := [] }
 
 /-- **reg-95.5** · Reg Art. 95 ¶2 · penalty · claude, first pass
 
@@ -11902,14 +11902,14 @@ def n_reg_95_4 : Norm :=
 
     Note: The winner forfeits any surplus; the text does not say whether a surplus is first set off against the storage and administrative charges. -/
 def n_reg_95_5 : Norm :=
-  { id := "reg-95.5", art := 145, kind := .penalty, actor := .bidder,
+  { id := "reg-95.5", ix := 712, art := 145, kind := .penalty, actor := .bidder,
     statement := "Any increase obtained in the price on the resale is not returned to the defaulting winner.",
     span := ⟨511, 23, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 710, span := ⟨511, 0, 3⟩ } /- «وفي هذه الحالة» -/] }
+    edges := [] }
 
 /-- **reg-96.1** · Reg Art. 96 ¶1 · duty · claude, first pass
 
@@ -11919,14 +11919,14 @@ def n_reg_95_5 : Norm :=
 
     Note: Duty form على … أن. 'According to their financial capacity …' is how classification is graded, not a condition. Suppliers and service providers must be classified too, but Arts. 97 and 99 provide a classification system only for contractors. -/
 def n_reg_96_1 : Norm :=
-  { id := "reg-96.1", art := 146, kind := .duty, actor := .govBody,
+  { id := "reg-96.1", ix := 713, art := 146, kind := .duty, actor := .govBody,
     statement := "To obtain the works, services or supplies they need, the bodies subject to the Law and this Regulation must deal with contractors, suppliers and service providers classified in specialisations and categories according to their financial capacity, technical expertise, competence and track record, subject to ¶1.1 and ¶1.2.",
     span := ⟨512, 0, 33⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .subjectTo, target := .norm 714, span := ⟨512, 41, 5⟩ } /- «وذلك مع مراعاة ما يلي:» -/, { kind := .subjectTo, target := .norm 716, span := ⟨512, 41, 5⟩ } /- «وذلك مع مراعاة ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-96.2** · Reg Art. 96 ¶1.1 · duty · claude, first pass
 
@@ -11936,14 +11936,14 @@ def n_reg_96_1 : Norm :=
 
     Note: Item under مع مراعاة; the body issuing the announcement is taken as the actor. -/
 def n_reg_96_2 : Norm :=
-  { id := "reg-96.2", art := 146, kind := .duty, actor := .govBody,
+  { id := "reg-96.2", ix := 714, art := 146, kind := .duty, actor := .govBody,
     statement := "The tender announcement must state the specialisation and category set for each type of works, supply or services contract, according to the financial limits the Department fixes.",
     span := ⟨513, 0, 19⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 715, span := ⟨513, 20, 6⟩ } /- «وفقاً للحدود المالية التي تقررها الإدارة.» -/] }
+    edges := [] }
 
 /-- **reg-96.3** · Reg Art. 96 ¶1.1 · duty · claude, first pass
 
@@ -11953,7 +11953,7 @@ def n_reg_96_2 : Norm :=
 
     Note: The Department must fix the limits for reg-96.2 to be performable; only their content is left to it, so kind duty (project-wide convention for «التي تقررها/تضعها الإدارة»). Presupposed by the text rather than conferred in a separate sentence. -/
 def n_reg_96_3 : Norm :=
-  { id := "reg-96.3", art := 146, kind := .duty, actor := .department,
+  { id := "reg-96.3", ix := 715, art := 146, kind := .duty, actor := .department,
     statement := "The Department must fix the financial limits by which the category required for each type of contract is set.",
     span := ⟨513, 21, 5⟩,
     conditions := [], logic := .all,
@@ -11970,14 +11970,14 @@ def n_reg_96_3 : Norm :=
 
     Note: The exception edge is functional: it lets a company outside the category stated under reg-96.2 bid, one category up only. -/
 def n_reg_96_4 : Norm :=
-  { id := "reg-96.4", art := 146, kind := .power, actor := .govBody,
+  { id := "reg-96.4", ix := 716, art := 146, kind := .power, actor := .govBody,
     statement := "The tender announcement may allow companies of a higher category to take part in tenders of the lower category, but only between two consecutive categories.",
     span := ⟨514, 0, 19⟩,
     conditions := [⟨514, 19, 7⟩ /- «على أن يتم ذلك بين فئتين متتاليتين.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 714, span := ⟨514, 9, 10⟩ } /- «تقدم شركات من فئة أعلى للاشتراك في مناقصات الفئة الأدنى،» -/] }
+    edges := [] }
 
 /-- **reg-96.5** · Reg Art. 96 ¶2 · power · claude, first pass
 
@@ -11987,14 +11987,14 @@ def n_reg_96_4 : Norm :=
 
     Note: The exception edge is functional: dealing with companies not classified in Qatar departs from reg-96.1. -/
 def n_reg_96_5 : Norm :=
-  { id := "reg-96.5", art := 146, kind := .power, actor := .govBody,
+  { id := "reg-96.5", ix := 717, art := 146, kind := .power, actor := .govBody,
     statement := "Those bodies may deal with foreign companies not classified in Qatar, provided the company submits a classification certificate or its equivalent issued by its state of incorporation and attested by the Qatari embassy in that state, and according to the controls the Department sets.",
     span := ⟨515, 0, 12⟩,
     conditions := [⟨515, 12, 14⟩ /- «بشرط تقديم شهادة تصنيف أو ما يعادلها صادرة من الدولة التي تأسست فيها الشركة» -/, ⟨515, 26, 7⟩ /- «ومصدقة من سفارة دولة قطر بدولة التأسيس،» -/, ⟨515, 33, 5⟩ /- «ووفقاً للضوابط التي تضعها الإدارة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 713, span := ⟨515, 3, 9⟩ } /- «أن تتعامل مع الشركات الأجنبية غير المصنفة في الدولة» -/, { kind := .refers, target := .norm 718, span := ⟨515, 33, 5⟩ } /- «ووفقاً للضوابط التي تضعها الإدارة.» -/] }
+    edges := [] }
 
 /-- **reg-96.6** · Reg Art. 96 ¶2 · duty · claude, first pass
 
@@ -12004,7 +12004,7 @@ def n_reg_96_5 : Norm :=
 
     Note: The controls are the Department's task, not an option, and ¶2 operates according to them; only their content is left to it, so kind duty (project-wide convention). Presupposed by the text (التي تضعها الإدارة). -/
 def n_reg_96_6 : Norm :=
-  { id := "reg-96.6", art := 146, kind := .duty, actor := .department,
+  { id := "reg-96.6", ix := 718, art := 146, kind := .duty, actor := .department,
     statement := "The Department must set the controls for dealing with foreign companies not classified in Qatar.",
     span := ⟨515, 34, 4⟩,
     conditions := [], logic := .all,
@@ -12021,14 +12021,14 @@ def n_reg_96_6 : Norm :=
 
     Note: The Arabic exempts natural persons directly (يُستثنى); the English says they 'may be exempted', which would make it a power. -/
 def n_reg_96_7 : Norm :=
-  { id := "reg-96.7", art := 146, kind := .exemption, actor := .other "natural person",
+  { id := "reg-96.7", ix := 719, art := 146, kind := .exemption, actor := .other "natural person",
     statement := "Natural persons are exempt from the classification requirement.",
     span := ⟨516, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 713, span := ⟨516, 0, 4⟩ } /- «ويُستثنى من شرط التصنيف» -/] }
+    edges := [] }
 
 /-- **reg-96.8** · Reg Art. 96 ¶3 · power · claude, first pass
 
@@ -12038,14 +12038,14 @@ def n_reg_96_7 : Norm :=
 
     Note: The decision need not be reasoned and needs no recommendation. Read as also lifting the certificate route of reg-96.5 for those companies, since it exempts from the classification requirement itself; the text does not say. The Committee must be notified (reg-96.9). -/
 def n_reg_96_8 : Norm :=
-  { id := "reg-96.8", art := 146, kind := .power, actor := .head,
+  { id := "reg-96.8", ix := 720, art := 146, kind := .power, actor := .head,
     statement := "By decision, the Head may exempt non-Qatari companies from the classification requirement when contracting by direct agreement or practice, and in supply tenders.",
     span := ⟨516, 6, 22⟩,
     conditions := [⟨516, 14, 8⟩ /- «في حالات التعاقد بطريق الاتفاق المباشر أو الممارسة» -/, ⟨516, 22, 3⟩ /- «وفي مناقصات التوريد» -/], logic := .any,
     steps := [{ kind := .decision, by_ := .head, reasoned := false, span := ⟨516, 7, 3⟩ } /- «بقرار من الرئيس» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .exception, target := .norm 713, span := ⟨516, 10, 4⟩ } /- «استثناء الشركات غير القطرية» -/] }
+    edges := [] }
 
 /-- **reg-96.9** · Reg Art. 96 ¶3 · duty · claude, first pass
 
@@ -12055,14 +12055,14 @@ def n_reg_96_8 : Norm :=
 
     Note: Proviso (على أن) of reg-96.8, passive: the Head, who takes the decision, is taken as the notifier. Notification follows the decision; the text does not make it a condition of the decision's validity and sets no period. -/
 def n_reg_96_9 : Norm :=
-  { id := "reg-96.9", art := 146, kind := .duty, actor := .head,
+  { id := "reg-96.9", ix := 721, art := 146, kind := .duty, actor := .head,
     statement := "The Committee must be notified of the Head's decision exempting non-Qatari companies from classification.",
     span := ⟨516, 28, 7⟩,
     conditions := [], logic := .all,
     steps := [{ kind := .notification, by_ := .head, reasoned := false, span := ⟨516, 31, 2⟩ } /- «إخطار اللجنة» -/],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 720, span := ⟨516, 33, 2⟩ } /- «بهذا القرار.» -/] }
+    edges := [] }
 
 /-- **reg-97.1** · Reg Art. 97 ¶1 · power · claude, first pass
 
@@ -12072,14 +12072,14 @@ def n_reg_96_9 : Norm :=
 
     Note: The chapeau confers the competence; each item is encoded as its own norm, since list items here are competences, not conditions. -/
 def n_reg_97_1 : Norm :=
-  { id := "reg-97.1", art := 147, kind := .power, actor := .department,
+  { id := "reg-97.1", ix := 722, art := 147, kind := .power, actor := .department,
     statement := "The Department is the body competent for contractor classification, with the competences listed in ¶1.1 to ¶1.4.",
     span := ⟨517, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 723, span := ⟨517, 6, 2⟩ } /- «بما يلي:» -/, { kind := .refers, target := .norm 725, span := ⟨517, 6, 2⟩ } /- «بما يلي:» -/, { kind := .refers, target := .norm 726, span := ⟨517, 6, 2⟩ } /- «بما يلي:» -/, { kind := .refers, target := .norm 727, span := ⟨517, 6, 2⟩ } /- «بما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-97.2** · Reg Art. 97 ¶1.1 · power · claude, first pass
 
@@ -12087,7 +12087,7 @@ def n_reg_97_1 : Norm :=
 
     The Department prepares the contractor classification system for all specialisations. -/
 def n_reg_97_2 : Norm :=
-  { id := "reg-97.2", art := 147, kind := .power, actor := .department,
+  { id := "reg-97.2", ix := 723, art := 147, kind := .power, actor := .department,
     statement := "The Department prepares the contractor classification system for all specialisations.",
     span := ⟨518, 0, 7⟩,
     conditions := [], logic := .all,
@@ -12104,14 +12104,14 @@ def n_reg_97_2 : Norm :=
 
     Note: The list does not include contractor performance, although reg-98 ¶1.3 aims to link performance to the classification system. -/
 def n_reg_97_3 : Norm :=
-  { id := "reg-97.3", art := 147, kind := .duty, actor := .department,
+  { id := "reg-97.3", ix := 724, art := 147, kind := .duty, actor := .department,
     statement := "The classification system must include: evaluation elements; points; point-distribution tables; the criteria, conditions and mechanism of classification; contractor data; and the procedures for evaluating applications.",
     span := ⟨518, 7, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 723, span := ⟨518, 8, 2⟩ } /- «أن يشتمل» -/] }
+    edges := [] }
 
 /-- **reg-97.4** · Reg Art. 97 ¶1.2 · power · claude, first pass
 
@@ -12119,7 +12119,7 @@ def n_reg_97_3 : Norm :=
 
     The Department studies and evaluates the data and information submitted by contractors applying for classification. -/
 def n_reg_97_4 : Norm :=
-  { id := "reg-97.4", art := 147, kind := .power, actor := .department,
+  { id := "reg-97.4", ix := 725, art := 147, kind := .power, actor := .department,
     statement := "The Department studies and evaluates the data and information submitted by contractors applying for classification.",
     span := ⟨519, 0, 11⟩,
     conditions := [], logic := .all,
@@ -12136,7 +12136,7 @@ def n_reg_97_4 : Norm :=
 
     Note: Speaks only of upgrades (إلى فئات أعلى); no item covers downgrading. -/
 def n_reg_97_5 : Norm :=
-  { id := "reg-97.5", art := 147, kind := .power, actor := .department,
+  { id := "reg-97.5", ix := 726, art := 147, kind := .power, actor := .department,
     statement := "The Department examines and studies contractors' applications to be upgraded to higher categories or to add new specialisations to theirs.",
     span := ⟨520, 0, 15⟩,
     conditions := [], logic := .all,
@@ -12153,7 +12153,7 @@ def n_reg_97_5 : Norm :=
 
     Note: The decision creating a new specialisation is the Department's under reg-99 ¶1.5. -/
 def n_reg_97_6 : Norm :=
-  { id := "reg-97.6", art := 147, kind := .power, actor := .department,
+  { id := "reg-97.6", ix := 727, art := 147, kind := .power, actor := .department,
     statement := "The Department carries out the studies needed to add new specialisations to the existing ones.",
     span := ⟨521, 0, 9⟩,
     conditions := [], logic := .all,
@@ -12170,7 +12170,7 @@ def n_reg_97_6 : Norm :=
 
     Note: The unified form is the means of building the database, not a condition. The text implies that the contracting government bodies fill in the form but does not command them to, nor say when or how often. 'المقاولين والموردين أو مقدمي الخدمات' has أو before service providers where the purposes in ¶1.2, ¶1.3 and ¶1.5 say و. -/
 def n_reg_98_1 : Norm :=
-  { id := "reg-98.1", art := 148, kind := .power, actor := .department,
+  { id := "reg-98.1", ix := 728, art := 148, kind := .power, actor := .department,
     statement := "As regards evaluating the performance of contractors, suppliers and service providers, the Department is competent to provide a database on their performance in State projects, by preparing a unified performance-evaluation form to be used by the government bodies that have contracted with them, so that they are evaluated on unified bases applying the criteria of performance, transparency and equality.",
     span := ⟨522, 0, 46⟩,
     conditions := [], logic := .all,
@@ -12187,14 +12187,14 @@ def n_reg_98_1 : Norm :=
 
     Note: ¶1.1 to ¶1.5 state the purposes the database serves (وبما يسهم في تحقيق), not conditions; the schema has no purpose field, so each is a definition of a purpose with a refers edge to reg-98.1. -/
 def n_reg_98_2 : Norm :=
-  { id := "reg-98.2", art := 148, kind := .definition, actor := .instrument,
+  { id := "reg-98.2", ix := 729, art := 148, kind := .definition, actor := .instrument,
     statement := "One purpose of the performance database is that State projects be completed to the required quality and on time.",
     span := ⟨523, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 728, span := ⟨522, 46, 6⟩ } /- «وبما يسهم في تحقيق ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-98.3** · Reg Art. 98 ¶1.2 · definition · claude, first pass
 
@@ -12204,14 +12204,14 @@ def n_reg_98_2 : Norm :=
 
     Note: The performance report is mentioned only here; no provision in this article says who issues it or how it is used in award. -/
 def n_reg_98_3 : Norm :=
-  { id := "reg-98.3", art := 148, kind := .definition, actor := .instrument,
+  { id := "reg-98.3", ix := 730, art := 148, kind := .definition, actor := .instrument,
     statement := "One purpose of the performance database is to select the best contractors, suppliers and service providers through a performance report showing their level.",
     span := ⟨524, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 728, span := ⟨522, 46, 6⟩ } /- «وبما يسهم في تحقيق ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-98.4** · Reg Art. 98 ¶1.3 · definition · claude, first pass
 
@@ -12219,14 +12219,14 @@ def n_reg_98_3 : Norm :=
 
     One purpose of the performance database is to link the performance level of contractors, suppliers and service providers to the classification system. -/
 def n_reg_98_4 : Norm :=
-  { id := "reg-98.4", art := 148, kind := .definition, actor := .instrument,
+  { id := "reg-98.4", ix := 731, art := 148, kind := .definition, actor := .instrument,
     statement := "One purpose of the performance database is to link the performance level of contractors, suppliers and service providers to the classification system.",
     span := ⟨525, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 728, span := ⟨522, 46, 6⟩ } /- «وبما يسهم في تحقيق ما يلي:» -/, { kind := .refers, target := .norm 723, span := ⟨525, 7, 2⟩ } /- «بنظام التصنيف.» -/] }
+    edges := [] }
 
 /-- **reg-98.5** · Reg Art. 98 ¶1.4 · definition · claude, first pass
 
@@ -12234,14 +12234,14 @@ def n_reg_98_4 : Norm :=
 
     One purpose of the performance database is to improve the quality of performance of government bodies and companies alike. -/
 def n_reg_98_5 : Norm :=
-  { id := "reg-98.5", art := 148, kind := .definition, actor := .instrument,
+  { id := "reg-98.5", ix := 732, art := 148, kind := .definition, actor := .instrument,
     statement := "One purpose of the performance database is to improve the quality of performance of government bodies and companies alike.",
     span := ⟨526, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 728, span := ⟨522, 46, 6⟩ } /- «وبما يسهم في تحقيق ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-98.6** · Reg Art. 98 ¶1.5 · definition · claude, first pass
 
@@ -12251,14 +12251,14 @@ def n_reg_98_5 : Norm :=
 
     Note: بمعرفة الجهات الحكومية means 'by the government bodies' (the awarding agents); the English renders it 'with the knowledge of the government Bodies'. -/
 def n_reg_98_6 : Norm :=
-  { id := "reg-98.6", art := 148, kind := .definition, actor := .instrument,
+  { id := "reg-98.6", ix := 733, art := 148, kind := .definition, actor := .instrument,
     statement := "One purpose of the performance database is to know the volume and value of the work that government bodies have awarded to local and foreign contractors, suppliers and service providers, and to provide accurate data on it.",
     span := ⟨527, 0, 21⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 728, span := ⟨522, 46, 6⟩ } /- «وبما يسهم في تحقيق ما يلي:» -/] }
+    edges := [] }
 
 /-- **reg-99.1** · Reg Art. 99 ¶1 · scope · claude, first pass
 
@@ -12268,7 +12268,7 @@ def n_reg_98_6 : Norm :=
 
     Note: The list fixes the fields open to classification; each item is a field a classification may be in (logic any: a contractor may hold one or more). Encoded as scope: the provision fixes what classification applies to. The list mixes 'fields' (مجالات) and, in ¶1.5, 'specialisations' (تخصصات). -/
 def n_reg_99_1 : Norm :=
-  { id := "reg-99.1", art := 149, kind := .scope, actor := .instrument,
+  { id := "reg-99.1", ix := 734, art := 149, kind := .scope, actor := .instrument,
     statement := "A contractor is classified in one or more of these fields: civil contracting (buildings, bridges, dams, tunnels, concrete structures, steel structures); maintenance of buildings of all types; roads, sewerage and water works; agricultural works; and any specialisation the Department creates by decision in future.",
     span := ⟨528, 0, 10⟩,
     conditions := [⟨529, 0, 11⟩ /- «المقاولات المدنية المختلفة (مباني، جسور، سدود، أنفاق، إنشاءات خرسانية، هياكل حديدية).» -/, ⟨530, 0, 4⟩ /- «صيانة المباني بأنواعها المختلفة.» -/, ⟨531, 0, 5⟩ /- «أعمال الطرق والصرف الصحي والمياه.» -/, ⟨532, 0, 2⟩ /- «الأعمال الزراعية.» -/, ⟨533, 0, 7⟩ /- «أية تخصصات تُستحدث مستقبلاً بقرار من الإدارة.» -/], logic := .any,
@@ -12285,7 +12285,7 @@ def n_reg_99_1 : Norm :=
 
     Note: The English renders تُستحدث (are created) as 'updated'. The supporting studies are the Department's under reg-97 ¶1.4 (reg-97.6). -/
 def n_reg_99_2 : Norm :=
-  { id := "reg-99.2", art := 149, kind := .power, actor := .department,
+  { id := "reg-99.2", ix := 735, art := 149, kind := .power, actor := .department,
     statement := "The Department may create new classification specialisations by decision.",
     span := ⟨533, 0, 7⟩,
     conditions := [], logic := .all,
@@ -12302,7 +12302,7 @@ def n_reg_99_2 : Norm :=
 
     Note: The Arabic says المقاول (the contractor), meaning the company seeking classification, not a party to a public contract; hence an 'other' actor rather than 'contractor'. Items 1 to 5 are the documents themselves, encoded as reg-100.2 to reg-100.6; they are the content of the duty, not conditions on it. Item 6 lets the Department ask for more (reg-100.7). Reg Art. 106 extends this to suppliers and service providers. -/
 def n_reg_100_1 : Norm :=
-  { id := "reg-100.1", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.1", ix := 736, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "A contractor applying for classification or reclassification must submit to the Department the documents and data listed in items 1 to 6.",
     span := ⟨534, 0, 17⟩,
     conditions := [⟨534, 3, 7⟩ /- «عند تقديم طلب التصنيف أو إعادة التصنيف،» -/], logic := .all,
@@ -12317,14 +12317,14 @@ def n_reg_100_1 : Norm :=
 
     The application must include an extract from the commercial register. -/
 def n_reg_100_2 : Norm :=
-  { id := "reg-100.2", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.2", ix := 737, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must include an extract from the commercial register.",
     span := ⟨535, 0, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.3** · Reg Art. 100 ¶1.2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12334,14 +12334,14 @@ def n_reg_100_2 : Norm :=
 
     Note: Read as two alternatives: 'data' (unaudited) or an audited balance sheet. The audit requirement (مدققة) grammatically qualifies only the balance sheet, so financial data need not be audited. ميزانية is rendered 'budget' in the English; in context it is a balance sheet. -/
 def n_reg_100_3 : Norm :=
-  { id := "reg-100.3", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.3", ix := 738, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must show the company's financial position, through data or through a balance sheet audited by an auditor.",
     span := ⟨536, 0, 14⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.4** · Reg Art. 100 ¶1.3 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12351,14 +12351,14 @@ def n_reg_100_3 : Norm :=
 
     Note: The statement of the number of workers in the same item is a second document (reg-100.8). The approval by the competent authorities (معتمد) is masculine singular: it agrees with كشف (the workers' statement) but may equally qualify the whole item (الجهاز, also masculine); the reading is open. Second reading: the attachments were wrongly listed as conditions; they are content of the duty and now sit in the statement and quote. -/
 def n_reg_100_4 : Norm :=
-  { id := "reg-100.4", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.4", ix := 739, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must describe the administrative and technical staff, supported by educational certificates, CVs and each person's length of service.",
     span := ⟨537, 0, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.5** · Reg Art. 100 ¶1.4 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12368,14 +12368,14 @@ def n_reg_100_4 : Norm :=
 
     Note: The text asks for Traffic Department approval of the whole list of 'equipment and vehicles', though that Department registers only vehicles; non-road equipment cannot be so approved. The approval and registration copies are attributes of the document, not conditions (second reading). The fixed-equipment statement in the same item is a separate document (reg-100.9). -/
 def n_reg_100_5 : Norm :=
-  { id := "reg-100.5", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.5", ix := 740, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must include a list of the company's equipment and vehicles, approved by the Traffic Department and supported by copies of the registration cards.",
     span := ⟨538, 0, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.6** · Reg Art. 100 ¶1.5 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12385,14 +12385,14 @@ def n_reg_100_5 : Norm :=
 
     Note: The attached contracts and completion certificates, and the details they must show, are required content of the submission, not conditions on the duty (second reading). -/
 def n_reg_100_6 : Norm :=
-  { id := "reg-100.6", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.6", ix := 741, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must set out the contractor's practical experience from works it has carried out, attaching the project contracts and completion certificates, showing each project's name, value, start date and end date.",
     span := ⟨539, 0, 25⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.7** · Reg Art. 100 ¶1.6 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -12402,14 +12402,14 @@ def n_reg_100_6 : Norm :=
 
     Note: The item is part of the applicant's list, but its operative content is the Department's discretion to add requirements, so it is encoded as the Department's power. No limit on what may be required. -/
 def n_reg_100_7 : Norm :=
-  { id := "reg-100.7", art := 150, kind := .power, actor := .department,
+  { id := "reg-100.7", ix := 742, art := 150, kind := .power, actor := .department,
     statement := "The Department may require any other documents or data it considers necessary for the classification application.",
     span := ⟨540, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.8** · Reg Art. 100 ¶1.3 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12419,14 +12419,14 @@ def n_reg_100_7 : Norm :=
 
     Note: A second document within item 3, split from reg-100.4. The 'competent authorities' are not named (presumably the labour ministry). Whether معتمد also qualifies the staff documents of reg-100.4 is open. -/
 def n_reg_100_8 : Norm :=
-  { id := "reg-100.8", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.8", ix := 743, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must include a statement of the number of workers employed, approved by the competent authorities.",
     span := ⟨537, 12, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-100.9** · Reg Art. 100 ¶1.4 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12436,14 +12436,14 @@ def n_reg_100_8 : Norm :=
 
     Note: A second document within item 4, split from reg-100.5. معتمدة (feminine) agrees with المعدات الثابتة, so the auditor approves the fixed-equipment statement only. -/
 def n_reg_100_9 : Norm :=
-  { id := "reg-100.9", art := 150, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-100.9", ix := 744, art := 150, kind := .duty, actor := .other "classification applicant",
     statement := "The application must include a statement of the fixed equipment the company owns, approved by an auditor.",
     span := ⟨538, 13, 13⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨534, 14, 3⟩ } /- «المستندات والبيانات التالية:» -/] }
+    edges := [] }
 
 /-- **reg-101.1** · Reg Art. 101 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12453,14 +12453,14 @@ def n_reg_100_9 : Norm :=
 
     Note: Passive (تُقدم); the applicant is taken as actor. Electronic submission is the only route stated. The site is called الموقع الموحد لمشتريات الدولة here, without الإلكتروني, unlike its name in Reg Art. 107 ¶1 and Law Art. 35; read as the same site. Second reading: the earlier refers edge to reg-107.1 was dropped; the text names the site but does not refer to the article that creates it. -/
 def n_reg_101_1 : Norm :=
-  { id := "reg-101.1", art := 151, kind := .duty, actor := .other "classification applicant",
+  { id := "reg-101.1", ix := 745, art := 151, kind := .duty, actor := .other "classification applicant",
     statement := "Applications for classification or reclassification must be submitted electronically on the Unified Website for State Procurement, with the data and documents required by Reg Art. 100.",
     span := ⟨541, 0, 11⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨541, 11, 9⟩ } /- «مشتملة على البيانات والمستندات المنصوص عليها في المادة السابقة.» -/] }
+    edges := [] }
 
 /-- **reg-101.2** · Reg Art. 101 ¶2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12470,14 +12470,14 @@ def n_reg_101_1 : Norm :=
 
     Note: No period is set for the examination itself; the 15-working-day period of Reg Art. 102 ¶1 runs only once the file is complete. -/
 def n_reg_101_2 : Norm :=
-  { id := "reg-101.2", art := 151, kind := .duty, actor := .department,
+  { id := "reg-101.2", ix := 746, art := 151, kind := .duty, actor := .department,
     statement := "The Department must examine each classification or reclassification application and verify that the applicant has provided all the required data and documents.",
     span := ⟨542, 0, 17⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨542, 13, 4⟩ } /- «البيانات والمستندات المشار إليها،» -/] }
+    edges := [] }
 
 /-- **reg-101.3** · Reg Art. 101 ¶2 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -12487,14 +12487,14 @@ def n_reg_101_2 : Norm :=
 
     Note: The text does not say who judges that a case calls for a visit; read as the Department. No duty on the applicant to admit the visit is stated. -/
 def n_reg_101_3 : Norm :=
-  { id := "reg-101.3", art := 151, kind := .power, actor := .department,
+  { id := "reg-101.3", ix := 747, art := 151, kind := .power, actor := .department,
     statement := "For that examination, the Department may visit companies' headquarters and work sites where the case requires it.",
     span := ⟨542, 17, 10⟩,
     conditions := [⟨542, 27, 5⟩ /- «في الأحوال التي تستدعي ذلك.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 746, span := ⟨542, 18, 3⟩ } /- «في سبيل ذلك،» -/] }
+    edges := [] }
 
 /-- **reg-101.4** · Reg Art. 101 ¶3 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12504,14 +12504,14 @@ def n_reg_101_3 : Norm :=
 
     Note: Impersonal (ويكون تصنيف); the Department, which classifies (Reg Art. 102 ¶1), is taken as actor. Reg Art. 97 ¶1.1 gives the Department the preparation of the classification system (evaluation elements, points, conditions); this paragraph puts the criteria in a Minister's decision. Read together: the Department prepares, the Minister issues. -/
 def n_reg_101_4 : Norm :=
-  { id := "reg-101.4", art := 151, kind := .duty, actor := .department,
+  { id := "reg-101.4", ix := 748, art := 151, kind := .duty, actor := .department,
     statement := "The applicant is classified according to the criteria, percentages and determinants issued by decision of the Minister.",
     span := ⟨543, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 749, span := ⟨543, 4, 4⟩ } /- «وفقاً للمعايير والنسب والمحددات» -/] }
+    edges := [] }
 
 /-- **reg-101.5** · Reg Art. 101 ¶3 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -12521,7 +12521,7 @@ def n_reg_101_4 : Norm :=
 
     Note: The text assigns competence rather than commanding; classification cannot run without the decision, so it is a power the scheme presupposes will be used. The decision is an external instrument not in the corpus. -/
 def n_reg_101_5 : Norm :=
-  { id := "reg-101.5", art := 151, kind := .power, actor := .minister,
+  { id := "reg-101.5", ix := 749, art := 151, kind := .power, actor := .minister,
     statement := "The Minister issues, by decision on the Department's proposal, the criteria, percentages and determinants for classification.",
     span := ⟨543, 8, 10⟩,
     conditions := [], logic := .all,
@@ -12538,14 +12538,14 @@ def n_reg_101_5 : Norm :=
 
     Note: 'All the requirements of this Regulation' is read as the documents of Reg Art. 100 (and any added under ¶1.6) and the electronic filing of Reg Art. 101 ¶1. ¶1 names only classification applications (طلبات التصنيف), not reclassification ones; whether the period applies to reclassification is not stated. No consequence is set for missing the period. -/
 def n_reg_102_1 : Norm :=
-  { id := "reg-102.1", art := 152, kind := .duty, actor := .department,
+  { id := "reg-102.1", ix := 750, art := 152, kind := .duty, actor := .department,
     statement := "The Department must decide on each classification application submitted to it within 15 working days from the date the applicant completes all the requirements of the Regulation.",
     span := ⟨544, 0, 9⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 15, unit := .workingDays, bound := .within, from_ := "the date the applicant completes all the requirements of the Regulation", span := ⟨544, 9, 17⟩ } /- «خلال خمسة عشر يوم عمل من تاريخ إتمام مقدم الطلب لكافة المتطلبات المنصوص عليها في هذه اللائحة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 736, span := ⟨544, 20, 6⟩ } /- «المتطلبات المنصوص عليها في هذه اللائحة.» -/, { kind := .refers, target := .norm 745, span := ⟨544, 20, 6⟩ } /- «المتطلبات المنصوص عليها في هذه اللائحة.» -/] }
+    edges := [] }
 
 /-- **reg-102.2** · Reg Art. 102 ¶2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12553,14 +12553,14 @@ def n_reg_102_1 : Norm :=
 
     The Department must hand the classification certificate to the applicant within 7 working days from its issuance. -/
 def n_reg_102_2 : Norm :=
-  { id := "reg-102.2", art := 152, kind := .duty, actor := .department,
+  { id := "reg-102.2", ix := 751, art := 152, kind := .duty, actor := .department,
     statement := "The Department must hand the classification certificate to the applicant within 7 working days from its issuance.",
     span := ⟨545, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .within, from_ := "the date the certificate is issued", span := ⟨545, 6, 7⟩ } /- «خلال سبعة أيام عمل من تاريخ صدورها،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 765, span := ⟨545, 2, 2⟩ } /- «شهادة التصنيف» -/] }
+    edges := [] }
 
 /-- **reg-102.3** · Reg Art. 102 ¶2 · permission · claude, first pass; fix cycle 1 after second reading
 
@@ -12570,14 +12570,14 @@ def n_reg_102_2 : Norm :=
 
     Note: The period runs from receipt of the certificate, so a refusal, which yields no certificate, has no stated start for a grievance; whether a refusal can be grieved under this paragraph is not addressed. -/
 def n_reg_102_3 : Norm :=
-  { id := "reg-102.3", art := 152, kind := .permission, actor := .other "classification applicant",
+  { id := "reg-102.3", ix := 752, art := 152, kind := .permission, actor := .other "classification applicant",
     statement := "The applicant may lodge a grievance against the classification decision with the Minister within 7 working days from receiving the certificate.",
     span := ⟨545, 13, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 7, unit := .workingDays, bound := .within, from_ := "the date the applicant receives the certificate", span := ⟨545, 21, 8⟩ } /- «خلال سبعة أيام عمل من تاريخ استلامه الشهادة.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 750, span := ⟨545, 17, 2⟩ } /- «قرار التصنيف» -/] }
+    edges := [] }
 
 /-- **reg-102.4** · Reg Art. 102 ¶3 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12587,14 +12587,14 @@ def n_reg_102_3 : Norm :=
 
     Note: Fifteen days (يوماً), not working days, though every other period of the article is in working days. -/
 def n_reg_102_4 : Norm :=
-  { id := "reg-102.4", art := 152, kind := .duty, actor := .minister,
+  { id := "reg-102.4", ix := 753, art := 152, kind := .duty, actor := .minister,
     statement := "The Minister must decide on the grievance within 15 days from its submission.",
     span := ⟨546, 0, 4⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 15, unit := .days, bound := .within, from_ := "the date the grievance is submitted", span := ⟨546, 4, 7⟩ } /- «خلال خمسة عشر يوماً من تاريخ تقديمه،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 752, span := ⟨546, 2, 2⟩ } /- «في التظلم» -/] }
+    edges := [] }
 
 /-- **reg-102.5** · Reg Art. 102 ¶3 · definition · claude, first pass; fix cycle 1 after second reading
 
@@ -12602,14 +12602,14 @@ def n_reg_102_4 : Norm :=
 
     If the 15-day period expires without a response, the grievance is deemed impliedly rejected. -/
 def n_reg_102_5 : Norm :=
-  { id := "reg-102.5", art := 152, kind := .definition, actor := .instrument,
+  { id := "reg-102.5", ix := 754, art := 152, kind := .definition, actor := .instrument,
     statement := "If the 15-day period expires without a response, the grievance is deemed impliedly rejected.",
     span := ⟨546, 11, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 15, unit := .days, bound := .within, from_ := "the date the grievance is submitted", span := ⟨546, 4, 7⟩ } /- «خلال خمسة عشر يوماً من تاريخ تقديمه،» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 753, span := ⟨546, 13, 3⟩ } /- «المدة المشار إليها» -/] }
+    edges := [] }
 
 /-- **reg-102.6** · Reg Art. 102 ¶3 · definition · claude, first pass; fix cycle 1 after second reading
 
@@ -12619,14 +12619,14 @@ def n_reg_102_5 : Norm :=
 
     Note: 'Final' is read as closing the administrative route; it does not say whether judicial review is barred. Whether an implied rejection (reg-102.5) is also a 'decision' that is final is not stated. -/
 def n_reg_102_6 : Norm :=
-  { id := "reg-102.6", art := 152, kind := .definition, actor := .instrument,
+  { id := "reg-102.6", ix := 755, art := 152, kind := .definition, actor := .instrument,
     statement := "The decision on the grievance is final.",
     span := ⟨546, 21, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 753, span := ⟨546, 22, 4⟩ } /- «قرار البت في التظلم» -/] }
+    edges := [] }
 
 /-- **reg-102.7** · Reg Art. 102 ¶4 · permission · claude, first pass; fix cycle 1 after second reading
 
@@ -12636,14 +12636,14 @@ def n_reg_102_6 : Norm :=
 
     Note: No time limit on the request and no period for the Department to answer. Its relation to the grievance (¶2–3) is not stated: a request remains open after a grievance has been finally decided. -/
 def n_reg_102_7 : Norm :=
-  { id := "reg-102.7", art := 152, kind := .permission, actor := .other "classified company",
+  { id := "reg-102.7", ix := 756, art := 152, kind := .permission, actor := .other "classified company",
     statement := "A classified company may ask the Department to reconsider its classification decision.",
     span := ⟨547, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 750, span := ⟨547, 8, 2⟩ } /- «قرار تصنيفه،» -/] }
+    edges := [] }
 
 /-- **reg-102.8** · Reg Art. 102 ¶4 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12653,14 +12653,14 @@ def n_reg_102_7 : Norm :=
 
     Note: The fee itself is fixed by Minister's decision under Law Art. 36 ¶2 (law-36.2). The text is silent on what a request made after six months costs. For micro and small companies, which pay half the fee (reg-108bis.3), it is not stated whether 'twice the fee' is twice the full or the halved fee. -/
 def n_reg_102_8 : Norm :=
-  { id := "reg-102.8", art := 152, kind := .duty, actor := .other "classified company",
+  { id := "reg-102.8", ix := 757, art := 152, kind := .duty, actor := .other "classified company",
     statement := "If the reconsideration request is made less than six months after the classification decision was issued, the classified company must pay twice the prescribed fee for issuing a classification certificate.",
     span := ⟨547, 24, 10⟩,
     conditions := [⟨547, 10, 14⟩ /- «وفي حال كان تقديم ذلك الطلب قبل مرور ستة أشهر على صدور قرار التصنيف،» -/], logic := .all,
     steps := [],
     periods := [{ n := 6, unit := .months, bound := .lessThan, from_ := "the issuance of the classification decision", span := ⟨547, 16, 8⟩ } /- «قبل مرور ستة أشهر على صدور قرار التصنيف،» -/],
     amounts := [{ value := 200, unit := .percent, bound := .exactly, of_ := "the prescribed fee for issuing a classification certificate", span := ⟨547, 27, 7⟩ } /- «ضعف قيمة الرسم المقرر لإصدار شهادة التصنيف.» -/],
-    edges := [{ kind := .refers, target := .norm 756, span := ⟨547, 14, 2⟩ } /- «ذلك الطلب» -/, { kind := .refers, target := .norm 159, span := ⟨547, 29, 5⟩ } /- «الرسم المقرر لإصدار شهادة التصنيف.» -/] }
+    edges := [] }
 
 /-- **reg-103.1** · Reg Art. 103 ¶1 · power · claude, first pass
 
@@ -12668,7 +12668,7 @@ def n_reg_102_8 : Norm :=
 
     The Department may at any time ask a classified company to update its classification data. -/
 def n_reg_103_1 : Norm :=
-  { id := "reg-103.1", art := 153, kind := .power, actor := .department,
+  { id := "reg-103.1", ix := 758, art := 153, kind := .power, actor := .department,
     statement := "The Department may at any time ask a classified company to update its classification data.",
     span := ⟨548, 0, 13⟩,
     conditions := [], logic := .all,
@@ -12685,14 +12685,14 @@ def n_reg_103_1 : Norm :=
 
     Note: The period is left to the Department; no figure, minimum or start is stated (presumably the notification). -/
 def n_reg_103_2 : Norm :=
-  { id := "reg-103.2", art := 153, kind := .duty, actor := .department,
+  { id := "reg-103.2", ix := 759, art := 153, kind := .duty, actor := .department,
     statement := "When it asks for an update, the Department must notify the classified company to submit its updated data within a period the Department sets.",
     span := ⟨549, 0, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨549, 6, 5⟩ } /- «خلال المدة التي تحددها له.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 758, span := ⟨549, 4, 2⟩ } /- «بياناته المحدثة» -/] }
+    edges := [] }
 
 /-- **reg-103.3** · Reg Art. 103 ¶2 · duty · claude, first pass
 
@@ -12702,14 +12702,14 @@ def n_reg_103_2 : Norm :=
 
     Note: The duty is implicit in the notification (لتقديم, 'to submit') and confirmed by ¶3, which speaks of the classified company's 'obligations referred to'. No start is stated for the period. -/
 def n_reg_103_3 : Norm :=
-  { id := "reg-103.3", art := 153, kind := .duty, actor := .other "classified company",
+  { id := "reg-103.3", ix := 760, art := 153, kind := .duty, actor := .other "classified company",
     statement := "The classified company must submit its updated data within the period the Department has set.",
     span := ⟨549, 3, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [{ n := 0, unit := .unstated, bound := .unstated, from_ := "", span := ⟨549, 6, 5⟩ } /- «خلال المدة التي تحددها له.» -/],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 759, span := ⟨549, 6, 5⟩ } /- «خلال المدة التي تحددها له.» -/] }
+    edges := [] }
 
 /-- **reg-103.4** · Reg Art. 103 ¶3 · penalty · claude, first pass
 
@@ -12719,14 +12719,14 @@ def n_reg_103_3 : Norm :=
 
     Note: The consequence follows by operation of the text (يترتب), with no decision, hearing or cure period. Functional exception (no استثناء word) to the two-year validity of reg-105.3. -/
 def n_reg_103_4 : Norm :=
-  { id := "reg-103.4", art := 153, kind := .penalty, actor := .other "classified company",
+  { id := "reg-103.4", ix := 761, art := 153, kind := .penalty, actor := .other "classified company",
     statement := "If the classified company fails to submit the updated data as required, its classification certificate ceases to be valid.",
     span := ⟨550, 8, 6⟩,
     conditions := [⟨550, 0, 8⟩ /- «ويترتب على إخلال المصنف بالوفاء بالتزاماته المشار إليها،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 760, span := ⟨550, 5, 3⟩ } /- «بالتزاماته المشار إليها،» -/, { kind := .exception, target := .norm 767, span := ⟨550, 8, 6⟩ } /- «انتهاء صلاحية شهادة التصنيف الممنوحة له.» -/] }
+    edges := [] }
 
 /-- **reg-104.1** · Reg Art. 104 ¶1 · duty · claude, first pass
 
@@ -12736,7 +12736,7 @@ def n_reg_103_4 : Norm :=
 
     Note: Calendar days (يوماً), where Reg Art. 102 counts working days. 'Fields' (المجالات, as in Reg Art. 99) where Reg Art. 105 ¶1 speaks of 'specialisations' (التخصصات). The English attaches the first sentence of ¶2 to ¶1. -/
 def n_reg_104_1 : Norm :=
-  { id := "reg-104.1", art := 154, kind := .duty, actor := .other "classified company",
+  { id := "reg-104.1", ix := 762, art := 154, kind := .duty, actor := .other "classified company",
     statement := "A classified company that performs any legal act changing its legal status in a way that affects the category or fields in which it is classified must notify the Department of the change within 15 days of the act.",
     span := ⟨551, 0, 28⟩,
     conditions := [⟨551, 3, 20⟩ /- «عند القيام بأي تصرف قانوني يترتب عليه تعديل في مركزه القانوني بما يخل بالفئة أو المجالات التي تم تصنيفه فيها،» -/], logic := .all,
@@ -12753,14 +12753,14 @@ def n_reg_104_1 : Norm :=
 
     Note: By operation of the text, with no decision or hearing. Functional exception (no استثناء word) to the two-year validity of reg-105.3. -/
 def n_reg_104_2 : Norm :=
-  { id := "reg-104.2", art := 154, kind := .penalty, actor := .other "classified company",
+  { id := "reg-104.2", ix := 763, art := 154, kind := .penalty, actor := .other "classified company",
     statement := "If the classified company fails to notify the change, its classification certificate ceases to be valid.",
     span := ⟨552, 7, 6⟩,
     conditions := [⟨552, 0, 7⟩ /- «ويترتب على إخلال المصنف بالتزاماته المشار إليها» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 762, span := ⟨552, 4, 3⟩ } /- «بالتزاماته المشار إليها» -/, { kind := .exception, target := .norm 767, span := ⟨552, 7, 6⟩ } /- «انتهاء صلاحية شهادة التصنيف الممنوحة له.» -/] }
+    edges := [] }
 
 /-- **reg-104.3** · Reg Art. 104 ¶2 · duty · claude, first pass
 
@@ -12770,14 +12770,14 @@ def n_reg_104_2 : Norm :=
 
     Note: 'In all cases' read as covering both a notified and an unnotified change. No period is set. Where the certificate has already expired under reg-104.2, it is unclear whether reclassification revives it, issues a new certificate (with a fee, Reg Art. 105 ¶1), or requires a fresh application. -/
 def n_reg_104_3 : Norm :=
-  { id := "reg-104.3", art := 154, kind := .duty, actor := .department,
+  { id := "reg-104.3", ix := 764, art := 154, kind := .duty, actor := .department,
     statement := "In every case, whether or not the change was notified, the Department must reclassify the company according to its new legal status.",
     span := ⟨552, 13, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 762, span := ⟨552, 21, 4⟩ } /- «للمركز القانوني الجديد للمصنف.» -/] }
+    edges := [] }
 
 /-- **reg-105.1** · Reg Art. 105 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12787,14 +12787,14 @@ def n_reg_104_3 : Norm :=
 
     Note: The fee is fixed by Minister's decision under Law Art. 36 ¶2 (law-36.2), not here; micro and small companies pay half (reg-108bis.3). 'By ordinary or electronic means' is the manner of issue, not a condition. Payment is a precondition of issue, so the decision (Reg Art. 102 ¶1) comes before payment and the certificate after it. -/
 def n_reg_105_1 : Norm :=
-  { id := "reg-105.1", art := 155, kind := .duty, actor := .department,
+  { id := "reg-105.1", ix := 765, art := 155, kind := .duty, actor := .department,
     statement := "Once the prescribed fee has been paid, the Department must issue the classification certificate, by ordinary or electronic means.",
     span := ⟨553, 0, 13⟩,
     conditions := [⟨553, 2, 4⟩ /- «بعد استيفاء الرسم المقرر،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 0, unit := .unstated, bound := .unstated, of_ := "the prescribed classification fee", span := ⟨553, 4, 2⟩ } /- «الرسم المقرر،» -/],
-    edges := [{ kind := .refers, target := .norm 159, span := ⟨553, 4, 2⟩ } /- «الرسم المقرر،» -/] }
+    edges := [] }
 
 /-- **reg-105.2** · Reg Art. 105 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12802,7 +12802,7 @@ def n_reg_105_1 : Norm :=
 
     The certificate must state the classified company's name, the certificate's serial number, and the specialisations and categories in which it is classified. -/
 def n_reg_105_2 : Norm :=
-  { id := "reg-105.2", art := 155, kind := .duty, actor := .department,
+  { id := "reg-105.2", ix := 766, art := 155, kind := .duty, actor := .department,
     statement := "The certificate must state the classified company's name, the certificate's serial number, and the specialisations and categories in which it is classified.",
     span := ⟨553, 13, 13⟩,
     conditions := [], logic := .all,
@@ -12819,7 +12819,7 @@ def n_reg_105_2 : Norm :=
 
     Note: Runs from issue, not from delivery (Reg Art. 102 ¶2 allows 7 working days for delivery). Validity ends earlier under reg-103.4 and reg-104.2. Renewal is not addressed. The English merges ¶2 into ¶1. -/
 def n_reg_105_3 : Norm :=
-  { id := "reg-105.3", art := 155, kind := .definition, actor := .instrument,
+  { id := "reg-105.3", ix := 767, art := 155, kind := .definition, actor := .instrument,
     statement := "A classification certificate is valid for two years from its date of issue.",
     span := ⟨554, 0, 8⟩,
     conditions := [], logic := .all,
@@ -12836,7 +12836,7 @@ def n_reg_105_3 : Norm :=
 
     Note: Passive (يُلغى); no one is named to cancel, and the text reads as mandatory once the condition holds (presumably the Department declares it). No requirement of fault or knowledge, and no hearing. Cancellation (إلغاء) of the classification differs from the expiry of the certificate in Arts. 103–104. The English 'if it is submitted' mistranslates تم ('was made'). -/
 def n_reg_105_4 : Norm :=
-  { id := "reg-105.4", art := 155, kind := .penalty, actor := .other "classified company",
+  { id := "reg-105.4", ix := 768, art := 155, kind := .penalty, actor := .other "classified company",
     statement := "A classification made on the basis of incorrect information or documents about the classified company's financial, technical or administrative position is cancelled.",
     span := ⟨555, 0, 2⟩,
     conditions := [⟨555, 2, 19⟩ /- «إذا كان قد تم بناءً على معلومات أو مستندات غير صحيحة عن الأوضاع المالية أو الفنية أو الإدارية للمصنف.» -/], logic := .all,
@@ -12853,7 +12853,7 @@ def n_reg_105_4 : Norm :=
 
     Note: The target is a whole Part (the classification provisions, Reg Arts. 96–105 or so; Part boundaries are not in the extracted text), so 'words'. Those articles speak of the contractor (المقاول) throughout, and Reg Art. 99's fields are construction fields. 'As suits the nature of supply' leaves the adaptation unstated and names no one to make it. -/
 def n_reg_106_1 : Norm :=
-  { id := "reg-106.1", art := 156, kind := .scope, actor := .instrument,
+  { id := "reg-106.1", ix := 769, art := 156, kind := .scope, actor := .instrument,
     statement := "The rules, controls and procedures of this Part apply to the classification of suppliers and service providers in their various categories and specialisations, as suits the nature of supply and of service provision.",
     span := ⟨556, 0, 26⟩,
     conditions := [], logic := .all,
@@ -12870,7 +12870,7 @@ def n_reg_106_1 : Norm :=
 
     Note: Passive (يُنشأ); no one is named. The Department, which runs the site (same paragraph), is taken as actor. It could also be read as the text itself establishing the site (a definition). -/
 def n_reg_107_1 : Norm :=
-  { id := "reg-107.1", art := 157, kind := .duty, actor := .department,
+  { id := "reg-107.1", ix := 770, art := 157, kind := .duty, actor := .department,
     statement := "A website called the Unified Website for State Procurement is to be established.",
     span := ⟨557, 0, 9⟩,
     conditions := [], logic := .all,
@@ -12885,14 +12885,14 @@ def n_reg_107_1 : Norm :=
 
     Through the website, the Department develops the government procurement system and builds its database. -/
 def n_reg_107_2 : Norm :=
-  { id := "reg-107.2", art := 157, kind := .duty, actor := .department,
+  { id := "reg-107.2", ix := 771, art := 157, kind := .duty, actor := .department,
     statement := "Through the website, the Department develops the government procurement system and builds its database.",
     span := ⟨557, 9, 12⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 770, span := ⟨557, 11, 2⟩ } /- «من خلاله» -/] }
+    edges := [] }
 
 /-- **reg-107.3** · Reg Art. 107 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12902,14 +12902,14 @@ def n_reg_107_2 : Norm :=
 
     Note: No period is set here; Law Art. 35 (as amended in 2024) requires final decisions, including awards, to be announced on the same site within two working days of approval. ترسيتها is the award of the tenders; the English 'awarding envelopes' misreads it. -/
 def n_reg_107_3 : Norm :=
-  { id := "reg-107.3", art := 157, kind := .duty, actor := .govBody,
+  { id := "reg-107.3", ix := 772, art := 157, kind := .duty, actor := .govBody,
     statement := "Government Bodies subject to the Law must announce on the website their tenders, the results of opening the envelopes, and the awards.",
     span := ⟨557, 21, 14⟩,
     conditions := [⟨557, 24, 3⟩ /- «الخاضعة لأحكام القانون» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 770, span := ⟨557, 27, 2⟩ } /- «بالإعلان عليه» -/] }
+    edges := [] }
 
 /-- **reg-107.4** · Reg Art. 107 ¶1 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12919,7 +12919,7 @@ def n_reg_107_3 : Norm :=
 
     Note: Governed by the same verb as reg-107.3 (وتلتزم … وتوفير). The Department decides what data is needed; no form or period is stated. -/
 def n_reg_107_4 : Norm :=
-  { id := "reg-107.4", art := 157, kind := .duty, actor := .govBody,
+  { id := "reg-107.4", ix := 773, art := 157, kind := .duty, actor := .govBody,
     statement := "Government Bodies subject to the Law must provide any data the Department considers necessary to make available on the website.",
     span := ⟨557, 35, 9⟩,
     conditions := [⟨557, 24, 3⟩ /- «الخاضعة لأحكام القانون» -/], logic := .all,
@@ -12936,14 +12936,14 @@ def n_reg_107_4 : Norm :=
 
     Note: The Law's grounds for stopping dealings are Law Art. 12 ¶1.3 (law-12.4, withdrawn bidder) and Art. 24 ¶3–4 (law-24.4, law-24.6, contractor); the Regulation's are not enumerated here. Performance evaluation reports come from the scheme of Reg Art. 98 ¶1 (reg-98.1; the report itself is named in reg-98.3). The list covers contractors (المتعاقدين) only, though Law Art. 12 also suspends bidders. The conditions are the alternative grounds for a suspension that puts a contractor on the list. The controls for the list are reg-107.6. -/
 def n_reg_107_5 : Norm :=
-  { id := "reg-107.5", art := 157, kind := .duty, actor := .department,
+  { id := "reg-107.5", ix := 774, art := 157, kind := .duty, actor := .department,
     statement := "The Department must keep a list on the website of contractors against whom any Government Body has decided to stop dealing, for any reason provided in the Law or the Regulation or on the basis of performance evaluation reports.",
     span := ⟨558, 0, 22⟩,
     conditions := [⟨558, 22, 9⟩ /- «،لأي من الأسباب المنصوص عليها في القانون أو اللائحة،» -/, ⟨558, 31, 6⟩ /- «أو بناء على تقارير تقييم الأداء،» -/], logic := .any,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 770, span := ⟨558, 4, 4⟩ } /- «في الموقع المُشار إليه،» -/, { kind := .refers, target := .norm 76, span := ⟨558, 24, 7⟩ } /- «الأسباب المنصوص عليها في القانون أو اللائحة،» -/, { kind := .refers, target := .norm 126, span := ⟨558, 24, 7⟩ } /- «الأسباب المنصوص عليها في القانون أو اللائحة،» -/, { kind := .refers, target := .norm 128, span := ⟨558, 24, 7⟩ } /- «الأسباب المنصوص عليها في القانون أو اللائحة،» -/, { kind := .refers, target := .norm 728, span := ⟨558, 34, 3⟩ } /- «تقارير تقييم الأداء،» -/, { kind := .refers, target := .norm 775, span := ⟨558, 37, 6⟩ } /- «وفقاً للضوابط التي تضعها الإدارة لذلك.» -/] }
+    edges := [] }
 
 /-- **reg-107.6** · Reg Art. 107 ¶2 · duty · claude, first pass; fix cycle 1 after second reading
 
@@ -12953,14 +12953,14 @@ def n_reg_107_5 : Norm :=
 
     Note: The controls are an internal instrument, not in the corpus. Kind: duty, by the project-wide convention for «الضوابط التي تحددها/تضعها الإدارة»: the Department must set the controls; only their content is left to it (as reg-13.32, reg-53.4). -/
 def n_reg_107_6 : Norm :=
-  { id := "reg-107.6", art := 157, kind := .duty, actor := .department,
+  { id := "reg-107.6", ix := 775, art := 157, kind := .duty, actor := .department,
     statement := "The Department sets the controls governing the suspended-contractors list.",
     span := ⟨558, 37, 6⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 774, span := ⟨558, 42, 1⟩ } /- «لذلك.» -/] }
+    edges := [] }
 
 /-- **reg-107.7** · Reg Art. 107 ¶3 · penalty · claude, first pass; fix cycle 1 after second reading
 
@@ -12970,14 +12970,14 @@ def n_reg_107_6 : Norm :=
 
     Note: A sanction on the Government Body for breach of its site duties (reg-107.3), so a penalty with the Government Body as the party penalised; the Department is the one who may impose it (a discretion, يجوز). Read as one condition: a failure to follow the tendering procedures and the announcement of decisions on the site; whether a breach of either alone suffices is open (the و joins the objects of one failure). The English ('and announce the decisions') reads as if the Department announces; in the Arabic, announcing is what the bodies failed to do. No procedure, hearing or period is stated, nor whether a stopped tender may resume once the breach is cured; the text says الجهات rather than الجهات الحكومية. -/
 def n_reg_107_7 : Norm :=
-  { id := "reg-107.7", art := 157, kind := .penalty, actor := .govBody,
+  { id := "reg-107.7", ix := 776, art := 157, kind := .penalty, actor := .govBody,
     statement := "Where the bodies did not follow the tendering procedures and the announcement of decisions on the Unified Website for State Procurement, the Department may stop their tenders.",
     span := ⟨559, 0, 19⟩,
     conditions := [⟨559, 4, 15⟩ /- «التي لم تلتزم فيها الجهات بإجراءات الطرح وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 772, span := ⟨559, 11, 8⟩ } /- «وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة.» -/] }
+    edges := [] }
 
 /-- **reg-108.1** · Reg Art. 108 ¶1 · duty · claude, first pass
 
@@ -12985,7 +12985,7 @@ def n_reg_107_7 : Norm :=
 
     The Department sets the procedures and drafts the forms needed to implement the Regulation, in coordination with the Government Bodies. -/
 def n_reg_108_1 : Norm :=
-  { id := "reg-108.1", art := 158, kind := .duty, actor := .department,
+  { id := "reg-108.1", ix := 777, art := 158, kind := .duty, actor := .department,
     statement := "The Department sets the procedures and drafts the forms needed to implement the Regulation, in coordination with the Government Bodies.",
     span := ⟨560, 0, 13⟩,
     conditions := [], logic := .all,
@@ -13002,14 +13002,14 @@ def n_reg_108_1 : Norm :=
 
     Note: The purpose (بهدف توحيد وتبسيط الإجراءات) is a stated aim, not a condition. Read as attaching to the whole sentence. -/
 def n_reg_108_2 : Norm :=
-  { id := "reg-108.2", art := 158, kind := .duty, actor := .govBody,
+  { id := "reg-108.2", ix := 778, art := 158, kind := .duty, actor := .govBody,
     statement := "Government Bodies must follow those procedures and forms, so that procedures are standardised and simplified.",
     span := ⟨560, 13, 5⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 777, span := ⟨560, 15, 3⟩ } /- «بتلك الإجراءات والنماذج» -/] }
+    edges := [] }
 
 /-- **reg-108bis.1** · Reg Art. 108 bis ¶1 · exemption · claude, first pass; fix cycle 2 after second reading; fix cycle 3 after re-read
 
@@ -13019,14 +13019,14 @@ def n_reg_108_2 : Norm :=
 
     Note: Actor: bidders that are national micro-sized companies. Only micro companies, and only national ones (الوطنية); ¶2 and ¶3 carry no nationality requirement. The exception edges are functional (no استثناء word): to the tender-bond duty (reg-18.1) and the performance-bond deposit duty (reg-21.2); not the value-fixing norms reg-18.2 and reg-21.1, which still bind the tender conditions for other bidders. The Arabic writes the figure in words (مليون ريال); the English gives (1,000,000). -/
 def n_reg_108bis_1 : Norm :=
-  { id := "reg-108bis.1", art := 159, kind := .exemption, actor := .bidder,
+  { id := "reg-108bis.1", ix := 779, art := 159, kind := .exemption, actor := .bidder,
     statement := "In tenders worth less than QAR 1,000,000, national micro-sized companies are exempt from lodging the tender bond and the performance bond.",
     span := ⟨561, 8, 10⟩,
     conditions := [⟨561, 0, 8⟩ /- «في المناقصات التي تقل قيمتها عن مليون ريال،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 1000000, unit := .qar, bound := .lessThan, of_ := "the value of the tender", span := ⟨561, 3, 5⟩ } /- «تقل قيمتها عن مليون ريال،» -/],
-    edges := [{ kind := .exception, target := .norm 314, span := ⟨561, 13, 5⟩ } /- «من تقديم التأمين المؤقت والنهائي.» -/, { kind := .exception, target := .norm 326, span := ⟨561, 13, 5⟩ } /- «من تقديم التأمين المؤقت والنهائي.» -/] }
+    edges := [] }
 
 /-- **reg-108bis.2** · Reg Art. 108 bis ¶2 · exemption · claude, first pass; fix cycle 2 after second reading; fix cycle 3 after re-read
 
@@ -13036,14 +13036,14 @@ def n_reg_108bis_1 : Norm :=
 
     Note: قيمتها is read as the tender's value, not the documents' (the English agrees). Functional exception to the price of tender documents set in the announcement (reg-8.3, the duty to pay the documents' price before they are delivered; the price itself is fixed under reg-25.6). No nationality requirement. -/
 def n_reg_108bis_2 : Norm :=
-  { id := "reg-108bis.2", art := 159, kind := .exemption, actor := .bidder,
+  { id := "reg-108bis.2", ix := 780, art := 159, kind := .exemption, actor := .bidder,
     statement := "Micro, small and medium-sized companies are exempt from paying the price of tender documents for tenders worth less than QAR 1,000,000.",
     span := ⟨562, 0, 11⟩,
     conditions := [⟨562, 11, 6⟩ /- «التي تقل قيمتها عن مليون ريال.» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 1000000, unit := .qar, bound := .lessThan, of_ := "the value of the tender", span := ⟨562, 12, 5⟩ } /- «تقل قيمتها عن مليون ريال.» -/],
-    edges := [{ kind := .exception, target := .norm 228, span := ⟨562, 6, 5⟩ } /- «من سداد قيمة وثائق المناقصات» -/] }
+    edges := [] }
 
 /-- **reg-108bis.3** · Reg Art. 108 bis ¶3 · exemption · claude, first pass; fix cycle 2 after second reading; fix cycle 3 after re-read
 
@@ -13053,14 +13053,14 @@ def n_reg_108bis_2 : Norm :=
 
     Note: A partial relief granted by the text itself, so an exemption, though phrased as what they pay (تدفع). Medium-sized companies are not included. No tender-value limit (classification is not tender-specific). Functional exception to the prescribed fee (law-36.2, the Minister's fee; reg-105.1 issues the certificate once it is paid). The actor is a classification applicant rather than a bidder in a tender; 'bidder' is the nearest listed actor. The English for ¶3 also carries the text of ¶4. -/
 def n_reg_108bis_3 : Norm :=
-  { id := "reg-108bis.3", art := 159, kind := .exemption, actor := .bidder,
+  { id := "reg-108bis.3", ix := 781, art := 159, kind := .exemption, actor := .bidder,
     statement := "Micro and small-sized companies pay half the prescribed classification fee.",
     span := ⟨563, 0, 10⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 50, unit := .percent, bound := .exactly, of_ := "the prescribed classification fee", span := ⟨563, 5, 5⟩ } /- «نصف قيمة الرسم المُقرر للتصنيف.» -/],
-    edges := [{ kind := .exception, target := .norm 159, span := ⟨563, 5, 5⟩ } /- «نصف قيمة الرسم المُقرر للتصنيف.» -/] }
+    edges := [] }
 
 /-- **reg-108bis.4** · Reg Art. 108 bis ¶4 · definition · claude, first pass; fix cycle 2 after second reading; fix cycle 3 after re-read
 
@@ -13070,7 +13070,7 @@ def n_reg_108bis_3 : Norm :=
 
     Note: The target is an external ministerial decision, so 'words'. المُشار إليه (aforementioned) has no antecedent in the Regulation's articles; presumably it refers to the preamble of the amending decision (Council of Ministers Decision No. 11 of 2022). The English source has no separate ¶4; its text is appended to the English of ¶3. 'Economy and Trade' in the English, وزير الاقتصاد والتجارة in the Arabic. -/
 def n_reg_108bis_4 : Norm :=
-  { id := "reg-108bis.4", art := 159, kind := .definition, actor := .instrument,
+  { id := "reg-108bis.4", ix := 782, art := 159, kind := .definition, actor := .instrument,
     statement := "Micro, small and medium-sized companies are identified under Minister of Economy and Commerce Decision No. 250 of 2018.",
     span := ⟨564, 0, 19⟩,
     conditions := [], logic := .all,
@@ -13087,14 +13087,14 @@ def n_reg_108bis_4 : Norm :=
 
     Note: المبالغ (amounts) read as the QAR 1,000,000 thresholds of ¶1 and ¶2. Whether it also covers the half-fee proportion of ¶3 is unclear: a proportion is not an amount in the ordinary sense, so no edge to reg-108bis.3. The Minister here is the Minister of Finance (الوزير as defined in the Regulation), not the Minister of Economy and Commerce of ¶4. -/
 def n_reg_108bis_5 : Norm :=
-  { id := "reg-108bis.5", art := 159, kind := .power, actor := .minister,
+  { id := "reg-108bis.5", ix := 783, art := 159, kind := .power, actor := .minister,
     statement := "The Minister may amend the amounts set in this article.",
     span := ⟨565, 0, 8⟩,
     conditions := [], logic := .all,
     steps := [],
     periods := [],
     amounts := [],
-    edges := [{ kind := .refers, target := .norm 779, span := ⟨565, 2, 6⟩ } /- «المبالغ المنصوص عليها في هذه المادة.» -/, { kind := .refers, target := .norm 780, span := ⟨565, 2, 6⟩ } /- «المبالغ المنصوص عليها في هذه المادة.» -/] }
+    edges := [] }
 
 /-- **reg-108bis1.1** · Reg Art. 108 bis (1) ¶1 · power · claude, first pass; fix cycle 1 after second reading
 
@@ -13104,14 +13104,14 @@ def n_reg_108bis_5 : Norm :=
 
     Note: Only companies classified with the Ministry qualify; unlike reg-108bis.1 there is no nationality requirement. No approval or recommendation is required: the Government Body decides alone. The SME definition of reg-108bis.4 is stated for 'this article' and is applied here by reading; this article sets none. Functional exception (no استثناء word) to the equality, equal-opportunity and free-competition principles of the public tender (Law Art. 3 ¶2, law-3.2). Whether the QAR 5,000,000 threshold falls within the Minister's power to amend 'the amounts in this article' (reg-108bis.5) is not stated: that power is in the previous article. المصنفين is masculine plural, agreeing with the sense rather than with الشركات. -/
 def n_reg_108bis1_1 : Norm :=
-  { id := "reg-108bis1.1", art := 160, kind := .power, actor := .govBody,
+  { id := "reg-108bis1.1", ix := 784, art := 160, kind := .power, actor := .govBody,
     statement := "In tenders worth less than QAR 5,000,000, the Government Body may limit participation to micro, small or medium-sized companies, or to all of them, that are classified with the Ministry.",
     span := ⟨566, 9, 19⟩,
     conditions := [⟨566, 0, 9⟩ /- «في المناقصات التي تقل قيمتها عن خمسة ملايين ريال،» -/], logic := .all,
     steps := [],
     periods := [],
     amounts := [{ value := 5000000, unit := .qar, bound := .lessThan, of_ := "the value of the tender", span := ⟨566, 3, 6⟩ } /- «تقل قيمتها عن خمسة ملايين ريال،» -/],
-    edges := [{ kind := .refers, target := .norm 782, span := ⟨566, 17, 7⟩ } /- «الشركات متناهية الصغر أو الصغيرة أو المتوسطة» -/, { kind := .exception, target := .norm 40, span := ⟨566, 12, 4⟩ } /- «أن تُقصر الاشتراك فيها» -/] }
+    edges := [] }
 
 /-- **regiss-1.1** · Reg Art. 1 (issuance) ¶1 · scope · claude, first pass
 
@@ -13121,7 +13121,7 @@ def n_reg_108bis1_1 : Norm :=
 
     Note: 'Referred to' points to the Decision's preamble (Law No. 24 of 2015), an instrument, not a provision. -/
 def n_regiss_1_1 : Norm :=
-  { id := "regiss-1.1", art := 48, kind := .scope, actor := .instrument,
+  { id := "regiss-1.1", ix := 785, art := 48, kind := .scope, actor := .instrument,
     statement := "The Executive Regulation of the Law on Regulating Tenders and Auctions, attached to this Decision, applies.",
     span := ⟨150, 0, 13⟩,
     conditions := [], logic := .all,
@@ -13138,7 +13138,7 @@ def n_regiss_1_1 : Norm :=
 
     Note: The repealed decision is named in the preamble (the earlier Executive Regulation). No general repeal of contrary provisions and no transitional rule for procedures under way. -/
 def n_regiss_2_1 : Norm :=
-  { id := "regiss-2.1", art := 49, kind := .scope, actor := .instrument,
+  { id := "regiss-2.1", ix := 786, art := 49, kind := .scope, actor := .instrument,
     statement := "Council of Ministers Decision No. 22 of 2016 is repealed.",
     span := ⟨151, 0, 10⟩,
     conditions := [], logic := .all,
@@ -13153,7 +13153,7 @@ def n_regiss_2_1 : Norm :=
 
     All competent authorities, each within its remit, must implement this Decision. -/
 def n_regiss_3_1 : Norm :=
-  { id := "regiss-3.1", art := 50, kind := .duty, actor := .other "competent authorities",
+  { id := "regiss-3.1", ix := 787, art := 50, kind := .duty, actor := .other "competent authorities",
     statement := "All competent authorities, each within its remit, must implement this Decision.",
     span := ⟨152, 0, 10⟩,
     conditions := [], logic := .all,
@@ -13170,7 +13170,7 @@ def n_regiss_3_1 : Norm :=
 
     Note: Commencement recorded as one calendar day after publication. -/
 def n_regiss_3_2 : Norm :=
-  { id := "regiss-3.2", art := 50, kind := .definition, actor := .instrument,
+  { id := "regiss-3.2", ix := 788, art := 50, kind := .definition, actor := .instrument,
     statement := "The Decision takes effect on the day after its publication in the Official Gazette.",
     span := ⟨152, 10, 10⟩,
     conditions := [], logic := .all,
@@ -13182,7 +13182,2042 @@ def n_regiss_3_2 : Norm :=
 /-- The 789 norms. -/
 def norms : List Norm := [n_law_1_0, n_law_1_def1, n_law_1_def2, n_law_1_def3, n_law_1_def4, n_law_1_def5, n_law_1_def6, n_law_1_def7, n_law_1_def8, n_law_1_def9, n_law_1_def10, n_law_1_def11, n_law_1_def12, n_law_1_def13, n_law_1_def14, n_reg_1_0, n_reg_1_def1, n_reg_1_def2, n_reg_1_def3, n_reg_1_def4, n_reg_1_def5, n_reg_1_def6, n_reg_1_def7, n_reg_1_def8, n_reg_1_def9, n_reg_1_def10, n_reg_1_def11, n_reg_1_def12, n_reg_1_def13, n_reg_1_def14, n_reg_1_def15, n_reg_1_def16, n_reg_1_def17, n_law_2_1, n_law_2_2, n_law_2_3, n_law_2_4, n_law_2_5, n_law_2_6, n_law_3_1, n_law_3_2, n_law_3_3, n_law_4_1, n_law_5_1, n_law_5_2, n_law_5_3, n_law_5_4, n_law_6_1, n_law_6_2, n_law_7_1, n_law_7_2, n_law_7_3, n_law_7_4, n_law_8_1, n_law_8bis_1, n_law_9_1, n_law_9_2, n_law_9_3, n_law_9_4, n_law_9_5, n_law_9_6, n_law_9_7, n_law_9_8, n_law_9_9, n_law_9_10, n_law_9_11, n_law_10_1, n_law_10_2, n_law_10_3, n_law_11_1, n_law_11_2, n_law_11_3, n_law_11_4, n_law_12_1, n_law_12_2, n_law_12_3, n_law_12_4, n_law_12_5, n_law_12_6, n_law_12_7, n_law_12_8, n_law_13_1, n_law_13_2, n_law_13_3, n_law_13_4, n_law_14_1, n_law_15_1, n_law_16_1, n_law_16_2, n_law_16_3, n_law_16_4, n_law_16_5, n_law_16_6, n_law_16_7, n_law_16_8, n_law_16_9, n_law_16_10, n_law_17_1, n_law_17_2, n_law_17bis_1, n_law_17bis_2, n_law_17bis_3, n_law_17bis_4, n_law_17bis_5, n_law_17bis_6, n_law_18_1, n_law_18_2, n_law_18_3, n_law_19_1, n_law_20_1, n_law_20_2, n_law_20_3, n_law_20_4, n_law_21_1, n_law_21_2, n_law_21_3, n_law_21_4, n_law_21_5, n_law_21_6, n_law_21_7, n_law_22_1, n_law_22_2, n_law_23_1, n_law_24_1, n_law_24_2, n_law_24_3, n_law_24_4, n_law_24_5, n_law_24_6, n_law_25_1, n_law_25_2, n_law_26_1, n_law_26_2, n_law_26_3, n_law_26_4, n_law_26_5, n_law_26_6, n_law_26_7, n_law_27_1, n_law_27_2, n_law_27_3, n_law_27_4, n_law_28_1, n_law_28_2, n_law_29_1, n_law_29_2, n_law_29_3, n_law_30_1, n_law_31_1, n_law_31_2, n_law_32_1, n_law_33_1, n_law_33_2, n_law_33_3, n_law_33_4, n_law_34_1, n_law_34_2, n_law_35_1, n_law_36_1, n_law_36_2, n_law_36_3, n_law_36bis_1, n_law_36bis_2, n_law_36bis1_1, n_law_36bis1_2, n_law_36bis2_1, n_law_37_1, n_law_37_2, n_law_37_3, n_law_37_4, n_law_37_5, n_law_37_6, n_law_38_1, n_law_38_2, n_law_38_3, n_law_38_4, n_law_38_5, n_law_38_6, n_lawiss_1_1, n_lawiss_2_1, n_lawiss_2_2, n_lawiss_2_3, n_lawiss_2_4, n_lawiss_2_5, n_lawiss_2_6, n_lawiss_3_1, n_lawiss_3_2, n_lawiss_4_1, n_lawiss_4_2, n_lawiss_5_1, n_lawiss_5_2, n_reg_2_1, n_reg_2_2, n_reg_2_3, n_reg_2_4, n_reg_2_5, n_reg_3_1, n_reg_3_2, n_reg_3_3, n_reg_3_4, n_reg_3_5, n_reg_3_6, n_reg_4_1, n_reg_4_2, n_reg_5_1, n_reg_5_2, n_reg_5_3, n_reg_5_4, n_reg_5_5, n_reg_6_1, n_reg_6_2, n_reg_6_3, n_reg_6_4, n_reg_6_5, n_reg_7_1, n_reg_7_2, n_reg_7_3, n_reg_7_4, n_reg_7_5, n_reg_7_6, n_reg_7_7, n_reg_7_8, n_reg_7_9, n_reg_7_10, n_reg_7_11, n_reg_7_12, n_reg_8_1, n_reg_8_2, n_reg_8_3, n_reg_8_4, n_reg_8_5, n_reg_8_6, n_reg_8_7, n_reg_8_8, n_reg_8_9, n_reg_8_10, n_reg_8_11, n_reg_8_12, n_reg_8_13, n_reg_8_14, n_reg_8_15, n_reg_8_16, n_reg_8_17, n_reg_9_1, n_reg_9_2, n_reg_9_3, n_reg_9_4, n_reg_10_1, n_reg_10_2, n_reg_11_1, n_reg_11_2, n_reg_11_3, n_reg_11_4, n_reg_11_5, n_reg_11_6, n_reg_11_7, n_reg_11_8, n_reg_11_9, n_reg_12_1, n_reg_12_2, n_reg_13_1, n_reg_13_2, n_reg_13_3, n_reg_13_4, n_reg_13_5, n_reg_13_6, n_reg_13_7, n_reg_13_8, n_reg_13_9, n_reg_13_10, n_reg_13_11, n_reg_13_12, n_reg_13_13, n_reg_13_14, n_reg_13_15, n_reg_13_16, n_reg_13_17, n_reg_13_18, n_reg_13_19, n_reg_13_20, n_reg_13_21, n_reg_13_22, n_reg_13_23, n_reg_13_24, n_reg_13_25, n_reg_13_26, n_reg_13_27, n_reg_13_28, n_reg_13_29, n_reg_13_30, n_reg_13_31, n_reg_13_32, n_reg_14_1, n_reg_14_2, n_reg_14_3, n_reg_14_4, n_reg_14_5, n_reg_14_6, n_reg_14_7, n_reg_14_8, n_reg_15_1, n_reg_15_2, n_reg_15_3, n_reg_15_4, n_reg_15_5, n_reg_16_1, n_reg_16_2, n_reg_16_3, n_reg_16_4, n_reg_17_1, n_reg_17_2, n_reg_17_3, n_reg_17_4, n_reg_17_5, n_reg_18_1, n_reg_18_2, n_reg_18_3, n_reg_18_4, n_reg_18_5, n_reg_18_6, n_reg_19_1, n_reg_19_2, n_reg_19_3, n_reg_20_1, n_reg_20_2, n_reg_21_1, n_reg_21_2, n_reg_21_3, n_reg_21_4, n_reg_21_5, n_reg_21_6, n_reg_22_1, n_reg_22_2, n_reg_22_3, n_reg_22_4, n_reg_23_1, n_reg_24_1, n_reg_24_2, n_reg_25_1, n_reg_25_2, n_reg_25_3, n_reg_25_4, n_reg_25_5, n_reg_25_6, n_reg_25_7, n_reg_25_8, n_reg_25_9, n_reg_25_10, n_reg_25_11, n_reg_25_12, n_reg_25_13, n_reg_25_14, n_reg_26_1, n_reg_26_2, n_reg_26_3, n_reg_27_1, n_reg_27_2, n_reg_27_3, n_reg_27_4, n_reg_27_5, n_reg_27_6, n_reg_27_7, n_reg_27_8, n_reg_27_9, n_reg_27_10, n_reg_27_11, n_reg_27_12, n_reg_27_13, n_reg_28_1, n_reg_28_2, n_reg_28_3, n_reg_28_4, n_reg_28_5, n_reg_28_6, n_reg_28_7, n_reg_28_8, n_reg_28_9, n_reg_28_10, n_reg_29_1, n_reg_29_2, n_reg_29_3, n_reg_29_4, n_reg_29_5, n_reg_30_1, n_reg_30_2, n_reg_30_3, n_reg_30_4, n_reg_30_5, n_reg_30_6, n_reg_31_1, n_reg_31_2, n_reg_31_3, n_reg_31_4, n_reg_32_1, n_reg_32_2, n_reg_32_3, n_reg_32_4, n_reg_32_5, n_reg_32_6, n_reg_32_7, n_reg_32_8, n_reg_32_9, n_reg_32_10, n_reg_32_11, n_reg_33_1, n_reg_33_2, n_reg_33_3, n_reg_33_4, n_reg_33_5, n_reg_33_6, n_reg_34_1, n_reg_34_2, n_reg_34_3, n_reg_34_4, n_reg_35_1, n_reg_36_1, n_reg_37_1, n_reg_37_2, n_reg_37_3, n_reg_37_4, n_reg_37_5, n_reg_37_6, n_reg_38_1, n_reg_38_2, n_reg_38_3, n_reg_38_4, n_reg_39_1, n_reg_39_2, n_reg_39_3, n_reg_39_4, n_reg_39_5, n_reg_39_6, n_reg_39_7, n_reg_39_8, n_reg_39_9, n_reg_39_10, n_reg_39_11, n_reg_39_12, n_reg_40_1, n_reg_40_2, n_reg_40_3, n_reg_40_4, n_reg_40_5, n_reg_40_6, n_reg_40_7, n_reg_40_8, n_reg_40_9, n_reg_40_10, n_reg_40_11, n_reg_41_1, n_reg_41_2, n_reg_41_3, n_reg_41_4, n_reg_42_1, n_reg_42_2, n_reg_42_3, n_reg_42_4, n_reg_42_5, n_reg_42_6, n_reg_42_7, n_reg_42_8, n_reg_42_9, n_reg_42_10, n_reg_42_11, n_reg_42_12, n_reg_43_1, n_reg_43_2, n_reg_44_1, n_reg_44_2, n_reg_44_3, n_reg_44_4, n_reg_45_1, n_reg_45_2, n_reg_46_1, n_reg_47_1, n_reg_47_2, n_reg_47_3, n_reg_47_4, n_reg_47_5, n_reg_47_6, n_reg_47_7, n_reg_47_8, n_reg_48_1, n_reg_48_2, n_reg_49_1, n_reg_49_2, n_reg_49_3, n_reg_49_4, n_reg_49_5, n_reg_49_6, n_reg_50_1, n_reg_50_2, n_reg_50_3, n_reg_50_4, n_reg_51_1, n_reg_51_2, n_reg_51_3, n_reg_52_1, n_reg_52_2, n_reg_52_3, n_reg_52_4, n_reg_52_5, n_reg_53_1, n_reg_53_2, n_reg_53_3, n_reg_53_4, n_reg_54_1, n_reg_54_2, n_reg_54_3, n_reg_54_4, n_reg_54_5, n_reg_54_6, n_reg_55_1, n_reg_55_2, n_reg_55_3, n_reg_55_4, n_reg_55_5, n_reg_55_6, n_reg_56_1, n_reg_56_2, n_reg_56_3, n_reg_56_4, n_reg_56_5, n_reg_56_6, n_reg_57_1, n_reg_57_2, n_reg_57_3, n_reg_58_1, n_reg_58_2, n_reg_58_3, n_reg_59_1, n_reg_59_2, n_reg_59_3, n_reg_60_1, n_reg_60_2, n_reg_60_3, n_reg_60_4, n_reg_60_5, n_reg_60_6, n_reg_60_7, n_reg_60_8, n_reg_60_9, n_reg_60_10, n_reg_60_11, n_reg_60_12, n_reg_60_13, n_reg_60_14, n_reg_61_1, n_reg_61_2, n_reg_61_3, n_reg_61_4, n_reg_61_5, n_reg_61_6, n_reg_61_7, n_reg_62_1, n_reg_62_2, n_reg_62_3, n_reg_63_1, n_reg_63_2, n_reg_63_3, n_reg_64_1, n_reg_64_2, n_reg_64_3, n_reg_65_1, n_reg_65_2, n_reg_65_3, n_reg_65_4, n_reg_65_5, n_reg_65_6, n_reg_65_7, n_reg_65_8, n_reg_65_9, n_reg_65_10, n_reg_66_1, n_reg_66_2, n_reg_66_3, n_reg_66_4, n_reg_67_1, n_reg_67_2, n_reg_67_3, n_reg_67_4, n_reg_67_5, n_reg_67_6, n_reg_67_7, n_reg_67_8, n_reg_67_9, n_reg_68_1, n_reg_68_2, n_reg_68_3, n_reg_68_4, n_reg_68_5, n_reg_68_6, n_reg_68_7, n_reg_68_8, n_reg_68_9, n_reg_68_10, n_reg_68_11, n_reg_68_12, n_reg_69_1, n_reg_70_1, n_reg_70_2, n_reg_70_3, n_reg_70_4, n_reg_70_5, n_reg_70_6, n_reg_70_7, n_reg_70_8, n_reg_71_1, n_reg_72_1, n_reg_72_2, n_reg_72_3, n_reg_72_4, n_reg_72_5, n_reg_72_6, n_reg_72_7, n_reg_73_1, n_reg_73_2, n_reg_74_1, n_reg_74_2, n_reg_74_3, n_reg_75_1, n_reg_75_2, n_reg_76_1, n_reg_76_2, n_reg_76_3, n_reg_76_4, n_reg_76_5, n_reg_77_1, n_reg_78_1, n_reg_78_2, n_reg_78_3, n_reg_78_4, n_reg_78_5, n_reg_79_1, n_reg_80_1, n_reg_80_2, n_reg_80_3, n_reg_80_4, n_reg_80_5, n_reg_80_6, n_reg_81_1, n_reg_81_2, n_reg_81_3, n_reg_81_4, n_reg_81_5, n_reg_81_6, n_reg_81_7, n_reg_81_8, n_reg_81_9, n_reg_81_10, n_reg_81_11, n_reg_82_1, n_reg_82_2, n_reg_82_3, n_reg_83_1, n_reg_83_2, n_reg_83_3, n_reg_83_4, n_reg_83_5, n_reg_83_6, n_reg_84_1, n_reg_84_2, n_reg_84_3, n_reg_84_4, n_reg_84_5, n_reg_84_6, n_reg_85_1, n_reg_85_2, n_reg_85_3, n_reg_85_4, n_reg_85_5, n_reg_85_6, n_reg_86_1, n_reg_86_2, n_reg_86_3, n_reg_86_4, n_reg_86_5, n_reg_87_1, n_reg_87_2, n_reg_87_3, n_reg_87_4, n_reg_87_5, n_reg_87_6, n_reg_87_7, n_reg_88_1, n_reg_88_2, n_reg_88_3, n_reg_88_4, n_reg_88_5, n_reg_89_1, n_reg_89_2, n_reg_89_3, n_reg_90_1, n_reg_90_2, n_reg_90_3, n_reg_90_4, n_reg_91_1, n_reg_91_2, n_reg_92_1, n_reg_92_2, n_reg_92_3, n_reg_92_4, n_reg_92_5, n_reg_92_6, n_reg_93_1, n_reg_93_2, n_reg_93_3, n_reg_94_1, n_reg_95_1, n_reg_95_2, n_reg_95_3, n_reg_95_4, n_reg_95_5, n_reg_96_1, n_reg_96_2, n_reg_96_3, n_reg_96_4, n_reg_96_5, n_reg_96_6, n_reg_96_7, n_reg_96_8, n_reg_96_9, n_reg_97_1, n_reg_97_2, n_reg_97_3, n_reg_97_4, n_reg_97_5, n_reg_97_6, n_reg_98_1, n_reg_98_2, n_reg_98_3, n_reg_98_4, n_reg_98_5, n_reg_98_6, n_reg_99_1, n_reg_99_2, n_reg_100_1, n_reg_100_2, n_reg_100_3, n_reg_100_4, n_reg_100_5, n_reg_100_6, n_reg_100_7, n_reg_100_8, n_reg_100_9, n_reg_101_1, n_reg_101_2, n_reg_101_3, n_reg_101_4, n_reg_101_5, n_reg_102_1, n_reg_102_2, n_reg_102_3, n_reg_102_4, n_reg_102_5, n_reg_102_6, n_reg_102_7, n_reg_102_8, n_reg_103_1, n_reg_103_2, n_reg_103_3, n_reg_103_4, n_reg_104_1, n_reg_104_2, n_reg_104_3, n_reg_105_1, n_reg_105_2, n_reg_105_3, n_reg_105_4, n_reg_106_1, n_reg_107_1, n_reg_107_2, n_reg_107_3, n_reg_107_4, n_reg_107_5, n_reg_107_6, n_reg_107_7, n_reg_108_1, n_reg_108_2, n_reg_108bis_1, n_reg_108bis_2, n_reg_108bis_3, n_reg_108bis_4, n_reg_108bis_5, n_reg_108bis1_1, n_regiss_1_1, n_regiss_2_1, n_regiss_3_1, n_regiss_3_2]
 
-/-- Rank certificate for `precedence norms` (every edge must drop in rank). -/
+/-! ## Links between norms
+
+Each edge from one norm to another, as its own declaration. -/
+
+/-- law-2.2 · exception → law-2.1 · «واستثناءً من ذلك،» -/
+def e_law_2_2_exception_law_2_1 : Link := ⟨n_law_2_2, .exception, n_law_2_1, ⟨25, 14, 3⟩⟩
+
+/-- law-2.2 · refers → law-4.1 · «المناقصة على مرحلتين.» -/
+def e_law_2_2_refers_law_4_1 : Link := ⟨n_law_2_2, .refers, n_law_4_1, ⟨26, 0, 3⟩⟩
+
+/-- law-2.2 · refers → law-5.1 · «المناقصة المحدودة.» -/
+def e_law_2_2_refers_law_5_1 : Link := ⟨n_law_2_2, .refers, n_law_5_1, ⟨27, 0, 2⟩⟩
+
+/-- law-2.2 · refers → law-6.1 · «الممارسة.» -/
+def e_law_2_2_refers_law_6_1 : Link := ⟨n_law_2_2, .refers, n_law_6_1, ⟨28, 0, 1⟩⟩
+
+/-- law-2.2 · refers → law-7.1 · «المسابقة.» -/
+def e_law_2_2_refers_law_7_1 : Link := ⟨n_law_2_2, .refers, n_law_7_1, ⟨29, 0, 1⟩⟩
+
+/-- law-2.2 · refers → law-8.1 · «الاتفاق المباشر.» -/
+def e_law_2_2_refers_law_8_1 : Link := ⟨n_law_2_2, .refers, n_law_8_1, ⟨30, 0, 2⟩⟩
+
+/-- law-2.3 · exception → law-2.2 · «تحويلها إلى ممارسة أو اتفاق مباشر.» -/
+def e_law_2_3_exception_law_2_2 : Link := ⟨n_law_2_3, .exception, n_law_2_2, ⟨31, 8, 6⟩⟩
+
+/-- law-2.6 · exception → lawiss-2.1 · «استثناء أحد الأعمال أو الخدمات أو توريد أحد الأصناف من الخضوع لأحكام هذا القانون.» -/
+def e_law_2_6_exception_lawiss_2_1 : Link := ⟨n_law_2_6, .exception, n_lawiss_2_1, ⟨33, 9, 14⟩⟩
+
+/-- law-3.2 · refers → law-1.def11 · «والقيمة مقابل الثمن.» -/
+def e_law_3_2_refers_law_1_def11 : Link := ⟨n_law_3_2, .refers, n_law_1_def11, ⟨35, 12, 3⟩⟩
+
+/-- law-3.3 · refers → reg-24.1 · «وفقاً للضوابط والإجراءات التي تُحددها اللائحة.» -/
+def e_law_3_3_refers_reg_24_1 : Link := ⟨n_law_3_3, .refers, n_reg_24_1, ⟨36, 5, 6⟩⟩
+
+/-- law-3.3 · refers → reg-25.1 · «وفقاً للضوابط والإجراءات التي تُحددها اللائحة.» -/
+def e_law_3_3_refers_reg_25_1 : Link := ⟨n_law_3_3, .refers, n_reg_25_1, ⟨36, 5, 6⟩⟩
+
+/-- law-4.1 · refers → law-2.2 · «يكون التعاقد بطريق المناقصة على مرحلتين» -/
+def e_law_4_1_refers_law_2_2 : Link := ⟨n_law_4_1, .refers, n_law_2_2, ⟨37, 0, 6⟩⟩
+
+/-- law-4.1 · refers → reg-56.1 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_4_1_refers_reg_56_1 : Link := ⟨n_law_4_1, .refers, n_reg_56_1, ⟨37, 35, 7⟩⟩
+
+/-- law-5.1 · refers → law-2.2 · «يكون التعاقد بطريق المناقصة المحدودة» -/
+def e_law_5_1_refers_law_2_2 : Link := ⟨n_law_5_1, .refers, n_law_2_2, ⟨38, 0, 5⟩⟩
+
+/-- law-5.3 · refers → law-5.4 · «التأهيل المشار إليه،» -/
+def e_law_5_3_refers_law_5_4 : Link := ⟨n_law_5_3, .refers, n_law_5_4, ⟨39, 4, 3⟩⟩
+
+/-- law-5.3 · refers → reg-60.1 · «قواعد وضوابط التأهيل» -/
+def e_law_5_3_refers_reg_60_1 : Link := ⟨n_law_5_3, .refers, n_reg_60_1, ⟨39, 2, 3⟩⟩
+
+/-- law-5.3 · refers → reg-61.1 · «قواعد وضوابط التأهيل» -/
+def e_law_5_3_refers_reg_61_1 : Link := ⟨n_law_5_3, .refers, n_reg_61_1, ⟨39, 2, 3⟩⟩
+
+/-- law-5.3 · refers → reg-62.1 · «وإجراءات وأحكام توجيه الدعوة للاشتراك في المناقصة المحدودة.» -/
+def e_law_5_3_refers_reg_62_1 : Link := ⟨n_law_5_3, .refers, n_reg_62_1, ⟨39, 7, 8⟩⟩
+
+/-- law-5.4 · refers → law-5.2 · «القوائم التي تعدها الجهة الحكومية لهذا الغرض وتعتمدها اللجنة،» -/
+def e_law_5_4_refers_law_5_2 : Link := ⟨n_law_5_4, .refers, n_law_5_2, ⟨38, 29, 9⟩⟩
+
+/-- law-5.4 · refers → reg-62.1 · «قصر الاشتراك فيها» -/
+def e_law_5_4_refers_reg_62_1 : Link := ⟨n_law_5_4, .refers, n_reg_62_1, ⟨38, 10, 3⟩⟩
+
+/-- law-6.1 · refers → law-2.2 · «يكون التعاقد بطريق الممارسة» -/
+def e_law_6_1_refers_law_2_2 : Link := ⟨n_law_6_1, .refers, n_law_2_2, ⟨40, 0, 4⟩⟩
+
+/-- law-6.1 · refers → law-1.def13 · «الحالات العاجلة» -/
+def e_law_6_1_refers_law_1_def13 : Link := ⟨n_law_6_1, .refers, n_law_1_def13, ⟨40, 5, 2⟩⟩
+
+/-- law-6.1 · refers → reg-63.1 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_6_1_refers_reg_63_1 : Link := ⟨n_law_6_1, .refers, n_reg_63_1, ⟨40, 42, 7⟩⟩
+
+/-- law-6.2 · refers → reg-64.1 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_6_2_refers_reg_64_1 : Link := ⟨n_law_6_2, .refers, n_reg_64_1, ⟨40, 42, 7⟩⟩
+
+/-- law-6.2 · refers → reg-64.3 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_6_2_refers_reg_64_3 : Link := ⟨n_law_6_2, .refers, n_reg_64_3, ⟨40, 42, 7⟩⟩
+
+/-- law-7.1 · refers → law-2.2 · «يكون التعاقد بطريق المسابقة» -/
+def e_law_7_1_refers_law_2_2 : Link := ⟨n_law_7_1, .refers, n_law_2_2, ⟨41, 0, 4⟩⟩
+
+/-- law-7.1 · refers → reg-65.1 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_7_1_refers_reg_65_1 : Link := ⟨n_law_7_1, .refers, n_reg_65_1, ⟨41, 35, 7⟩⟩
+
+/-- law-7.2 · refers → reg-65.2 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_7_2_refers_reg_65_2 : Link := ⟨n_law_7_2, .refers, n_reg_65_2, ⟨41, 35, 7⟩⟩
+
+/-- law-7.3 · refers → law-7.2 · «الإعلان عنها» -/
+def e_law_7_3_refers_law_7_2 : Link := ⟨n_law_7_3, .refers, n_law_7_2, ⟨41, 28, 2⟩⟩
+
+/-- law-7.4 · exception → law-13.1 · «ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي» -/
+def e_law_7_4_exception_law_13_1 : Link := ⟨n_law_7_4, .exception, n_law_13_1, ⟨42, 0, 9⟩⟩
+
+/-- law-7.4 · exception → law-13.2 · «ولا تسري على المسابقة الأحكام المتعلقة بالتأمين المؤقت والنهائي» -/
+def e_law_7_4_exception_law_13_2 : Link := ⟨n_law_7_4, .exception, n_law_13_2, ⟨42, 0, 9⟩⟩
+
+/-- law-8.1 · refers → law-2.2 · «يكون التعاقد بطريق الاتفاق المباشر» -/
+def e_law_8_1_refers_law_2_2 : Link := ⟨n_law_8_1, .refers, n_law_2_2, ⟨43, 0, 5⟩⟩
+
+/-- law-8.1 · refers → law-1.def12 · «الحالات الطارئة أو العاجلة،» -/
+def e_law_8_1_refers_law_1_def12 : Link := ⟨n_law_8_1, .refers, n_law_1_def12, ⟨43, 25, 4⟩⟩
+
+/-- law-8.1 · refers → law-1.def13 · «الحالات الطارئة أو العاجلة،» -/
+def e_law_8_1_refers_law_1_def13 : Link := ⟨n_law_8_1, .refers, n_law_1_def13, ⟨43, 25, 4⟩⟩
+
+/-- law-8.1 · refers → reg-66.1 · «وذلك وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_8_1_refers_reg_66_1 : Link := ⟨n_law_8_1, .refers, n_reg_66_1, ⟨43, 47, 7⟩⟩
+
+/-- law-8bis.1 · exception → law-13.1 · «لا تسري على الممارسة والاتفاق المباشر الأحكام المتعلقة بالتأمين المؤقت» -/
+def e_law_8bis_1_exception_law_13_1 : Link := ⟨n_law_8bis_1, .exception, n_law_13_1, ⟨44, 0, 10⟩⟩
+
+/-- law-9.4 · exception → law-9.3 · «عضو من خارج الجهة الحكومية.» -/
+def e_law_9_4_exception_law_9_3 : Link := ⟨n_law_9_4, .exception, n_law_9_3, ⟨45, 40, 5⟩⟩
+
+/-- law-9.5 · exception → law-9.1 · «إنشاء أكثر من لجنة بالجهة الحكومية.» -/
+def e_law_9_5_exception_law_9_1 : Link := ⟨n_law_9_5, .exception, n_law_9_1, ⟨46, 13, 6⟩⟩
+
+/-- law-9.7 · refers → lawiss-3.1 · «وتُحدد اللائحة» -/
+def e_law_9_7_refers_lawiss_3_1 : Link := ⟨n_law_9_7, .refers, n_lawiss_3_1, ⟨48, 0, 2⟩⟩
+
+/-- law-9.7 · refers → reg-11.1 · «الاختصاصات الأخرى للجنة،» -/
+def e_law_9_7_refers_reg_11_1 : Link := ⟨n_law_9_7, .refers, n_reg_11_1, ⟨48, 2, 3⟩⟩
+
+/-- law-9.7 · refers → reg-13.1 · «ونظام عملها والإجراءات التي تُتبع أمامها،» -/
+def e_law_9_7_refers_reg_13_1 : Link := ⟨n_law_9_7, .refers, n_reg_13_1, ⟨48, 5, 6⟩⟩
+
+/-- law-9.7 · refers → reg-14.1 · «ونظام عملها والإجراءات التي تُتبع أمامها،» -/
+def e_law_9_7_refers_reg_14_1 : Link := ⟨n_law_9_7, .refers, n_reg_14_1, ⟨48, 5, 6⟩⟩
+
+/-- law-9.7 · refers → reg-16.1 · «ونظام عملها والإجراءات التي تُتبع أمامها،» -/
+def e_law_9_7_refers_reg_16_1 : Link := ⟨n_law_9_7, .refers, n_reg_16_1, ⟨48, 5, 6⟩⟩
+
+/-- law-9.7 · refers → reg-17.1 · «وآلية اعتماد توصياتها،» -/
+def e_law_9_7_refers_reg_17_1 : Link := ⟨n_law_9_7, .refers, n_reg_17_1, ⟨48, 11, 3⟩⟩
+
+/-- law-9.7 · refers → reg-12.1 · «وضوابط العضوية فيها.» -/
+def e_law_9_7_refers_reg_12_1 : Link := ⟨n_law_9_7, .refers, n_reg_12_1, ⟨48, 14, 3⟩⟩
+
+/-- law-9.7 · refers → reg-15.1 · «وضوابط العضوية فيها.» -/
+def e_law_9_7_refers_reg_15_1 : Link := ⟨n_law_9_7, .refers, n_reg_15_1, ⟨48, 14, 3⟩⟩
+
+/-- law-9.7 · refers → reg-15.5 · «وضوابط العضوية فيها.» -/
+def e_law_9_7_refers_reg_15_5 : Link := ⟨n_law_9_7, .refers, n_reg_15_5, ⟨48, 14, 3⟩⟩
+
+/-- law-9.10 · exception → law-9.1 · «لأكثر من جهة حكومية،» -/
+def e_law_9_10_exception_law_9_1 : Link := ⟨n_law_9_10, .exception, n_law_9_1, ⟨50, 37, 4⟩⟩
+
+/-- law-9.11 · refers → law-9.10 · «في هذه الحالة» -/
+def e_law_9_11_refers_law_9_10 : Link := ⟨n_law_9_11, .refers, n_law_9_10, ⟨50, 43, 3⟩⟩
+
+/-- law-9.11 · refers → law-9.3 · «بذات الضوابط المنصوص عليها في هذه المادة.» -/
+def e_law_9_11_refers_law_9_3 : Link := ⟨n_law_9_11, .refers, n_law_9_3, ⟨50, 54, 7⟩⟩
+
+/-- law-9.11 · refers → law-9.4 · «بذات الضوابط المنصوص عليها في هذه المادة.» -/
+def e_law_9_11_refers_law_9_4 : Link := ⟨n_law_9_11, .refers, n_law_9_4, ⟨50, 54, 7⟩⟩
+
+/-- law-10.3 · refers → lawiss-3.1 · «وتُحدد اللائحة» -/
+def e_law_10_3_refers_lawiss_3_1 : Link := ⟨n_law_10_3, .refers, n_lawiss_3_1, ⟨53, 0, 2⟩⟩
+
+/-- law-10.3 · refers → reg-24.1 · «بطرح المناقصة» -/
+def e_law_10_3_refers_reg_24_1 : Link := ⟨n_law_10_3, .refers, n_reg_24_1, ⟨53, 5, 2⟩⟩
+
+/-- law-10.3 · refers → reg-25.1 · «بطرح المناقصة» -/
+def e_law_10_3_refers_reg_25_1 : Link := ⟨n_law_10_3, .refers, n_reg_25_1, ⟨53, 5, 2⟩⟩
+
+/-- law-10.3 · refers → reg-4.1 · «وإعداد وثائقها» -/
+def e_law_10_3_refers_reg_4_1 : Link := ⟨n_law_10_3, .refers, n_reg_4_1, ⟨53, 7, 2⟩⟩
+
+/-- law-10.3 · refers → reg-5.1 · «وإعداد وثائقها» -/
+def e_law_10_3_refers_reg_5_1 : Link := ⟨n_law_10_3, .refers, n_reg_5_1, ⟨53, 7, 2⟩⟩
+
+/-- law-10.3 · refers → reg-7.1 · «وإعداد وثائقها» -/
+def e_law_10_3_refers_reg_7_1 : Link := ⟨n_law_10_3, .refers, n_reg_7_1, ⟨53, 7, 2⟩⟩
+
+/-- law-10.3 · refers → reg-8.2 · «وإعداد وثائقها» -/
+def e_law_10_3_refers_reg_8_2 : Link := ⟨n_law_10_3, .refers, n_reg_8_2, ⟨53, 7, 2⟩⟩
+
+/-- law-10.3 · refers → reg-8.5 · «وإعداد وثائقها» -/
+def e_law_10_3_refers_reg_8_5 : Link := ⟨n_law_10_3, .refers, n_reg_8_5, ⟨53, 7, 2⟩⟩
+
+/-- law-10.3 · refers → reg-9.1 · «وإعداد وثائقها» -/
+def e_law_10_3_refers_reg_9_1 : Link := ⟨n_law_10_3, .refers, n_reg_9_1, ⟨53, 7, 2⟩⟩
+
+/-- law-10.3 · refers → reg-27.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_27_1 : Link := ⟨n_law_10_3, .refers, n_reg_27_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-28.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_28_1 : Link := ⟨n_law_10_3, .refers, n_reg_28_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-29.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_29_1 : Link := ⟨n_law_10_3, .refers, n_reg_29_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-30.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_30_1 : Link := ⟨n_law_10_3, .refers, n_reg_30_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-32.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_32_1 : Link := ⟨n_law_10_3, .refers, n_reg_32_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-37.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_37_1 : Link := ⟨n_law_10_3, .refers, n_reg_37_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-38.1 · «وتقديم العطاءات،» -/
+def e_law_10_3_refers_reg_38_1 : Link := ⟨n_law_10_3, .refers, n_reg_38_1, ⟨53, 9, 2⟩⟩
+
+/-- law-10.3 · refers → reg-38.3 · «سواء كان ذلك بالطرق العادية أو الإلكترونية،» -/
+def e_law_10_3_refers_reg_38_3 : Link := ⟨n_law_10_3, .refers, n_reg_38_3, ⟨53, 11, 7⟩⟩
+
+/-- law-10.3 · refers → reg-10.1 · «بتحديد القيمة التقديرية للمناقصة.» -/
+def e_law_10_3_refers_reg_10_1 : Link := ⟨n_law_10_3, .refers, n_reg_10_1, ⟨53, 20, 4⟩⟩
+
+/-- law-11.2 · refers → law-11.1 · «خلال مدة سريانه،» -/
+def e_law_11_2_refers_law_11_1 : Link := ⟨n_law_11_2, .refers, n_law_11_1, ⟨54, 16, 3⟩⟩
+
+/-- law-11.3 · refers → law-11.2 · «وإلا» -/
+def e_law_11_3_refers_law_11_2 : Link := ⟨n_law_11_3, .refers, n_law_11_2, ⟨54, 19, 1⟩⟩
+
+/-- law-11.4 · refers → law-13.2 · «تقديم التأمين النهائي» -/
+def e_law_11_4_refers_law_13_2 : Link := ⟨n_law_11_4, .refers, n_law_13_2, ⟨55, 11, 3⟩⟩
+
+/-- law-12.1 · refers → law-11.3 · «صاحب العطاء المنسحب،» -/
+def e_law_12_1_refers_law_11_3 : Link := ⟨n_law_12_1, .refers, n_law_11_3, ⟨56, 16, 3⟩⟩
+
+/-- law-12.1 · refers → law-11.4 · «صاحب العطاء المنسحب،» -/
+def e_law_12_1_refers_law_11_4 : Link := ⟨n_law_12_1, .refers, n_law_11_4, ⟨56, 16, 3⟩⟩
+
+/-- law-12.2 · refers → law-12.1 · «الجزاءات التالية،» -/
+def e_law_12_2_refers_law_12_1 : Link := ⟨n_law_12_2, .refers, n_law_12_1, ⟨56, 13, 2⟩⟩
+
+/-- law-12.2 · refers → law-13.1 · «التأمين المؤقت.» -/
+def e_law_12_2_refers_law_13_1 : Link := ⟨n_law_12_2, .refers, n_law_13_1, ⟨57, 1, 2⟩⟩
+
+/-- law-12.3 · refers → law-12.1 · «الجزاءات التالية،» -/
+def e_law_12_3_refers_law_12_1 : Link := ⟨n_law_12_3, .refers, n_law_12_1, ⟨56, 13, 2⟩⟩
+
+/-- law-12.3 · refers → law-13.2 · «التأمين النهائي.» -/
+def e_law_12_3_refers_law_13_2 : Link := ⟨n_law_12_3, .refers, n_law_13_2, ⟨58, 1, 2⟩⟩
+
+/-- law-12.4 · refers → law-12.1 · «الجزاءات التالية،» -/
+def e_law_12_4_refers_law_12_1 : Link := ⟨n_law_12_4, .refers, n_law_12_1, ⟨56, 13, 2⟩⟩
+
+/-- law-12.5 · refers → law-11.3 · «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/
+def e_law_12_5_refers_law_11_3 : Link := ⟨n_law_12_5, .refers, n_law_11_3, ⟨60, 10, 7⟩⟩
+
+/-- law-12.5 · refers → law-11.4 · «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/
+def e_law_12_5_refers_law_11_4 : Link := ⟨n_law_12_5, .refers, n_law_11_4, ⟨60, 10, 7⟩⟩
+
+/-- law-12.6 · refers → law-11.3 · «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/
+def e_law_12_6_refers_law_11_3 : Link := ⟨n_law_12_6, .refers, n_law_11_3, ⟨60, 10, 7⟩⟩
+
+/-- law-12.6 · refers → law-11.4 · «انسحاب صاحب العطاء الذي تمت الترسية عليه،» -/
+def e_law_12_6_refers_law_11_4 : Link := ⟨n_law_12_6, .refers, n_law_11_4, ⟨60, 10, 7⟩⟩
+
+/-- law-12.7 · refers → law-12.1 · «القرارات المشار إليها» -/
+def e_law_12_7_refers_law_12_1 : Link := ⟨n_law_12_7, .refers, n_law_12_1, ⟨61, 4, 3⟩⟩
+
+/-- law-12.7 · refers → law-12.5 · «القرارات المشار إليها» -/
+def e_law_12_7_refers_law_12_5 : Link := ⟨n_law_12_7, .refers, n_law_12_5, ⟨61, 4, 3⟩⟩
+
+/-- law-12.7 · refers → law-12.6 · «القرارات المشار إليها» -/
+def e_law_12_7_refers_law_12_6 : Link := ⟨n_law_12_7, .refers, n_law_12_6, ⟨61, 4, 3⟩⟩
+
+/-- law-12.7 · refers → reg-52.1 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_12_7_refers_reg_52_1 : Link := ⟨n_law_12_7, .refers, n_reg_52_1, ⟨61, 9, 6⟩⟩
+
+/-- law-12.8 · refers → law-12.1 · «أي من الإجراءات السابقة» -/
+def e_law_12_8_refers_law_12_1 : Link := ⟨n_law_12_8, .refers, n_law_12_1, ⟨62, 6, 4⟩⟩
+
+/-- law-12.8 · refers → law-12.5 · «أي من الإجراءات السابقة» -/
+def e_law_12_8_refers_law_12_5 : Link := ⟨n_law_12_8, .refers, n_law_12_5, ⟨62, 6, 4⟩⟩
+
+/-- law-12.8 · refers → law-12.6 · «أي من الإجراءات السابقة» -/
+def e_law_12_8_refers_law_12_6 : Link := ⟨n_law_12_8, .refers, n_law_12_6, ⟨62, 6, 4⟩⟩
+
+/-- law-13.3 · refers → lawiss-3.1 · «وتحدد اللائحة» -/
+def e_law_13_3_refers_lawiss_3_1 : Link := ⟨n_law_13_3, .refers, n_lawiss_3_1, ⟨63, 21, 2⟩⟩
+
+/-- law-13.3 · refers → reg-19.2 · «والمواعيد» -/
+def e_law_13_3_refers_reg_19_2 : Link := ⟨n_law_13_3, .refers, n_reg_19_2, ⟨63, 25, 1⟩⟩
+
+/-- law-13.3 · refers → reg-22.1 · «والمواعيد» -/
+def e_law_13_3_refers_reg_22_1 : Link := ⟨n_law_13_3, .refers, n_reg_22_1, ⟨63, 25, 1⟩⟩
+
+/-- law-13.3 · refers → reg-18.2 · «وقيمة» -/
+def e_law_13_3_refers_reg_18_2 : Link := ⟨n_law_13_3, .refers, n_reg_18_2, ⟨63, 31, 1⟩⟩
+
+/-- law-13.3 · refers → reg-21.1 · «وقيمة» -/
+def e_law_13_3_refers_reg_21_1 : Link := ⟨n_law_13_3, .refers, n_reg_21_1, ⟨63, 31, 1⟩⟩
+
+/-- law-13.3 · refers → reg-19.1 · «وكيفية أداء كل منهما» -/
+def e_law_13_3_refers_reg_19_1 : Link := ⟨n_law_13_3, .refers, n_reg_19_1, ⟨63, 32, 4⟩⟩
+
+/-- law-13.3 · refers → reg-21.2 · «وكيفية أداء كل منهما» -/
+def e_law_13_3_refers_reg_21_2 : Link := ⟨n_law_13_3, .refers, n_reg_21_2, ⟨63, 32, 4⟩⟩
+
+/-- law-13.3 · refers → reg-20.1 · «وردهما» -/
+def e_law_13_3_refers_reg_20_1 : Link := ⟨n_law_13_3, .refers, n_reg_20_1, ⟨63, 36, 1⟩⟩
+
+/-- law-13.3 · refers → reg-23.1 · «وردهما» -/
+def e_law_13_3_refers_reg_23_1 : Link := ⟨n_law_13_3, .refers, n_reg_23_1, ⟨63, 36, 1⟩⟩
+
+/-- law-13.3 · refers → reg-18.4 · «وحالات الإعفاء منهما.» -/
+def e_law_13_3_refers_reg_18_4 : Link := ⟨n_law_13_3, .refers, n_reg_18_4, ⟨63, 37, 3⟩⟩
+
+/-- law-13.3 · refers → reg-21.6 · «وحالات الإعفاء منهما.» -/
+def e_law_13_3_refers_reg_21_6 : Link := ⟨n_law_13_3, .refers, n_reg_21_6, ⟨63, 37, 3⟩⟩
+
+/-- law-13.3 · refers → reg-108bis.1 · «وحالات الإعفاء منهما.» -/
+def e_law_13_3_refers_reg_108bis_1 : Link := ⟨n_law_13_3, .refers, n_reg_108bis_1, ⟨63, 37, 3⟩⟩
+
+/-- law-13.4 · refers → reg-85.1 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_13_4_refers_reg_85_1 : Link := ⟨n_law_13_4, .refers, n_reg_85_1, ⟨64, 12, 6⟩⟩
+
+/-- law-14.1 · exception → law-13.1 · «من تقديم التأمين المؤقت والنهائي» -/
+def e_law_14_1_exception_law_13_1 : Link := ⟨n_law_14_1, .exception, n_law_13_1, ⟨65, 17, 5⟩⟩
+
+/-- law-14.1 · exception → law-13.2 · «من تقديم التأمين المؤقت والنهائي» -/
+def e_law_14_1_exception_law_13_2 : Link := ⟨n_law_14_1, .exception, n_law_13_2, ⟨65, 17, 5⟩⟩
+
+/-- law-14.1 · exception → reg-83.1 · «وضمان الدفعة المقدمة.» -/
+def e_law_14_1_exception_reg_83_1 : Link := ⟨n_law_14_1, .exception, n_reg_83_1, ⟨65, 22, 3⟩⟩
+
+/-- law-15.1 · refers → reg-39.1 · «فض المظاريف،» -/
+def e_law_15_1_refers_reg_39_1 : Link := ⟨n_law_15_1, .refers, n_reg_39_1, ⟨66, 1, 2⟩⟩
+
+/-- law-15.1 · refers → reg-42.1 · «وتقييم العطاءات المقدمة من الناحيتين الفنية والمالية،» -/
+def e_law_15_1_refers_reg_42_1 : Link := ⟨n_law_15_1, .refers, n_reg_42_1, ⟨66, 3, 7⟩⟩
+
+/-- law-15.1 · refers → reg-29.3 · «والبت فيها،» -/
+def e_law_15_1_refers_reg_29_3 : Link := ⟨n_law_15_1, .refers, n_reg_29_3, ⟨66, 10, 2⟩⟩
+
+/-- law-15.1 · refers → reg-47.2 · «والبت فيها،» -/
+def e_law_15_1_refers_reg_47_2 : Link := ⟨n_law_15_1, .refers, n_reg_47_2, ⟨66, 10, 2⟩⟩
+
+/-- law-15.1 · refers → lawiss-3.1 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_15_1_refers_lawiss_3_1 : Link := ⟨n_law_15_1, .refers, n_lawiss_3_1, ⟨66, 12, 6⟩⟩
+
+/-- law-16.2 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_2_exception_law_16_1 : Link := ⟨n_law_16_2, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.2 · refers → law-11.1 · «مدة سريان العطاءات» -/
+def e_law_16_2_refers_law_11_1 : Link := ⟨n_law_16_2, .refers, n_law_11_1, ⟨68, 2, 3⟩⟩
+
+/-- law-16.3 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_3_exception_law_16_1 : Link := ⟨n_law_16_3, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.4 · refers → law-16.3 · «فإذا رفض» -/
+def e_law_16_4_refers_law_16_3 : Link := ⟨n_law_16_4, .refers, n_law_16_3, ⟨69, 11, 2⟩⟩
+
+/-- law-16.4 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_4_exception_law_16_1 : Link := ⟨n_law_16_4, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.5 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_5_exception_law_16_1 : Link := ⟨n_law_16_5, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.6 · refers → law-16.5 · «فإذا رفض» -/
+def e_law_16_6_refers_law_16_5 : Link := ⟨n_law_16_6, .refers, n_law_16_5, ⟨70, 23, 2⟩⟩
+
+/-- law-16.6 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_6_exception_law_16_1 : Link := ⟨n_law_16_6, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.7 · refers → law-16.5 · «لذلك» -/
+def e_law_16_7_refers_law_16_5 : Link := ⟨n_law_16_7, .refers, n_law_16_5, ⟨70, 47, 1⟩⟩
+
+/-- law-16.7 · refers → law-16.6 · «لذلك» -/
+def e_law_16_7_refers_law_16_6 : Link := ⟨n_law_16_7, .refers, n_law_16_6, ⟨70, 47, 1⟩⟩
+
+/-- law-16.8 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_8_exception_law_16_1 : Link := ⟨n_law_16_8, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.9 · refers → law-16.8 · «فإذا رفض» -/
+def e_law_16_9_refers_law_16_8 : Link := ⟨n_law_16_9, .refers, n_law_16_8, ⟨71, 24, 2⟩⟩
+
+/-- law-16.9 · exception → law-16.1 · «إلا في الحالات الآتية:» -/
+def e_law_16_9_exception_law_16_1 : Link := ⟨n_law_16_9, .exception, n_law_16_1, ⟨67, 13, 4⟩⟩
+
+/-- law-16.10 · refers → law-16.8 · «فإذا رفض» -/
+def e_law_16_10_refers_law_16_8 : Link := ⟨n_law_16_10, .refers, n_law_16_8, ⟨71, 24, 2⟩⟩
+
+/-- law-17bis.1 · refers → law-37.1 · «لجنة فض المنازعات،» -/
+def e_law_17bis_1_refers_law_37_1 : Link := ⟨n_law_17bis_1, .refers, n_law_37_1, ⟨77, 10, 3⟩⟩
+
+/-- law-17bis.2 · refers → law-17bis.1 · «التظلم» -/
+def e_law_17bis_2_refers_law_17bis_1 : Link := ⟨n_law_17bis_2, .refers, n_law_17bis_1, ⟨78, 4, 1⟩⟩
+
+/-- law-17bis.5 · refers → law-17bis.4 · «على خلاف ذلك،» -/
+def e_law_17bis_5_refers_law_17bis_4 : Link := ⟨n_law_17bis_5, .refers, n_law_17bis_4, ⟨80, 28, 3⟩⟩
+
+/-- law-17bis.6 · exception → law-17bis.3 · «إلا بعد» -/
+def e_law_17bis_6_exception_law_17bis_3 : Link := ⟨n_law_17bis_6, .exception, n_law_17bis_3, ⟨79, 7, 2⟩⟩
+
+/-- law-17bis.6 · refers → law-17bis.1 · «هذه المدة» -/
+def e_law_17bis_6_refers_law_17bis_1 : Link := ⟨n_law_17bis_6, .refers, n_law_17bis_1, ⟨79, 10, 2⟩⟩
+
+/-- law-17bis.6 · refers → law-17bis.2 · «صدور قرار من لجنة فض المنازعات» -/
+def e_law_17bis_6_refers_law_17bis_2 : Link := ⟨n_law_17bis_6, .refers, n_law_17bis_2, ⟨79, 15, 6⟩⟩
+
+/-- law-18.1 · refers → reg-81.1 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_81_1 : Link := ⟨n_law_18_1, .refers, n_reg_81_1, ⟨81, 40, 7⟩⟩
+
+/-- law-18.1 · refers → reg-81.2 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_81_2 : Link := ⟨n_law_18_1, .refers, n_reg_81_2, ⟨81, 40, 7⟩⟩
+
+/-- law-18.1 · refers → reg-81.3 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_81_3 : Link := ⟨n_law_18_1, .refers, n_reg_81_3, ⟨81, 40, 7⟩⟩
+
+/-- law-18.1 · refers → reg-81.4 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_81_4 : Link := ⟨n_law_18_1, .refers, n_reg_81_4, ⟨81, 40, 7⟩⟩
+
+/-- law-18.1 · refers → reg-81.5 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_81_5 : Link := ⟨n_law_18_1, .refers, n_reg_81_5, ⟨81, 40, 7⟩⟩
+
+/-- law-18.1 · refers → reg-82.1 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_82_1 : Link := ⟨n_law_18_1, .refers, n_reg_82_1, ⟨81, 40, 7⟩⟩
+
+/-- law-18.1 · refers → reg-82.2 · «وفقًا للضوابط وفي الحدود التي تبينها اللائحة.» -/
+def e_law_18_1_refers_reg_82_2 : Link := ⟨n_law_18_1, .refers, n_reg_82_2, ⟨81, 40, 7⟩⟩
+
+/-- law-18.2 · refers → law-18.1 · «عن ذلك،» -/
+def e_law_18_2_refers_law_18_1 : Link := ⟨n_law_18_2, .refers, n_law_18_1, ⟨81, 38, 2⟩⟩
+
+/-- law-19.1 · refers → reg-83.1 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_19_1_refers_reg_83_1 : Link := ⟨n_law_19_1, .refers, n_reg_83_1, ⟨83, 41, 6⟩⟩
+
+/-- law-19.1 · refers → reg-83.2 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_19_1_refers_reg_83_2 : Link := ⟨n_law_19_1, .refers, n_reg_83_2, ⟨83, 41, 6⟩⟩
+
+/-- law-19.1 · refers → reg-83.4 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_19_1_refers_reg_83_4 : Link := ⟨n_law_19_1, .refers, n_reg_83_4, ⟨83, 41, 6⟩⟩
+
+/-- law-19.1 · refers → reg-83.5 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_19_1_refers_reg_83_5 : Link := ⟨n_law_19_1, .refers, n_reg_83_5, ⟨83, 41, 6⟩⟩
+
+/-- law-19.1 · refers → reg-83.6 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_19_1_refers_reg_83_6 : Link := ⟨n_law_19_1, .refers, n_reg_83_6, ⟨83, 41, 6⟩⟩
+
+/-- law-20.2 · refers → law-20.1 · «التنازل عن العقد،» -/
+def e_law_20_2_refers_law_20_1 : Link := ⟨n_law_20_2, .refers, n_law_20_1, ⟨85, 2, 3⟩⟩
+
+/-- law-20.3 · refers → law-20.1 · «قبول تنازله عن المبالغ المستحقة له» -/
+def e_law_20_3_refers_law_20_1 : Link := ⟨n_law_20_3, .refers, n_law_20_1, ⟨85, 19, 6⟩⟩
+
+/-- law-20.4 · unless → law-25.1 · «ما لم تكن شخصية المورث محل اعتبار في إبرام العقد.» -/
+def e_law_20_4_unless_law_25_1 : Link := ⟨n_law_20_4, .unless, n_law_25_1, ⟨86, 20, 10⟩⟩
+
+/-- law-21.2 · refers → law-21.1 · «تأخر عن ذلك» -/
+def e_law_21_2_refers_law_21_1 : Link := ⟨n_law_21_2, .refers, n_law_21_1, ⟨87, 10, 3⟩⟩
+
+/-- law-21.3 · refers → law-21.2 · «إعطاؤه مهلة إضافية» -/
+def e_law_21_3_refers_law_21_2 : Link := ⟨n_law_21_3, .refers, n_law_21_2, ⟨87, 19, 3⟩⟩
+
+/-- law-21.3 · refers → reg-80.3 · «وفقاً للضوابط والأسس والنسب التي تحددها اللائحة.» -/
+def e_law_21_3_refers_reg_80_3 : Link := ⟨n_law_21_3, .refers, n_reg_80_3, ⟨87, 32, 7⟩⟩
+
+/-- law-21.3 · refers → reg-80.4 · «وفقاً للضوابط والأسس والنسب التي تحددها اللائحة.» -/
+def e_law_21_3_refers_reg_80_4 : Link := ⟨n_law_21_3, .refers, n_reg_80_4, ⟨87, 32, 7⟩⟩
+
+/-- law-21.3 · refers → reg-80.5 · «وفقاً للضوابط والأسس والنسب التي تحددها اللائحة.» -/
+def e_law_21_3_refers_reg_80_5 : Link := ⟨n_law_21_3, .refers, n_reg_80_5, ⟨87, 32, 7⟩⟩
+
+/-- law-21.4 · exception → law-21.3 · «ويُعفى المتعاقد من الغرامة أو جزء منها،» -/
+def e_law_21_4_exception_law_21_3 : Link := ⟨n_law_21_4, .exception, n_law_21_3, ⟨88, 0, 7⟩⟩
+
+/-- law-21.5 · exception → law-21.3 · «إعفاء المتعاقد من الغرامة» -/
+def e_law_21_5_exception_law_21_3 : Link := ⟨n_law_21_5, .exception, n_law_21_3, ⟨89, 12, 4⟩⟩
+
+/-- law-21.6 · refers → law-21.3 · «توقيع الغرامة» -/
+def e_law_21_6_refers_law_21_3 : Link := ⟨n_law_21_6, .refers, n_law_21_3, ⟨90, 2, 2⟩⟩
+
+/-- law-21.6 · withoutPrejudice → law-21.7 · «بحق الجهة الحكومية في الرجوع على المتعاقد» -/
+def e_law_21_6_withoutPrejudice_law_21_7 : Link := ⟨n_law_21_6, .withoutPrejudice, n_law_21_7, ⟨90, 4, 7⟩⟩
+
+/-- law-24.1 · refers → law-22.1 · «فسخ العقد» -/
+def e_law_24_1_refers_law_22_1 : Link := ⟨n_law_24_1, .refers, n_law_22_1, ⟨98, 3, 2⟩⟩
+
+/-- law-24.1 · refers → law-23.1 · «فسخ العقد» -/
+def e_law_24_1_refers_law_23_1 : Link := ⟨n_law_24_1, .refers, n_law_23_1, ⟨98, 3, 2⟩⟩
+
+/-- law-24.1 · refers → law-22.2 · «تنفيذه على حساب المتعاقد،» -/
+def e_law_24_1_refers_law_22_2 : Link := ⟨n_law_24_1, .refers, n_law_22_2, ⟨98, 6, 4⟩⟩
+
+/-- law-24.2 · refers → law-21.3 · «ما تستحقه من غرامات» -/
+def e_law_24_2_refers_law_21_3 : Link := ⟨n_law_24_2, .refers, n_law_21_3, ⟨98, 22, 4⟩⟩
+
+/-- law-24.2 · refers → law-21.7 · «أي خسارة لحقت بها،» -/
+def e_law_24_2_refers_law_21_7 : Link := ⟨n_law_24_2, .refers, n_law_21_7, ⟨98, 27, 4⟩⟩
+
+/-- law-24.3 · exception → law-24.1 · «استثناء المتعاقد من كل أو بعض الجزاءات» -/
+def e_law_24_3_exception_law_24_1 : Link := ⟨n_law_24_3, .exception, n_law_24_1, ⟨99, 30, 7⟩⟩
+
+/-- law-24.3 · exception → law-24.2 · «استثناء المتعاقد من كل أو بعض الجزاءات» -/
+def e_law_24_3_exception_law_24_2 : Link := ⟨n_law_24_3, .exception, n_law_24_2, ⟨99, 30, 7⟩⟩
+
+/-- law-24.3 · refers → law-23.1 · «وفقاً لحكم المادة (23) من هذا القانون،» -/
+def e_law_24_3_refers_law_23_1 : Link := ⟨n_law_24_3, .refers, n_law_23_1, ⟨99, 23, 7⟩⟩
+
+/-- law-24.5 · refers → law-24.4 · «بالقرار الصادر في هذا الشأن.» -/
+def e_law_24_5_refers_law_24_4 : Link := ⟨n_law_24_5, .refers, n_law_24_4, ⟨100, 24, 5⟩⟩
+
+/-- law-24.6 · refers → law-12.4 · «إذا أوقف التعامل معه في أكثر من جهة حكومية» -/
+def e_law_24_6_refers_law_12_4 : Link := ⟨n_law_24_6, .refers, n_law_12_4, ⟨102, 0, 9⟩⟩
+
+/-- law-24.6 · refers → law-11.3 · «وفقاً لأحكام المادة (11) من هذا القانون.» -/
+def e_law_24_6_refers_law_11_3 : Link := ⟨n_law_24_6, .refers, n_law_11_3, ⟨102, 11, 7⟩⟩
+
+/-- law-24.6 · refers → law-11.4 · «وفقاً لأحكام المادة (11) من هذا القانون.» -/
+def e_law_24_6_refers_law_11_4 : Link := ⟨n_law_24_6, .refers, n_law_11_4, ⟨102, 11, 7⟩⟩
+
+/-- law-24.6 · refers → law-24.4 · «إذا أوقف التعامل معه في أي جهة حكومية،» -/
+def e_law_24_6_refers_law_24_4 : Link := ⟨n_law_24_6, .refers, n_law_24_4, ⟨103, 0, 8⟩⟩
+
+/-- law-24.6 · refers → law-22.1 · «المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/
+def e_law_24_6_refers_law_22_1 : Link := ⟨n_law_24_6, .refers, n_law_22_1, ⟨103, 12, 9⟩⟩
+
+/-- law-24.6 · refers → law-22.2 · «المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/
+def e_law_24_6_refers_law_22_2 : Link := ⟨n_law_24_6, .refers, n_law_22_2, ⟨103, 12, 9⟩⟩
+
+/-- law-24.6 · refers → law-23.1 · «المنصوص عليها في المادتين (22)، (23) من هذا القانون.» -/
+def e_law_24_6_refers_law_23_1 : Link := ⟨n_law_24_6, .refers, n_law_23_1, ⟨103, 12, 9⟩⟩
+
+/-- law-26.1 · refers → reg-86.2 · «وفقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_26_1_refers_reg_86_2 : Link := ⟨n_law_26_1, .refers, n_reg_86_2, ⟨109, 17, 6⟩⟩
+
+/-- law-26.2 · exception → law-26.1 · «التعاقد بطريق الممارسة أو الاتفاق المباشر،» -/
+def e_law_26_2_exception_law_26_1 : Link := ⟨n_law_26_2, .exception, n_law_26_1, ⟨110, 9, 6⟩⟩
+
+/-- law-26.2 · refers → reg-91.1 · «وفقاً للضوابط التي تحددها اللائحة.» -/
+def e_law_26_2_refers_reg_91_1 : Link := ⟨n_law_26_2, .refers, n_reg_91_1, ⟨110, 15, 5⟩⟩
+
+/-- law-26.3 · refers → law-26.1 · «بيع الأصناف» -/
+def e_law_26_3_refers_law_26_1 : Link := ⟨n_law_26_3, .refers, n_law_26_1, ⟨111, 1, 2⟩⟩
+
+/-- law-26.4 · subjectTo → law-29.2 · «ومع مراعاة حكم المادة(29 / فقرة ثانية) من هذا القانون،» -/
+def e_law_26_4_subjectTo_law_29_2 : Link := ⟨n_law_26_4, .subjectTo, n_law_29_2, ⟨118, 0, 9⟩⟩
+
+/-- law-26.4 · refers → law-26.5 · «للقيمة الأساسية التي تحددها لجنة المعاينة والتثمين» -/
+def e_law_26_4_refers_law_26_5 : Link := ⟨n_law_26_4, .refers, n_law_26_5, ⟨118, 14, 7⟩⟩
+
+/-- law-26.4 · refers → reg-87.1 · «وطبقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_26_4_refers_reg_87_1 : Link := ⟨n_law_26_4, .refers, n_reg_87_1, ⟨118, 25, 6⟩⟩
+
+/-- law-26.4 · refers → reg-87.5 · «وطبقاً للضوابط والإجراءات التي تحددها اللائحة.» -/
+def e_law_26_4_refers_reg_87_5 : Link := ⟨n_law_26_4, .refers, n_reg_87_5, ⟨118, 25, 6⟩⟩
+
+/-- law-26.6 · refers → law-26.5 · «اللجنة المشار إليها» -/
+def e_law_26_6_refers_law_26_5 : Link := ⟨n_law_26_6, .refers, n_law_26_5, ⟨119, 2, 3⟩⟩
+
+/-- law-27.1 · refers → reg-88.2 · «وفقاً للإجراءات التي تحددها اللائحة.» -/
+def e_law_27_1_refers_reg_88_2 : Link := ⟨n_law_27_1, .refers, n_reg_88_2, ⟨121, 21, 5⟩⟩
+
+/-- law-27.1 · refers → reg-88.3 · «وفقاً للإجراءات التي تحددها اللائحة.» -/
+def e_law_27_1_refers_reg_88_3 : Link := ⟨n_law_27_1, .refers, n_reg_88_3, ⟨121, 21, 5⟩⟩
+
+/-- law-27.1 · refers → reg-92.1 · «وفقاً للإجراءات التي تحددها اللائحة.» -/
+def e_law_27_1_refers_reg_92_1 : Link := ⟨n_law_27_1, .refers, n_reg_92_1, ⟨121, 21, 5⟩⟩
+
+/-- law-27.2 · refers → law-27.1 · «تأخر من رست عليه المزايدة عن الدفع» -/
+def e_law_27_2_refers_law_27_1 : Link := ⟨n_law_27_2, .refers, n_law_27_1, ⟨121, 27, 7⟩⟩
+
+/-- law-27.3 · refers → law-27.1 · «تأخر من رست عليه المزايدة عن الدفع» -/
+def e_law_27_3_refers_law_27_1 : Link := ⟨n_law_27_3, .refers, n_law_27_1, ⟨121, 27, 7⟩⟩
+
+/-- law-28.1 · exception → law-26.4 · «دون التقيد بالقيمة الأساسية،» -/
+def e_law_28_1_exception_law_26_4 : Link := ⟨n_law_28_1, .exception, n_law_26_4, ⟨122, 5, 4⟩⟩
+
+/-- law-28.2 · refers → law-28.1 · «في هذه الحالة،» -/
+def e_law_28_2_refers_law_28_1 : Link := ⟨n_law_28_2, .refers, n_law_28_1, ⟨123, 3, 3⟩⟩
+
+/-- law-29.2 · refers → law-26.4 · «القيمة الأساسية.» -/
+def e_law_29_2_refers_law_26_4 : Link := ⟨n_law_29_2, .refers, n_law_26_4, ⟨127, 6, 2⟩⟩
+
+/-- law-29.3 · refers → law-29.2 · «وفي الحالة الأخيرة» -/
+def e_law_29_3_refers_law_29_2 : Link := ⟨n_law_29_3, .refers, n_law_29_2, ⟨129, 0, 3⟩⟩
+
+/-- law-29.3 · subjectTo → law-26.4 · «مع مراعاة القيمة الأساسية» -/
+def e_law_29_3_subjectTo_law_26_4 : Link := ⟨n_law_29_3, .subjectTo, n_law_26_4, ⟨129, 16, 4⟩⟩
+
+/-- law-29.3 · subjectTo → reg-26.1 · «ومدة صلاحية العطاء.» -/
+def e_law_29_3_subjectTo_reg_26_1 : Link := ⟨n_law_29_3, .subjectTo, n_reg_26_1, ⟨129, 20, 3⟩⟩
+
+/-- law-31.1 · withoutPrejudice → law-1.def11 · «مع عدم الإخلال بمبدأ القيمة مقابل الثمن،» -/
+def e_law_31_1_withoutPrejudice_law_1_def11 : Link := ⟨n_law_31_1, .withoutPrejudice, n_law_1_def11, ⟨131, 0, 7⟩⟩
+
+/-- law-33.2 · refers → law-33.1 · «لأي منهم» -/
+def e_law_33_2_refers_law_33_1 : Link := ⟨n_law_33_2, .refers, n_law_33_1, ⟨134, 18, 2⟩⟩
+
+/-- law-33.3 · refers → law-33.1 · «اختصاصاتهم المشار إليها.» -/
+def e_law_33_3_refers_law_33_1 : Link := ⟨n_law_33_3, .refers, n_law_33_1, ⟨134, 64, 3⟩⟩
+
+/-- law-33.4 · exception → law-33.1 · «ويُستثنى من ذلك،» -/
+def e_law_33_4_exception_law_33_1 : Link := ⟨n_law_33_4, .exception, n_law_33_1, ⟨135, 0, 3⟩⟩
+
+/-- law-34.2 · refers → law-34.1 · «مع التزام كل طرف» -/
+def e_law_34_2_refers_law_34_1 : Link := ⟨n_law_34_2, .refers, n_law_34_1, ⟨136, 23, 4⟩⟩
+
+/-- law-35.1 · refers → reg-107.1 · «ويكون الإعلان على الموقع الإلكتروني الموحد لمشتريات الدولة،» -/
+def e_law_35_1_refers_reg_107_1 : Link := ⟨n_law_35_1, .refers, n_reg_107_1, ⟨137, 27, 8⟩⟩
+
+/-- law-35.1 · refers → reg-45.1 · «وفقاً للضوابط التي تحددها اللائحة.» -/
+def e_law_35_1_refers_reg_45_1 : Link := ⟨n_law_35_1, .refers, n_reg_45_1, ⟨137, 48, 5⟩⟩
+
+/-- law-36.3 · refers → reg-107.1 · «على الموقع الإلكتروني الموحد لمشتريات الدولة.» -/
+def e_law_36_3_refers_reg_107_1 : Link := ⟨n_law_36_3, .refers, n_reg_107_1, ⟨140, 10, 6⟩⟩
+
+/-- law-36bis.2 · refers → law-36bis.1 · «تحديد الأصناف» -/
+def e_law_36bis_2_refers_law_36bis_1 : Link := ⟨n_law_36bis_2, .refers, n_law_36bis_1, ⟨141, 9, 2⟩⟩
+
+/-- law-36bis2.1 · refers → reg-108bis.1 · «وفقاً لما تحدده اللائحة.» -/
+def e_law_36bis2_1_refers_reg_108bis_1 : Link := ⟨n_law_36bis2_1, .refers, n_reg_108bis_1, ⟨143, 13, 4⟩⟩
+
+/-- law-36bis2.1 · refers → reg-108bis.2 · «وفقاً لما تحدده اللائحة.» -/
+def e_law_36bis2_1_refers_reg_108bis_2 : Link := ⟨n_law_36bis2_1, .refers, n_reg_108bis_2, ⟨143, 13, 4⟩⟩
+
+/-- law-36bis2.1 · refers → reg-108bis.3 · «وفقاً لما تحدده اللائحة.» -/
+def e_law_36bis2_1_refers_reg_108bis_3 : Link := ⟨n_law_36bis2_1, .refers, n_reg_108bis_3, ⟨143, 13, 4⟩⟩
+
+/-- law-36bis2.1 · refers → reg-108bis1.1 · «وفقاً لما تحدده اللائحة.» -/
+def e_law_36bis2_1_refers_reg_108bis1_1 : Link := ⟨n_law_36bis2_1, .refers, n_reg_108bis1_1, ⟨143, 13, 4⟩⟩
+
+/-- law-37.3 · refers → law-37.2 · «رئيس وأعضاء اللجنة» -/
+def e_law_37_3_refers_law_37_2 : Link := ⟨n_law_37_3, .refers, n_law_37_2, ⟨145, 2, 3⟩⟩
+
+/-- law-37.4 · refers → law-37.3 · «ويحدد القرار» -/
+def e_law_37_4_refers_law_37_3 : Link := ⟨n_law_37_4, .refers, n_law_37_3, ⟨145, 11, 2⟩⟩
+
+/-- law-37.6 · refers → law-37.5 · «بندبهم» -/
+def e_law_37_6_refers_law_37_5 : Link := ⟨n_law_37_6, .refers, n_law_37_5, ⟨146, 8, 1⟩⟩
+
+/-- law-38.1 · refers → law-37.1 · «لجنة فض المنازعات» -/
+def e_law_38_1_refers_law_37_1 : Link := ⟨n_law_38_1, .refers, n_law_37_1, ⟨147, 1, 3⟩⟩
+
+/-- law-38.2 · refers → law-38.1 · «التظلم.» -/
+def e_law_38_2_refers_law_38_1 : Link := ⟨n_law_38_2, .refers, n_law_38_1, ⟨147, 32, 1⟩⟩
+
+/-- law-38.4 · refers → law-38.1 · «القرار الصادر من اللجنة المشار إليها» -/
+def e_law_38_4_refers_law_38_1 : Link := ⟨n_law_38_4, .refers, n_law_38_1, ⟨149, 4, 6⟩⟩
+
+/-- law-38.5 · refers → law-38.3 · «وقف تنفيذ القرار» -/
+def e_law_38_5_refers_law_38_3 : Link := ⟨n_law_38_5, .refers, n_law_38_3, ⟨149, 20, 3⟩⟩
+
+/-- law-38.5 · unless → law-38.6 · «ما لم تقرر الدائرة المختصة غير ذلك.» -/
+def e_law_38_5_unless_law_38_6 : Link := ⟨n_law_38_5, .unless, n_law_38_6, ⟨149, 23, 7⟩⟩
+
+/-- lawiss-2.2 · exception → lawiss-2.1 · «ويُستثنى من نطاق تطبيق أحكامه،» -/
+def e_lawiss_2_2_exception_lawiss_2_1 : Link := ⟨n_lawiss_2_2, .exception, n_lawiss_2_1, ⟨1, 12, 5⟩⟩
+
+/-- lawiss-2.3 · exception → lawiss-2.1 · «ويُستثنى من نطاق تطبيق أحكامه،» -/
+def e_lawiss_2_3_exception_lawiss_2_1 : Link := ⟨n_lawiss_2_3, .exception, n_lawiss_2_1, ⟨1, 12, 5⟩⟩
+
+/-- lawiss-2.4 · exception → lawiss-2.1 · «ويُستثنى من نطاق تطبيق أحكامه،» -/
+def e_lawiss_2_4_exception_lawiss_2_1 : Link := ⟨n_lawiss_2_4, .exception, n_lawiss_2_1, ⟨1, 12, 5⟩⟩
+
+/-- lawiss-2.5 · exception → lawiss-2.1 · «ويُستثنى من نطاق تطبيق أحكامه،» -/
+def e_lawiss_2_5_exception_lawiss_2_1 : Link := ⟨n_lawiss_2_5, .exception, n_lawiss_2_1, ⟨1, 12, 5⟩⟩
+
+/-- lawiss-3.2 · refers → lawiss-3.1 · «صدور هذه اللائحة» -/
+def e_lawiss_3_2_refers_lawiss_3_1 : Link := ⟨n_lawiss_3_2, .refers, n_lawiss_3_1, ⟨7, 14, 3⟩⟩
+
+/-- reg-2.2 · refers → reg-2.1 · «تلك الاحتياجات» -/
+def e_reg_2_2_refers_reg_2_1 : Link := ⟨n_reg_2_2, .refers, n_reg_2_1, ⟨171, 19, 2⟩⟩
+
+/-- reg-3.6 · refers → reg-3.2 · «لوضع المواصفات المطلوبة،» -/
+def e_reg_3_6_refers_reg_3_2 : Link := ⟨n_reg_3_6, .refers, n_reg_3_2, ⟨177, 13, 3⟩⟩
+
+/-- reg-4.1 · refers → reg-3.2 · «المواصفات التي يتم الطرح على أساسها،» -/
+def e_reg_4_1_refers_reg_3_2 : Link := ⟨n_reg_4_1, .refers, n_reg_3_2, ⟨178, 3, 6⟩⟩
+
+/-- reg-4.2 · exception → reg-4.1 · «ولا يسري حكم الفقرة السابقة» -/
+def e_reg_4_2_exception_reg_4_1 : Link := ⟨n_reg_4_2, .exception, n_reg_4_1, ⟨179, 0, 5⟩⟩
+
+/-- reg-5.4 · refers → reg-5.3 · «بتلك العينات،» -/
+def e_reg_5_4_refers_reg_5_3 : Link := ⟨n_reg_5_4, .refers, n_reg_5_3, ⟨180, 57, 2⟩⟩
+
+/-- reg-6.2 · refers → reg-6.1 · «فإذا لم يتسلموها،» -/
+def e_reg_6_2_refers_reg_6_1 : Link := ⟨n_reg_6_2, .refers, n_reg_6_1, ⟨181, 14, 3⟩⟩
+
+/-- reg-6.4 · refers → reg-6.1 · «الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة.» -/
+def e_reg_6_4_refers_reg_6_1 : Link := ⟨n_reg_6_4, .refers, n_reg_6_1, ⟨182, 22, 7⟩⟩
+
+/-- reg-6.4 · refers → reg-6.2 · «الأحكام الخاصة برد عينات أصحاب العطاءات المرفوضة.» -/
+def e_reg_6_4_refers_reg_6_2 : Link := ⟨n_reg_6_4, .refers, n_reg_6_2, ⟨182, 22, 7⟩⟩
+
+/-- reg-6.5 · refers → reg-6.3 · «العينات المقدمة من المتعاقد» -/
+def e_reg_6_5_refers_reg_6_3 : Link := ⟨n_reg_6_5, .refers, n_reg_6_3, ⟨183, 3, 4⟩⟩
+
+/-- reg-7.2 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_2_refers_reg_7_1 : Link := ⟨n_reg_7_2, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.3 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_3_refers_reg_7_1 : Link := ⟨n_reg_7_3, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.4 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_4_refers_reg_7_1 : Link := ⟨n_reg_7_4, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.5 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_5_refers_reg_7_1 : Link := ⟨n_reg_7_5, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.6 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_6_refers_reg_7_1 : Link := ⟨n_reg_7_6, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.7 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_7_refers_reg_7_1 : Link := ⟨n_reg_7_7, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.8 · refers → reg-7.1 · «وأهم هذه العناصر ما يلي:» -/
+def e_reg_7_8_refers_reg_7_1 : Link := ⟨n_reg_7_8, .refers, n_reg_7_1, ⟨184, 37, 5⟩⟩
+
+/-- reg-7.9 · refers → reg-7.1 · «لكل عنصر» -/
+def e_reg_7_9_refers_reg_7_1 : Link := ⟨n_reg_7_9, .refers, n_reg_7_1, ⟨192, 9, 2⟩⟩
+
+/-- reg-7.10 · refers → reg-7.1 · «الحد الأدنى للقبول الفني.» -/
+def e_reg_7_10_refers_reg_7_1 : Link := ⟨n_reg_7_10, .refers, n_reg_7_1, ⟨193, 9, 4⟩⟩
+
+/-- reg-7.12 · refers → reg-7.11 · «وفي هذه الحالة» -/
+def e_reg_7_12_refers_reg_7_11 : Link := ⟨n_reg_7_12, .refers, n_reg_7_11, ⟨194, 14, 3⟩⟩
+
+/-- reg-7.12 · exception → reg-7.10 · «تتم الترسية على العطاء الحاصل على أعلى النقاط في التقييم المشترك» -/
+def e_reg_7_12_exception_reg_7_10 : Link := ⟨n_reg_7_12, .exception, n_reg_7_10, ⟨194, 17, 11⟩⟩
+
+/-- reg-7.12 · refers → reg-10.1 · «القيمة التقديرية» -/
+def e_reg_7_12_refers_reg_10_1 : Link := ⟨n_reg_7_12, .refers, n_reg_10_1, ⟨194, 36, 2⟩⟩
+
+/-- reg-8.3 · refers → reg-8.2 · «ليتم تسليمها» -/
+def e_reg_8_3_refers_reg_8_2 : Link := ⟨n_reg_8_3, .refers, n_reg_8_2, ⟨196, 9, 2⟩⟩
+
+/-- reg-8.4 · exception → reg-8.3 · «الإعفاء من قيمة الوثائق،» -/
+def e_reg_8_4_exception_reg_8_3 : Link := ⟨n_reg_8_4, .exception, n_reg_8_3, ⟨197, 7, 4⟩⟩
+
+/-- reg-8.6 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_6_refers_reg_8_5 : Link := ⟨n_reg_8_6, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.7 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_7_refers_reg_8_5 : Link := ⟨n_reg_8_7, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.8 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_8_refers_reg_8_5 : Link := ⟨n_reg_8_8, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.9 · refers → reg-8.8 · «التي يجب أن يراعيها المناقص» -/
+def e_reg_8_9_refers_reg_8_8 : Link := ⟨n_reg_8_9, .refers, n_reg_8_8, ⟨200, 7, 5⟩⟩
+
+/-- reg-8.10 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_10_refers_reg_8_5 : Link := ⟨n_reg_8_10, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.11 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_11_refers_reg_8_5 : Link := ⟨n_reg_8_11, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.12 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_12_refers_reg_8_5 : Link := ⟨n_reg_8_12, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.13 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_13_refers_reg_8_5 : Link := ⟨n_reg_8_13, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.14 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_14_refers_reg_8_5 : Link := ⟨n_reg_8_14, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.15 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_15_refers_reg_8_5 : Link := ⟨n_reg_8_15, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.15 · refers → reg-7.1 · «عناصر وأسس التقييم وتفاصيل وأسس الحصول على النقاط.» -/
+def e_reg_8_15_refers_reg_7_1 : Link := ⟨n_reg_8_15, .refers, n_reg_7_1, ⟨206, 0, 8⟩⟩
+
+/-- reg-8.16 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_16_refers_reg_8_5 : Link := ⟨n_reg_8_16, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-8.17 · refers → reg-8.5 · «ويجب أن تشتمل الوثائق على ما يلي:» -/
+def e_reg_8_17_refers_reg_8_5 : Link := ⟨n_reg_8_17, .refers, n_reg_8_5, ⟨197, 11, 7⟩⟩
+
+/-- reg-9.2 · refers → reg-9.1 · «وفي هذه الحالة» -/
+def e_reg_9_2_refers_reg_9_1 : Link := ⟨n_reg_9_2, .refers, n_reg_9_1, ⟨209, 11, 3⟩⟩
+
+/-- reg-9.4 · exception → reg-9.3 · «واستثناءً من ذلك،» -/
+def e_reg_9_4_exception_reg_9_3 : Link := ⟨n_reg_9_4, .exception, n_reg_9_3, ⟨210, 5, 3⟩⟩
+
+/-- reg-10.2 · refers → reg-10.1 · «على أن تكون» -/
+def e_reg_10_2_refers_reg_10_1 : Link := ⟨n_reg_10_2, .refers, n_reg_10_1, ⟨211, 12, 3⟩⟩
+
+/-- reg-11.8 · refers → reg-11.7 · «طلبات تسوية العقود» -/
+def e_reg_11_8_refers_reg_11_7 : Link := ⟨n_reg_11_8, .refers, n_reg_11_7, ⟨219, 1, 3⟩⟩
+
+/-- reg-11.9 · refers → reg-11.8 · «وذلك» -/
+def e_reg_11_9_refers_reg_11_8 : Link := ⟨n_reg_11_9, .refers, n_reg_11_8, ⟨219, 16, 1⟩⟩
+
+/-- reg-12.2 · refers → reg-12.1 · «مماثلة.» -/
+def e_reg_12_2_refers_reg_12_1 : Link := ⟨n_reg_12_2, .refers, n_reg_12_1, ⟨220, 12, 1⟩⟩
+
+/-- reg-13.2 · refers → reg-13.1 · «في الدعوة» -/
+def e_reg_13_2_refers_reg_13_1 : Link := ⟨n_reg_13_2, .refers, n_reg_13_1, ⟨221, 14, 2⟩⟩
+
+/-- reg-13.5 · exception → reg-13.4 · «وفي حالة تساوي الدرجة» -/
+def e_reg_13_5_exception_reg_13_4 : Link := ⟨n_reg_13_5, .exception, n_reg_13_4, ⟨221, 39, 4⟩⟩
+
+/-- reg-13.9 · refers → reg-13.8 · «الإخطار» -/
+def e_reg_13_9_refers_reg_13_8 : Link := ⟨n_reg_13_9, .refers, n_reg_13_8, ⟨222, 21, 1⟩⟩
+
+/-- reg-13.10 · refers → reg-13.8 · «في هذه الحالة» -/
+def e_reg_13_10_refers_reg_13_8 : Link := ⟨n_reg_13_10, .refers, n_reg_13_8, ⟨222, 30, 3⟩⟩
+
+/-- reg-13.11 · refers → reg-13.8 · «لإخطار كل منهما،» -/
+def e_reg_13_11_refers_reg_13_8 : Link := ⟨n_reg_13_11, .refers, n_reg_13_8, ⟨222, 42, 3⟩⟩
+
+/-- reg-13.12 · refers → reg-13.8 · «لإخطار كل منهما،» -/
+def e_reg_13_12_refers_reg_13_8 : Link := ⟨n_reg_13_12, .refers, n_reg_13_8, ⟨222, 42, 3⟩⟩
+
+/-- reg-13.13 · exception → reg-13.8 · «تقصير مدة الإخطار» -/
+def e_reg_13_13_exception_reg_13_8 : Link := ⟨n_reg_13_13, .exception, n_reg_13_8, ⟨222, 49, 3⟩⟩
+
+/-- reg-13.17 · refers → reg-13.16 · «وإثبات ذلك» -/
+def e_reg_13_17_refers_reg_13_16 : Link := ⟨n_reg_13_17, .refers, n_reg_13_16, ⟨223, 31, 2⟩⟩
+
+/-- reg-13.21 · refers → reg-13.20 · «اجتماعاتها» -/
+def e_reg_13_21_refers_reg_13_20 : Link := ⟨n_reg_13_21, .refers, n_reg_13_20, ⟨224, 13, 1⟩⟩
+
+/-- reg-13.23 · exception → reg-13.22 · «أن تُحيل العطاءات بعد فضها إلى الإدارة المختصة مباشرة،» -/
+def e_reg_13_23_exception_reg_13_22 : Link := ⟨n_reg_13_23, .exception, n_reg_13_22, ⟨224, 56, 9⟩⟩
+
+/-- reg-13.24 · refers → reg-13.3 · «وفق الأغلبية المطلوبة لصحة اجتماعاتها.» -/
+def e_reg_13_24_refers_reg_13_3 : Link := ⟨n_reg_13_24, .refers, n_reg_13_3, ⟨224, 76, 5⟩⟩
+
+/-- reg-13.26 · refers → reg-13.25 · «لهم» -/
+def e_reg_13_26_refers_reg_13_25 : Link := ⟨n_reg_13_26, .refers, n_reg_13_25, ⟨225, 24, 1⟩⟩
+
+/-- reg-13.28 · exception → reg-13.27 · «ويكون إصدار التوصيات بالتمرير بالإجماع،» -/
+def e_reg_13_28_exception_reg_13_27 : Link := ⟨n_reg_13_28, .exception, n_reg_13_27, ⟨227, 43, 5⟩⟩
+
+/-- reg-13.28 · refers → reg-13.32 · «وفقاً للضوابط التي تضعها الإدارة.» -/
+def e_reg_13_28_refers_reg_13_32 : Link := ⟨n_reg_13_28, .refers, n_reg_13_32, ⟨227, 56, 5⟩⟩
+
+/-- reg-13.29 · refers → reg-13.28 · «التوصية» -/
+def e_reg_13_29_refers_reg_13_28 : Link := ⟨n_reg_13_29, .refers, n_reg_13_28, ⟨227, 13, 1⟩⟩
+
+/-- reg-13.30 · refers → reg-13.28 · «الموضوع» -/
+def e_reg_13_30_refers_reg_13_28 : Link := ⟨n_reg_13_30, .refers, n_reg_13_28, ⟨227, 21, 1⟩⟩
+
+/-- reg-13.31 · refers → reg-13.28 · «في هذه الحالة» -/
+def e_reg_13_31_refers_reg_13_28 : Link := ⟨n_reg_13_31, .refers, n_reg_13_28, ⟨227, 31, 3⟩⟩
+
+/-- reg-14.2 · refers → reg-14.1 · «فيه» -/
+def e_reg_14_2_refers_reg_14_1 : Link := ⟨n_reg_14_2, .refers, n_reg_14_1, ⟨228, 10, 1⟩⟩
+
+/-- reg-14.3 · refers → reg-14.1 · «عليه» -/
+def e_reg_14_3_refers_reg_14_1 : Link := ⟨n_reg_14_3, .refers, n_reg_14_1, ⟨228, 20, 1⟩⟩
+
+/-- reg-14.6 · exception → reg-14.5 · «أن تكون المراسلات الإدارية موقعة من أمين سر اللجنة.» -/
+def e_reg_14_6_exception_reg_14_5 : Link := ⟨n_reg_14_6, .exception, n_reg_14_5, ⟨229, 32, 9⟩⟩
+
+/-- reg-14.8 · refers → reg-14.7 · «على نحو» -/
+def e_reg_14_8_refers_reg_14_7 : Link := ⟨n_reg_14_8, .refers, n_reg_14_7, ⟨229, 60, 2⟩⟩
+
+/-- reg-15.3 · refers → reg-15.1 · «أي مما ورد في الفقرة السابقة» -/
+def e_reg_15_3_refers_reg_15_1 : Link := ⟨n_reg_15_3, .refers, n_reg_15_1, ⟨231, 3, 6⟩⟩
+
+/-- reg-15.3 · refers → reg-15.2 · «أي مما ورد في الفقرة السابقة» -/
+def e_reg_15_3_refers_reg_15_2 : Link := ⟨n_reg_15_3, .refers, n_reg_15_2, ⟨231, 3, 6⟩⟩
+
+/-- reg-15.4 · refers → reg-15.1 · «أي مما ورد في الفقرة السابقة» -/
+def e_reg_15_4_refers_reg_15_1 : Link := ⟨n_reg_15_4, .refers, n_reg_15_1, ⟨231, 3, 6⟩⟩
+
+/-- reg-15.4 · refers → reg-15.2 · «أي مما ورد في الفقرة السابقة» -/
+def e_reg_15_4_refers_reg_15_2 : Link := ⟨n_reg_15_4, .refers, n_reg_15_2, ⟨231, 3, 6⟩⟩
+
+/-- reg-15.5 · refers → reg-17.1 · «واعتماد توصياتها.» -/
+def e_reg_15_5_refers_reg_17_1 : Link := ⟨n_reg_15_5, .refers, n_reg_17_1, ⟨232, 8, 2⟩⟩
+
+/-- reg-16.2 · refers → reg-16.1 · «تلك السرية» -/
+def e_reg_16_2_refers_reg_16_1 : Link := ⟨n_reg_16_2, .refers, n_reg_16_1, ⟨233, 11, 2⟩⟩
+
+/-- reg-16.4 · refers → reg-16.2 · «الالتزام بالمحافظة على السرية» -/
+def e_reg_16_4_refers_reg_16_2 : Link := ⟨n_reg_16_4, .refers, n_reg_16_2, ⟨233, 21, 4⟩⟩
+
+/-- reg-16.4 · refers → reg-16.3 · «الالتزام بالمحافظة على السرية» -/
+def e_reg_16_4_refers_reg_16_3 : Link := ⟨n_reg_16_4, .refers, n_reg_16_3, ⟨233, 21, 4⟩⟩
+
+/-- reg-17.1 · subjectTo → reg-26.1 · «مع مراعاة مدة سريان العطاءات،» -/
+def e_reg_17_1_subjectTo_reg_26_1 : Link := ⟨n_reg_17_1, .subjectTo, n_reg_26_1, ⟨234, 0, 5⟩⟩
+
+/-- reg-17.2 · refers → reg-17.1 · «خلال المدة المنصوص عليها في الفقرة السابقة،» -/
+def e_reg_17_2_refers_reg_17_1 : Link := ⟨n_reg_17_2, .refers, n_reg_17_1, ⟨235, 7, 7⟩⟩
+
+/-- reg-17.3 · refers → reg-17.2 · «من تاريخ إعادة الأوراق إليها،» -/
+def e_reg_17_3_refers_reg_17_2 : Link := ⟨n_reg_17_3, .refers, n_reg_17_2, ⟨235, 31, 5⟩⟩
+
+/-- reg-17.4 · refers → reg-17.3 · «أصرت اللجنة على توصيتها،» -/
+def e_reg_17_4_refers_reg_17_3 : Link := ⟨n_reg_17_4, .refers, n_reg_17_3, ⟨235, 37, 4⟩⟩
+
+/-- reg-18.3 · refers → reg-18.1 · «التأمين المؤقت المطلوب.» -/
+def e_reg_18_3_refers_reg_18_1 : Link := ⟨n_reg_18_3, .refers, n_reg_18_1, ⟨237, 5, 3⟩⟩
+
+/-- reg-18.4 · exception → reg-18.1 · «الإعفاء قبل الطرح من تقديم التأمين المؤقت» -/
+def e_reg_18_4_exception_reg_18_1 : Link := ⟨n_reg_18_4, .exception, n_reg_18_1, ⟨238, 10, 7⟩⟩
+
+/-- reg-18.5 · exception → reg-18.2 · «لكل بند على حده،» -/
+def e_reg_18_5_exception_reg_18_2 : Link := ⟨n_reg_18_5, .exception, n_reg_18_2, ⟨242, 22, 4⟩⟩
+
+/-- reg-18.6 · refers → reg-18.5 · «وفي هذه الحالة» -/
+def e_reg_18_6_refers_reg_18_5 : Link := ⟨n_reg_18_6, .refers, n_reg_18_5, ⟨242, 26, 3⟩⟩
+
+/-- reg-19.1 · refers → reg-18.1 · «يُقدم التأمين المؤقت» -/
+def e_reg_19_1_refers_reg_18_1 : Link := ⟨n_reg_19_1, .refers, n_reg_18_1, ⟨243, 0, 3⟩⟩
+
+/-- reg-19.2 · refers → reg-19.1 · «مدة سريانه» -/
+def e_reg_19_2_refers_reg_19_1 : Link := ⟨n_reg_19_2, .refers, n_reg_19_1, ⟨243, 37, 2⟩⟩
+
+/-- reg-19.3 · refers → reg-18.2 · «التأمين المطلوب،» -/
+def e_reg_19_3_refers_reg_18_2 : Link := ⟨n_reg_19_3, .refers, n_reg_18_2, ⟨244, 30, 2⟩⟩
+
+/-- reg-21.2 · refers → reg-21.1 · «يتم إيداعه» -/
+def e_reg_21_2_refers_reg_21_1 : Link := ⟨n_reg_21_2, .refers, n_reg_21_1, ⟨247, 19, 2⟩⟩
+
+/-- reg-21.3 · exception → reg-21.2 · «قبول التأمين النهائي بموجب شيك مقبول الدفع» -/
+def e_reg_21_3_exception_reg_21_2 : Link := ⟨n_reg_21_3, .exception, n_reg_21_2, ⟨248, 1, 7⟩⟩
+
+/-- reg-21.4 · refers → reg-21.1 · «التأمين المطلوب،» -/
+def e_reg_21_4_refers_reg_21_1 : Link := ⟨n_reg_21_4, .refers, n_reg_21_1, ⟨249, 28, 2⟩⟩
+
+/-- reg-21.4 · exception → reg-21.2 · «وتُقبل الضمانات من البنوك الخارجية» -/
+def e_reg_21_4_exception_reg_21_2 : Link := ⟨n_reg_21_4, .exception, n_reg_21_2, ⟨249, 0, 5⟩⟩
+
+/-- reg-21.6 · exception → reg-21.2 · «الإعفاء قبل الطرح من تقديم التأمين النهائي كلياً أو جزئياً،» -/
+def e_reg_21_6_exception_reg_21_2 : Link := ⟨n_reg_21_6, .exception, n_reg_21_2, ⟨251, 10, 10⟩⟩
+
+/-- reg-22.1 · subjectTo → reg-69.1 · «مع مراعاة حكم المادة (69) من هذه اللائحة،» -/
+def e_reg_22_1_subjectTo_reg_69_1 : Link := ⟨n_reg_22_1, .subjectTo, n_reg_69_1, ⟨256, 0, 8⟩⟩
+
+/-- reg-22.2 · subjectTo → reg-69.1 · «مع مراعاة حكم المادة (69) من هذه اللائحة،» -/
+def e_reg_22_2_subjectTo_reg_69_1 : Link := ⟨n_reg_22_2, .subjectTo, n_reg_69_1, ⟨256, 0, 8⟩⟩
+
+/-- reg-22.3 · exception → reg-22.1 · «أن يكون تقديم التأمين خلال عشرين يوم عمل» -/
+def e_reg_22_3_exception_reg_22_1 : Link := ⟨n_reg_22_3, .exception, n_reg_22_1, ⟨256, 59, 8⟩⟩
+
+/-- reg-22.3 · subjectTo → reg-69.1 · «مع مراعاة حكم المادة (69) من هذه اللائحة،» -/
+def e_reg_22_3_subjectTo_reg_69_1 : Link := ⟨n_reg_22_3, .subjectTo, n_reg_69_1, ⟨256, 0, 8⟩⟩
+
+/-- reg-22.4 · refers → reg-22.1 · «في الحالتين المنصوص عليهما في الفقرتين السابقتين،» -/
+def e_reg_22_4_refers_reg_22_1 : Link := ⟨n_reg_22_4, .refers, n_reg_22_1, ⟨257, 11, 7⟩⟩
+
+/-- reg-22.4 · refers → reg-22.3 · «في الحالتين المنصوص عليهما في الفقرتين السابقتين،» -/
+def e_reg_22_4_refers_reg_22_3 : Link := ⟨n_reg_22_4, .refers, n_reg_22_3, ⟨257, 11, 7⟩⟩
+
+/-- reg-23.1 · refers → reg-21.5 · «بعد إتمام تنفيذ العقد بصفة نهائية، بما في ذلك مدة الضمان أو الصيانة.» -/
+def e_reg_23_1_refers_reg_21_5 : Link := ⟨n_reg_23_1, .refers, n_reg_21_5, ⟨258, 21, 13⟩⟩
+
+/-- reg-24.1 · refers → reg-24.2 · «وفقاً للضوابط التي تًحددها الإدارة.» -/
+def e_reg_24_1_refers_reg_24_2 : Link := ⟨n_reg_24_1, .refers, n_reg_24_2, ⟨259, 26, 5⟩⟩
+
+/-- reg-25.1 · refers → reg-24.1 · «الإعلان عن المناقصة العامة،» -/
+def e_reg_25_1_refers_reg_24_1 : Link := ⟨n_reg_25_1, .refers, n_reg_24_1, ⟨260, 3, 4⟩⟩
+
+/-- reg-25.5 · refers → reg-25.6 · «وفقاً لما تحدده الإدارة المختصة.» -/
+def e_reg_25_5_refers_reg_25_6 : Link := ⟨n_reg_25_5, .refers, n_reg_25_6, ⟨264, 4, 5⟩⟩
+
+/-- reg-25.7 · refers → reg-27.1 · «مظروفين).» -/
+def e_reg_25_7_refers_reg_27_1 : Link := ⟨n_reg_25_7, .refers, n_reg_27_1, ⟨265, 6, 1⟩⟩
+
+/-- reg-25.7 · refers → reg-27.6 · «(مظروف واحد» -/
+def e_reg_25_7_refers_reg_27_6 : Link := ⟨n_reg_25_7, .refers, n_reg_27_6, ⟨265, 3, 2⟩⟩
+
+/-- reg-25.8 · refers → reg-29.1 · «وآخر موعد لتقديمها.» -/
+def e_reg_25_8_refers_reg_29_1 : Link := ⟨n_reg_25_8, .refers, n_reg_29_1, ⟨266, 5, 3⟩⟩
+
+/-- reg-25.11 · refers → reg-18.2 · «مقدار التأمين المؤقت» -/
+def e_reg_25_11_refers_reg_18_2 : Link := ⟨n_reg_25_11, .refers, n_reg_18_2, ⟨269, 0, 3⟩⟩
+
+/-- reg-25.11 · refers → reg-18.5 · «مقدار التأمين المؤقت» -/
+def e_reg_25_11_refers_reg_18_5 : Link := ⟨n_reg_25_11, .refers, n_reg_18_5, ⟨269, 0, 3⟩⟩
+
+/-- reg-25.11 · refers → reg-19.2 · «ومدة سريانه.» -/
+def e_reg_25_11_refers_reg_19_2 : Link := ⟨n_reg_25_11, .refers, n_reg_19_2, ⟨269, 3, 2⟩⟩
+
+/-- reg-25.12 · refers → reg-26.1 · «مدة سريان العطاء.» -/
+def e_reg_25_12_refers_reg_26_1 : Link := ⟨n_reg_25_12, .refers, n_reg_26_1, ⟨270, 0, 3⟩⟩
+
+/-- reg-25.13 · refers → reg-21.1 · «التأمين النهائي الواجب تقديمه،» -/
+def e_reg_25_13_refers_reg_21_1 : Link := ⟨n_reg_25_13, .refers, n_reg_21_1, ⟨271, 0, 4⟩⟩
+
+/-- reg-25.13 · refers → reg-21.5 · «ومدة سريانه.» -/
+def e_reg_25_13_refers_reg_21_5 : Link := ⟨n_reg_25_13, .refers, n_reg_21_5, ⟨271, 4, 2⟩⟩
+
+/-- reg-25.14 · refers → law-18.1 · «وفقاً لأحكام القانون وهذه اللائحة.» -/
+def e_reg_25_14_refers_law_18_1 : Link := ⟨n_reg_25_14, .refers, n_law_18_1, ⟨272, 22, 5⟩⟩
+
+/-- reg-25.14 · refers → reg-81.1 · «وفقاً لأحكام القانون وهذه اللائحة.» -/
+def e_reg_25_14_refers_reg_81_1 : Link := ⟨n_reg_25_14, .refers, n_reg_81_1, ⟨272, 22, 5⟩⟩
+
+/-- reg-25.14 · refers → reg-81.4 · «وفقاً لأحكام القانون وهذه اللائحة.» -/
+def e_reg_25_14_refers_reg_81_4 : Link := ⟨n_reg_25_14, .refers, n_reg_81_4, ⟨272, 22, 5⟩⟩
+
+/-- reg-25.14 · refers → reg-81.5 · «وفقاً لأحكام القانون وهذه اللائحة.» -/
+def e_reg_25_14_refers_reg_81_5 : Link := ⟨n_reg_25_14, .refers, n_reg_81_5, ⟨272, 22, 5⟩⟩
+
+/-- reg-26.2 · exception → reg-26.1 · «تخفيض هذه المدة» -/
+def e_reg_26_2_exception_reg_26_1 : Link := ⟨n_reg_26_2, .exception, n_reg_26_1, ⟨273, 15, 3⟩⟩
+
+/-- reg-26.3 · refers → reg-26.1 · «مدّ سريان صلاحية العطاءات» -/
+def e_reg_26_3_refers_reg_26_1 : Link := ⟨n_reg_26_3, .refers, n_reg_26_1, ⟨274, 10, 4⟩⟩
+
+/-- reg-27.2 · refers → reg-18.1 · «التأمين المؤقت» -/
+def e_reg_27_2_refers_reg_18_1 : Link := ⟨n_reg_27_2, .refers, n_reg_18_1, ⟨275, 18, 2⟩⟩
+
+/-- reg-27.2 · refers → reg-27.3 · «البيانات والمستندات التي ترى الإدارة المختصة ضرورة توافرها» -/
+def e_reg_27_2_refers_reg_27_3 : Link := ⟨n_reg_27_2, .refers, n_reg_27_3, ⟨275, 25, 8⟩⟩
+
+/-- reg-27.5 · exception → reg-27.2 · «واستثناءً من حكم الفقرة السابقة،» -/
+def e_reg_27_5_exception_reg_27_2 : Link := ⟨n_reg_27_5, .exception, n_reg_27_2, ⟨276, 0, 5⟩⟩
+
+/-- reg-27.6 · exception → reg-27.1 · «تقديم العطاءات بنظام المظروف الواحد.» -/
+def e_reg_27_6_exception_reg_27_1 : Link := ⟨n_reg_27_6, .exception, n_reg_27_1, ⟨277, 13, 5⟩⟩
+
+/-- reg-27.7 · exception → reg-27.1 · «بنظام المظروف الفني فقط،» -/
+def e_reg_27_7_exception_reg_27_1 : Link := ⟨n_reg_27_7, .exception, n_reg_27_1, ⟨278, 14, 4⟩⟩
+
+/-- reg-27.8 · refers → reg-27.7 · «في هذه الحالة» -/
+def e_reg_27_8_refers_reg_27_7 : Link := ⟨n_reg_27_8, .refers, n_reg_27_7, ⟨278, 30, 3⟩⟩
+
+/-- reg-27.8 · exception → reg-18.2 · «قياساً بدراسة جدوى المشروع المُزمع طرحه» -/
+def e_reg_27_8_exception_reg_18_2 : Link := ⟨n_reg_27_8, .exception, n_reg_18_2, ⟨278, 33, 6⟩⟩
+
+/-- reg-27.8 · refers → reg-18.2 · «النسب المُحددة بالمادة (18) من هذه اللائحة.» -/
+def e_reg_27_8_refers_reg_18_2 : Link := ⟨n_reg_27_8, .refers, n_reg_18_2, ⟨278, 47, 7⟩⟩
+
+/-- reg-27.8 · refers → reg-18.5 · «النسب المُحددة بالمادة (18) من هذه اللائحة.» -/
+def e_reg_27_8_refers_reg_18_5 : Link := ⟨n_reg_27_8, .refers, n_reg_18_5, ⟨278, 47, 7⟩⟩
+
+/-- reg-28.1 · refers → reg-27.2 · «العطاء الفني» -/
+def e_reg_28_1_refers_reg_27_2 : Link := ⟨n_reg_28_1, .refers, n_reg_27_2, ⟨280, 3, 2⟩⟩
+
+/-- reg-29.2 · exception → reg-29.1 · «تقصير هذه المدة» -/
+def e_reg_29_2_exception_reg_29_1 : Link := ⟨n_reg_29_2, .exception, n_reg_29_1, ⟨288, 28, 3⟩⟩
+
+/-- reg-29.3 · subjectTo → reg-26.3 · «ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة،» -/
+def e_reg_29_3_subjectTo_reg_26_3 : Link := ⟨n_reg_29_3, .subjectTo, n_reg_26_3, ⟨289, 0, 10⟩⟩
+
+/-- reg-29.4 · subjectTo → reg-26.3 · «ومع مراعاة حكم المادة (26/ فقرة ثانية) من هذه اللائحة،» -/
+def e_reg_29_4_subjectTo_reg_26_3 : Link := ⟨n_reg_29_4, .subjectTo, n_reg_26_3, ⟨289, 0, 10⟩⟩
+
+/-- reg-29.5 · refers → reg-29.3 · «مدة الستين يوماً المنصوص عليها بالفقرة السابقة» -/
+def e_reg_29_5_refers_reg_29_3 : Link := ⟨n_reg_29_5, .refers, n_reg_29_3, ⟨290, 2, 7⟩⟩
+
+/-- reg-30.3 · refers → reg-32.2 · «أسعار إجمالية ثابتة» -/
+def e_reg_30_3_refers_reg_32_2 : Link := ⟨n_reg_30_3, .refers, n_reg_32_2, ⟨291, 33, 3⟩⟩
+
+/-- reg-30.3 · refers → reg-25.12 · «مدة سريان العطاء المحددة بالإعلان عن المناقصة،» -/
+def e_reg_30_3_refers_reg_25_12 : Link := ⟨n_reg_30_3, .refers, n_reg_25_12, ⟨291, 46, 7⟩⟩
+
+/-- reg-30.4 · refers → reg-25.12 · «خلال تلك المدة.» -/
+def e_reg_30_4_refers_reg_25_12 : Link := ⟨n_reg_30_4, .refers, n_reg_25_12, ⟨291, 59, 3⟩⟩
+
+/-- reg-31.2 · refers → reg-25.9 · «المدة المحددة في المناقصة لاستلام الاستفسارات» -/
+def e_reg_31_2_refers_reg_25_9 : Link := ⟨n_reg_31_2, .refers, n_reg_25_9, ⟨294, 10, 6⟩⟩
+
+/-- reg-31.2 · refers → reg-25.8 · «الموعد المحدد لتقديم العطاءات،» -/
+def e_reg_31_2_refers_reg_25_8 : Link := ⟨n_reg_31_2, .refers, n_reg_25_8, ⟨294, 18, 4⟩⟩
+
+/-- reg-31.3 · refers → reg-31.2 · «تلك الاستفسارات» -/
+def e_reg_31_3_refers_reg_31_2 : Link := ⟨n_reg_31_3, .refers, n_reg_31_2, ⟨294, 27, 2⟩⟩
+
+/-- reg-31.4 · refers → reg-31.3 · «بذلك الرد.» -/
+def e_reg_31_4_refers_reg_31_3 : Link := ⟨n_reg_31_4, .refers, n_reg_31_3, ⟨294, 39, 2⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.4 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_4 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_4, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.5 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_5 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_5, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.6 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_6 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_6, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.7 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_7 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_7, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.8 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_8 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_8, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.9 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_9 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_9, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.10 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_10 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_10, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.3 · subjectTo → reg-32.11 · «مع مراعاة ما يلي:» -/
+def e_reg_32_3_subjectTo_reg_32_11 : Link := ⟨n_reg_32_3, .subjectTo, n_reg_32_11, ⟨296, 11, 4⟩⟩
+
+/-- reg-32.5 · exception → reg-32.1 · «أن تُكتب الأسعار بالعملة الأجنبية،» -/
+def e_reg_32_5_exception_reg_32_1 : Link := ⟨n_reg_32_5, .exception, n_reg_32_1, ⟨297, 19, 5⟩⟩
+
+/-- reg-32.6 · refers → reg-32.5 · «معادلتها» -/
+def e_reg_32_6_refers_reg_32_5 : Link := ⟨n_reg_32_6, .refers, n_reg_32_5, ⟨297, 27, 1⟩⟩
+
+/-- reg-32.11 · refers → reg-32.10 · «أسعارها» -/
+def e_reg_32_11_refers_reg_32_10 : Link := ⟨n_reg_32_11, .refers, n_reg_32_10, ⟨300, 16, 1⟩⟩
+
+/-- reg-33.2 · refers → reg-33.1 · «النسبة المشار إليها» -/
+def e_reg_33_2_refers_reg_33_1 : Link := ⟨n_reg_33_2, .refers, n_reg_33_1, ⟨301, 63, 3⟩⟩
+
+/-- reg-33.3 · refers → reg-33.1 · «التي تم تنفيذها من قبل شركات محلية،» -/
+def e_reg_33_3_refers_reg_33_1 : Link := ⟨n_reg_33_3, .refers, n_reg_33_1, ⟨302, 18, 7⟩⟩
+
+/-- reg-33.4 · refers → reg-33.1 · «الاعتماد على الأسواق المحلية» -/
+def e_reg_33_4_refers_reg_33_1 : Link := ⟨n_reg_33_4, .refers, n_reg_33_1, ⟨303, 3, 4⟩⟩
+
+/-- reg-33.5 · refers → reg-33.1 · «تعديل النسبة المشار إليها،» -/
+def e_reg_33_5_refers_reg_33_1 : Link := ⟨n_reg_33_5, .refers, n_reg_33_1, ⟨303, 23, 4⟩⟩
+
+/-- reg-33.6 · exception → reg-33.1 · «استثناء أي عقد من الالتزام بها أو بجزء منها،» -/
+def e_reg_33_6_exception_reg_33_1 : Link := ⟨n_reg_33_6, .exception, n_reg_33_1, ⟨303, 28, 9⟩⟩
+
+/-- reg-34.1 · refers → reg-33.1 · «اعتماد الشركات غير القطرية المتعاقد معها على الأسوق المحلية.» -/
+def e_reg_34_1_refers_reg_33_1 : Link := ⟨n_reg_34_1, .refers, n_reg_33_1, ⟨304, 17, 9⟩⟩
+
+/-- reg-34.3 · refers → reg-33.1 · «وفقاً للنسبة المقررة.» -/
+def e_reg_34_3_refers_reg_33_1 : Link := ⟨n_reg_34_3, .refers, n_reg_33_1, ⟨305, 30, 3⟩⟩
+
+/-- reg-34.4 · refers → reg-33.1 · «النسبة المشار إليها،» -/
+def e_reg_34_4_refers_reg_33_1 : Link := ⟨n_reg_34_4, .refers, n_reg_33_1, ⟨306, 8, 3⟩⟩
+
+/-- reg-37.5 · refers → reg-38.1 · «في المكان المُعَد لهذا الغرض،» -/
+def e_reg_37_5_refers_reg_38_1 : Link := ⟨n_reg_37_5, .refers, n_reg_38_1, ⟨310, 7, 5⟩⟩
+
+/-- reg-38.2 · refers → reg-38.1 · «بما يضمن» -/
+def e_reg_38_2_refers_reg_38_1 : Link := ⟨n_reg_38_2, .refers, n_reg_38_1, ⟨311, 9, 2⟩⟩
+
+/-- reg-38.3 · withoutPrejudice → reg-38.2 · «ومع عدم الإخلال بسرية العطاءات،» -/
+def e_reg_38_3_withoutPrejudice_reg_38_2 : Link := ⟨n_reg_38_3, .withoutPrejudice, n_reg_38_2, ⟨312, 0, 5⟩⟩
+
+/-- reg-38.3 · refers → reg-38.4 · «وفقاً للضوابط والإجراءات التي تحددها الإدارة.» -/
+def e_reg_38_3_refers_reg_38_4 : Link := ⟨n_reg_38_3, .refers, n_reg_38_4, ⟨312, 14, 6⟩⟩
+
+/-- reg-38.3 · exception → reg-38.1 · «بالوسائل الإلكترونية الحديثة،» -/
+def e_reg_38_3_exception_reg_38_1 : Link := ⟨n_reg_38_3, .exception, n_reg_38_1, ⟨312, 11, 3⟩⟩
+
+/-- reg-39.1 · subjectTo → reg-38.3 · «مع مراعاة طبيعة العطاءات المقدمة إلكترونياً،» -/
+def e_reg_39_1_subjectTo_reg_38_3 : Link := ⟨n_reg_39_1, .subjectTo, n_reg_38_3, ⟨313, 0, 6⟩⟩
+
+/-- reg-39.2 · subjectTo → reg-38.3 · «مع مراعاة طبيعة العطاءات المقدمة إلكترونياً،» -/
+def e_reg_39_2_subjectTo_reg_38_3 : Link := ⟨n_reg_39_2, .subjectTo, n_reg_38_3, ⟨313, 0, 6⟩⟩
+
+/-- reg-39.3 · refers → reg-39.2 · «إثبات الحالة» -/
+def e_reg_39_3_refers_reg_39_2 : Link := ⟨n_reg_39_3, .refers, n_reg_39_2, ⟨314, 0, 2⟩⟩
+
+/-- reg-39.4 · refers → reg-39.2 · «القيام بحصر العطاءات» -/
+def e_reg_39_4_refers_reg_39_2 : Link := ⟨n_reg_39_4, .refers, n_reg_39_2, ⟨315, 0, 3⟩⟩
+
+/-- reg-39.5 · refers → reg-39.2 · «التحقق من وجود مظروفين منفصلين» -/
+def e_reg_39_5_refers_reg_39_2 : Link := ⟨n_reg_39_5, .refers, n_reg_39_2, ⟨316, 0, 5⟩⟩
+
+/-- reg-39.6 · refers → reg-39.2 · «فض المظاريف الفنية أو المالية،» -/
+def e_reg_39_6_refers_reg_39_2 : Link := ⟨n_reg_39_6, .refers, n_reg_39_2, ⟨317, 0, 5⟩⟩
+
+/-- reg-39.6 · refers → reg-40.1 · «بحسب الأحوال،» -/
+def e_reg_39_6_refers_reg_40_1 : Link := ⟨n_reg_39_6, .refers, n_reg_40_1, ⟨317, 5, 2⟩⟩
+
+/-- reg-39.7 · refers → reg-39.2 · «ويُثبت على كل مظررف» -/
+def e_reg_39_7_refers_reg_39_2 : Link := ⟨n_reg_39_7, .refers, n_reg_39_2, ⟨317, 8, 4⟩⟩
+
+/-- reg-39.8 · refers → reg-39.2 · «الاحتفاظ بالمظاريف المالية» -/
+def e_reg_39_8_refers_reg_39_2 : Link := ⟨n_reg_39_8, .refers, n_reg_39_2, ⟨318, 0, 3⟩⟩
+
+/-- reg-39.9 · refers → reg-39.2 · «توقيع كل من رئيس الاجتماع» -/
+def e_reg_39_9_refers_reg_39_2 : Link := ⟨n_reg_39_9, .refers, n_reg_39_2, ⟨319, 0, 5⟩⟩
+
+/-- reg-39.10 · refers → reg-39.2 · «التأشير بدائرة» -/
+def e_reg_39_10_refers_reg_39_2 : Link := ⟨n_reg_39_10, .refers, n_reg_39_2, ⟨320, 0, 2⟩⟩
+
+/-- reg-39.11 · refers → reg-39.2 · «التوقيع من رئيس الاجتماع» -/
+def e_reg_39_11_refers_reg_39_2 : Link := ⟨n_reg_39_11, .refers, n_reg_39_2, ⟨321, 0, 4⟩⟩
+
+/-- reg-39.12 · refers → reg-39.2 · «حفظ التأمينات المؤقتة» -/
+def e_reg_39_12_refers_reg_39_2 : Link := ⟨n_reg_39_12, .refers, n_reg_39_2, ⟨322, 0, 3⟩⟩
+
+/-- reg-39.12 · refers → reg-20.1 · «وفقاً للإجراءات المُقررة في هذه اللائحة.» -/
+def e_reg_39_12_refers_reg_20_1 : Link := ⟨n_reg_39_12, .refers, n_reg_20_1, ⟨322, 8, 6⟩⟩
+
+/-- reg-39.12 · refers → reg-20.2 · «وفقاً للإجراءات المُقررة في هذه اللائحة.» -/
+def e_reg_39_12_refers_reg_20_2 : Link := ⟨n_reg_39_12, .refers, n_reg_20_2, ⟨322, 8, 6⟩⟩
+
+/-- reg-39.12 · refers → reg-40.4 · «وفقاً للإجراءات المُقررة في هذه اللائحة.» -/
+def e_reg_39_12_refers_reg_40_4 : Link := ⟨n_reg_39_12, .refers, n_reg_40_4, ⟨322, 8, 6⟩⟩
+
+/-- reg-40.4 · refers → reg-40.3 · «من تاريخ الإخطار.» -/
+def e_reg_40_4_refers_reg_40_3 : Link := ⟨n_reg_40_4, .refers, n_reg_40_3, ⟨323, 34, 3⟩⟩
+
+/-- reg-40.5 · exception → reg-40.1 · «واستثناءً من ذلك،» -/
+def e_reg_40_5_exception_reg_40_1 : Link := ⟨n_reg_40_5, .exception, n_reg_40_1, ⟨324, 0, 3⟩⟩
+
+/-- reg-40.5 · exception → reg-40.2 · «واستثناءً من ذلك،» -/
+def e_reg_40_5_exception_reg_40_2 : Link := ⟨n_reg_40_5, .exception, n_reg_40_2, ⟨324, 0, 3⟩⟩
+
+/-- reg-40.6 · exception → reg-40.2 · «واستثناءً من ذلك،» -/
+def e_reg_40_6_exception_reg_40_2 : Link := ⟨n_reg_40_6, .exception, n_reg_40_2, ⟨324, 0, 3⟩⟩
+
+/-- reg-40.7 · refers → reg-40.6 · «بما لا يؤثر» -/
+def e_reg_40_7_refers_reg_40_6 : Link := ⟨n_reg_40_7, .refers, n_reg_40_6, ⟨324, 37, 3⟩⟩
+
+/-- reg-40.8 · exception → reg-40.1 · «فتح جميع العطاءات الفنية والمالية،» -/
+def e_reg_40_8_exception_reg_40_1 : Link := ⟨n_reg_40_8, .exception, n_reg_40_1, ⟨325, 6, 5⟩⟩
+
+/-- reg-40.8 · exception → reg-40.2 · «فتح جميع العطاءات الفنية والمالية،» -/
+def e_reg_40_8_exception_reg_40_2 : Link := ⟨n_reg_40_8, .exception, n_reg_40_2, ⟨325, 6, 5⟩⟩
+
+/-- reg-40.9 · refers → reg-40.8 · «على أن تحفظ» -/
+def e_reg_40_9_refers_reg_40_8 : Link := ⟨n_reg_40_9, .refers, n_reg_40_8, ⟨325, 11, 3⟩⟩
+
+/-- reg-40.10 · refers → reg-40.8 · «وإحالة العطاءات الفنية» -/
+def e_reg_40_10_refers_reg_40_8 : Link := ⟨n_reg_40_10, .refers, n_reg_40_8, ⟨325, 18, 3⟩⟩
+
+/-- reg-40.11 · refers → reg-40.10 · «يتم ذلك تباعاً» -/
+def e_reg_40_11_refers_reg_40_10 : Link := ⟨n_reg_40_11, .refers, n_reg_40_10, ⟨325, 35, 3⟩⟩
+
+/-- reg-41.2 · refers → reg-41.1 · «لتتولى دراستها،» -/
+def e_reg_41_2_refers_reg_41_1 : Link := ⟨n_reg_41_2, .refers, n_reg_41_1, ⟨326, 10, 2⟩⟩
+
+/-- reg-41.3 · refers → reg-41.4 · «المدة التي تُحددها لها،» -/
+def e_reg_41_3_refers_reg_41_4 : Link := ⟨n_reg_41_3, .refers, n_reg_41_4, ⟨326, 21, 4⟩⟩
+
+/-- reg-42.4 · refers → reg-42.3 · «في هذا الشأن،» -/
+def e_reg_42_4_refers_reg_42_3 : Link := ⟨n_reg_42_4, .refers, n_reg_42_3, ⟨329, 24, 3⟩⟩
+
+/-- reg-42.5 · refers → reg-42.3 · «ذلك» -/
+def e_reg_42_5_refers_reg_42_3 : Link := ⟨n_reg_42_5, .refers, n_reg_42_3, ⟨329, 30, 1⟩⟩
+
+/-- reg-42.7 · refers → reg-42.6 · «بشأنها.» -/
+def e_reg_42_7_refers_reg_42_6 : Link := ⟨n_reg_42_7, .refers, n_reg_42_6, ⟨330, 12, 1⟩⟩
+
+/-- reg-42.11 · refers → reg-42.10 · «هذه الأسس والنسب» -/
+def e_reg_42_11_refers_reg_42_10 : Link := ⟨n_reg_42_11, .refers, n_reg_42_10, ⟨332, 17, 3⟩⟩
+
+/-- reg-43.1 · refers → reg-41.3 · «بتوصية الإدارة المختصة،» -/
+def e_reg_43_1_refers_reg_41_3 : Link := ⟨n_reg_43_1, .refers, n_reg_41_3, ⟨334, 6, 3⟩⟩
+
+/-- reg-43.2 · refers → reg-43.1 · «توصيته» -/
+def e_reg_43_2_refers_reg_43_1 : Link := ⟨n_reg_43_2, .refers, n_reg_43_1, ⟨334, 30, 1⟩⟩
+
+/-- reg-44.1 · refers → reg-41.3 · «توصيات الجهات المنصوص عليها في المواد الثلاث السابقة،» -/
+def e_reg_44_1_refers_reg_41_3 : Link := ⟨n_reg_44_1, .refers, n_reg_41_3, ⟨335, 2, 8⟩⟩
+
+/-- reg-44.1 · refers → reg-43.2 · «توصيات الجهات المنصوص عليها في المواد الثلاث السابقة،» -/
+def e_reg_44_1_refers_reg_43_2 : Link := ⟨n_reg_44_1, .refers, n_reg_43_2, ⟨335, 2, 8⟩⟩
+
+/-- reg-44.2 · refers → reg-44.1 · «لهذه التوصيات» -/
+def e_reg_44_2_refers_reg_44_1 : Link := ⟨n_reg_44_2, .refers, n_reg_44_1, ⟨335, 18, 2⟩⟩
+
+/-- reg-44.3 · refers → reg-44.2 · «هذا الإجماع» -/
+def e_reg_44_3_refers_reg_44_2 : Link := ⟨n_reg_44_3, .refers, n_reg_44_2, ⟨335, 27, 2⟩⟩
+
+/-- reg-44.4 · refers → reg-44.3 · «في هذا الشأن» -/
+def e_reg_44_4_refers_reg_44_3 : Link := ⟨n_reg_44_4, .refers, n_reg_44_3, ⟨335, 52, 3⟩⟩
+
+/-- reg-46.1 · refers → reg-47.2 · «توصيتها بالترسية،» -/
+def e_reg_46_1_refers_reg_47_2 : Link := ⟨n_reg_46_1, .refers, n_reg_47_2, ⟨337, 4, 2⟩⟩
+
+/-- reg-47.1 · refers → reg-26.1 · «الموعد المحدد لسريان العطاءات» -/
+def e_reg_47_1_refers_reg_26_1 : Link := ⟨n_reg_47_1, .refers, n_reg_26_1, ⟨338, 4, 4⟩⟩
+
+/-- reg-47.3 · refers → reg-47.2 · «وتكون الأفضلية،» -/
+def e_reg_47_3_refers_reg_47_2 : Link := ⟨n_reg_47_3, .refers, n_reg_47_2, ⟨338, 21, 2⟩⟩
+
+/-- reg-47.3 · refers → reg-49.1 · «أقل سعر إجمالي،» -/
+def e_reg_47_3_refers_reg_49_1 : Link := ⟨n_reg_47_3, .refers, n_reg_49_1, ⟨338, 28, 3⟩⟩
+
+/-- reg-47.4 · exception → reg-47.3 · «أن توصي بإرساء المناقصة على العطاء الأعلى في السعر مباشرة،» -/
+def e_reg_47_4_exception_reg_47_3 : Link := ⟨n_reg_47_4, .exception, n_reg_47_3, ⟨339, 6, 10⟩⟩
+
+/-- reg-47.7 · exception → reg-47.3 · «واستثناءً مما تقدم،» -/
+def e_reg_47_7_exception_reg_47_3 : Link := ⟨n_reg_47_7, .exception, n_reg_47_3, ⟨344, 0, 3⟩⟩
+
+/-- reg-47.7 · refers → reg-47.8 · «في المناقصات التي تُطبق فيها القيمة المحلية،» -/
+def e_reg_47_7_refers_reg_47_8 : Link := ⟨n_reg_47_7, .refers, n_reg_47_8, ⟨344, 5, 7⟩⟩
+
+/-- reg-49.2 · refers → reg-49.1 · «هذا السعر» -/
+def e_reg_49_2_refers_reg_49_1 : Link := ⟨n_reg_49_2, .refers, n_reg_49_1, ⟨347, 30, 2⟩⟩
+
+/-- reg-49.3 · exception → reg-49.1 · «يكون الاعتداد في هذه الحالة بالسعر الإجمالي الأقل.» -/
+def e_reg_49_3_exception_reg_49_1 : Link := ⟨n_reg_49_3, .exception, n_reg_49_1, ⟨348, 20, 8⟩⟩
+
+/-- reg-49.5 · exception → reg-49.4 · «إلا إذا رأت اللجنة» -/
+def e_reg_49_5_exception_reg_49_4 : Link := ⟨n_reg_49_5, .exception, n_reg_49_4, ⟨348, 46, 4⟩⟩
+
+/-- reg-50.3 · exception → reg-50.2 · «إلا إذا كان هذا البند قد كتب أمامه كلمة «متضمناً»،» -/
+def e_reg_50_3_exception_reg_50_2 : Link := ⟨n_reg_50_3, .exception, n_reg_50_2, ⟨351, 18, 10⟩⟩
+
+/-- reg-50.4 · refers → reg-50.1 · «وفي جميع الأحوال،» -/
+def e_reg_50_4_refers_reg_50_1 : Link := ⟨n_reg_50_4, .refers, n_reg_50_1, ⟨352, 0, 3⟩⟩
+
+/-- reg-50.4 · refers → reg-50.2 · «وفي جميع الأحوال،» -/
+def e_reg_50_4_refers_reg_50_2 : Link := ⟨n_reg_50_4, .refers, n_reg_50_2, ⟨352, 0, 3⟩⟩
+
+/-- reg-50.4 · refers → reg-50.3 · «وفي جميع الأحوال،» -/
+def e_reg_50_4_refers_reg_50_3 : Link := ⟨n_reg_50_4, .refers, n_reg_50_3, ⟨352, 0, 3⟩⟩
+
+/-- reg-51.2 · refers → reg-51.1 · «بعد الموعد المذكور،» -/
+def e_reg_51_2_refers_reg_51_1 : Link := ⟨n_reg_51_2, .refers, n_reg_51_1, ⟨353, 23, 3⟩⟩
+
+/-- reg-51.3 · exception → reg-51.2 · «كما لا يجوز رد ثمن المستندات في حالة إلغاء المناقصة بسبب عدم مطابقة العطاءات» -/
+def e_reg_51_3_exception_reg_51_2 : Link := ⟨n_reg_51_3, .exception, n_reg_51_2, ⟨354, 0, 14⟩⟩
+
+/-- reg-52.1 · refers → law-12.2 · «الجزاءات المنصوص عليها في المادة (12) من القانون،» -/
+def e_reg_52_1_refers_law_12_2 : Link := ⟨n_reg_52_1, .refers, n_law_12_2, ⟨355, 8, 8⟩⟩
+
+/-- reg-52.1 · refers → law-12.3 · «الجزاءات المنصوص عليها في المادة (12) من القانون،» -/
+def e_reg_52_1_refers_law_12_3 : Link := ⟨n_reg_52_1, .refers, n_law_12_3, ⟨355, 8, 8⟩⟩
+
+/-- reg-52.1 · refers → law-12.4 · «الجزاءات المنصوص عليها في المادة (12) من القانون،» -/
+def e_reg_52_1_refers_law_12_4 : Link := ⟨n_reg_52_1, .refers, n_law_12_4, ⟨355, 8, 8⟩⟩
+
+/-- reg-52.2 · refers → reg-52.1 · «التظلم» -/
+def e_reg_52_2_refers_reg_52_1 : Link := ⟨n_reg_52_2, .refers, n_reg_52_1, ⟨355, 35, 1⟩⟩
+
+/-- reg-52.3 · refers → reg-52.2 · «بقرار البت في التظلم،» -/
+def e_reg_52_3_refers_reg_52_2 : Link := ⟨n_reg_52_3, .refers, n_reg_52_2, ⟨355, 48, 4⟩⟩
+
+/-- reg-52.4 · refers → reg-52.2 · «خلال هذه المدة» -/
+def e_reg_52_4_refers_reg_52_2 : Link := ⟨n_reg_52_4, .refers, n_reg_52_2, ⟨355, 64, 3⟩⟩
+
+/-- reg-52.5 · refers → reg-52.2 · «قرار الرئيس بالبت في التظلم» -/
+def e_reg_52_5_refers_reg_52_2 : Link := ⟨n_reg_52_5, .refers, n_reg_52_2, ⟨355, 72, 5⟩⟩
+
+/-- reg-53.2 · refers → reg-53.4 · «وذلك وفقاً للضوابط التي تحددها الإدارة.» -/
+def e_reg_53_2_refers_reg_53_4 : Link := ⟨n_reg_53_2, .refers, n_reg_53_4, ⟨357, 24, 6⟩⟩
+
+/-- reg-53.3 · refers → reg-53.4 · «وذلك وفقاً للضوابط التي تحددها الإدارة.» -/
+def e_reg_53_3_refers_reg_53_4 : Link := ⟨n_reg_53_3, .refers, n_reg_53_4, ⟨357, 24, 6⟩⟩
+
+/-- reg-54.1 · refers → reg-54.2 · «وفقاً لما تحدده الإدارة.» -/
+def e_reg_54_1_refers_reg_54_2 : Link := ⟨n_reg_54_1, .refers, n_reg_54_2, ⟨364, 6, 4⟩⟩
+
+/-- reg-54.5 · exception → reg-18.2 · «حساب التأمين المؤقت» -/
+def e_reg_54_5_exception_reg_18_2 : Link := ⟨n_reg_54_5, .exception, n_reg_18_2, ⟨366, 28, 3⟩⟩
+
+/-- reg-54.5 · exception → reg-21.1 · «والنهائي» -/
+def e_reg_54_5_exception_reg_21_1 : Link := ⟨n_reg_54_5, .exception, n_reg_21_1, ⟨366, 31, 1⟩⟩
+
+/-- reg-54.6 · exception → reg-47.3 · «واستثناءً من حكم المادة (47) من هذه اللائحة،» -/
+def e_reg_54_6_exception_reg_47_3 : Link := ⟨n_reg_54_6, .exception, n_reg_47_3, ⟨367, 0, 8⟩⟩
+
+/-- reg-55.2 · refers → reg-55.1 · «تلك السلع والخدمات.» -/
+def e_reg_55_2_refers_reg_55_1 : Link := ⟨n_reg_55_2, .refers, n_reg_55_1, ⟨368, 28, 3⟩⟩
+
+/-- reg-55.3 · refers → law-31.2 · «أن تنوب إحدى الجهات الحكومية عن جهات حكومية أخرى،» -/
+def e_reg_55_3_refers_law_31_2 : Link := ⟨n_reg_55_3, .refers, n_law_31_2, ⟨369, 6, 9⟩⟩
+
+/-- reg-55.5 · refers → reg-55.3 · «المصادر التي تم التعاقد معها بطريق الشراء الجماعي،» -/
+def e_reg_55_5_refers_reg_55_3 : Link := ⟨n_reg_55_5, .refers, n_reg_55_3, ⟨371, 14, 8⟩⟩
+
+/-- reg-55.5 · refers → reg-55.4 · «المصادر التي تم التعاقد معها بطريق الشراء الجماعي،» -/
+def e_reg_55_5_refers_reg_55_4 : Link := ⟨n_reg_55_5, .refers, n_reg_55_4, ⟨371, 14, 8⟩⟩
+
+/-- reg-55.5 · exception → reg-11.2 · «دون العرض على اللجنة،» -/
+def e_reg_55_5_exception_reg_11_2 : Link := ⟨n_reg_55_5, .exception, n_reg_11_2, ⟨371, 22, 4⟩⟩
+
+/-- reg-56.3 · refers → reg-56.2 · «الإعلان» -/
+def e_reg_56_3_refers_reg_56_2 : Link := ⟨n_reg_56_3, .refers, n_reg_56_2, ⟨374, 5, 1⟩⟩
+
+/-- reg-56.6 · refers → reg-56.5 · «الاستفسارات المُشار إليها،» -/
+def e_reg_56_6_refers_reg_56_5 : Link := ⟨n_reg_56_6, .refers, n_reg_56_5, ⟨376, 10, 3⟩⟩
+
+/-- reg-57.1 · refers → reg-56.3 · «وفقاً للمعايير والأسس المُعلن عنها،» -/
+def e_reg_57_1_refers_reg_56_3 : Link := ⟨n_reg_57_1, .refers, n_reg_56_3, ⟨377, 13, 5⟩⟩
+
+/-- reg-57.3 · refers → reg-56.3 · «المعايير المذكورة.» -/
+def e_reg_57_3_refers_reg_56_3 : Link := ⟨n_reg_57_3, .refers, n_reg_56_3, ⟨377, 41, 2⟩⟩
+
+/-- reg-58.3 · refers → reg-58.2 · «وتقتصر الدعوة في هذه المرحلة» -/
+def e_reg_58_3_refers_reg_58_2 : Link := ⟨n_reg_58_3, .refers, n_reg_58_2, ⟨379, 5, 5⟩⟩
+
+/-- reg-58.3 · refers → reg-57.3 · «العطاءات الأولية المقبولة،» -/
+def e_reg_58_3_refers_reg_57_3 : Link := ⟨n_reg_58_3, .refers, n_reg_57_3, ⟨379, 12, 3⟩⟩
+
+/-- reg-59.3 · refers → reg-59.2 · «الشركات المقبولة،» -/
+def e_reg_59_3_refers_reg_59_2 : Link := ⟨n_reg_59_3, .refers, n_reg_59_2, ⟨381, 22, 2⟩⟩
+
+/-- reg-60.3 · refers → reg-60.2 · «في طلبها» -/
+def e_reg_60_3_refers_reg_60_2 : Link := ⟨n_reg_60_3, .refers, n_reg_60_2, ⟨383, 13, 2⟩⟩
+
+/-- reg-60.4 · refers → reg-60.3 · «إقرارها» -/
+def e_reg_60_4_refers_reg_60_3 : Link := ⟨n_reg_60_4, .refers, n_reg_60_3, ⟨383, 26, 1⟩⟩
+
+/-- reg-60.6 · refers → reg-60.4 · «الإعلان» -/
+def e_reg_60_6_refers_reg_60_4 : Link := ⟨n_reg_60_6, .refers, n_reg_60_4, ⟨384, 2, 1⟩⟩
+
+/-- reg-60.7 · refers → reg-60.6 · «الإعلان» -/
+def e_reg_60_7_refers_reg_60_6 : Link := ⟨n_reg_60_7, .refers, n_reg_60_6, ⟨384, 2, 1⟩⟩
+
+/-- reg-60.10 · refers → reg-60.9 · «بذلك» -/
+def e_reg_60_10_refers_reg_60_9 : Link := ⟨n_reg_60_10, .refers, n_reg_60_9, ⟨384, 82, 1⟩⟩
+
+/-- reg-60.13 · refers → reg-60.12 · «للشركات المؤهلة» -/
+def e_reg_60_13_refers_reg_60_12 : Link := ⟨n_reg_60_13, .refers, n_reg_60_12, ⟨386, 6, 2⟩⟩
+
+/-- reg-60.14 · refers → reg-60.6 · «بالإضافة إلى الإعلان على الموقع الإلكتروني،» -/
+def e_reg_60_14_refers_reg_60_6 : Link := ⟨n_reg_60_14, .refers, n_reg_60_6, ⟨387, 1, 6⟩⟩
+
+/-- reg-61.3 · refers → reg-61.1 · «يجب أن تشتمل وثائق التأهيل» -/
+def e_reg_61_3_refers_reg_61_1 : Link := ⟨n_reg_61_3, .refers, n_reg_61_1, ⟨388, 0, 5⟩⟩
+
+/-- reg-61.4 · refers → reg-61.1 · «يجب أن تشتمل وثائق التأهيل» -/
+def e_reg_61_4_refers_reg_61_1 : Link := ⟨n_reg_61_4, .refers, n_reg_61_1, ⟨388, 0, 5⟩⟩
+
+/-- reg-61.5 · refers → reg-61.1 · «يجب أن تشتمل وثائق التأهيل» -/
+def e_reg_61_5_refers_reg_61_1 : Link := ⟨n_reg_61_5, .refers, n_reg_61_1, ⟨388, 0, 5⟩⟩
+
+/-- reg-61.6 · refers → reg-61.1 · «يجب أن تشتمل وثائق التأهيل» -/
+def e_reg_61_6_refers_reg_61_1 : Link := ⟨n_reg_61_6, .refers, n_reg_61_1, ⟨388, 0, 5⟩⟩
+
+/-- reg-61.7 · refers → reg-61.1 · «يجب أن تشتمل وثائق التأهيل» -/
+def e_reg_61_7_refers_reg_61_1 : Link := ⟨n_reg_61_7, .refers, n_reg_61_1, ⟨388, 0, 5⟩⟩
+
+/-- reg-62.1 · refers → reg-60.12 · «للشركات التي تم تأهيلها» -/
+def e_reg_62_1_refers_reg_60_12 : Link := ⟨n_reg_62_1, .refers, n_reg_60_12, ⟨395, 4, 4⟩⟩
+
+/-- reg-62.3 · refers → reg-25.1 · «البيانات الواجب ذكرها في الإعلان عن المناقصة العامة.» -/
+def e_reg_62_3_refers_reg_25_1 : Link := ⟨n_reg_62_3, .refers, n_reg_25_1, ⟨395, 43, 8⟩⟩
+
+/-- reg-63.3 · refers → reg-63.2 · «كافة تلك الموافقات» -/
+def e_reg_63_3_refers_reg_63_2 : Link := ⟨n_reg_63_3, .refers, n_reg_63_2, ⟨397, 26, 3⟩⟩
+
+/-- reg-64.2 · refers → reg-25.1 · «البيانات الواجب ذكرها في الإعلان عن المناقصة العامة» -/
+def e_reg_64_2_refers_reg_25_1 : Link := ⟨n_reg_64_2, .refers, n_reg_25_1, ⟨398, 41, 8⟩⟩
+
+/-- reg-65.2 · refers → reg-65.1 · «الإعلان عن المسابقة،» -/
+def e_reg_65_2_refers_reg_65_1 : Link := ⟨n_reg_65_2, .refers, n_reg_65_1, ⟨401, 2, 3⟩⟩
+
+/-- reg-65.3 · refers → reg-65.2 · «الإعلان» -/
+def e_reg_65_3_refers_reg_65_2 : Link := ⟨n_reg_65_3, .refers, n_reg_65_2, ⟨401, 2, 1⟩⟩
+
+/-- reg-65.4 · refers → reg-65.3 · «على أن يتضمن الإعلان ما يلي:» -/
+def e_reg_65_4_refers_reg_65_3 : Link := ⟨n_reg_65_4, .refers, n_reg_65_3, ⟨401, 5, 6⟩⟩
+
+/-- reg-65.5 · refers → reg-65.3 · «على أن يتضمن الإعلان ما يلي:» -/
+def e_reg_65_5_refers_reg_65_3 : Link := ⟨n_reg_65_5, .refers, n_reg_65_3, ⟨401, 5, 6⟩⟩
+
+/-- reg-65.6 · refers → reg-65.3 · «على أن يتضمن الإعلان ما يلي:» -/
+def e_reg_65_6_refers_reg_65_3 : Link := ⟨n_reg_65_6, .refers, n_reg_65_3, ⟨401, 5, 6⟩⟩
+
+/-- reg-65.7 · refers → reg-65.3 · «على أن يتضمن الإعلان ما يلي:» -/
+def e_reg_65_7_refers_reg_65_3 : Link := ⟨n_reg_65_7, .refers, n_reg_65_3, ⟨401, 5, 6⟩⟩
+
+/-- reg-65.8 · refers → reg-65.3 · «على أن يتضمن الإعلان ما يلي:» -/
+def e_reg_65_8_refers_reg_65_3 : Link := ⟨n_reg_65_8, .refers, n_reg_65_3, ⟨401, 5, 6⟩⟩
+
+/-- reg-65.9 · refers → reg-65.6 · «وفقاً للمعايير والأسس المعلن عنها.» -/
+def e_reg_65_9_refers_reg_65_6 : Link := ⟨n_reg_65_9, .refers, n_reg_65_6, ⟨407, 10, 5⟩⟩
+
+/-- reg-65.10 · exception → reg-8.3 · «إعفاء المتسابقين من قيمة الوثائق» -/
+def e_reg_65_10_exception_reg_8_3 : Link := ⟨n_reg_65_10, .exception, n_reg_8_3, ⟨408, 7, 5⟩⟩
+
+/-- reg-66.2 · refers → reg-66.1 · «في هذه الحالة.» -/
+def e_reg_66_2_refers_reg_66_1 : Link := ⟨n_reg_66_2, .refers, n_reg_66_1, ⟨417, 45, 3⟩⟩
+
+/-- reg-66.3 · refers → reg-66.1 · «في الحالات العاجلة،» -/
+def e_reg_66_3_refers_reg_66_1 : Link := ⟨n_reg_66_3, .refers, n_reg_66_1, ⟨418, 5, 3⟩⟩
+
+/-- reg-66.4 · refers → reg-66.1 · «الحالة العاجلة.» -/
+def e_reg_66_4_refers_reg_66_1 : Link := ⟨n_reg_66_4, .refers, n_reg_66_1, ⟨419, 12, 2⟩⟩
+
+/-- reg-67.1 · refers → reg-66.1 · «في حالات التعاقد بالاتفاق المباشر،» -/
+def e_reg_67_1_refers_reg_66_1 : Link := ⟨n_reg_67_1, .refers, n_reg_66_1, ⟨420, 4, 5⟩⟩
+
+/-- reg-67.2 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_2_refers_reg_67_1 : Link := ⟨n_reg_67_2, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.3 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_3_refers_reg_67_1 : Link := ⟨n_reg_67_3, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.4 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_4_refers_reg_67_1 : Link := ⟨n_reg_67_4, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.5 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_5_refers_reg_67_1 : Link := ⟨n_reg_67_5, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.6 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_6_refers_reg_67_1 : Link := ⟨n_reg_67_6, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.7 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_7_refers_reg_67_1 : Link := ⟨n_reg_67_7, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.8 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_8_refers_reg_67_1 : Link := ⟨n_reg_67_8, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-67.8 · refers → reg-66.1 · «لا تتوفر إلا لدى مصدر وحيد.» -/
+def e_reg_67_8_refers_reg_66_1 : Link := ⟨n_reg_67_8, .refers, n_reg_66_1, ⟨426, 14, 6⟩⟩
+
+/-- reg-67.9 · refers → reg-67.1 · «موافاة اللجنة بما يلي:» -/
+def e_reg_67_9_refers_reg_67_1 : Link := ⟨n_reg_67_9, .refers, n_reg_67_1, ⟨420, 9, 4⟩⟩
+
+/-- reg-68.1 · exception → reg-63.1 · «استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة،» -/
+def e_reg_68_1_exception_reg_63_1 : Link := ⟨n_reg_68_1, .exception, n_reg_63_1, ⟨428, 0, 9⟩⟩
+
+/-- reg-68.1 · exception → reg-66.1 · «استثناءً من أحكام المادتين (63) و(66) من هذه اللائحة،» -/
+def e_reg_68_1_exception_reg_66_1 : Link := ⟨n_reg_68_1, .exception, n_reg_66_1, ⟨428, 0, 9⟩⟩
+
+/-- reg-68.1 · refers → reg-68.2 · «الحد الأقصى الذي يصدر به قرار من رئيس مجلس الوزراء» -/
+def e_reg_68_1_refers_reg_68_2 : Link := ⟨n_reg_68_1, .refers, n_reg_68_2, ⟨428, 35, 10⟩⟩
+
+/-- reg-68.3 · refers → reg-68.1 · «وفقاً لحكم هذه المادة» -/
+def e_reg_68_3_refers_reg_68_1 : Link := ⟨n_reg_68_3, .refers, n_reg_68_1, ⟨429, 12, 4⟩⟩
+
+/-- reg-68.3 · refers → reg-68.4 · «وفقاً للضوابط التي تحددها الإدارة،» -/
+def e_reg_68_3_refers_reg_68_4 : Link := ⟨n_reg_68_3, .refers, n_reg_68_4, ⟨429, 16, 5⟩⟩
+
+/-- reg-68.5 · refers → reg-68.6 · «أو من يحدده الرئيس» -/
+def e_reg_68_5_refers_reg_68_6 : Link := ⟨n_reg_68_5, .refers, n_reg_68_6, ⟨429, 29, 4⟩⟩
+
+/-- reg-68.7 · refers → reg-68.1 · «في هذه الحالة» -/
+def e_reg_68_7_refers_reg_68_1 : Link := ⟨n_reg_68_7, .refers, n_reg_68_1, ⟨430, 4, 3⟩⟩
+
+/-- reg-68.8 · refers → reg-68.2 · «المبلغ المشار إليه.» -/
+def e_reg_68_8_refers_reg_68_2 : Link := ⟨n_reg_68_8, .refers, n_reg_68_2, ⟨430, 30, 3⟩⟩
+
+/-- reg-68.9 · refers → reg-68.1 · «وفقاً لحكم هذه المادة،» -/
+def e_reg_68_9_refers_reg_68_1 : Link := ⟨n_reg_68_9, .refers, n_reg_68_1, ⟨430, 48, 4⟩⟩
+
+/-- reg-68.9 · refers → reg-68.10 · «وفقاً للنماذج التي تعدها الإدارة.» -/
+def e_reg_68_9_refers_reg_68_10 : Link := ⟨n_reg_68_9, .refers, n_reg_68_10, ⟨430, 53, 5⟩⟩
+
+/-- reg-68.11 · refers → reg-68.2 · «الحد الأقصى المنصوص عليه في الفقرة الأولى من هذه المادة.» -/
+def e_reg_68_11_refers_reg_68_2 : Link := ⟨n_reg_68_11, .refers, n_reg_68_2, ⟨431, 35, 10⟩⟩
+
+/-- reg-68.12 · exception → reg-68.1 · «واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة،» -/
+def e_reg_68_12_exception_reg_68_1 : Link := ⟨n_reg_68_12, .exception, n_reg_68_1, ⟨431, 0, 9⟩⟩
+
+/-- reg-68.12 · exception → reg-68.3 · «واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة،» -/
+def e_reg_68_12_exception_reg_68_3 : Link := ⟨n_reg_68_12, .exception, n_reg_68_3, ⟨431, 0, 9⟩⟩
+
+/-- reg-68.12 · exception → reg-68.5 · «واستثناءً من أحكام الفقرتين الأولى والثانية من هذه المادة،» -/
+def e_reg_68_12_exception_reg_68_5 : Link := ⟨n_reg_68_12, .exception, n_reg_68_5, ⟨431, 0, 9⟩⟩
+
+/-- reg-68.12 · refers → reg-68.11 · «قيمة المصروفات» -/
+def e_reg_68_12_refers_reg_68_11 : Link := ⟨n_reg_68_12, .refers, n_reg_68_11, ⟨431, 17, 2⟩⟩
+
+/-- reg-69.1 · subjectTo → reg-26.1 · «مع مراعاة مدة سريان العطاء» -/
+def e_reg_69_1_subjectTo_reg_26_1 : Link := ⟨n_reg_69_1, .subjectTo, n_reg_26_1, ⟨432, 0, 5⟩⟩
+
+/-- reg-70.2 · exception → reg-70.1 · «إلا إذا اتفق على خلاف ذلـك،» -/
+def e_reg_70_2_exception_reg_70_1 : Link := ⟨n_reg_70_2, .exception, n_reg_70_1, ⟨433, 8, 6⟩⟩
+
+/-- reg-70.3 · exception → reg-70.1 · «وفي عقود مقاولات الأعمال أو الخدمات،» -/
+def e_reg_70_3_exception_reg_70_1 : Link := ⟨n_reg_70_3, .exception, n_reg_70_1, ⟨434, 0, 6⟩⟩
+
+/-- reg-70.3 · refers → reg-70.2 · «خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة،» -/
+def e_reg_70_3_refers_reg_70_2 : Link := ⟨n_reg_70_3, .refers, n_reg_70_2, ⟨434, 20, 10⟩⟩
+
+/-- reg-70.4 · exception → reg-70.8 · «ويجوز تمديدها» -/
+def e_reg_70_4_exception_reg_70_8 : Link := ⟨n_reg_70_4, .exception, n_reg_70_8, ⟨434, 30, 2⟩⟩
+
+/-- reg-70.7 · refers → reg-70.6 · «في هذا الشأن.» -/
+def e_reg_70_7_refers_reg_70_6 : Link := ⟨n_reg_70_7, .refers, n_reg_70_6, ⟨436, 18, 3⟩⟩
+
+/-- reg-70.8 · refers → reg-70.2 · «خلال المدة المنصوص عليها في الفقرة الأولى من هذه المادة،» -/
+def e_reg_70_8_refers_reg_70_2 : Link := ⟨n_reg_70_8, .refers, n_reg_70_2, ⟨434, 20, 10⟩⟩
+
+/-- reg-72.1 · refers → reg-72.2 · «وفقاً لما يلي:» -/
+def e_reg_72_1_refers_reg_72_2 : Link := ⟨n_reg_72_1, .refers, n_reg_72_2, ⟨438, 11, 3⟩⟩
+
+/-- reg-72.1 · refers → reg-72.3 · «وفقاً لما يلي:» -/
+def e_reg_72_1_refers_reg_72_3 : Link := ⟨n_reg_72_1, .refers, n_reg_72_3, ⟨438, 11, 3⟩⟩
+
+/-- reg-72.1 · refers → reg-72.4 · «وفقاً لما يلي:» -/
+def e_reg_72_1_refers_reg_72_4 : Link := ⟨n_reg_72_1, .refers, n_reg_72_4, ⟨438, 11, 3⟩⟩
+
+/-- reg-72.1 · refers → reg-72.5 · «وفقاً لما يلي:» -/
+def e_reg_72_1_refers_reg_72_5 : Link := ⟨n_reg_72_1, .refers, n_reg_72_5, ⟨438, 11, 3⟩⟩
+
+/-- reg-72.1 · refers → reg-72.6 · «وفقاً لما يلي:» -/
+def e_reg_72_1_refers_reg_72_6 : Link := ⟨n_reg_72_1, .refers, n_reg_72_6, ⟨438, 11, 3⟩⟩
+
+/-- reg-74.2 · refers → reg-74.1 · «على أن تسدد الدفعات» -/
+def e_reg_74_2_refers_reg_74_1 : Link := ⟨n_reg_74_2, .refers, n_reg_74_1, ⟨446, 14, 4⟩⟩
+
+/-- reg-74.3 · exception → reg-74.2 · «وفي العقود المقطوعية» -/
+def e_reg_74_3_exception_reg_74_2 : Link := ⟨n_reg_74_3, .exception, n_reg_74_2, ⟨446, 57, 3⟩⟩
+
+/-- reg-75.2 · refers → reg-75.1 · «الاستلام المؤقت» -/
+def e_reg_75_2_refers_reg_75_1 : Link := ⟨n_reg_75_2, .refers, n_reg_75_1, ⟨447, 12, 2⟩⟩
+
+/-- reg-75.2 · refers → reg-76.5 · «إلى أن يتم الاستلام النهائي.» -/
+def e_reg_75_2_refers_reg_76_5 : Link := ⟨n_reg_75_2, .refers, n_reg_76_5, ⟨447, 22, 5⟩⟩
+
+/-- reg-76.2 · refers → reg-76.1 · «عملية الفحص.» -/
+def e_reg_76_2_refers_reg_76_1 : Link := ⟨n_reg_76_2, .refers, n_reg_76_1, ⟨448, 34, 2⟩⟩
+
+/-- reg-76.4 · refers → reg-76.1 · «بنتيجة الفحص» -/
+def e_reg_76_4_refers_reg_76_1 : Link := ⟨n_reg_76_4, .refers, n_reg_76_1, ⟨449, 13, 2⟩⟩
+
+/-- reg-76.4 · refers → reg-76.3 · «امتنع عن التوقيع على المحضر،» -/
+def e_reg_76_4_refers_reg_76_3 : Link := ⟨n_reg_76_4, .refers, n_reg_76_3, ⟨449, 27, 5⟩⟩
+
+/-- reg-77.1 · refers → reg-76.5 · «بعد الاستلام النهائي،» -/
+def e_reg_77_1_refers_reg_76_5 : Link := ⟨n_reg_77_1, .refers, n_reg_76_5, ⟨450, 17, 3⟩⟩
+
+/-- reg-78.2 · refers → reg-78.1 · «وفي حالة تأخره» -/
+def e_reg_78_2_refers_reg_78_1 : Link := ⟨n_reg_78_2, .refers, n_reg_78_1, ⟨451, 16, 3⟩⟩
+
+/-- reg-78.3 · refers → reg-78.1 · «مدة الخمسة عشر يوماً المشار إليها،» -/
+def e_reg_78_3_refers_reg_78_1 : Link := ⟨n_reg_78_3, .refers, n_reg_78_1, ⟨452, 4, 6⟩⟩
+
+/-- reg-78.4 · refers → reg-78.3 · «ثمن البيع» -/
+def e_reg_78_4_refers_reg_78_3 : Link := ⟨n_reg_78_4, .refers, n_reg_78_3, ⟨452, 23, 2⟩⟩
+
+/-- reg-79.1 · refers → reg-76.5 · «بعد استلامها نهائياً،» -/
+def e_reg_79_1_refers_reg_76_5 : Link := ⟨n_reg_79_1, .refers, n_reg_76_5, ⟨453, 13, 3⟩⟩
+
+/-- reg-80.3 · refers → reg-80.4 · «وفقاً للنسب والمدد التالية:» -/
+def e_reg_80_3_refers_reg_80_4 : Link := ⟨n_reg_80_3, .refers, n_reg_80_4, ⟨458, 45, 4⟩⟩
+
+/-- reg-80.4 · exception → reg-80.3 · «إذا قدرت الجهة الحكومية عدم ارتباط الأصناف أو مقاولات الأعمال أو الخدمات المتعاقد عليها،» -/
+def e_reg_80_4_exception_reg_80_3 : Link := ⟨n_reg_80_4, .exception, n_reg_80_3, ⟨460, 27, 14⟩⟩
+
+/-- reg-80.5 · refers → reg-80.3 · «توقيع الغرامة» -/
+def e_reg_80_5_refers_reg_80_3 : Link := ⟨n_reg_80_5, .refers, n_reg_80_3, ⟨461, 4, 2⟩⟩
+
+/-- reg-80.5 · refers → reg-80.4 · «توقيع الغرامة» -/
+def e_reg_80_5_refers_reg_80_4 : Link := ⟨n_reg_80_5, .refers, n_reg_80_4, ⟨461, 4, 2⟩⟩
+
+/-- reg-80.6 · refers → reg-80.2 · «المهلة الإضافية المنصوص عليها في الفقرة الأولى من هذه المادة.» -/
+def e_reg_80_6_refers_reg_80_2 : Link := ⟨n_reg_80_6, .refers, n_reg_80_2, ⟨462, 5, 10⟩⟩
+
+/-- reg-81.3 · exception → reg-81.1 · «واستثناءً من ذلك» -/
+def e_reg_81_3_exception_reg_81_1 : Link := ⟨n_reg_81_3, .exception, n_reg_81_1, ⟨466, 13, 3⟩⟩
+
+/-- reg-81.4 · exception → reg-81.1 · «واستثناءً من نسبة التعديل المُشار إليها،» -/
+def e_reg_81_4_exception_reg_81_1 : Link := ⟨n_reg_81_4, .exception, n_reg_81_1, ⟨469, 0, 6⟩⟩
+
+/-- reg-81.5 · exception → reg-81.1 · «بالتخفيض بنسبة تزيد على (20) عشرين في المائة» -/
+def e_reg_81_5_exception_reg_81_1 : Link := ⟨n_reg_81_5, .exception, n_reg_81_1, ⟨470, 18, 8⟩⟩
+
+/-- reg-81.8 · refers → reg-81.1 · «نسبة التعديل المُشار اليها بالفقرة الأولى من هذه المادة،» -/
+def e_reg_81_8_refers_reg_81_1 : Link := ⟨n_reg_81_8, .refers, n_reg_81_1, ⟨471, 13, 9⟩⟩
+
+/-- reg-81.10 · refers → reg-81.9 · «خصم التعديلات التي تمت بالتخفيض من التي تمت بالزيادة.» -/
+def e_reg_81_10_refers_reg_81_9 : Link := ⟨n_reg_81_10, .refers, n_reg_81_9, ⟨472, 20, 9⟩⟩
+
+/-- reg-81.11 · exception → reg-81.1 · «دون العرض على اللجنة.» -/
+def e_reg_81_11_exception_reg_81_1 : Link := ⟨n_reg_81_11, .exception, n_reg_81_1, ⟨473, 13, 4⟩⟩
+
+/-- reg-82.2 · refers → reg-81.1 · «بحسب الأحوال،» -/
+def e_reg_82_2_refers_reg_81_1 : Link := ⟨n_reg_82_2, .refers, n_reg_81_1, ⟨475, 17, 2⟩⟩
+
+/-- reg-82.2 · refers → reg-81.2 · «بحسب الأحوال،» -/
+def e_reg_82_2_refers_reg_81_2 : Link := ⟨n_reg_82_2, .refers, n_reg_81_2, ⟨475, 17, 2⟩⟩
+
+/-- reg-82.2 · refers → reg-81.4 · «بحسب الأحوال،» -/
+def e_reg_82_2_refers_reg_81_4 : Link := ⟨n_reg_82_2, .refers, n_reg_81_4, ⟨475, 17, 2⟩⟩
+
+/-- reg-82.2 · refers → reg-81.3 · «بحسب الأحوال،» -/
+def e_reg_82_2_refers_reg_81_3 : Link := ⟨n_reg_82_2, .refers, n_reg_81_3, ⟨475, 17, 2⟩⟩
+
+/-- reg-82.2 · refers → reg-81.8 · «بحسب الأحوال،» -/
+def e_reg_82_2_refers_reg_81_8 : Link := ⟨n_reg_82_2, .refers, n_reg_81_8, ⟨475, 17, 2⟩⟩
+
+/-- reg-82.3 · refers → reg-82.2 · «الموافقة المُشار إليها،» -/
+def e_reg_82_3_refers_reg_82_2 : Link := ⟨n_reg_82_3, .refers, n_reg_82_2, ⟨475, 34, 3⟩⟩
+
+/-- reg-82.3 · refers → reg-82.2 · «ولو كان تنفيذه بناء على أوامر بالتنفيذ بالمخالفة لهذه الأحكام.» -/
+def e_reg_82_3_refers_reg_82_2_2 : Link := ⟨n_reg_82_3, .refers, n_reg_82_2, ⟨475, 37, 10⟩⟩
+
+/-- reg-83.2 · refers → reg-83.1 · «هذا الضمان» -/
+def e_reg_83_2_refers_reg_83_1 : Link := ⟨n_reg_83_2, .refers, n_reg_83_1, ⟨476, 42, 2⟩⟩
+
+/-- reg-83.4 · exception → reg-83.1 · «تجاوز النسبة» -/
+def e_reg_83_4_exception_reg_83_1 : Link := ⟨n_reg_83_4, .exception, n_reg_83_1, ⟨477, 7, 2⟩⟩
+
+/-- reg-83.4 · refers → reg-83.1 · «النسبة المشار إليها.» -/
+def e_reg_83_4_refers_reg_83_1 : Link := ⟨n_reg_83_4, .refers, n_reg_83_1, ⟨477, 8, 3⟩⟩
+
+/-- reg-83.5 · refers → reg-83.1 · «نسبة الدفعة المقدمة،» -/
+def e_reg_83_5_refers_reg_83_1 : Link := ⟨n_reg_83_5, .refers, n_reg_83_1, ⟨478, 3, 3⟩⟩
+
+/-- reg-84.5 · refers → reg-84.6 · «أوامر الجهة الحكومية» -/
+def e_reg_84_5_refers_reg_84_6 : Link := ⟨n_reg_84_5, .refers, n_reg_84_6, ⟨480, 18, 3⟩⟩
+
+/-- reg-85.2 · refers → reg-85.1 · «ذات النسبة المقرر حجزها» -/
+def e_reg_85_2_refers_reg_85_1 : Link := ⟨n_reg_85_2, .refers, n_reg_85_1, ⟨481, 31, 4⟩⟩
+
+/-- reg-85.4 · refers → reg-85.1 · «المبلغ المحجوز،» -/
+def e_reg_85_4_refers_reg_85_1 : Link := ⟨n_reg_85_4, .refers, n_reg_85_1, ⟨482, 6, 2⟩⟩
+
+/-- reg-85.6 · exception → reg-85.5 · «قبل انتهاء فترة الصيانة أو الضمان،» -/
+def e_reg_85_6_exception_reg_85_5 : Link := ⟨n_reg_85_6, .exception, n_reg_85_5, ⟨483, 19, 6⟩⟩
+
+/-- reg-86.1 · refers → law-26.5 · «لجنة المعاينة والتثمين» -/
+def e_reg_86_1_refers_law_26_5 : Link := ⟨n_reg_86_1, .refers, n_law_26_5, ⟨484, 7, 3⟩⟩
+
+/-- reg-86.2 · refers → reg-87.5 · «القيمة الأساسية،» -/
+def e_reg_86_2_refers_reg_87_5 : Link := ⟨n_reg_86_2, .refers, n_reg_87_5, ⟨485, 2, 2⟩⟩
+
+/-- reg-86.2 · refers → reg-86.3 · «إحدى الطريقتين التاليتين:» -/
+def e_reg_86_2_refers_reg_86_3 : Link := ⟨n_reg_86_2, .refers, n_reg_86_3, ⟨485, 17, 3⟩⟩
+
+/-- reg-86.2 · refers → reg-86.4 · «إحدى الطريقتين التاليتين:» -/
+def e_reg_86_2_refers_reg_86_4 : Link := ⟨n_reg_86_2, .refers, n_reg_86_4, ⟨485, 17, 3⟩⟩
+
+/-- reg-86.4 · refers → reg-24.1 · «بذات طريقة الإعلان عن المناقصة العامة،» -/
+def e_reg_86_4_refers_reg_24_1 : Link := ⟨n_reg_86_4, .refers, n_reg_24_1, ⟨487, 5, 6⟩⟩
+
+/-- reg-86.4 · refers → reg-24.2 · «بذات طريقة الإعلان عن المناقصة العامة،» -/
+def e_reg_86_4_refers_reg_24_2 : Link := ⟨n_reg_86_4, .refers, n_reg_24_2, ⟨487, 5, 6⟩⟩
+
+/-- reg-87.1 · refers → law-26.5 · «المنصوص عليها في المادة (26) من القانون،» -/
+def e_reg_87_1_refers_law_26_5 : Link := ⟨n_reg_87_1, .refers, n_law_26_5, ⟨488, 4, 7⟩⟩
+
+/-- reg-87.1 · refers → law-26.6 · «المنصوص عليها في المادة (26) من القانون،» -/
+def e_reg_87_1_refers_law_26_6 : Link := ⟨n_reg_87_1, .refers, n_law_26_6, ⟨488, 4, 7⟩⟩
+
+/-- reg-87.2 · refers → reg-88.1 · «التأمين المؤقت،» -/
+def e_reg_87_2_refers_reg_88_1 : Link := ⟨n_reg_87_2, .refers, n_reg_88_1, ⟨488, 26, 2⟩⟩
+
+/-- reg-87.3 · refers → reg-86.2 · «وطريقة الطرح.» -/
+def e_reg_87_3_refers_reg_86_2 : Link := ⟨n_reg_87_3, .refers, n_reg_86_2, ⟨488, 34, 2⟩⟩
+
+/-- reg-87.4 · refers → reg-87.1 · «في تثمين الأصناف أو تحديد القيمة الإيجارية» -/
+def e_reg_87_4_refers_reg_87_1 : Link := ⟨n_reg_87_4, .refers, n_reg_87_1, ⟨489, 3, 7⟩⟩
+
+/-- reg-87.5 · refers → law-26.4 · «ثمناً أساسياً» -/
+def e_reg_87_5_refers_law_26_4 : Link := ⟨n_reg_87_5, .refers, n_law_26_4, ⟨489, 32, 2⟩⟩
+
+/-- reg-87.5 · refers → law-26.5 · «ثمناً أساسياً» -/
+def e_reg_87_5_refers_law_26_5 : Link := ⟨n_reg_87_5, .refers, n_law_26_5, ⟨489, 32, 2⟩⟩
+
+/-- reg-87.6 · refers → reg-87.5 · «القيمة الأساسية» -/
+def e_reg_87_6_refers_reg_87_5 : Link := ⟨n_reg_87_6, .refers, n_reg_87_5, ⟨490, 4, 2⟩⟩
+
+/-- reg-87.7 · refers → reg-87.2 · «بقيمة التأمين المؤقت» -/
+def e_reg_87_7_refers_reg_87_2 : Link := ⟨n_reg_87_7, .refers, n_reg_87_2, ⟨490, 26, 3⟩⟩
+
+/-- reg-87.7 · refers → reg-87.3 · «وتوصياتها بشأن مدى جدوى طرح المزايدة وطريقة الطرح.» -/
+def e_reg_87_7_refers_reg_87_3 : Link := ⟨n_reg_87_7, .refers, n_reg_87_3, ⟨490, 29, 8⟩⟩
+
+/-- reg-88.1 · refers → reg-18.1 · «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_1_refers_reg_18_1 : Link := ⟨n_reg_88_1, .refers, n_reg_18_1, ⟨491, 8, 10⟩⟩
+
+/-- reg-88.1 · refers → reg-18.3 · «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_1_refers_reg_18_3 : Link := ⟨n_reg_88_1, .refers, n_reg_18_3, ⟨491, 8, 10⟩⟩
+
+/-- reg-88.1 · refers → reg-19.1 · «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_1_refers_reg_19_1 : Link := ⟨n_reg_88_1, .refers, n_reg_19_1, ⟨491, 8, 10⟩⟩
+
+/-- reg-88.1 · refers → reg-19.2 · «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_1_refers_reg_19_2 : Link := ⟨n_reg_88_1, .refers, n_reg_19_2, ⟨491, 8, 10⟩⟩
+
+/-- reg-88.1 · refers → reg-20.1 · «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_1_refers_reg_20_1 : Link := ⟨n_reg_88_1, .refers, n_reg_20_1, ⟨491, 8, 10⟩⟩
+
+/-- reg-88.1 · refers → reg-20.2 · «وفقاً للأحكام والإجراءات الخاصة بالتأمين المؤقت المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_1_refers_reg_20_2 : Link := ⟨n_reg_88_1, .refers, n_reg_20_2, ⟨491, 8, 10⟩⟩
+
+/-- reg-88.3 · refers → reg-88.2 · «باقي قيمة البيع» -/
+def e_reg_88_3_refers_reg_88_2 : Link := ⟨n_reg_88_3, .refers, n_reg_88_2, ⟨492, 24, 3⟩⟩
+
+/-- reg-88.4 · refers → reg-21.1 · «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_4_refers_reg_21_1 : Link := ⟨n_reg_88_4, .refers, n_reg_21_1, ⟨493, 20, 7⟩⟩
+
+/-- reg-88.4 · refers → reg-21.2 · «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_4_refers_reg_21_2 : Link := ⟨n_reg_88_4, .refers, n_reg_21_2, ⟨493, 20, 7⟩⟩
+
+/-- reg-88.4 · refers → reg-21.5 · «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_4_refers_reg_21_5 : Link := ⟨n_reg_88_4, .refers, n_reg_21_5, ⟨493, 20, 7⟩⟩
+
+/-- reg-88.4 · refers → reg-22.1 · «وفقاً للشروط والأحكام المطبقة بشأن المناقصة العامة.» -/
+def e_reg_88_4_refers_reg_22_1 : Link := ⟨n_reg_88_4, .refers, n_reg_22_1, ⟨493, 20, 7⟩⟩
+
+/-- reg-88.5 · refers → reg-21.1 · «قيمة التأمين النهائي» -/
+def e_reg_88_5_refers_reg_21_1 : Link := ⟨n_reg_88_5, .refers, n_reg_21_1, ⟨494, 19, 3⟩⟩
+
+/-- reg-89.2 · exception → reg-89.1 · «واستثناءً من ذلك،» -/
+def e_reg_89_2_exception_reg_89_1 : Link := ⟨n_reg_89_2, .exception, n_reg_89_1, ⟨496, 0, 3⟩⟩
+
+/-- reg-89.3 · refers → reg-89.1 · «وفي جميع الأحوال،» -/
+def e_reg_89_3_refers_reg_89_1 : Link := ⟨n_reg_89_3, .refers, n_reg_89_1, ⟨497, 0, 3⟩⟩
+
+/-- reg-89.3 · refers → reg-89.2 · «وفي جميع الأحوال،» -/
+def e_reg_89_3_refers_reg_89_2 : Link := ⟨n_reg_89_3, .refers, n_reg_89_2, ⟨497, 0, 3⟩⟩
+
+/-- reg-90.1 · refers → reg-87.5 · «القيمة الأساسية،» -/
+def e_reg_90_1_refers_reg_87_5 : Link := ⟨n_reg_90_1, .refers, n_reg_87_5, ⟨498, 14, 2⟩⟩
+
+/-- reg-90.3 · exception → reg-90.1 · «تجزئة المزايدة على أكثر من مزايد» -/
+def e_reg_90_3_exception_reg_90_1 : Link := ⟨n_reg_90_3, .exception, n_reg_90_1, ⟨499, 2, 6⟩⟩
+
+/-- reg-90.4 · refers → law-29.1 · «الأسباب المنصوص عليها في المادة (29) من القانون،» -/
+def e_reg_90_4_refers_law_29_1 : Link := ⟨n_reg_90_4, .refers, n_law_29_1, ⟨499, 22, 8⟩⟩
+
+/-- reg-90.4 · refers → law-29.2 · «الأسباب المنصوص عليها في المادة (29) من القانون،» -/
+def e_reg_90_4_refers_law_29_2 : Link := ⟨n_reg_90_4, .refers, n_law_29_2, ⟨499, 22, 8⟩⟩
+
+/-- reg-90.4 · exception → reg-87.5 · «بعد تخفيض قيمتها الأساسية،» -/
+def e_reg_90_4_exception_reg_87_5 : Link := ⟨n_reg_90_4, .exception, n_reg_87_5, ⟨499, 35, 4⟩⟩
+
+/-- reg-91.2 · refers → law-26.5 · «المنصوص عليها في المادة (26) من القانون.» -/
+def e_reg_91_2_refers_law_26_5 : Link := ⟨n_reg_91_2, .refers, n_law_26_5, ⟨504, 18, 7⟩⟩
+
+/-- reg-91.2 · refers → reg-91.1 · «وفي جميع الأحوال،» -/
+def e_reg_91_2_refers_reg_91_1 : Link := ⟨n_reg_91_2, .refers, n_reg_91_1, ⟨504, 0, 3⟩⟩
+
+/-- reg-92.3 · refers → reg-92.1 · «تأخر عن السداد» -/
+def e_reg_92_3_refers_reg_92_1 : Link := ⟨n_reg_92_3, .refers, n_reg_92_1, ⟨506, 1, 3⟩⟩
+
+/-- reg-92.4 · refers → reg-92.1 · «تأخر عن السداد» -/
+def e_reg_92_4_refers_reg_92_1 : Link := ⟨n_reg_92_4, .refers, n_reg_92_1, ⟨506, 1, 3⟩⟩
+
+/-- reg-92.6 · refers → reg-92.1 · «سداد قيمتها الإجمالية أو القسط المستحق من القيمة الإيجارية.» -/
+def e_reg_92_6_refers_reg_92_1 : Link := ⟨n_reg_92_6, .refers, n_reg_92_1, ⟨507, 24, 9⟩⟩
+
+/-- reg-93.3 · refers → reg-93.2 · «وفقاً للكميات المسلمة فعلياً،» -/
+def e_reg_93_3_refers_reg_93_2 : Link := ⟨n_reg_93_3, .refers, n_reg_93_2, ⟨508, 38, 4⟩⟩
+
+/-- reg-94.1 · exception → reg-91.1 · «بطريق الاتفاق المباشر، إلى مقاولي الجهة الحكومية،» -/
+def e_reg_94_1_exception_reg_91_1 : Link := ⟨n_reg_94_1, .exception, n_reg_91_1, ⟨509, 11, 7⟩⟩
+
+/-- reg-95.2 · refers → reg-95.1 · «تأخر» -/
+def e_reg_95_2_refers_reg_95_1 : Link := ⟨n_reg_95_2, .refers, n_reg_95_1, ⟨510, 17, 1⟩⟩
+
+/-- reg-95.3 · refers → reg-95.2 · «بعدها» -/
+def e_reg_95_3_refers_reg_95_2 : Link := ⟨n_reg_95_3, .refers, n_reg_95_2, ⟨510, 48, 1⟩⟩
+
+/-- reg-95.4 · refers → reg-95.3 · «وفي هذه الحالة» -/
+def e_reg_95_4_refers_reg_95_3 : Link := ⟨n_reg_95_4, .refers, n_reg_95_3, ⟨511, 0, 3⟩⟩
+
+/-- reg-95.4 · refers → reg-95.2 · «ومصروفات التخزين،» -/
+def e_reg_95_4_refers_reg_95_2 : Link := ⟨n_reg_95_4, .refers, n_reg_95_2, ⟨511, 9, 2⟩⟩
+
+/-- reg-95.5 · refers → reg-95.3 · «وفي هذه الحالة» -/
+def e_reg_95_5_refers_reg_95_3 : Link := ⟨n_reg_95_5, .refers, n_reg_95_3, ⟨511, 0, 3⟩⟩
+
+/-- reg-96.1 · subjectTo → reg-96.2 · «وذلك مع مراعاة ما يلي:» -/
+def e_reg_96_1_subjectTo_reg_96_2 : Link := ⟨n_reg_96_1, .subjectTo, n_reg_96_2, ⟨512, 41, 5⟩⟩
+
+/-- reg-96.1 · subjectTo → reg-96.4 · «وذلك مع مراعاة ما يلي:» -/
+def e_reg_96_1_subjectTo_reg_96_4 : Link := ⟨n_reg_96_1, .subjectTo, n_reg_96_4, ⟨512, 41, 5⟩⟩
+
+/-- reg-96.2 · refers → reg-96.3 · «وفقاً للحدود المالية التي تقررها الإدارة.» -/
+def e_reg_96_2_refers_reg_96_3 : Link := ⟨n_reg_96_2, .refers, n_reg_96_3, ⟨513, 20, 6⟩⟩
+
+/-- reg-96.4 · exception → reg-96.2 · «تقدم شركات من فئة أعلى للاشتراك في مناقصات الفئة الأدنى،» -/
+def e_reg_96_4_exception_reg_96_2 : Link := ⟨n_reg_96_4, .exception, n_reg_96_2, ⟨514, 9, 10⟩⟩
+
+/-- reg-96.5 · exception → reg-96.1 · «أن تتعامل مع الشركات الأجنبية غير المصنفة في الدولة» -/
+def e_reg_96_5_exception_reg_96_1 : Link := ⟨n_reg_96_5, .exception, n_reg_96_1, ⟨515, 3, 9⟩⟩
+
+/-- reg-96.5 · refers → reg-96.6 · «ووفقاً للضوابط التي تضعها الإدارة.» -/
+def e_reg_96_5_refers_reg_96_6 : Link := ⟨n_reg_96_5, .refers, n_reg_96_6, ⟨515, 33, 5⟩⟩
+
+/-- reg-96.7 · exception → reg-96.1 · «ويُستثنى من شرط التصنيف» -/
+def e_reg_96_7_exception_reg_96_1 : Link := ⟨n_reg_96_7, .exception, n_reg_96_1, ⟨516, 0, 4⟩⟩
+
+/-- reg-96.8 · exception → reg-96.1 · «استثناء الشركات غير القطرية» -/
+def e_reg_96_8_exception_reg_96_1 : Link := ⟨n_reg_96_8, .exception, n_reg_96_1, ⟨516, 10, 4⟩⟩
+
+/-- reg-96.9 · refers → reg-96.8 · «بهذا القرار.» -/
+def e_reg_96_9_refers_reg_96_8 : Link := ⟨n_reg_96_9, .refers, n_reg_96_8, ⟨516, 33, 2⟩⟩
+
+/-- reg-97.1 · refers → reg-97.2 · «بما يلي:» -/
+def e_reg_97_1_refers_reg_97_2 : Link := ⟨n_reg_97_1, .refers, n_reg_97_2, ⟨517, 6, 2⟩⟩
+
+/-- reg-97.1 · refers → reg-97.4 · «بما يلي:» -/
+def e_reg_97_1_refers_reg_97_4 : Link := ⟨n_reg_97_1, .refers, n_reg_97_4, ⟨517, 6, 2⟩⟩
+
+/-- reg-97.1 · refers → reg-97.5 · «بما يلي:» -/
+def e_reg_97_1_refers_reg_97_5 : Link := ⟨n_reg_97_1, .refers, n_reg_97_5, ⟨517, 6, 2⟩⟩
+
+/-- reg-97.1 · refers → reg-97.6 · «بما يلي:» -/
+def e_reg_97_1_refers_reg_97_6 : Link := ⟨n_reg_97_1, .refers, n_reg_97_6, ⟨517, 6, 2⟩⟩
+
+/-- reg-97.3 · refers → reg-97.2 · «أن يشتمل» -/
+def e_reg_97_3_refers_reg_97_2 : Link := ⟨n_reg_97_3, .refers, n_reg_97_2, ⟨518, 8, 2⟩⟩
+
+/-- reg-98.2 · refers → reg-98.1 · «وبما يسهم في تحقيق ما يلي:» -/
+def e_reg_98_2_refers_reg_98_1 : Link := ⟨n_reg_98_2, .refers, n_reg_98_1, ⟨522, 46, 6⟩⟩
+
+/-- reg-98.3 · refers → reg-98.1 · «وبما يسهم في تحقيق ما يلي:» -/
+def e_reg_98_3_refers_reg_98_1 : Link := ⟨n_reg_98_3, .refers, n_reg_98_1, ⟨522, 46, 6⟩⟩
+
+/-- reg-98.4 · refers → reg-98.1 · «وبما يسهم في تحقيق ما يلي:» -/
+def e_reg_98_4_refers_reg_98_1 : Link := ⟨n_reg_98_4, .refers, n_reg_98_1, ⟨522, 46, 6⟩⟩
+
+/-- reg-98.4 · refers → reg-97.2 · «بنظام التصنيف.» -/
+def e_reg_98_4_refers_reg_97_2 : Link := ⟨n_reg_98_4, .refers, n_reg_97_2, ⟨525, 7, 2⟩⟩
+
+/-- reg-98.5 · refers → reg-98.1 · «وبما يسهم في تحقيق ما يلي:» -/
+def e_reg_98_5_refers_reg_98_1 : Link := ⟨n_reg_98_5, .refers, n_reg_98_1, ⟨522, 46, 6⟩⟩
+
+/-- reg-98.6 · refers → reg-98.1 · «وبما يسهم في تحقيق ما يلي:» -/
+def e_reg_98_6_refers_reg_98_1 : Link := ⟨n_reg_98_6, .refers, n_reg_98_1, ⟨522, 46, 6⟩⟩
+
+/-- reg-100.2 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_2_refers_reg_100_1 : Link := ⟨n_reg_100_2, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.3 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_3_refers_reg_100_1 : Link := ⟨n_reg_100_3, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.4 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_4_refers_reg_100_1 : Link := ⟨n_reg_100_4, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.5 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_5_refers_reg_100_1 : Link := ⟨n_reg_100_5, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.6 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_6_refers_reg_100_1 : Link := ⟨n_reg_100_6, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.7 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_7_refers_reg_100_1 : Link := ⟨n_reg_100_7, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.8 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_8_refers_reg_100_1 : Link := ⟨n_reg_100_8, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-100.9 · refers → reg-100.1 · «المستندات والبيانات التالية:» -/
+def e_reg_100_9_refers_reg_100_1 : Link := ⟨n_reg_100_9, .refers, n_reg_100_1, ⟨534, 14, 3⟩⟩
+
+/-- reg-101.1 · refers → reg-100.1 · «مشتملة على البيانات والمستندات المنصوص عليها في المادة السابقة.» -/
+def e_reg_101_1_refers_reg_100_1 : Link := ⟨n_reg_101_1, .refers, n_reg_100_1, ⟨541, 11, 9⟩⟩
+
+/-- reg-101.2 · refers → reg-100.1 · «البيانات والمستندات المشار إليها،» -/
+def e_reg_101_2_refers_reg_100_1 : Link := ⟨n_reg_101_2, .refers, n_reg_100_1, ⟨542, 13, 4⟩⟩
+
+/-- reg-101.3 · refers → reg-101.2 · «في سبيل ذلك،» -/
+def e_reg_101_3_refers_reg_101_2 : Link := ⟨n_reg_101_3, .refers, n_reg_101_2, ⟨542, 18, 3⟩⟩
+
+/-- reg-101.4 · refers → reg-101.5 · «وفقاً للمعايير والنسب والمحددات» -/
+def e_reg_101_4_refers_reg_101_5 : Link := ⟨n_reg_101_4, .refers, n_reg_101_5, ⟨543, 4, 4⟩⟩
+
+/-- reg-102.1 · refers → reg-100.1 · «المتطلبات المنصوص عليها في هذه اللائحة.» -/
+def e_reg_102_1_refers_reg_100_1 : Link := ⟨n_reg_102_1, .refers, n_reg_100_1, ⟨544, 20, 6⟩⟩
+
+/-- reg-102.1 · refers → reg-101.1 · «المتطلبات المنصوص عليها في هذه اللائحة.» -/
+def e_reg_102_1_refers_reg_101_1 : Link := ⟨n_reg_102_1, .refers, n_reg_101_1, ⟨544, 20, 6⟩⟩
+
+/-- reg-102.2 · refers → reg-105.1 · «شهادة التصنيف» -/
+def e_reg_102_2_refers_reg_105_1 : Link := ⟨n_reg_102_2, .refers, n_reg_105_1, ⟨545, 2, 2⟩⟩
+
+/-- reg-102.3 · refers → reg-102.1 · «قرار التصنيف» -/
+def e_reg_102_3_refers_reg_102_1 : Link := ⟨n_reg_102_3, .refers, n_reg_102_1, ⟨545, 17, 2⟩⟩
+
+/-- reg-102.4 · refers → reg-102.3 · «في التظلم» -/
+def e_reg_102_4_refers_reg_102_3 : Link := ⟨n_reg_102_4, .refers, n_reg_102_3, ⟨546, 2, 2⟩⟩
+
+/-- reg-102.5 · refers → reg-102.4 · «المدة المشار إليها» -/
+def e_reg_102_5_refers_reg_102_4 : Link := ⟨n_reg_102_5, .refers, n_reg_102_4, ⟨546, 13, 3⟩⟩
+
+/-- reg-102.6 · refers → reg-102.4 · «قرار البت في التظلم» -/
+def e_reg_102_6_refers_reg_102_4 : Link := ⟨n_reg_102_6, .refers, n_reg_102_4, ⟨546, 22, 4⟩⟩
+
+/-- reg-102.7 · refers → reg-102.1 · «قرار تصنيفه،» -/
+def e_reg_102_7_refers_reg_102_1 : Link := ⟨n_reg_102_7, .refers, n_reg_102_1, ⟨547, 8, 2⟩⟩
+
+/-- reg-102.8 · refers → reg-102.7 · «ذلك الطلب» -/
+def e_reg_102_8_refers_reg_102_7 : Link := ⟨n_reg_102_8, .refers, n_reg_102_7, ⟨547, 14, 2⟩⟩
+
+/-- reg-102.8 · refers → law-36.2 · «الرسم المقرر لإصدار شهادة التصنيف.» -/
+def e_reg_102_8_refers_law_36_2 : Link := ⟨n_reg_102_8, .refers, n_law_36_2, ⟨547, 29, 5⟩⟩
+
+/-- reg-103.2 · refers → reg-103.1 · «بياناته المحدثة» -/
+def e_reg_103_2_refers_reg_103_1 : Link := ⟨n_reg_103_2, .refers, n_reg_103_1, ⟨549, 4, 2⟩⟩
+
+/-- reg-103.3 · refers → reg-103.2 · «خلال المدة التي تحددها له.» -/
+def e_reg_103_3_refers_reg_103_2 : Link := ⟨n_reg_103_3, .refers, n_reg_103_2, ⟨549, 6, 5⟩⟩
+
+/-- reg-103.4 · refers → reg-103.3 · «بالتزاماته المشار إليها،» -/
+def e_reg_103_4_refers_reg_103_3 : Link := ⟨n_reg_103_4, .refers, n_reg_103_3, ⟨550, 5, 3⟩⟩
+
+/-- reg-103.4 · exception → reg-105.3 · «انتهاء صلاحية شهادة التصنيف الممنوحة له.» -/
+def e_reg_103_4_exception_reg_105_3 : Link := ⟨n_reg_103_4, .exception, n_reg_105_3, ⟨550, 8, 6⟩⟩
+
+/-- reg-104.2 · refers → reg-104.1 · «بالتزاماته المشار إليها» -/
+def e_reg_104_2_refers_reg_104_1 : Link := ⟨n_reg_104_2, .refers, n_reg_104_1, ⟨552, 4, 3⟩⟩
+
+/-- reg-104.2 · exception → reg-105.3 · «انتهاء صلاحية شهادة التصنيف الممنوحة له.» -/
+def e_reg_104_2_exception_reg_105_3 : Link := ⟨n_reg_104_2, .exception, n_reg_105_3, ⟨552, 7, 6⟩⟩
+
+/-- reg-104.3 · refers → reg-104.1 · «للمركز القانوني الجديد للمصنف.» -/
+def e_reg_104_3_refers_reg_104_1 : Link := ⟨n_reg_104_3, .refers, n_reg_104_1, ⟨552, 21, 4⟩⟩
+
+/-- reg-105.1 · refers → law-36.2 · «الرسم المقرر،» -/
+def e_reg_105_1_refers_law_36_2 : Link := ⟨n_reg_105_1, .refers, n_law_36_2, ⟨553, 4, 2⟩⟩
+
+/-- reg-107.2 · refers → reg-107.1 · «من خلاله» -/
+def e_reg_107_2_refers_reg_107_1 : Link := ⟨n_reg_107_2, .refers, n_reg_107_1, ⟨557, 11, 2⟩⟩
+
+/-- reg-107.3 · refers → reg-107.1 · «بالإعلان عليه» -/
+def e_reg_107_3_refers_reg_107_1 : Link := ⟨n_reg_107_3, .refers, n_reg_107_1, ⟨557, 27, 2⟩⟩
+
+/-- reg-107.5 · refers → reg-107.1 · «في الموقع المُشار إليه،» -/
+def e_reg_107_5_refers_reg_107_1 : Link := ⟨n_reg_107_5, .refers, n_reg_107_1, ⟨558, 4, 4⟩⟩
+
+/-- reg-107.5 · refers → law-12.4 · «الأسباب المنصوص عليها في القانون أو اللائحة،» -/
+def e_reg_107_5_refers_law_12_4 : Link := ⟨n_reg_107_5, .refers, n_law_12_4, ⟨558, 24, 7⟩⟩
+
+/-- reg-107.5 · refers → law-24.4 · «الأسباب المنصوص عليها في القانون أو اللائحة،» -/
+def e_reg_107_5_refers_law_24_4 : Link := ⟨n_reg_107_5, .refers, n_law_24_4, ⟨558, 24, 7⟩⟩
+
+/-- reg-107.5 · refers → law-24.6 · «الأسباب المنصوص عليها في القانون أو اللائحة،» -/
+def e_reg_107_5_refers_law_24_6 : Link := ⟨n_reg_107_5, .refers, n_law_24_6, ⟨558, 24, 7⟩⟩
+
+/-- reg-107.5 · refers → reg-98.1 · «تقارير تقييم الأداء،» -/
+def e_reg_107_5_refers_reg_98_1 : Link := ⟨n_reg_107_5, .refers, n_reg_98_1, ⟨558, 34, 3⟩⟩
+
+/-- reg-107.5 · refers → reg-107.6 · «وفقاً للضوابط التي تضعها الإدارة لذلك.» -/
+def e_reg_107_5_refers_reg_107_6 : Link := ⟨n_reg_107_5, .refers, n_reg_107_6, ⟨558, 37, 6⟩⟩
+
+/-- reg-107.6 · refers → reg-107.5 · «لذلك.» -/
+def e_reg_107_6_refers_reg_107_5 : Link := ⟨n_reg_107_6, .refers, n_reg_107_5, ⟨558, 42, 1⟩⟩
+
+/-- reg-107.7 · refers → reg-107.3 · «وإعلان القرارات على الموقع الإلكتروني المُوحد لمشتريات الدولة.» -/
+def e_reg_107_7_refers_reg_107_3 : Link := ⟨n_reg_107_7, .refers, n_reg_107_3, ⟨559, 11, 8⟩⟩
+
+/-- reg-108.2 · refers → reg-108.1 · «بتلك الإجراءات والنماذج» -/
+def e_reg_108_2_refers_reg_108_1 : Link := ⟨n_reg_108_2, .refers, n_reg_108_1, ⟨560, 15, 3⟩⟩
+
+/-- reg-108bis.1 · exception → reg-18.1 · «من تقديم التأمين المؤقت والنهائي.» -/
+def e_reg_108bis_1_exception_reg_18_1 : Link := ⟨n_reg_108bis_1, .exception, n_reg_18_1, ⟨561, 13, 5⟩⟩
+
+/-- reg-108bis.1 · exception → reg-21.2 · «من تقديم التأمين المؤقت والنهائي.» -/
+def e_reg_108bis_1_exception_reg_21_2 : Link := ⟨n_reg_108bis_1, .exception, n_reg_21_2, ⟨561, 13, 5⟩⟩
+
+/-- reg-108bis.2 · exception → reg-8.3 · «من سداد قيمة وثائق المناقصات» -/
+def e_reg_108bis_2_exception_reg_8_3 : Link := ⟨n_reg_108bis_2, .exception, n_reg_8_3, ⟨562, 6, 5⟩⟩
+
+/-- reg-108bis.3 · exception → law-36.2 · «نصف قيمة الرسم المُقرر للتصنيف.» -/
+def e_reg_108bis_3_exception_law_36_2 : Link := ⟨n_reg_108bis_3, .exception, n_law_36_2, ⟨563, 5, 5⟩⟩
+
+/-- reg-108bis.5 · refers → reg-108bis.1 · «المبالغ المنصوص عليها في هذه المادة.» -/
+def e_reg_108bis_5_refers_reg_108bis_1 : Link := ⟨n_reg_108bis_5, .refers, n_reg_108bis_1, ⟨565, 2, 6⟩⟩
+
+/-- reg-108bis.5 · refers → reg-108bis.2 · «المبالغ المنصوص عليها في هذه المادة.» -/
+def e_reg_108bis_5_refers_reg_108bis_2 : Link := ⟨n_reg_108bis_5, .refers, n_reg_108bis_2, ⟨565, 2, 6⟩⟩
+
+/-- reg-108bis1.1 · refers → reg-108bis.4 · «الشركات متناهية الصغر أو الصغيرة أو المتوسطة» -/
+def e_reg_108bis1_1_refers_reg_108bis_4 : Link := ⟨n_reg_108bis1_1, .refers, n_reg_108bis_4, ⟨566, 17, 7⟩⟩
+
+/-- reg-108bis1.1 · exception → law-3.2 · «أن تُقصر الاشتراك فيها» -/
+def e_reg_108bis1_1_exception_law_3_2 : Link := ⟨n_reg_108bis1_1, .exception, n_law_3_2, ⟨566, 12, 4⟩⟩
+
+/-- The 675 links, by source norm, in the order its edges are written. -/
+def links : List Link := [e_law_2_2_exception_law_2_1, e_law_2_2_refers_law_4_1, e_law_2_2_refers_law_5_1, e_law_2_2_refers_law_6_1, e_law_2_2_refers_law_7_1, e_law_2_2_refers_law_8_1, e_law_2_3_exception_law_2_2, e_law_2_6_exception_lawiss_2_1, e_law_3_2_refers_law_1_def11, e_law_3_3_refers_reg_24_1, e_law_3_3_refers_reg_25_1, e_law_4_1_refers_law_2_2, e_law_4_1_refers_reg_56_1, e_law_5_1_refers_law_2_2, e_law_5_3_refers_law_5_4, e_law_5_3_refers_reg_60_1, e_law_5_3_refers_reg_61_1, e_law_5_3_refers_reg_62_1, e_law_5_4_refers_law_5_2, e_law_5_4_refers_reg_62_1, e_law_6_1_refers_law_2_2, e_law_6_1_refers_law_1_def13, e_law_6_1_refers_reg_63_1, e_law_6_2_refers_reg_64_1, e_law_6_2_refers_reg_64_3, e_law_7_1_refers_law_2_2, e_law_7_1_refers_reg_65_1, e_law_7_2_refers_reg_65_2, e_law_7_3_refers_law_7_2, e_law_7_4_exception_law_13_1, e_law_7_4_exception_law_13_2, e_law_8_1_refers_law_2_2, e_law_8_1_refers_law_1_def12, e_law_8_1_refers_law_1_def13, e_law_8_1_refers_reg_66_1, e_law_8bis_1_exception_law_13_1, e_law_9_4_exception_law_9_3, e_law_9_5_exception_law_9_1, e_law_9_7_refers_lawiss_3_1, e_law_9_7_refers_reg_11_1, e_law_9_7_refers_reg_13_1, e_law_9_7_refers_reg_14_1, e_law_9_7_refers_reg_16_1, e_law_9_7_refers_reg_17_1, e_law_9_7_refers_reg_12_1, e_law_9_7_refers_reg_15_1, e_law_9_7_refers_reg_15_5, e_law_9_10_exception_law_9_1, e_law_9_11_refers_law_9_10, e_law_9_11_refers_law_9_3, e_law_9_11_refers_law_9_4, e_law_10_3_refers_lawiss_3_1, e_law_10_3_refers_reg_24_1, e_law_10_3_refers_reg_25_1, e_law_10_3_refers_reg_4_1, e_law_10_3_refers_reg_5_1, e_law_10_3_refers_reg_7_1, e_law_10_3_refers_reg_8_2, e_law_10_3_refers_reg_8_5, e_law_10_3_refers_reg_9_1, e_law_10_3_refers_reg_27_1, e_law_10_3_refers_reg_28_1, e_law_10_3_refers_reg_29_1, e_law_10_3_refers_reg_30_1, e_law_10_3_refers_reg_32_1, e_law_10_3_refers_reg_37_1, e_law_10_3_refers_reg_38_1, e_law_10_3_refers_reg_38_3, e_law_10_3_refers_reg_10_1, e_law_11_2_refers_law_11_1, e_law_11_3_refers_law_11_2, e_law_11_4_refers_law_13_2, e_law_12_1_refers_law_11_3, e_law_12_1_refers_law_11_4, e_law_12_2_refers_law_12_1, e_law_12_2_refers_law_13_1, e_law_12_3_refers_law_12_1, e_law_12_3_refers_law_13_2, e_law_12_4_refers_law_12_1, e_law_12_5_refers_law_11_3, e_law_12_5_refers_law_11_4, e_law_12_6_refers_law_11_3, e_law_12_6_refers_law_11_4, e_law_12_7_refers_law_12_1, e_law_12_7_refers_law_12_5, e_law_12_7_refers_law_12_6, e_law_12_7_refers_reg_52_1, e_law_12_8_refers_law_12_1, e_law_12_8_refers_law_12_5, e_law_12_8_refers_law_12_6, e_law_13_3_refers_lawiss_3_1, e_law_13_3_refers_reg_19_2, e_law_13_3_refers_reg_22_1, e_law_13_3_refers_reg_18_2, e_law_13_3_refers_reg_21_1, e_law_13_3_refers_reg_19_1, e_law_13_3_refers_reg_21_2, e_law_13_3_refers_reg_20_1, e_law_13_3_refers_reg_23_1, e_law_13_3_refers_reg_18_4, e_law_13_3_refers_reg_21_6, e_law_13_3_refers_reg_108bis_1, e_law_13_4_refers_reg_85_1, e_law_14_1_exception_law_13_1, e_law_14_1_exception_law_13_2, e_law_14_1_exception_reg_83_1, e_law_15_1_refers_reg_39_1, e_law_15_1_refers_reg_42_1, e_law_15_1_refers_reg_29_3, e_law_15_1_refers_reg_47_2, e_law_15_1_refers_lawiss_3_1, e_law_16_2_exception_law_16_1, e_law_16_2_refers_law_11_1, e_law_16_3_exception_law_16_1, e_law_16_4_refers_law_16_3, e_law_16_4_exception_law_16_1, e_law_16_5_exception_law_16_1, e_law_16_6_refers_law_16_5, e_law_16_6_exception_law_16_1, e_law_16_7_refers_law_16_5, e_law_16_7_refers_law_16_6, e_law_16_8_exception_law_16_1, e_law_16_9_refers_law_16_8, e_law_16_9_exception_law_16_1, e_law_16_10_refers_law_16_8, e_law_17bis_1_refers_law_37_1, e_law_17bis_2_refers_law_17bis_1, e_law_17bis_5_refers_law_17bis_4, e_law_17bis_6_exception_law_17bis_3, e_law_17bis_6_refers_law_17bis_1, e_law_17bis_6_refers_law_17bis_2, e_law_18_1_refers_reg_81_1, e_law_18_1_refers_reg_81_2, e_law_18_1_refers_reg_81_3, e_law_18_1_refers_reg_81_4, e_law_18_1_refers_reg_81_5, e_law_18_1_refers_reg_82_1, e_law_18_1_refers_reg_82_2, e_law_18_2_refers_law_18_1, e_law_19_1_refers_reg_83_1, e_law_19_1_refers_reg_83_2, e_law_19_1_refers_reg_83_4, e_law_19_1_refers_reg_83_5, e_law_19_1_refers_reg_83_6, e_law_20_2_refers_law_20_1, e_law_20_3_refers_law_20_1, e_law_20_4_unless_law_25_1, e_law_21_2_refers_law_21_1, e_law_21_3_refers_law_21_2, e_law_21_3_refers_reg_80_3, e_law_21_3_refers_reg_80_4, e_law_21_3_refers_reg_80_5, e_law_21_4_exception_law_21_3, e_law_21_5_exception_law_21_3, e_law_21_6_refers_law_21_3, e_law_21_6_withoutPrejudice_law_21_7, e_law_24_1_refers_law_22_1, e_law_24_1_refers_law_23_1, e_law_24_1_refers_law_22_2, e_law_24_2_refers_law_21_3, e_law_24_2_refers_law_21_7, e_law_24_3_exception_law_24_1, e_law_24_3_exception_law_24_2, e_law_24_3_refers_law_23_1, e_law_24_5_refers_law_24_4, e_law_24_6_refers_law_12_4, e_law_24_6_refers_law_11_3, e_law_24_6_refers_law_11_4, e_law_24_6_refers_law_24_4, e_law_24_6_refers_law_22_1, e_law_24_6_refers_law_22_2, e_law_24_6_refers_law_23_1, e_law_26_1_refers_reg_86_2, e_law_26_2_exception_law_26_1, e_law_26_2_refers_reg_91_1, e_law_26_3_refers_law_26_1, e_law_26_4_subjectTo_law_29_2, e_law_26_4_refers_law_26_5, e_law_26_4_refers_reg_87_1, e_law_26_4_refers_reg_87_5, e_law_26_6_refers_law_26_5, e_law_27_1_refers_reg_88_2, e_law_27_1_refers_reg_88_3, e_law_27_1_refers_reg_92_1, e_law_27_2_refers_law_27_1, e_law_27_3_refers_law_27_1, e_law_28_1_exception_law_26_4, e_law_28_2_refers_law_28_1, e_law_29_2_refers_law_26_4, e_law_29_3_refers_law_29_2, e_law_29_3_subjectTo_law_26_4, e_law_29_3_subjectTo_reg_26_1, e_law_31_1_withoutPrejudice_law_1_def11, e_law_33_2_refers_law_33_1, e_law_33_3_refers_law_33_1, e_law_33_4_exception_law_33_1, e_law_34_2_refers_law_34_1, e_law_35_1_refers_reg_107_1, e_law_35_1_refers_reg_45_1, e_law_36_3_refers_reg_107_1, e_law_36bis_2_refers_law_36bis_1, e_law_36bis2_1_refers_reg_108bis_1, e_law_36bis2_1_refers_reg_108bis_2, e_law_36bis2_1_refers_reg_108bis_3, e_law_36bis2_1_refers_reg_108bis1_1, e_law_37_3_refers_law_37_2, e_law_37_4_refers_law_37_3, e_law_37_6_refers_law_37_5, e_law_38_1_refers_law_37_1, e_law_38_2_refers_law_38_1, e_law_38_4_refers_law_38_1, e_law_38_5_refers_law_38_3, e_law_38_5_unless_law_38_6, e_lawiss_2_2_exception_lawiss_2_1, e_lawiss_2_3_exception_lawiss_2_1, e_lawiss_2_4_exception_lawiss_2_1, e_lawiss_2_5_exception_lawiss_2_1, e_lawiss_3_2_refers_lawiss_3_1, e_reg_2_2_refers_reg_2_1, e_reg_3_6_refers_reg_3_2, e_reg_4_1_refers_reg_3_2, e_reg_4_2_exception_reg_4_1, e_reg_5_4_refers_reg_5_3, e_reg_6_2_refers_reg_6_1, e_reg_6_4_refers_reg_6_1, e_reg_6_4_refers_reg_6_2, e_reg_6_5_refers_reg_6_3, e_reg_7_2_refers_reg_7_1, e_reg_7_3_refers_reg_7_1, e_reg_7_4_refers_reg_7_1, e_reg_7_5_refers_reg_7_1, e_reg_7_6_refers_reg_7_1, e_reg_7_7_refers_reg_7_1, e_reg_7_8_refers_reg_7_1, e_reg_7_9_refers_reg_7_1, e_reg_7_10_refers_reg_7_1, e_reg_7_12_refers_reg_7_11, e_reg_7_12_exception_reg_7_10, e_reg_7_12_refers_reg_10_1, e_reg_8_3_refers_reg_8_2, e_reg_8_4_exception_reg_8_3, e_reg_8_6_refers_reg_8_5, e_reg_8_7_refers_reg_8_5, e_reg_8_8_refers_reg_8_5, e_reg_8_9_refers_reg_8_8, e_reg_8_10_refers_reg_8_5, e_reg_8_11_refers_reg_8_5, e_reg_8_12_refers_reg_8_5, e_reg_8_13_refers_reg_8_5, e_reg_8_14_refers_reg_8_5, e_reg_8_15_refers_reg_8_5, e_reg_8_15_refers_reg_7_1, e_reg_8_16_refers_reg_8_5, e_reg_8_17_refers_reg_8_5, e_reg_9_2_refers_reg_9_1, e_reg_9_4_exception_reg_9_3, e_reg_10_2_refers_reg_10_1, e_reg_11_8_refers_reg_11_7, e_reg_11_9_refers_reg_11_8, e_reg_12_2_refers_reg_12_1, e_reg_13_2_refers_reg_13_1, e_reg_13_5_exception_reg_13_4, e_reg_13_9_refers_reg_13_8, e_reg_13_10_refers_reg_13_8, e_reg_13_11_refers_reg_13_8, e_reg_13_12_refers_reg_13_8, e_reg_13_13_exception_reg_13_8, e_reg_13_17_refers_reg_13_16, e_reg_13_21_refers_reg_13_20, e_reg_13_23_exception_reg_13_22, e_reg_13_24_refers_reg_13_3, e_reg_13_26_refers_reg_13_25, e_reg_13_28_exception_reg_13_27, e_reg_13_28_refers_reg_13_32, e_reg_13_29_refers_reg_13_28, e_reg_13_30_refers_reg_13_28, e_reg_13_31_refers_reg_13_28, e_reg_14_2_refers_reg_14_1, e_reg_14_3_refers_reg_14_1, e_reg_14_6_exception_reg_14_5, e_reg_14_8_refers_reg_14_7, e_reg_15_3_refers_reg_15_1, e_reg_15_3_refers_reg_15_2, e_reg_15_4_refers_reg_15_1, e_reg_15_4_refers_reg_15_2, e_reg_15_5_refers_reg_17_1, e_reg_16_2_refers_reg_16_1, e_reg_16_4_refers_reg_16_2, e_reg_16_4_refers_reg_16_3, e_reg_17_1_subjectTo_reg_26_1, e_reg_17_2_refers_reg_17_1, e_reg_17_3_refers_reg_17_2, e_reg_17_4_refers_reg_17_3, e_reg_18_3_refers_reg_18_1, e_reg_18_4_exception_reg_18_1, e_reg_18_5_exception_reg_18_2, e_reg_18_6_refers_reg_18_5, e_reg_19_1_refers_reg_18_1, e_reg_19_2_refers_reg_19_1, e_reg_19_3_refers_reg_18_2, e_reg_21_2_refers_reg_21_1, e_reg_21_3_exception_reg_21_2, e_reg_21_4_refers_reg_21_1, e_reg_21_4_exception_reg_21_2, e_reg_21_6_exception_reg_21_2, e_reg_22_1_subjectTo_reg_69_1, e_reg_22_2_subjectTo_reg_69_1, e_reg_22_3_exception_reg_22_1, e_reg_22_3_subjectTo_reg_69_1, e_reg_22_4_refers_reg_22_1, e_reg_22_4_refers_reg_22_3, e_reg_23_1_refers_reg_21_5, e_reg_24_1_refers_reg_24_2, e_reg_25_1_refers_reg_24_1, e_reg_25_5_refers_reg_25_6, e_reg_25_7_refers_reg_27_1, e_reg_25_7_refers_reg_27_6, e_reg_25_8_refers_reg_29_1, e_reg_25_11_refers_reg_18_2, e_reg_25_11_refers_reg_18_5, e_reg_25_11_refers_reg_19_2, e_reg_25_12_refers_reg_26_1, e_reg_25_13_refers_reg_21_1, e_reg_25_13_refers_reg_21_5, e_reg_25_14_refers_law_18_1, e_reg_25_14_refers_reg_81_1, e_reg_25_14_refers_reg_81_4, e_reg_25_14_refers_reg_81_5, e_reg_26_2_exception_reg_26_1, e_reg_26_3_refers_reg_26_1, e_reg_27_2_refers_reg_18_1, e_reg_27_2_refers_reg_27_3, e_reg_27_5_exception_reg_27_2, e_reg_27_6_exception_reg_27_1, e_reg_27_7_exception_reg_27_1, e_reg_27_8_refers_reg_27_7, e_reg_27_8_exception_reg_18_2, e_reg_27_8_refers_reg_18_2, e_reg_27_8_refers_reg_18_5, e_reg_28_1_refers_reg_27_2, e_reg_29_2_exception_reg_29_1, e_reg_29_3_subjectTo_reg_26_3, e_reg_29_4_subjectTo_reg_26_3, e_reg_29_5_refers_reg_29_3, e_reg_30_3_refers_reg_32_2, e_reg_30_3_refers_reg_25_12, e_reg_30_4_refers_reg_25_12, e_reg_31_2_refers_reg_25_9, e_reg_31_2_refers_reg_25_8, e_reg_31_3_refers_reg_31_2, e_reg_31_4_refers_reg_31_3, e_reg_32_3_subjectTo_reg_32_4, e_reg_32_3_subjectTo_reg_32_5, e_reg_32_3_subjectTo_reg_32_6, e_reg_32_3_subjectTo_reg_32_7, e_reg_32_3_subjectTo_reg_32_8, e_reg_32_3_subjectTo_reg_32_9, e_reg_32_3_subjectTo_reg_32_10, e_reg_32_3_subjectTo_reg_32_11, e_reg_32_5_exception_reg_32_1, e_reg_32_6_refers_reg_32_5, e_reg_32_11_refers_reg_32_10, e_reg_33_2_refers_reg_33_1, e_reg_33_3_refers_reg_33_1, e_reg_33_4_refers_reg_33_1, e_reg_33_5_refers_reg_33_1, e_reg_33_6_exception_reg_33_1, e_reg_34_1_refers_reg_33_1, e_reg_34_3_refers_reg_33_1, e_reg_34_4_refers_reg_33_1, e_reg_37_5_refers_reg_38_1, e_reg_38_2_refers_reg_38_1, e_reg_38_3_withoutPrejudice_reg_38_2, e_reg_38_3_refers_reg_38_4, e_reg_38_3_exception_reg_38_1, e_reg_39_1_subjectTo_reg_38_3, e_reg_39_2_subjectTo_reg_38_3, e_reg_39_3_refers_reg_39_2, e_reg_39_4_refers_reg_39_2, e_reg_39_5_refers_reg_39_2, e_reg_39_6_refers_reg_39_2, e_reg_39_6_refers_reg_40_1, e_reg_39_7_refers_reg_39_2, e_reg_39_8_refers_reg_39_2, e_reg_39_9_refers_reg_39_2, e_reg_39_10_refers_reg_39_2, e_reg_39_11_refers_reg_39_2, e_reg_39_12_refers_reg_39_2, e_reg_39_12_refers_reg_20_1, e_reg_39_12_refers_reg_20_2, e_reg_39_12_refers_reg_40_4, e_reg_40_4_refers_reg_40_3, e_reg_40_5_exception_reg_40_1, e_reg_40_5_exception_reg_40_2, e_reg_40_6_exception_reg_40_2, e_reg_40_7_refers_reg_40_6, e_reg_40_8_exception_reg_40_1, e_reg_40_8_exception_reg_40_2, e_reg_40_9_refers_reg_40_8, e_reg_40_10_refers_reg_40_8, e_reg_40_11_refers_reg_40_10, e_reg_41_2_refers_reg_41_1, e_reg_41_3_refers_reg_41_4, e_reg_42_4_refers_reg_42_3, e_reg_42_5_refers_reg_42_3, e_reg_42_7_refers_reg_42_6, e_reg_42_11_refers_reg_42_10, e_reg_43_1_refers_reg_41_3, e_reg_43_2_refers_reg_43_1, e_reg_44_1_refers_reg_41_3, e_reg_44_1_refers_reg_43_2, e_reg_44_2_refers_reg_44_1, e_reg_44_3_refers_reg_44_2, e_reg_44_4_refers_reg_44_3, e_reg_46_1_refers_reg_47_2, e_reg_47_1_refers_reg_26_1, e_reg_47_3_refers_reg_47_2, e_reg_47_3_refers_reg_49_1, e_reg_47_4_exception_reg_47_3, e_reg_47_7_exception_reg_47_3, e_reg_47_7_refers_reg_47_8, e_reg_49_2_refers_reg_49_1, e_reg_49_3_exception_reg_49_1, e_reg_49_5_exception_reg_49_4, e_reg_50_3_exception_reg_50_2, e_reg_50_4_refers_reg_50_1, e_reg_50_4_refers_reg_50_2, e_reg_50_4_refers_reg_50_3, e_reg_51_2_refers_reg_51_1, e_reg_51_3_exception_reg_51_2, e_reg_52_1_refers_law_12_2, e_reg_52_1_refers_law_12_3, e_reg_52_1_refers_law_12_4, e_reg_52_2_refers_reg_52_1, e_reg_52_3_refers_reg_52_2, e_reg_52_4_refers_reg_52_2, e_reg_52_5_refers_reg_52_2, e_reg_53_2_refers_reg_53_4, e_reg_53_3_refers_reg_53_4, e_reg_54_1_refers_reg_54_2, e_reg_54_5_exception_reg_18_2, e_reg_54_5_exception_reg_21_1, e_reg_54_6_exception_reg_47_3, e_reg_55_2_refers_reg_55_1, e_reg_55_3_refers_law_31_2, e_reg_55_5_refers_reg_55_3, e_reg_55_5_refers_reg_55_4, e_reg_55_5_exception_reg_11_2, e_reg_56_3_refers_reg_56_2, e_reg_56_6_refers_reg_56_5, e_reg_57_1_refers_reg_56_3, e_reg_57_3_refers_reg_56_3, e_reg_58_3_refers_reg_58_2, e_reg_58_3_refers_reg_57_3, e_reg_59_3_refers_reg_59_2, e_reg_60_3_refers_reg_60_2, e_reg_60_4_refers_reg_60_3, e_reg_60_6_refers_reg_60_4, e_reg_60_7_refers_reg_60_6, e_reg_60_10_refers_reg_60_9, e_reg_60_13_refers_reg_60_12, e_reg_60_14_refers_reg_60_6, e_reg_61_3_refers_reg_61_1, e_reg_61_4_refers_reg_61_1, e_reg_61_5_refers_reg_61_1, e_reg_61_6_refers_reg_61_1, e_reg_61_7_refers_reg_61_1, e_reg_62_1_refers_reg_60_12, e_reg_62_3_refers_reg_25_1, e_reg_63_3_refers_reg_63_2, e_reg_64_2_refers_reg_25_1, e_reg_65_2_refers_reg_65_1, e_reg_65_3_refers_reg_65_2, e_reg_65_4_refers_reg_65_3, e_reg_65_5_refers_reg_65_3, e_reg_65_6_refers_reg_65_3, e_reg_65_7_refers_reg_65_3, e_reg_65_8_refers_reg_65_3, e_reg_65_9_refers_reg_65_6, e_reg_65_10_exception_reg_8_3, e_reg_66_2_refers_reg_66_1, e_reg_66_3_refers_reg_66_1, e_reg_66_4_refers_reg_66_1, e_reg_67_1_refers_reg_66_1, e_reg_67_2_refers_reg_67_1, e_reg_67_3_refers_reg_67_1, e_reg_67_4_refers_reg_67_1, e_reg_67_5_refers_reg_67_1, e_reg_67_6_refers_reg_67_1, e_reg_67_7_refers_reg_67_1, e_reg_67_8_refers_reg_67_1, e_reg_67_8_refers_reg_66_1, e_reg_67_9_refers_reg_67_1, e_reg_68_1_exception_reg_63_1, e_reg_68_1_exception_reg_66_1, e_reg_68_1_refers_reg_68_2, e_reg_68_3_refers_reg_68_1, e_reg_68_3_refers_reg_68_4, e_reg_68_5_refers_reg_68_6, e_reg_68_7_refers_reg_68_1, e_reg_68_8_refers_reg_68_2, e_reg_68_9_refers_reg_68_1, e_reg_68_9_refers_reg_68_10, e_reg_68_11_refers_reg_68_2, e_reg_68_12_exception_reg_68_1, e_reg_68_12_exception_reg_68_3, e_reg_68_12_exception_reg_68_5, e_reg_68_12_refers_reg_68_11, e_reg_69_1_subjectTo_reg_26_1, e_reg_70_2_exception_reg_70_1, e_reg_70_3_exception_reg_70_1, e_reg_70_3_refers_reg_70_2, e_reg_70_4_exception_reg_70_8, e_reg_70_7_refers_reg_70_6, e_reg_70_8_refers_reg_70_2, e_reg_72_1_refers_reg_72_2, e_reg_72_1_refers_reg_72_3, e_reg_72_1_refers_reg_72_4, e_reg_72_1_refers_reg_72_5, e_reg_72_1_refers_reg_72_6, e_reg_74_2_refers_reg_74_1, e_reg_74_3_exception_reg_74_2, e_reg_75_2_refers_reg_75_1, e_reg_75_2_refers_reg_76_5, e_reg_76_2_refers_reg_76_1, e_reg_76_4_refers_reg_76_1, e_reg_76_4_refers_reg_76_3, e_reg_77_1_refers_reg_76_5, e_reg_78_2_refers_reg_78_1, e_reg_78_3_refers_reg_78_1, e_reg_78_4_refers_reg_78_3, e_reg_79_1_refers_reg_76_5, e_reg_80_3_refers_reg_80_4, e_reg_80_4_exception_reg_80_3, e_reg_80_5_refers_reg_80_3, e_reg_80_5_refers_reg_80_4, e_reg_80_6_refers_reg_80_2, e_reg_81_3_exception_reg_81_1, e_reg_81_4_exception_reg_81_1, e_reg_81_5_exception_reg_81_1, e_reg_81_8_refers_reg_81_1, e_reg_81_10_refers_reg_81_9, e_reg_81_11_exception_reg_81_1, e_reg_82_2_refers_reg_81_1, e_reg_82_2_refers_reg_81_2, e_reg_82_2_refers_reg_81_4, e_reg_82_2_refers_reg_81_3, e_reg_82_2_refers_reg_81_8, e_reg_82_3_refers_reg_82_2, e_reg_82_3_refers_reg_82_2_2, e_reg_83_2_refers_reg_83_1, e_reg_83_4_exception_reg_83_1, e_reg_83_4_refers_reg_83_1, e_reg_83_5_refers_reg_83_1, e_reg_84_5_refers_reg_84_6, e_reg_85_2_refers_reg_85_1, e_reg_85_4_refers_reg_85_1, e_reg_85_6_exception_reg_85_5, e_reg_86_1_refers_law_26_5, e_reg_86_2_refers_reg_87_5, e_reg_86_2_refers_reg_86_3, e_reg_86_2_refers_reg_86_4, e_reg_86_4_refers_reg_24_1, e_reg_86_4_refers_reg_24_2, e_reg_87_1_refers_law_26_5, e_reg_87_1_refers_law_26_6, e_reg_87_2_refers_reg_88_1, e_reg_87_3_refers_reg_86_2, e_reg_87_4_refers_reg_87_1, e_reg_87_5_refers_law_26_4, e_reg_87_5_refers_law_26_5, e_reg_87_6_refers_reg_87_5, e_reg_87_7_refers_reg_87_2, e_reg_87_7_refers_reg_87_3, e_reg_88_1_refers_reg_18_1, e_reg_88_1_refers_reg_18_3, e_reg_88_1_refers_reg_19_1, e_reg_88_1_refers_reg_19_2, e_reg_88_1_refers_reg_20_1, e_reg_88_1_refers_reg_20_2, e_reg_88_3_refers_reg_88_2, e_reg_88_4_refers_reg_21_1, e_reg_88_4_refers_reg_21_2, e_reg_88_4_refers_reg_21_5, e_reg_88_4_refers_reg_22_1, e_reg_88_5_refers_reg_21_1, e_reg_89_2_exception_reg_89_1, e_reg_89_3_refers_reg_89_1, e_reg_89_3_refers_reg_89_2, e_reg_90_1_refers_reg_87_5, e_reg_90_3_exception_reg_90_1, e_reg_90_4_refers_law_29_1, e_reg_90_4_refers_law_29_2, e_reg_90_4_exception_reg_87_5, e_reg_91_2_refers_law_26_5, e_reg_91_2_refers_reg_91_1, e_reg_92_3_refers_reg_92_1, e_reg_92_4_refers_reg_92_1, e_reg_92_6_refers_reg_92_1, e_reg_93_3_refers_reg_93_2, e_reg_94_1_exception_reg_91_1, e_reg_95_2_refers_reg_95_1, e_reg_95_3_refers_reg_95_2, e_reg_95_4_refers_reg_95_3, e_reg_95_4_refers_reg_95_2, e_reg_95_5_refers_reg_95_3, e_reg_96_1_subjectTo_reg_96_2, e_reg_96_1_subjectTo_reg_96_4, e_reg_96_2_refers_reg_96_3, e_reg_96_4_exception_reg_96_2, e_reg_96_5_exception_reg_96_1, e_reg_96_5_refers_reg_96_6, e_reg_96_7_exception_reg_96_1, e_reg_96_8_exception_reg_96_1, e_reg_96_9_refers_reg_96_8, e_reg_97_1_refers_reg_97_2, e_reg_97_1_refers_reg_97_4, e_reg_97_1_refers_reg_97_5, e_reg_97_1_refers_reg_97_6, e_reg_97_3_refers_reg_97_2, e_reg_98_2_refers_reg_98_1, e_reg_98_3_refers_reg_98_1, e_reg_98_4_refers_reg_98_1, e_reg_98_4_refers_reg_97_2, e_reg_98_5_refers_reg_98_1, e_reg_98_6_refers_reg_98_1, e_reg_100_2_refers_reg_100_1, e_reg_100_3_refers_reg_100_1, e_reg_100_4_refers_reg_100_1, e_reg_100_5_refers_reg_100_1, e_reg_100_6_refers_reg_100_1, e_reg_100_7_refers_reg_100_1, e_reg_100_8_refers_reg_100_1, e_reg_100_9_refers_reg_100_1, e_reg_101_1_refers_reg_100_1, e_reg_101_2_refers_reg_100_1, e_reg_101_3_refers_reg_101_2, e_reg_101_4_refers_reg_101_5, e_reg_102_1_refers_reg_100_1, e_reg_102_1_refers_reg_101_1, e_reg_102_2_refers_reg_105_1, e_reg_102_3_refers_reg_102_1, e_reg_102_4_refers_reg_102_3, e_reg_102_5_refers_reg_102_4, e_reg_102_6_refers_reg_102_4, e_reg_102_7_refers_reg_102_1, e_reg_102_8_refers_reg_102_7, e_reg_102_8_refers_law_36_2, e_reg_103_2_refers_reg_103_1, e_reg_103_3_refers_reg_103_2, e_reg_103_4_refers_reg_103_3, e_reg_103_4_exception_reg_105_3, e_reg_104_2_refers_reg_104_1, e_reg_104_2_exception_reg_105_3, e_reg_104_3_refers_reg_104_1, e_reg_105_1_refers_law_36_2, e_reg_107_2_refers_reg_107_1, e_reg_107_3_refers_reg_107_1, e_reg_107_5_refers_reg_107_1, e_reg_107_5_refers_law_12_4, e_reg_107_5_refers_law_24_4, e_reg_107_5_refers_law_24_6, e_reg_107_5_refers_reg_98_1, e_reg_107_5_refers_reg_107_6, e_reg_107_6_refers_reg_107_5, e_reg_107_7_refers_reg_107_3, e_reg_108_2_refers_reg_108_1, e_reg_108bis_1_exception_reg_18_1, e_reg_108bis_1_exception_reg_21_2, e_reg_108bis_2_exception_reg_8_3, e_reg_108bis_3_exception_law_36_2, e_reg_108bis_5_refers_reg_108bis_1, e_reg_108bis_5_refers_reg_108bis_2, e_reg_108bis1_1_refers_reg_108bis_4, e_reg_108bis1_1_exception_law_3_2]
+
+/-- Duties stated twice, once in the Law and once in the Regulation (docs/PLAN.md #12(b)). -/
+def dutyTwins : List (Norm × Norm) := [(n_law_13_1, n_reg_18_1), (n_law_13_2, n_reg_21_2)]
+
+/-- Rank certificate for `precedence links` (every edge must drop in rank). -/
 def precedenceRank : List Nat := [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 4, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 end QP.Gen
