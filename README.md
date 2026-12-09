@@ -330,7 +330,7 @@ The bonds model applies three of the five. Another theorem, `not_yet_modelled`, 
 it does not: law-8bis.1, which needs the tender method, and law-14.1. Read beside
 reg-108bis.1, law-14.1 raises a drafting question. The Regulation exempts micro companies by its
 text alone, where the Law asks for a Head's decision and a bank undertaking. The full example
-is in [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean).
+is in [`examples/Exemptions.lean`](examples/Exemptions.lean).
 
 ## What it produces
 
@@ -339,7 +339,7 @@ is in [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean).
 | **The whole law as rules** | All 161 articles, as 789 rules: 394 duties, 174 powers, 92 definitions, 37 prohibitions, 26 penalties and others. Every sentence of the law is covered. |
 | **Agreement between readers** | 91% of rules were judged right on first reading. After corrections, a fresh reader agreed with all 78 fixed rules. |
 | **Findings** | Three errors in an earlier model, built from the rule pack rather than from the law (below). The tender-bond gap: 120 days can run out before the performance bond is due, which can be as late as day 139. |
-| **Drafting questions** | [`law/DRAFTING.md`](law/DRAFTING.md): places where the Regulation may go beyond the Law, wrong cross-references, gaps (no deadline, no one named), typos, and English that says something different from the Arabic. |
+| **Drafting questions** | [`docs/DRAFTING.md`](docs/DRAFTING.md): places where the Regulation may go beyond the Law, wrong cross-references, gaps (no deadline, no one named), typos, and English that says something different from the Arabic. |
 | **Answer key** | Proved answers for an eval set of six synthetic tenders, used to test the MoF procurement auditor (`Eval/Cases.lean`). |
 | **Benchmark** | [`bench/RESULTS.md`](bench/RESULTS.md): 43 pre-registered questions. Answered through the Lean models: 19 of the 30 in modelled areas right, none wrong, the rest "I don't know". Answered by reading the text directly: all right. QPLean's value is answers that cite their source and never guess, not more answers. |
 
@@ -380,17 +380,35 @@ version starts from the text.
 - **The models cover part of the law.** Bonds, deadlines, fines and contract changes are
   modelled. The rest is encoded as rules (level 2) but has no model (level 3) yet.
 
+## Repository layout
+
+```
+sources/     the four official PDFs (Law 24 of 2015, Regulation 16 of 2019; Arabic and English)
+pipeline/    Python: PDFs → law/text.json, norm checks, Lean generation
+law/         text.json (the provision tree), norms/*.json (the rules), reviews/*.json
+QPLean/      the Lean library: Core/ and Semantics/ by hand, Gen/ generated
+examples/    worked cases, run with `lake env lean`; not part of the library build
+bench/       the pre-registered benchmark: questions, key, both arms' answers, results
+docs/        TECHNICAL, PLAN, DRAFTING (questions for a lawyer), ENCODING (how to write rules)
+```
+
+The Lake project is the repository root: run `lake build` from here. The files in `bench/`
+were written before the project had its own repository and are kept as they were, so they
+name the old paths `lean/` (now `QPLean/` and `examples/`), `law/DRAFTING.md`, `TECHNICAL.md`
+and `PLAN.md` (now in `docs/`).
+
 ## More
 
-- [`TECHNICAL.md`](TECHNICAL.md): the pipeline, every check and its result, the second-reading
+- [`docs/PLAN.md`](docs/PLAN.md): the current plan, with status.
+- [`docs/TECHNICAL.md`](docs/TECHNICAL.md): the pipeline, every check and its result, the second-reading
   rounds, the models and the open schema gaps.
-- [`law/DRAFTING.md`](law/DRAFTING.md): the drafting questions for a lawyer.
-- [`law/norms/ENCODING.md`](law/norms/ENCODING.md): how to write and review rules.
-- [`lean/examples/TwoCases.lean`](lean/examples/TwoCases.lean): two worked cases to run and edit
+- [`docs/DRAFTING.md`](docs/DRAFTING.md): the drafting questions for a lawyer.
+- [`docs/ENCODING.md`](docs/ENCODING.md): how to write and review rules.
+- [`examples/TwoCases.lean`](examples/TwoCases.lean): two worked cases to run and edit
   (a contract change that needs the Minister; the tender-bond gap, with real dates).
-- [`lean/examples/Exemptions.lean`](lean/examples/Exemptions.lean): the bond exemptions
+- [`examples/Exemptions.lean`](examples/Exemptions.lean): the bond exemptions
   collected from the rule graph and applied to a tender.
-- [`lean/examples/Unknown.lean`](lean/examples/Unknown.lean): answers that say "unknown" when a
+- [`examples/Unknown.lean`](examples/Unknown.lean): answers that say "unknown" when a
   fact is missing.
 
 The best way to learn to read the theorems is to change one and watch it fail. Open
@@ -400,7 +418,7 @@ The best way to learn to read the theorems is to change one and watch it fail. O
 python3 pipeline/show.py reg-81           # level 1: an article as the pipeline cut it
 python3 pipeline/check_norms.py           # level 2: check the rule files against the text (seconds)
 python3 pipeline/gen_lean.py              # levels 1–2 → Lean
-cd lean && lake build                     # Lean proves everything (about 3 minutes)
+lake build                                # Lean proves everything (about 3 minutes)
 lake env lean Axioms.lean                 # what each headline theorem rests on: no sorryAx
 lake env lean examples/TwoCases.lean      # two worked cases (a second)
 lake env lean examples/Exemptions.lean    # the bond exemptions, from the rule graph

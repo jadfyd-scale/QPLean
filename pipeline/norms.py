@@ -1,7 +1,7 @@
 """The norm layer: read law/norms/*.json, resolve every quote to a word span of its provision,
-and write lean/QPLean/Gen/Norms.lean.
+and write QPLean/Gen/Norms.lean.
 
-A norm file is written by an encoder (law/norms/ENCODING.md). Quotes in it are Arabic strings;
+A norm file is written by an encoder (docs/ENCODING.md). Quotes in it are Arabic strings;
 this module finds each one, word for word after normalisation, in the provision named by `at`
 (or the norm's own `at`), and fails loudly if it is not there. What reaches Lean is the span,
 never the string: the quote shown beside each span in Norms.lean is cut from the law's text.

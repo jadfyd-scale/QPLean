@@ -16,7 +16,7 @@ SRC = os.path.join(ROOT, "sources")
 
 DOCS = {
 	"law_ar": dict(
-		file="قانون_تنظيم_المناقصات_والمزايدات_24_2015.pdf",
+		file="law-24-2015.ar.pdf",
 		rtl=True,
 		lang="ar",
 		prefix="law",
@@ -24,7 +24,7 @@ DOCS = {
 		body_from=5,
 	),
 	"law_en": dict(
-		file="242015.pdf",
+		file="law-24-2015.en.pdf",
 		rtl=False,
 		lang="en",
 		prefix="law",
@@ -32,7 +32,7 @@ DOCS = {
 		body_from=5,
 	),
 	"reg_ar": dict(
-		file="اللائحة_التنفيذية_لقانون_تنظيم_المناقصات_والمزايدات_16_2019.pdf",
+		file="reg-16-2019.ar.pdf",
 		rtl=True,
 		lang="ar",
 		prefix="reg",
@@ -40,7 +40,7 @@ DOCS = {
 		body_from=8,
 	),
 	"reg_en": dict(
-		file="قرار مجلس الوزراء رقم (16) لسنة 20_c65b49.pdf",
+		file="reg-16-2019.en.pdf",
 		rtl=False,
 		lang="en",
 		prefix="reg",

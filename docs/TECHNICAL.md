@@ -1,6 +1,6 @@
 # QPLean: technical reference
 
-The overview is in [README.md](README.md). This file is the detail: how the pipeline works, what
+The overview is in [README.md](../README.md). This file is the detail: how the pipeline works, what
 the kernel checks, the second-reading results, the semantics, and the limits.
 
 ## Overview
@@ -49,7 +49,7 @@ flowchart TD
 
     GEN["<b>pipeline/gen_lean.py</b><br/>words → ids · references found and resolved<br/>quotes → spans · each check probed with #eval"]
 
-    subgraph LEAN["lean/QPLean"]
+    subgraph LEAN["QPLean/"]
         CORE["<b>Core/</b> (hand)<br/>types and check functions:<br/>Text · Refs · Norm · Graph"]
         GENL["<b>Gen/</b> (generated)<br/>Text · Words · Refs · Norms<br/>Checks: one exact theorem per check"]
         SEM["<b>Semantics/</b> (hand)<br/>Figures: every figure read from its norm<br/>BondGap · Bonds · Fines · Variations"]
@@ -84,8 +84,8 @@ definitions, so any change in the text or the norms that changes a result breaks
 ```sh
 uv run --with pymupdf python pipeline/ingest.py   # PDFs → law/text.json
 python3 pipeline/check_norms.py                   # fast check of law/norms/*.json against the text
-python3 pipeline/gen_lean.py                      # text and norms → lean/QPLean/Gen/*.lean
-cd lean && lake build                             # about 3 minutes
+python3 pipeline/gen_lean.py                      # text and norms → QPLean/Gen/*.lean
+lake build                                        # about 3 minutes
 lake env lean Axioms.lean                         # axioms behind the headline theorems: none is sorryAx
 lake env lean examples/TwoCases.lean              # two worked cases (not part of the library build)
 lake env lean examples/Exemptions.lean            # bond exemptions collected from the norm graph
@@ -103,22 +103,22 @@ python3 pipeline/show.py reg-81                   # print an article's provision
 | `pipeline/check_norms.py`, `show.py` | encoder tools | hand |
 | `pipeline/figures.py` | the figure gate: each amount and period against the number, comparator and unit its Arabic states | hand |
 | `law/text.json` | the provision tree | `ingest.py` |
-| `law/norms/*.json`, `law/norms/ENCODING.md` | the norm encodings, and the guide for encoders and reviewers | encoders |
+| `law/norms/*.json`, `docs/ENCODING.md` | the norm encodings, and the guide for encoders and reviewers | encoders |
 | `law/reviews/*.json` | second readings, and re-reads after fix cycles (`recheck-*.json`) | reviewers |
-| `law/DRAFTING.md` | drafting candidates raised while encoding, for a lawyer | encoders, reviewers |
-| `lean/QPLean/Core/Text.lean` | instruments, articles, provisions, definitions; structural checks | hand |
-| `lean/QPLean/Core/Refs.lean` | references, targets, resolution, divergence between languages | hand |
-| `lean/QPLean/Core/Norm.lean` | the norm type, spans, edges, coverage and marker checks, precedence | hand |
-| `lean/QPLean/Core/Graph.lean` | acyclicity by rank certificate | hand |
-| `lean/QPLean/Gen/*.lean` | text as word ids, references, one `def` per norm, and `Checks.lean` | `gen_lean.py` |
-| `lean/QPLean/Semantics/Figures.lean` | every figure a model uses, read from its norm and pinned | hand |
-| `lean/QPLean/Semantics/*.lean` | Calendar, BondGap, Bonds, Fines, Variations | hand |
-| `lean/QPLean/Semantics/Boundaries.lean` | every threshold run just below, at and just above, as literals, with the Arabic quoted | hand |
-| `lean/QPLean/Semantics/Sweeps.lean` | exhaustive checks over finite fact domains, each with a pinned result | hand |
-| `lean/QPLean/Semantics/Partial.lean` | the bonds and variations models with missing facts: `known` or `unknown`, naming the facts that matter | hand |
+| `docs/DRAFTING.md` | drafting candidates raised while encoding, for a lawyer | encoders, reviewers |
+| `QPLean/Core/Text.lean` | instruments, articles, provisions, definitions; structural checks | hand |
+| `QPLean/Core/Refs.lean` | references, targets, resolution, divergence between languages | hand |
+| `QPLean/Core/Norm.lean` | the norm type, spans, edges, coverage and marker checks, precedence | hand |
+| `QPLean/Core/Graph.lean` | acyclicity by rank certificate | hand |
+| `QPLean/Gen/*.lean` | text as word ids, references, one `def` per norm, and `Checks.lean` | `gen_lean.py` |
+| `QPLean/Semantics/Figures.lean` | every figure a model uses, read from its norm and pinned | hand |
+| `QPLean/Semantics/*.lean` | Calendar, BondGap, Bonds, Fines, Variations | hand |
+| `QPLean/Semantics/Boundaries.lean` | every threshold run just below, at and just above, as literals, with the Arabic quoted | hand |
+| `QPLean/Semantics/Sweeps.lean` | exhaustive checks over finite fact domains, each with a pinned result | hand |
+| `QPLean/Semantics/Partial.lean` | the bonds and variations models with missing facts: `known` or `unknown`, naming the facts that matter | hand |
 | `bench/` | the pre-registered benchmark: Lean models against direct reading (`RESULTS.md`) | see `bench/PREREGISTRATION.md` |
-| `lean/QPLean/Eval/Cases.lean` | the answer key for the auditor's `lean_oracle` eval set | hand |
-| `lean/examples/*.lean` | worked cases to run with `lake env lean`; outside the library build | hand |
+| `QPLean/Eval/Cases.lean` | the answer key for the auditor's `lean_oracle` eval set | hand |
+| `examples/*.lean` | worked cases to run with `lake env lean`; outside the library build | hand |
 
 ## What the kernel checks
 
@@ -282,7 +282,7 @@ through the Lean models; arm B read the text. On modelled items A got 19 of 30 (
 answer and 11 abstentions; B got 30 of 30. Outside the models A abstained on all 13. The key,
 arm B and the adjudicator are the same model family, so B's score measures agreement, not
 correctness. Five of A's eleven modelled abstentions need only a way to read the approval steps
-and periods the norms already record (`PLAN.md` #9). Details in `bench/RESULTS.md`.
+and periods the norms already record (`PLAN.md` #9). Details in [`bench/RESULTS.md`](../bench/RESULTS.md).
 
 ## Answer key for the auditor's evals
 
@@ -307,7 +307,7 @@ reviewed by a procurement SME.
 ## Drafting candidates
 
 Raised by the encoders and readers. None has been reviewed by a lawyer. Each is a question for
-one, not a finding. The full list, from all 161 articles, is in [`law/DRAFTING.md`](law/DRAFTING.md),
+one, not a finding. The full list, from all 161 articles, is in [`docs/DRAFTING.md`](DRAFTING.md),
 grouped as: the Regulation against the Law (20 points), cross-references that may point at the
 wrong place, inconsistencies inside an instrument, gaps (no deadline, no ceiling, no one named),
 typos in the Arabic, and the English against the Arabic. The ones most worth a lawyer's time:
@@ -380,12 +380,12 @@ From the pilot:
 
 The current plan, with status, is [`PLAN.md`](PLAN.md). In short:
 
-1. Have a procurement lawyer review the three corrections, the bond gap and `law/DRAFTING.md`,
+1. Have a procurement lawyer review the three corrections, the bond gap and `docs/DRAFTING.md`,
    starting with section 1 (the Regulation against the Law).
 2. Close the open schema gaps (content lists, mixed all/any, a delegation kind) and teach the
    marker check the phrases above, then re-encode the norms that worked around them.
 3. Answer from what the norms already record (approval steps, periods, actors) before building
-   new semantics: the benchmark did not justify widening the models (`bench/RESULTS.md`).
+   new semantics: the benchmark did not justify widening the models ([`bench/RESULTS.md`](../bench/RESULTS.md)).
 4. Settle the sweep findings: funds under Reg 81 ¶1, the bond exceptions linked to one statement
    of the duty only, and the bond base in reg-27.8 and reg-54.5.
 5. The Regulation (last amended 2022) lags Law 17/2024 in places, such as Reg 45–46 against

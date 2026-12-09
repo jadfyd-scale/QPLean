@@ -11,7 +11,7 @@ Written 9 Dec 2026, after comparing QPLean with Michael Bommarito's
 | L1 outline and cross-references | Done for all 161 articles; every check pins an exact result. |
 | L2 typed amounts, dates, definitions | Done, but values and comparators are not checked against the words they quote. |
 | L3 executable rules | Six hand-written models (bonds, bond gap, fines, variations, calendar, figures). The other norms are data. |
-| L4 judgment | Out of scope; questions for a lawyer are in `law/DRAFTING.md`. |
+| L4 judgment | Out of scope; questions for a lawyer are in `docs/DRAFTING.md`. |
 
 The post's warning: compiled rules scored 68% on its benchmark, against 93% for an LLM
 reading the text directly. We have never run that comparison.
@@ -30,8 +30,8 @@ reading the text directly. We have never run that comparison.
 | 9 | Arm A can't read what the norms already record | A query layer over the norms' typed fields (approval steps, periods, actors), so a question about who approves or how long is answered from the norm, with its span, without a new model. Five of A's eleven modelled abstentions (q05, q23, q27, q28, q29) need only this. | next |
 | 10 | The benchmark has a ceiling | Direct reading scored 100%, so A could at best tie. A harder set (long exception chains, change-order histories, the bond-gap timeline) is needed to see whether the models add accuracy, not only provenance. | later |
 | 11 | A figure no norm records | Reg 29 ¶3 «مدة الستين يوماً» (60 days), found by the figure gate's survey. Add it to the norm. | next |
-| 12 | What the sweeps found | (a) The variations model gives the Head a ¶1 route without funds, though ¶1.2 makes funds a control for every ¶1 variation (2,320 patterns): decide and make the model consistent. (b) Each bond exception points at only one of the duty's two statements (law-13.1 / reg-18.1, law-13.2 / reg-21.2), so `exceptionsTo` on either alone is incomplete; and law-7.4, law-8bis.1 say «المنصوص عليها في هذا القانون», which read literally doesn't reach the Regulation's duty. (c) The Regulation has no norm of its own requiring the performance bond; its exemptions point at reg-21.2, the form of the bond. (d) reg-27.8 (technical-envelope-only tenders) and reg-54.5 (framework contracts, a fifth of the maximum) change the bond base and the bond checks ignore them. (e) Whether «الجهة الحكومية» in Reg 81 ¶3 acts through the Head. (b)'s literal reading and (e) go to `law/DRAFTING.md` for a lawyer. | next |
-| 8 | No lawyer has read it | Lawyer review of the three corrections, the bond gap and `law/DRAFTING.md` §1. Stays the first item of `TECHNICAL.md` next steps. | waiting |
+| 12 | What the sweeps found | (a) The variations model gives the Head a ¶1 route without funds, though ¶1.2 makes funds a control for every ¶1 variation (2,320 patterns): decide and make the model consistent. (b) Each bond exception points at only one of the duty's two statements (law-13.1 / reg-18.1, law-13.2 / reg-21.2), so `exceptionsTo` on either alone is incomplete; and law-7.4, law-8bis.1 say «المنصوص عليها في هذا القانون», which read literally doesn't reach the Regulation's duty. (c) The Regulation has no norm of its own requiring the performance bond; its exemptions point at reg-21.2, the form of the bond. (d) reg-27.8 (technical-envelope-only tenders) and reg-54.5 (framework contracts, a fifth of the maximum) change the bond base and the bond checks ignore them. (e) Whether «الجهة الحكومية» in Reg 81 ¶3 acts through the Head. (b)'s literal reading and (e) go to `docs/DRAFTING.md` for a lawyer. | next |
+| 8 | No lawyer has read it | Lawyer review of the three corrections, the bond gap and `docs/DRAFTING.md` §1. Stays the first item of `TECHNICAL.md` next steps. | waiting |
 
 ## Decision point
 

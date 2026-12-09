@@ -3,7 +3,7 @@ import QPLean
 /-!
 # Which exemptions reach a tender's bond?
 
-Run from `lean/` after `lake build`:
+Run from the repo root after `lake build`:
 
     lake env lean examples/Exemptions.lean
 

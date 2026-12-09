@@ -3,7 +3,7 @@ import QPLean
 /-!
 # Answers that say "unknown"
 
-Run from `lean/` after `lake build`:
+Run from the repo root after `lake build`:
 
     lake env lean examples/Unknown.lean
 

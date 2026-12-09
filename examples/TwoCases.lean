@@ -3,7 +3,7 @@ import QPLean
 /-!
 # Two worked cases
 
-Run from `lean/` after `lake build`:
+Run from the repo root after `lake build`:
 
     lake env lean examples/TwoCases.lean
 

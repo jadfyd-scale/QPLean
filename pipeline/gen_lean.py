@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Generate the Lean data and checks of QPLean from the law and the norms.
 
-    python3 pipeline/gen_lean.py            # write lean/QPLean/Gen/*.lean, then probe and state the checks
+    python3 pipeline/gen_lean.py            # write QPLean/Gen/*.lean, then probe and state the checks
 
 Inputs
   law/text.json           the provision tree (pipeline/ingest.py)
   law/norms/*.json        the encoded norms, quotes as Arabic strings (resolved here to spans)
 
-Outputs (lean/QPLean/Gen/, all generated, never edited by hand)
+Outputs (QPLean/Gen/, all generated, never edited by hand)
   Text.lean    articles and provisions, Arabic and English
   Words.lean   the vocabulary, each provision as word ids, the marker word classes
   Refs.lean    the cross-references found in the text, and the definitions
@@ -15,7 +15,7 @@ Outputs (lean/QPLean/Gen/, all generated, never edited by hand)
   Checks.lean  one theorem per check, stating its exact result, proved by `decide +kernel`
 
 How a check's result is stated: the generator first asks Lean itself to evaluate each check
-(`#eval`, in lean/.probe/), then writes that value into the theorem, which the kernel then
+(`#eval`, in .probe/), then writes that value into the theorem, which the kernel then
 proves from the definitions. The statement is therefore the kernel's own result; a change in
 the data that changes a result shows up as a diff of Checks.lean.
 """
