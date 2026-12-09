@@ -69,6 +69,9 @@ theorem norm_count : (norms.length) = 789 := by decide +kernel
 /-- Each norm's `ix` is its position in `norms`. -/
 theorem norm_index : (indexFaults norms) = [] := by decide +kernel
 
+/-- Each provision's `ix` is its position in `provisions` (and so in `words`). -/
+theorem prov_index : (provIndexFaults provisions) = [] := by decide +kernel
+
 /-- Links: edges from one norm to another, each its own declaration. -/
 theorem link_count : (links.length) = 675 := by decide +kernel
 

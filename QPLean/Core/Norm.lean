@@ -25,8 +25,9 @@ what Qatari procurement law turns on.
   norm whose words state it (`Norm.edges`).
 
 **Quotes are spans, not strings.** A norm does not carry a quotation. It carries spans: word
-ranges of a provision's Arabic text. What a norm quotes is the text itself, so a quote cannot
-drift from the law. The kernel checks that every span lies inside its provision, and inside the
+ranges of a provision's Arabic text, naming the provision's declaration (`⟨p_reg_81_1, 12, 4⟩`).
+What a norm quotes is the text itself, so a quote cannot drift from the law, and the norm
+depends on the provisions it quotes. The kernel checks that every span lies inside its provision, and inside the
 norm's own article.
 
 **Completeness is checked against the text.** Every modal verb (يجوز، يجب، لا يجوز…) and every
@@ -87,10 +88,14 @@ inductive StepKind where
 
 /-- Words `start … start + len - 1` of provision `prov`, counted in its word ids from 0. -/
 structure Span where
-  prov : Nat
+  prov : Provision
   start : Nat
   len : Nat
-  deriving DecidableEq, Repr
+  deriving DecidableEq
+
+/-- A span prints as its provision's position, not its text. -/
+instance : Repr Span where
+  reprPrec s _ := s!"⟨#{s.prov.ix}, {s.start}, {s.len}⟩"
 
 structure Step where
   kind : StepKind
@@ -221,14 +226,16 @@ def Norm.links (n : Norm) (links : List Link) : List Link :=
 
 /-! ## Checks -/
 
-/-- The span lies inside a provision of article `art`, and is not empty. -/
+/-- The span lies inside a provision of article `art`, and is not empty. Its provision is the
+    one listed at its `ix` (same article and slot), whose word ids are `words[ix]`. -/
 def Span.ok (provs : List Provision) (words : List (List Nat)) (art : Nat) (s : Span) : Bool :=
-  match provs[s.prov]?, words[s.prov]? with
-  | some p, some w => p.art == art && decide (0 < s.len) && decide (s.start + s.len ≤ w.length)
+  match provs[s.prov.ix]?, words[s.prov.ix]? with
+  | some p, some w => p.art == art && s.prov.art == art && p.slot == s.prov.slot &&
+      decide (0 < s.len) && decide (s.start + s.len ≤ w.length)
   | _, _ => false
 
 def Span.contains (s : Span) (prov pos : Nat) : Bool :=
-  s.prov == prov && decide (s.start ≤ pos) && decide (pos < s.start + s.len)
+  s.prov.ix == prov && decide (s.start ≤ pos) && decide (pos < s.start + s.len)
 
 /-- Norms with a span outside their article, or out of range: a span of their own, or the
     span of a link they state. -/
@@ -269,8 +276,8 @@ def coverageFaults (arts : List Article) (words : List (List Nat))
     | some a =>
       ((List.range a.count).map (a.first + ·)).filter fun j =>
         decide (0 < (words.getD j []).length) &&
-        !(norms.any (fun n => n.art == i && n.spans.any (·.prov == j)) ||
-          links.any (fun l => l.src.art == i && l.span.prov == j))
+        !(norms.any (fun n => n.art == i && n.spans.any (·.prov.ix == j)) ||
+          links.any (fun l => l.src.art == i && l.span.prov.ix == j))
 
 /-! ## Markers: the words that make a provision command something -/
 
