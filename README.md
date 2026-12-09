@@ -41,7 +41,7 @@ flowchart BT
 
 | Level | What it is | Looks like | Where | Written by | What Lean checks |
 |---|---|---|---|---|---|
-| **0 · Sources** | the four official PDFs; the Arabic is the law | a page of the Regulation | `07_Archive/` | the State | nothing: this is the ground truth |
+| **0 · Sources** | the four official PDFs; the Arabic is the law | a page of the Regulation | `sources/` | the State | nothing: this is the ground truth |
 | **1 · Text** | 161 articles cut into 567 provisions (paragraphs, items, definitions), each word given a number | "Reg Art. 81 ¶1 item 4, words 39–48" | `law/text.json`, `Gen/Text.lean` | `pipeline/ingest.py` | no article missing, numbering in order, every cross-reference points somewhere |
 | **2 · Rules** | one record per command in the text: its kind (duty, power, prohibition…), who it binds, conditions, steps, periods, amounts, and links to the rules it overrides or yields to | a JSON record, then a Lean `def` | `law/norms/*.json`, `Gen/Norms.lean` | AI encoders, then independent readers | every quote is really in its article; every provision is quoted; every "must", "may" and "except" is covered; no chain of exceptions loops back |
 | **3 · Models** | functions that compute with the rules' figures, such as "who must approve this change order?" | `def approvals (k : Contract) …` | `Semantics/*.lean` | by hand | every figure a model uses is read from a rule, never typed in |

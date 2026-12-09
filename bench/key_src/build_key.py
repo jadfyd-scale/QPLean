@@ -2,7 +2,7 @@
 against law/text.json. Kept outside the bench folder on purpose."""
 import json, os, sys
 
-ROOT = "/Users/fayad/dev/Cowork/MoF/20_QPLean"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BENCH = os.path.join(ROOT, "bench")
 T = json.load(open(os.path.join(ROOT, "law", "text.json")))
 ART = {a["key"]: a for a in T["articles"]}

@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]          # 20_QPLean
+ROOT = Path(__file__).resolve().parents[1]          # repo root
 LAW = ROOT / "law"
 LEAN = ROOT / "lean"
 GEN = LEAN / "QPLean" / "Gen"

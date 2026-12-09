@@ -1,4 +1,4 @@
-import json
+import json, os
 F = "Semantics.Figures"
 A = []
 def ans(i, a, basis, depends=None, cases=None):
@@ -50,6 +50,6 @@ ab("q41", "Grievances against bond forfeiture (Reg 52) and implied decisions are
 ab("q42", "The Head's objection/re-submission procedure and its periods (Reg 44) are not modelled. Not covered.")
 ab("q43", "Practice after a cancelled tender (Law 6 / Reg 63) is not modelled. Not covered.")
 assert len(A) == 43 and [a["id"] for a in A] == [f"q{i:02d}" for i in range(1, 44)]
-with open("/Users/fayad/dev/Cowork/MoF/20_QPLean/bench/answers_A.jsonl", "w") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "answers_A.jsonl"), "w") as f:
     for a in A: f.write(json.dumps(a, ensure_ascii=False) + "\n")
 print(sum(not a["abstain"] and a["depends_on"] is None for a in A), sum(a["depends_on"] is not None for a in A), sum(a["abstain"] for a in A))

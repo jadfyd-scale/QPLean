@@ -3,7 +3,7 @@
 
     uv run --with pymupdf python pipeline/ingest.py
 
-Reads the four source PDFs (07_Archive/القانون واللائحة/) and writes law/text.json:
+Reads the four source PDFs (sources/) and writes law/text.json:
 every article of Law No. 24 of 2015 and of its Executive Regulation (Council of
 Ministers Decision No. 16 of 2019), both as amended, as a tree
 
@@ -34,7 +34,7 @@ import sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)                       # 20_QPLean
+ROOT = os.path.dirname(HERE)                       # repo root
 sys.path.insert(0, HERE)
 
 from pdf_extract import extract_lines, normalise  # noqa: E402

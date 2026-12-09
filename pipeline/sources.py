@@ -2,7 +2,7 @@
 and heading patterns.
 
 Copied from 08_Rulepack/tools/segment.py (9 Dec 2026) so that this project imports nothing
-from the rule pack. The PDFs are read where they were received, in 07_Archive.
+from the rule pack. The PDFs are kept as received, in sources/.
 """
 
 from __future__ import annotations
@@ -11,8 +11,8 @@ import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)                       # 20_QPLean
-SRC = os.path.join(os.path.dirname(ROOT), "07_Archive", "القانون واللائحة")
+ROOT = os.path.dirname(HERE)                       # repo root
+SRC = os.path.join(ROOT, "sources")
 
 DOCS = {
 	"law_ar": dict(

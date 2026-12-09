@@ -20,7 +20,7 @@ Ministers Decision 16/2019, as amended), written in Lean 4 in three layers:
 3. **Semantics.** Models that compute with the norms' figures: bonds, the bond timeline, fines,
    contract variations.
 
-This project stands apart from the MoF rule pack (`../08_Rulepack/`). It reads the source PDFs
+This project stands apart from the MoF rule pack (`08_Rulepack/` in the MoF repo). It reads the source PDFs
 itself and imports nothing from the pack. An earlier, pack-shaped version (commit `9781c25`,
 `08_Rulepack/lean/`) put one Lean object per pack rule, with the law as a citation. The rebuild
 found two errors that the earlier version had proved, because it never saw the paragraphs involved
@@ -33,7 +33,7 @@ Lean 4 v4.36.0, core only (no Mathlib). Every result is a theorem with no `sorry
 
 ```mermaid
 flowchart TD
-    subgraph SRC["07_Archive: the four source PDFs"]
+    subgraph SRC["sources/: the four source PDFs"]
         LAR["Law 24/2015, Arabic"]
         LEN["Law 24/2015, English"]
         RAR["Regulation 16/2019, Arabic"]
