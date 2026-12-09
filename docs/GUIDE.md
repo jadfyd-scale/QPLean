@@ -62,16 +62,16 @@ the words it rests on (`law/norms/reg-081.json`, shortened):
 }
 ```
 
-The generator turns each quote into a **span**: a provision number, a first word and a length.
+The generator turns each quote into a **span**: the provision's declaration, a first word and a length.
 So the Lean version of the rule cannot quote words that the law does not contain
 (`Gen/Norms.lean`, shortened):
 
 ```lean
 def n_reg_81_2 : Norm :=
   { id := "reg-81.2", kind := .duty, actor := .head,
-    steps   := [{ kind := .approval, by_ := .minister, span := ⟨463, 52, 2⟩ }],   -- «موافقة الوزير»
+    steps   := [{ kind := .approval, by_ := .minister, span := ⟨p_reg_81_1, 52, 2⟩ }],   -- «موافقة الوزير»
     amounts := [{ value := 50000000, unit := .qar, bound := .moreThan,
-                  span := ⟨463, 40, 9⟩ }],   -- 9 words from word 40 of provision 463
+                  span := ⟨p_reg_81_1, 40, 9⟩ }],   -- 9 words from word 40 of Reg 81 ¶1
     … }
 ```
 
@@ -223,7 +223,7 @@ will happily prove theorems about the misreading. Three things guard against tha
 | **General theorem** | holds for every contract, tender or award | `minister_sticks`, `bidder_specific_band` | `Semantics/` |
 | **Best bound** | a figure that always works, and no smaller figure does | `least_cover`: 139 days | `Semantics/BondGap.lean` |
 | **Property of the whole rule graph** | true of all 789 rules at once | `precedence_acyclic` | `Gen/Checks.lean` |
-| **Guarantee about "unknown"** | when an answer is given with facts missing, it is right however those facts turn out | `bond_sound` | `Semantics/Partial.lean` |
+| **Guarantee about "unknown"** | when an answer is given with facts missing, it is right however those facts turn out | `bond_sound` | `Semantics/Answer.lean` (generic), `Semantics/Partial.lean` |
 
 One of each, in plain words:
 

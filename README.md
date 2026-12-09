@@ -26,6 +26,31 @@ trip.
 Edit the rule so "more than" reads "at least", or 50M reads 5M, and the build fails and names
 the rule. [Follow the sentence step by step →](docs/GUIDE.md#one-sentence-of-the-law-through-every-level)
 
+## The library, declaration by declaration
+
+Every dot is a Lean declaration and every line means "uses". Depth runs from the types at the top
+down to the theorems that rest on them. Each provision, rule and link is its own declaration: the
+sky block is the 567 provisions and the teal block below it the 789 rules, both in the order of
+the law; under them, the 675 links, each below the rules it joins. Of the 207 theorems, 169 rest on the
+law; 35 are helper lemmas and 3 generic graph lemmas. 26 rules are read by name by some theorem,
+and the whole-pack checks read all 789. [THEOREMS](docs/THEOREMS.md) lists each theorem with the
+rules and articles it rests on.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/declmap-dark.svg">
+  <img alt="Declaration map: 2,559 Lean declarations, 169 law theorems, in four columns (Core types, text and rules, models, checks and answers), ranked by dependency depth from 0 to 13" src="docs/assets/declmap-light.svg" width="100%">
+</picture>
+
+A line is drawn only when no longer chain already implies it, so a rule shows a line to `Norm`
+and to each provision it quotes, not to every type a Norm contains. The map and the theorem list
+are drawn from the compiled library, not by hand, and CI fails if they fall out of date:
+
+```sh
+lake env lean --run docs/assets/DeclMap.lean > docs/assets/declmap.json   # after lake build
+python3 pipeline/theorems.py            # docs/THEOREMS.md; --check fails on a model theorem with no rule
+python3 docs/assets/declmap.py          # the map, light and dark
+```
+
 ## What Lean proves, and what it can't
 
 | Lean proves | Still needs a person |
@@ -91,5 +116,6 @@ docs/        the guide, technical notes, plan, drafting questions, encoding guid
 - [**Technical notes**](docs/TECHNICAL.md): the pipeline, every check and its result, the second readings, open gaps
 - [**Plan**](docs/PLAN.md): what's next, with status
 - [**Drafting questions**](docs/DRAFTING.md): for a lawyer
+- [**Theorems**](docs/THEOREMS.md): every theorem, with the rules and articles it rests on
 - [**Encoding guide**](docs/ENCODING.md): how to write and review rules
 - [**Examples**](examples/): worked cases (the Minister threshold, the bond gap, exemptions, "unknown" answers)

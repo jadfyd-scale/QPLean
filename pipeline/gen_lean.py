@@ -8,7 +8,7 @@ Inputs
   law/norms/*.json        the encoded norms, quotes as Arabic strings (resolved here to spans)
 
 Outputs (QPLean/Gen/, all generated, never edited by hand)
-  Text.lean    articles and provisions, Arabic and English
+  Text.lean    articles, and one declaration per provision (p_<article>_<slot>), Arabic and English
   Words.lean   the vocabulary, each provision as word ids, the marker word classes
   Refs.lean    the cross-references found in the text, and the definitions
   Norms.lean   the norms, with every quote rendered beside its span
@@ -74,18 +74,19 @@ def write_text(arts, provs):
             f"    first := {a['first']}, count := {a['count']}, paras := {a['nparas']}, enAligned := {'true' if a['en_aligned'] else 'false'} }}")
     out.append(",\n".join(rows))
     out.append("]\n")
-    out.append(f"/-- The {len(provs)} provisions, in order. Arabic verbatim from the official text; English where it is attached provision by provision. -/")
-    out.append("def provisions : List Provision := [")
-    rows = []
-    last = None
+    out.append("/-! ## Provisions\n\nOne declaration per provision, named after its article key and slot: `¶k` → `_k`,\n"
+               "`¶k.n` → `_k_n`, `¶k def j` → `_k_defj` (`p_reg_81_1_4` is Reg Art. 81 ¶1.4). Arabic verbatim\n"
+               "from the official text; English where it is attached provision by provision. -/\n")
+    names = N.prov_idents(arts, provs)
     for i, p in enumerate(provs):
         a = arts[p["art"]]
-        head = f"  -- {art_label(a)}\n" if p["art"] != last else ""
-        last = p["art"]
-        rows.append(f"{head}  {{ art := {p['art']}, slot := {lean_slot(p['slot'])}, -- #{i} {slot_label(p['slot'])}\n"
-                    f"    ar := {lstr(p['ar'])},\n    en := {lstr(p['en'])} }}")
-    out.append(",\n".join(rows))
-    out.append("]\n\nend QP.Gen\n")
+        out.append(f"/-- {art_label(a)} {slot_label(p['slot'])} · #{i} -/\n"
+                   f"def {names[i]} : Provision :=\n"
+                   f"  {{ ix := {i}, art := {p['art']}, slot := {lean_slot(p['slot'])},\n"
+                   f"    ar := {lstr(p['ar'])},\n    en := {lstr(p['en'])} }}\n")
+    out.append(f"/-- The {len(provs)} provisions, in order. -/")
+    out.append("def provisions : List Provision := [" + ", ".join(names) + "]\n")
+    out.append("end QP.Gen\n")
     (GEN / "Text.lean").write_text("\n".join(out), encoding="utf-8")
 
 

@@ -82,9 +82,12 @@ theorem gap_foreign_with_extension :
 
 /-! ## When the floor is enough -/
 
+namespace Lemmas
 theorem span_le_14 : ∀ k, k ≤ 10 → span k ≤ 14 := by decide
 theorem span_le_28 : ∀ k, k ≤ 20 → span k ≤ 28 := by decide
 theorem span_le_35 : ∀ k, k ≤ 25 → span k ≤ 35 := by decide
+end Lemmas
+open Lemmas
 
 /-- The model's definitions with the figures as literals. -/
 theorem allowed_iff (a : Award) : a.allowed = true ↔

@@ -11,7 +11,11 @@ provision when the two texts have the same shape, and to the article as a whole 
 not (`Article.enAligned`).
 
 A provision is the smallest unit a citation can name: "the first paragraph of this Article",
-"item (3) of Article (2)". Every norm and reference in this library points at one.
+"item (3) of Article (2)". Every norm and reference in this library points at one. Each
+provision is its own declaration, named after its article and slot (`p_reg_81_1` is Reg Art. 81
+¶1, `p_reg_81_1_4` its item 4, `p_law_1_1_def3` the third definition of Law Art. 1 ¶1,
+`p_lawiss_2_1` ¶1 of the Law's second issuance article), and a norm's spans name the provision
+they quote, so a norm depends on exactly the provisions it quotes.
 
 Text is carried twice: verbatim (`Provision.ar`), for people, and as word ids (`Words`), for the
 kernel. The Lean kernel cannot afford to decode long Unicode strings, but it compares numbers
@@ -72,14 +76,15 @@ def Slot.paraNo : Slot → Nat
   | .item k _ => k
   | .defn k _ => k
 
-/-- A provision. `art` is the position of its article in `articles`. `en` is `""` when the
-    English is attached at article level only. -/
+/-- A provision. `ix` is its position in `provisions` (and in `words`), `art` the position of
+    its article in `articles`. `en` is `""` when the English is attached at article level only. -/
 structure Provision where
+  ix : Nat
   art : Nat
   slot : Slot
   ar : String
   en : String
-  deriving Repr
+  deriving DecidableEq, Repr
 
 /-- An article. Its provisions are `provisions[first] … provisions[first + count - 1]`.
     `bis` is 0 for a plain article, 1 for مكرراً, 2 for مكرراً (1), 3 for مكرراً (2). -/
@@ -118,6 +123,10 @@ def rangeFaults (arts : List Article) (provs : List Provision) : List Nat :=
         (if a.first == next && decide (0 < a.count) && own then [] else [i]) ++
           go rest (i + 1) (a.first + a.count)
   go arts 0 0
+
+/-- Provisions whose `ix` is not their position in `provisions`. -/
+def provIndexFaults (provs : List Provision) : List Nat :=
+  ((provs.zip (List.range provs.length)).filter fun (p, i) => p.ix != i).map (·.2)
 
 /-- One step of a well-formed article: after `s` may come the next paragraph, the next item of
     the same paragraph, or the next definition of the same paragraph. -/

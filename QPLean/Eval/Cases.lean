@@ -141,7 +141,7 @@ theorem caseF_bond :
     day, ten working days end within 14 days. -/
 theorem thirty_days_exceed_ext (d : Nat) : addWorkdays d bidValidityExtMax < d + 30 := by
   have h := addWorkdays_le_span d 10
-  have hs : span 10 = 14 := span_values.2.1
+  have hs : span 10 = 14 := Lemmas.span_values.2.1
   rw [bidValidityExtMax_eq]
   omega
 
