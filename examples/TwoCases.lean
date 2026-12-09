@@ -20,7 +20,7 @@ open QP QP.Gen QP.Semantics
 
 /-- The Arabic words a span points at (normalised, as the kernel sees them). -/
 def quote (s : Span) : String :=
-  let ws := ((words.drop s.prov).head?.getD []).drop s.start |>.take s.len
+  let ws := ((words.drop s.prov.ix).head?.getD []).drop s.start |>.take s.len
   " ".intercalate (ws.map (vocab.getD · ""))
 
 /-- Day 0 = Sunday 3 Jan 2027 (the Calendar file's anchor). -/
@@ -36,7 +36,7 @@ def date (d : Nat) : String := Id.run do
 /-! ══════════ EXAMPLE 1 · Varying a QAR 400M contract (Reg Art. 81) ══════════ -/
 
 #eval s!"reg-81.2 says: {n_reg_81_2.statement}"
-#eval s!"  …from the Arabic: «{quote ((n_reg_81_2.amounts.head?.map (·.span)).getD ⟨0,0,0⟩)}»"
+#eval s!"  …from the Arabic: «{(n_reg_81_2.amounts.head?.map (quote ·.span)).getD ""}»"
 
 def k400 : Contract := ⟨400000000, false, false, false⟩
 def o1 : ChangeOrder := ⟨30000000, true⟩    -- +30M
@@ -61,7 +61,7 @@ example : approvals k400 [o1, o2] o3 = some [.head, .minister] := by decide +ker
 /-! ══════════ EXAMPLE 2 · The tender-bond gap (Reg Arts. 19, 22, 26) ══════════ -/
 
 #eval s!"reg-19.2: {n_reg_19_2.statement}"
-#eval s!"  …from the Arabic: «{quote ((n_reg_19_2.periods.head?.map (·.span)).getD ⟨0,0,0⟩)}»"
+#eval s!"  …from the Arabic: «{(n_reg_19_2.periods.head?.map (quote ·.span)).getD ""}»"
 
 -- A tender whose bids close on Mon 4 Jan 2027. The Committee uses its right (reg-26.3)
 -- to extend bid validity by 10 working days, and awards on the last valid day to a
