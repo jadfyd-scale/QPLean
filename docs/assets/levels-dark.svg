@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="588" viewBox="0 0 1000 588">
+<style>
+  .dot { animation: run 4.5s cubic-bezier(.45,0,.55,1) infinite; }
+  @keyframes run { 0% { transform: translateY(0); opacity: 0; } 8% { opacity: 1; }
+                    86% { transform: translateY(448px); opacity: 1; }
+                    100% { transform: translateY(448px); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .dot { display: none; } }
+</style>
+<text x="84" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#9198a1" letter-spacing="1.2">LEVEL</text>
+<text x="540" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#9198a1" letter-spacing="1.2">ONE SENTENCE OF THE LAW, FROM PDF TO PROOF</text>
+<line x1="44" y1="90.0" x2="44" y2="538.0" stroke="#3d444d" stroke-width="2"/>
+<g>
+<rect x="0" y="40" width="1000" height="100" rx="16" fill="#475569" fill-opacity="0.16"/>
+<text x="84" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#a3b1c6" >Sources</text>
+<text x="84" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#e6edf3" >The four official PDFs. The Arabic is the law.</text>
+<text x="84" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >Ground truth: nothing to check</text>
+<rect x="540" y="54" width="444" height="72" rx="10" fill="#0d1117" fill-opacity="0.55" stroke="#475569" stroke-opacity="0.35"/>
+<text x="966" y="85" font-family="'Geeza Pro', 'Noto Naskh Arabic', 'Segoe UI', Tahoma, sans-serif" font-size="17" font-weight="500" fill="#e6edf3" direction="rtl" text-anchor="start">تجاوز مجموع التعديل بالزيادة مبلغ (50,000,000) … موافقة الوزير</text>
+<text x="966" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" text-anchor="end">Reg Art. 81 ¶1.4: over QAR 50M needs the Minister</text>
+</g>
+<g>
+<rect x="0" y="152" width="1000" height="100" rx="16" fill="#0284c7" fill-opacity="0.16"/>
+<text x="84" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#4cc3f7" >Text</text>
+<text x="84" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#e6edf3" >161 articles cut into 567 provisions, every word numbered.</text>
+<text x="84" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >Checks: no article missing, every reference resolves</text>
+<rect x="540" y="166" width="444" height="72" rx="10" fill="#0d1117" fill-opacity="0.55" stroke="#0284c7" stroke-opacity="0.35"/>
+<text x="558" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#e6edf3" >provision 463 · words 40–48</text>
+<text x="558" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >the exact words, addressed by number</text>
+</g>
+<g>
+<rect x="0" y="264" width="1000" height="100" rx="16" fill="#0d9488" fill-opacity="0.16"/>
+<text x="84" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#3fd9c4" >Rules</text>
+<text x="84" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#e6edf3" >789 rules: who must or may do what, when, how much.</text>
+<text x="84" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >Checks: every quote is in the law, every sentence covered</text>
+<rect x="540" y="278" width="444" height="72" rx="10" fill="#0d1117" fill-opacity="0.55" stroke="#0d9488" stroke-opacity="0.35"/>
+<text x="558" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#e6edf3" >reg-81.2 · duty · Minister · &gt; QAR 50,000,000</text>
+<text x="558" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >a record that quotes the Arabic it rests on</text>
+</g>
+<g>
+<rect x="0" y="376" width="1000" height="100" rx="16" fill="#d97706" fill-opacity="0.16"/>
+<text x="84" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fbbf24" >Models</text>
+<text x="84" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#e6edf3" >Programs that apply the rules: bonds, fines, deadlines.</text>
+<text x="84" y="456" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >Checks: every figure is read from a rule, never typed in</text>
+<rect x="540" y="390" width="444" height="72" rx="10" fill="#0d1117" fill-opacity="0.55" stroke="#d97706" stroke-opacity="0.35"/>
+<text x="558" y="420" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#e6edf3" >approvals(contract, changes) → Head + Minister</text>
+<text x="558" y="444" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >reads 50,000,000 from rule reg-81.2</text>
+</g>
+<g>
+<rect x="0" y="488" width="1000" height="100" rx="16" fill="#7c3aed" fill-opacity="0.16"/>
+<text x="84" y="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#b09cfb" >Theorems</text>
+<text x="84" y="544" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#e6edf3" >Claims about the levels above, proved by Lean's kernel.</text>
+<text x="84" y="568" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >Checks: every proof, step by step, with no sorry</text>
+<rect x="540" y="502" width="444" height="72" rx="10" fill="#0d1117" fill-opacity="0.55" stroke="#7c3aed" stroke-opacity="0.35"/>
+<text x="558" y="532" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#e6edf3" >theorem no_netting</text>
+<text x="558" y="556" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198a1" >+30M, −10M, +25M: net 45M, still needs the Minister</text>
+</g>
+<circle class="dot" cx="44" cy="90.0" r="5" fill="#e6edf3" fill-opacity="0.55"/>
+<circle cx="44" cy="90.0" r="19" fill="#475569"/>
+<text x="44" y="96.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<circle cx="44" cy="202.0" r="19" fill="#0284c7"/>
+<text x="44" y="208.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="44" cy="314.0" r="19" fill="#0d9488"/>
+<text x="44" y="320.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="44" cy="426.0" r="19" fill="#d97706"/>
+<text x="44" y="432.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="44" cy="538.0" r="19" fill="#7c3aed"/>
+<text x="44" y="544.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+</svg>

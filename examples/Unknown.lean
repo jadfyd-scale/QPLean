@@ -12,7 +12,7 @@ silently `false` or `0`. `Semantics/Partial.lean` lets a fact be missing (`none`
 then `known a`, or `unknown ms` naming the missing facts it turns on. A missing fact that
 cannot change the answer is not named.
 
-1. The QAR 750,000 supply tender of the README's second example, asked without saying
+1. The QAR 750,000 supply tender of the second example in docs/GUIDE.md, asked without saying
    whether the bidder is a national micro company.
 2. The third change order on a QAR 400M contract (+25M), asked without the earlier orders.
 -/
