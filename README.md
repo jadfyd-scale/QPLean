@@ -26,6 +26,21 @@ trip.
 Edit the rule so "more than" reads "at least", or 50M reads 5M, and the build fails and names
 the rule. [Follow the sentence step by step →](docs/GUIDE.md#one-sentence-of-the-law-through-every-level)
 
+## The library, declaration by declaration
+
+Every dot is a Lean declaration and every line means "uses". Depth runs from the types at the top
+down to the theorems that rest on them. The teal block is the 789 rules, Law then Regulation.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/declmap-dark.svg">
+  <img alt="Declaration map: 1,257 Lean declarations in four columns (Core types, text and rules, models, checks and answers), ranked by dependency depth from 0 to 11" src="docs/assets/declmap-light.svg" width="100%">
+</picture>
+
+A line is drawn only when no longer chain already implies it, so each rule shows one line, to
+`Norm`. The map is drawn from the compiled library, not by hand:
+`lake env lean --run docs/assets/DeclMap.lean > docs/assets/declmap.json`, then
+`python3 docs/assets/declmap.py`.
+
 ## What Lean proves, and what it can't
 
 | Lean proves | Still needs a person |
