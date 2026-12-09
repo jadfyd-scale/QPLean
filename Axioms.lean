@@ -20,3 +20,9 @@ import QPLean
 #print axioms QP.Semantics.minister_sticks
 #print axioms QP.Semantics.en_reading_differs
 #print axioms QP.Semantics.storage_le_30pc
+-- Query layer over the norms' typed fields
+#print axioms QP.Query.chain_cites_own
+#print axioms QP.Query.period_cites_own
+#print axioms QP.Query.party_steps
+#print axioms QP.Query.period_starts
+#print axioms QP.Query.coverage_count
