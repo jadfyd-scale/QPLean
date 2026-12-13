@@ -118,4 +118,5 @@ docs/        the guide, technical notes, plan, drafting questions, encoding guid
 - [**Drafting questions**](docs/DRAFTING.md): for a lawyer
 - [**Theorems**](docs/THEOREMS.md): every theorem, with the rules and articles it rests on
 - [**Encoding guide**](docs/ENCODING.md): how to write and review rules
+- [**Related work**](docs/RESEARCH.md): 2026 work on compiling law, and what it means for QPLean
 - [**Examples**](examples/): worked cases (the Minister threshold, the bond gap, exemptions, "unknown" answers)
